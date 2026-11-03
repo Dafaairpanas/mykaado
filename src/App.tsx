@@ -2,7 +2,7 @@ import { Suspense, useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
 import { Header } from '@/components/layout/header';
 import { syncManager } from '@/lib/sync';
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from '@vercel/analytics/react';
 
 export function App() {
   useEffect(() => {
@@ -26,6 +26,7 @@ export function App() {
           </div>
         </footer>
       </main>
+      <Analytics />
     </>
   );
 }
