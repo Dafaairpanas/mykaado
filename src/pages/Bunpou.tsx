@@ -7,6 +7,8 @@ import { Toggle } from "@/components/ui/toggle";
 import { Card } from "@/components/ui/card";
 import { BUNPOU_SOURCES, fetchSelectedDecks, type DeckSource } from "@/lib/data-loader";
 import { matchesJapaneseSearch } from "@/lib/japanese-search";
+import { db } from "@/lib/db";
+import { syncManager } from "@/lib/sync";
 import type { BunpouItem } from "@/types";
 
 function BunpouContent() {
@@ -66,6 +68,10 @@ function BunpouContent() {
     async function loadChapter() {
       setIsLoading(true);
       try {
+        let count = await db.bunpou.count();
+        if (count === 0) {
+          await syncManager.pullAllFromSupabase();
+        }
         const items = await fetchSelectedDecks([selectedChapterId!]);
         setChapterData(items as BunpouItem[] || []);
       } catch (e) {
@@ -209,15 +215,17 @@ function BunpouContent() {
             <Card key={idx} className="p-5 md:p-6 bg-[var(--color-bg-card)] transition-colors group relative overflow-hidden">
               <h3 className="text-xl md:text-2xl font-normal mb-3 jp-text relative z-10">{item.title}</h3>
               
-              <div className={`inline-block px-3 py-1.5 bg-[var(--color-bg-main)] text-[var(--color-text-main)] font-bold font-mono text-sm rounded-[var(--radius-sm)] mb-4 border-[length:var(--bw-sm)] border-solid border-[var(--color-accent)] shadow-[2px_2px_0px_var(--color-accent)] relative z-10 transition-all whitespace-pre-wrap ${!showFormula && "blur-sm opacity-30 select-none hover:blur-none hover:opacity-100"}`}>
-                {item.formula_template}
-              </div>
+              {(item.formula_template || item.formula) && (
+                <div className={`inline-block px-3 py-1.5 bg-[var(--color-bg-main)] text-[var(--color-text-main)] font-bold font-mono text-sm rounded-[var(--radius-sm)] mb-4 border-[length:var(--bw-sm)] border-solid border-[var(--color-accent)] shadow-[2px_2px_0px_var(--color-accent)] relative z-10 transition-all whitespace-pre-wrap ${!showFormula && "blur-sm opacity-30 select-none hover:blur-none hover:opacity-100"}`}>
+                  {item.formula_template || item.formula}
+                </div>
+              )}
               
               <div className={`text-[var(--color-text-muted)] mb-5 font-medium relative z-10 transition-all whitespace-pre-wrap ${!showMeaning && "blur-sm opacity-30 select-none hover:blur-none hover:opacity-100"}`}>
                 <p>{item.meaning}</p>
-                {item.ui_notes && (
+                {(item.ui_notes || item.explanation) && (
                   <div className="mt-4 text-sm md:text-base italic border-l-4 border-[var(--color-accent)] pl-4 text-left whitespace-pre-wrap">
-                    {item.ui_notes}
+                    {item.ui_notes || item.explanation}
                   </div>
                 )}
               </div>

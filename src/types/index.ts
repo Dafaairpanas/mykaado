@@ -5,12 +5,13 @@ export interface KotobaItem {
   romaji: string;
   meaning: string;
   level: string;
-  isExtra: boolean;
   priority: number;
+  source?: string;
   chapter: string;
-  type: string;
-  transitivity: string | null;
-  semantic: string;
+  isExtra?: boolean;
+  type?: string;
+  transitivity?: string | null;
+  semantic?: string;
   data4?: string | null;
 }
 
@@ -25,15 +26,24 @@ export interface KanjiItem {
 
 export interface BunpouItem {
   id: string;
+  source?: string;
   chapter: string;
   level: string;
   title: string;
   meaning: string;
-  formula_template: string;
+  formula_template?: string;
+  formula?: string;
+  explanation?: string;
   ui_notes?: string;
-  variables: Record<string, any>;
+  variables?: Record<string, any>;
   examples: { jp: string; id: string }[];
   tags: string[];
+}
+
+export interface SyncMeta {
+  key: string;
+  version: number;
+  updated_at: number;
 }
 
 export interface JFTQuestion {
@@ -51,8 +61,8 @@ export interface JFTQuestion {
 
 // Database schema types
 export interface FSRSProgress {
-  card_id: string;      // ID dari kotoba/kanji (contoh: 'ir-a1-01-001')
-  type: "kotoba" | "kanji";
+  card_id: string;      // ID dari kotoba/kanji/custom (contoh: 'ir-a1-01-001')
+  type: "kotoba" | "kanji" | "custom";
   state: number;        // 0=New, 1=Learning, 2=Review, 3=Relearning
   due: Date;            // Tanggal jadwal review selanjutnya
   stability: number;
@@ -71,4 +81,27 @@ export interface ReviewHistory {
   rating: number;       // 1=Again, 2=Hard, 3=Good, 4=Easy
   review_duration_ms: number;
   reviewed_at: Date;
+}
+
+// Custom Deck (Anki-style) schema types
+export interface CustomDeck {
+  id: string;
+  name: string;
+  description?: string;
+  color?: string;
+  parent_id?: string | null;
+  created_at: Date;
+  updated_at: Date;
+}
+
+export interface CustomCard {
+  id: string;
+  deck_id: string;
+  kanji: string;
+  kana: string;
+  romaji?: string;
+  meaning: string;
+  notes?: string;
+  created_at: Date;
+  updated_at: Date;
 }

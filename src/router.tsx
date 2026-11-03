@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router-dom';
+import { createBrowserRouter, Navigate } from 'react-router-dom';
 import { App } from './App';
 
 import Dashboard from './pages/Dashboard';
@@ -12,11 +12,15 @@ import Renshuu from './pages/Renshuu';
 import RenshuuSim from './pages/RenshuuSim';
 import Settings from './pages/Settings';
 import Ringkasan from './pages/Ringkasan';
+import Progress from './pages/Progress';
 import AdminDashboard from './pages/AdminDashboard';
 import AdminLogin from './pages/AdminLogin';
 import AdminRenshuu from './pages/AdminRenshuu';
 import AdminRenshuuEdit from './pages/AdminRenshuuEdit';
 import AdminFlashcard from './pages/AdminFlashcard';
+import AnkiDecks from './pages/anki/AnkiDecks';
+import AnkiDeckDetail from './pages/anki/AnkiDeckDetail';
+import AnkiStudy from './pages/anki/AnkiStudy';
 
 export const router = createBrowserRouter([
   {
@@ -36,6 +40,10 @@ export const router = createBrowserRouter([
       { path: '/renshuu/:simId', element: <RenshuuSim /> },
       { path: '/settings', element: <Settings /> },
       { path: '/ringkasan', element: <Ringkasan /> },
+      { path: '/progress', element: <Progress /> },
+      { path: '/anki', element: <Navigate to="/flashcard/setup?filter=custom" replace /> },
+      { path: '/anki/:deckId', element: <AnkiDeckDetail /> },
+      { path: '/anki/:deckId/study', element: <AnkiStudy /> },
       { path: '/adminadit', element: <AdminDashboard /> },
       { path: '/adminadit/login', element: <AdminLogin /> },
       { path: '/adminadit/flashcard', element: <AdminFlashcard /> },

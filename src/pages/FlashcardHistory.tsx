@@ -24,6 +24,26 @@ export default function HistoryPage() {
 
     // 1. Load cards dictionary (fast path cached)
     const map = await fetchAllCardsMap();
+
+    // Also load all custom cards so custom flashcards show properly with Kanji, Kana, and Meaning
+    try {
+      const customCards = await db.custom_cards.toArray();
+      customCards.forEach(c => {
+        map.set(c.id, {
+          id: c.id,
+          kanji: c.kanji,
+          kana: c.kana,
+          romaji: c.romaji || "",
+          meaning: c.meaning,
+          chapter: "Custom",
+          level: "-",
+          notes: c.notes,
+        });
+      });
+    } catch (e) {
+      console.error("Failed to load custom cards for history:", e);
+    }
+
     setCardsMap(map);
 
     // 2. Fetch history and progress from DB

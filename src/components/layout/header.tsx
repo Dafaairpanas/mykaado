@@ -11,9 +11,11 @@ export function Header() {
   const [searchParams] = useSearchParams();
   const pathname = location.pathname;
   const rawFilter = searchParams.get("filter") || "minna";
-  const filter = rawFilter === "sswpm" ? "ssw-pm" : rawFilter;
+  const filter = (rawFilter === "sswpm" || rawFilter === "ssw-pm") ? "custom" : rawFilter;
   const isSetupPage = pathname === "/flashcard/setup";
+  const isCustomSetupPage = pathname === "/anki";
   const isFlashcardPage = pathname === "/flashcard";
+  const isStudyPage = isFlashcardPage || pathname.endsWith("/study");
 
   const [isDark, setIsDark] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -70,7 +72,7 @@ export function Header() {
         <div className="flex items-center gap-4">
           {isSetupPage && (
             <div className="hidden md:flex bg-[var(--color-bg-card)] rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] p-1 shadow-[2px_2px_0px_var(--color-shadow-main)]">
-              {(["minna", "irodori", "n3", "kanji", "ssw-pm"] as const).map(tab => (
+              {(["minna", "irodori", "n3", "kanji", "custom"] as const).map(tab => (
                 <Link
                   key={tab}
                   to={`?filter=${tab}`}
@@ -80,16 +82,27 @@ export function Header() {
                       : "hover:bg-[var(--color-bg-nav)] text-[var(--color-text-muted)]"
                   }`}
                 >
-                  {tab === "kanji" ? "Kanji" : tab === "n3" ? "Sou N3" : tab === "ssw-pm" ? "SSW PM" : tab.charAt(0).toUpperCase() + tab.slice(1)}
+                  {tab === "kanji" ? "Kanji" : tab === "n3" ? "Sou N3" : tab === "custom" ? "Custom" : tab.charAt(0).toUpperCase() + tab.slice(1)}
                 </Link>
               ))}
             </div>
           )}
-          {isSetupPage && (
+          {(isSetupPage || isCustomSetupPage) && (
             <button 
               onClick={async () => {
-                if (window.confirm("Yakin ingin mereset semua progress hafalan (Reset Data)?\n\n(Catatan: Riwayat Kotoba TIDAK akan terhapus dan tetap tersimpan)")) {
-                  await db.progress.clear();
+                const isCustom = pathname === "/anki" || (isSetupPage && filter === "custom");
+                const message = isCustom
+                  ? "Yakin ingin mereset semua progress hafalan Custom Flashcard?\n\n(Catatan: Deck dan Kotoba Anda TIDAK akan terhapus, hanya status hafalan yang direset kembali ke awal)"
+                  : "Yakin ingin mereset semua progress hafalan (Reset Data)?\n\n(Catatan: Riwayat Kotoba TIDAK akan terhapus dan tetap tersimpan)";
+
+                if (window.confirm(message)) {
+                  if (isCustom) {
+                    const customCards = await db.custom_cards.toArray();
+                    const ids = customCards.map(c => c.id);
+                    await db.progress.where('card_id').anyOf(ids).delete();
+                  } else {
+                    await db.progress.clear();
+                  }
                   window.location.reload();
                 }
               }}
@@ -100,7 +113,7 @@ export function Header() {
               <span className="hidden md:inline">Reset Data</span>
             </button>
           )}
-          {isFlashcardPage && mounted && (
+          {isStudyPage && mounted && (
             <button
               onClick={toggleMute}
               className="p-2 rounded-full text-[var(--color-text-main)] hover:bg-[var(--color-bg-nav)] transition-colors"

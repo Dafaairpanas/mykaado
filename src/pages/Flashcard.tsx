@@ -4,6 +4,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { FSRSEngine, type ReviewCard } from "@/lib/fsrs-engine";
 import { fetchSelectedDecks, fetchAllCardsMap } from "@/lib/data-loader";
+import { kanaToRomaji } from "@/lib/romaji";
 import { db } from "@/lib/db";
 import { Rating, State } from "ts-fsrs";
 import { ArrowLeft, Mouse } from "lucide-react";
@@ -101,6 +102,12 @@ export default function FlashcardPage() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
+
+  // Transition state to prevent card spoiler when advancing
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [skipFlipAnimation, setSkipFlipAnimation] = useState(false);
+  const isRatingRef = useRef(false);
+
   const [cardStartTime, setCardStartTime] = useState(Date.now());
   const [struggledCards, setStruggledCards] = useState<Map<string, ReviewCard>>(new Map());
   const struggledCardsRef = useRef<Map<string, ReviewCard>>(new Map());
@@ -183,9 +190,34 @@ export default function FlashcardPage() {
     
     setConfig(parsedConfig);
 
-    if (customCardsStr) {
+    if (customCardsStr && (!parsedConfig.selectedDecks || parsedConfig.selectedDecks.length === 0)) {
       const customCardIds: string[] = JSON.parse(customCardsStr);
       const map = await fetchAllCardsMap();
+      
+      const missingIds = customCardIds.filter(id => !map.has(id));
+      if (missingIds.length > 0) {
+        const customDecks = await db.custom_decks.toArray();
+        const customDeckMap = new Map(customDecks.map(d => [d.id, d.name]));
+        const customCards = await db.custom_cards.where('id').anyOf(missingIds).toArray();
+        for (const c of customCards) {
+          const deckName = customDeckMap.get(c.deck_id) || "Custom";
+          map.set(c.id, {
+            id: c.id,
+            deck_id: c.deck_id,
+            kanji: c.kanji,
+            kana: c.kana,
+            romaji: c.romaji || "",
+            meaning: c.meaning,
+            chapter: deckName,
+            source: "custom",
+            level: "-",
+            priority: 1,
+            type: "custom",
+            notes: c.notes,
+          } as any);
+        }
+      }
+
       const customData = customCardIds.map(id => map.get(id)).filter(Boolean);
       
       const now = new Date();
@@ -232,10 +264,55 @@ export default function FlashcardPage() {
       return;
     }
 
-    const rawData = await fetchSelectedDecks(parsedConfig.selectedDecks);
+    // Check if any selected decks belong to custom_decks
+    const allCustomDecks = await db.custom_decks.toArray();
+    const customDeckMap = new Map(allCustomDecks.map(d => [d.id, d]));
+    
+    // Find all target deck IDs, expanding any parent decks to include their subdecks
+    const allTargetDeckIds = new Set<string>();
+    for (const deckId of parsedConfig.selectedDecks) {
+      if (customDeckMap.has(deckId)) {
+        allTargetDeckIds.add(deckId);
+        allCustomDecks.filter(d => d.parent_id === deckId).forEach(sub => allTargetDeckIds.add(sub.id));
+      }
+    }
+
+    let customRawData: any[] = [];
+    if (allTargetDeckIds.size > 0) {
+      const cardsFromDb = await db.custom_cards.where("deck_id").anyOf(Array.from(allTargetDeckIds)).toArray();
+      customRawData = cardsFromDb.map(c => {
+        const d = customDeckMap.get(c.deck_id);
+        let chapterName = d ? d.name : "Custom";
+        if (d && d.parent_id && customDeckMap.has(d.parent_id)) {
+          const root = customDeckMap.get(d.parent_id);
+          chapterName = `${root?.name} › ${d.name}`;
+        }
+        return {
+          id: c.id,
+          deck_id: c.deck_id,
+          kanji: c.kanji || c.kana,
+          kana: c.kana,
+          romaji: c.romaji || kanaToRomaji(c.kana),
+          meaning: c.meaning,
+          level: "",
+          priority: 1,
+          chapter: chapterName,
+          type: "custom" as const,
+          notes: c.notes,
+          data4: c.notes,
+        };
+      });
+    }
+
+    const staticDecksToFetch = parsedConfig.selectedDecks.filter(id => !customDeckMap.has(id));
+    const staticRawData = staticDecksToFetch.length > 0 ? await fetchSelectedDecks(staticDecksToFetch) : [];
+    const rawData = [...staticRawData, ...customRawData];
     
     // Filter data by priority and level before passing to FSRS
     const filteredData = rawData.filter(item => {
+      // Custom cards pass through all priority and level filters
+      if ((item as any).type === "custom") return true;
+
       // Filter by Priority / Grade (if priority exists, fallback to 1)
       const itemPriority = "priority" in item ? Number(item.priority) 
                          : "importinity" in item ? Number(item.importinity)
@@ -261,18 +338,52 @@ export default function FlashcardPage() {
     // If Kanji mode, only keep cards that actually contain kanji characters
     const hasKanji = (str: string) => /[\u4E00-\u9FAF\u3400-\u4DBF]/.test(str);
     const finalData = parsedConfig.studyMode === "Kanji"
-      ? filteredData.filter(item => "kanji" in item && hasKanji((item as any).kanji || ""))
+      ? filteredData.filter(item => {
+          if ((item as any).type === "custom") {
+            return ("kanji" in item && hasKanji((item as any).kanji || "")) || ("kana" in item && Boolean((item as any).kana));
+          }
+          return "kanji" in item && hasKanji((item as any).kanji || "");
+        })
       : filteredData;
 
     // Default type to kotoba for FSRS bucket.
     const isKanjiDeck = finalData.length > 0 && "onyomi" in finalData[0];
-    const deckType = isKanjiDeck ? "kanji" : "kotoba";
+    const deckType = customRawData.length > 0 ? "custom" : (isKanjiDeck ? "kanji" : "kotoba");
 
     // PENTING: Acak (randomize) seluruh data kartu dari semua bab terpilih di background terlebih dahulu!
     const randomizedSource = shuffleArray(finalData);
 
     // Ambil kartu yang siap direview (due / new)
-    const dueCards = await FSRSEngine.getDueCards(randomizedSource, deckType, randomizedSource.length);
+    let dueCards = await FSRSEngine.getDueCards(randomizedSource, deckType, randomizedSource.length);
+    
+    // JIKA TIDAK ADA KARTU JATUH TEMPO (misal sudah direview hari ini atau mode custom):
+    // Tetap muat semua kartu terpilih agar pengguna bisa latihan kapan saja!
+    if (dueCards.length === 0 && randomizedSource.length > 0) {
+      const now = new Date();
+      const cardIds = randomizedSource.map(c => c.id);
+      const progressList = await db.progress.where('card_id').anyOf(cardIds).toArray();
+      const progressMap = new Map(progressList.map(p => [p.card_id, p]));
+
+      dueCards = randomizedSource.map(card => {
+        let progress = progressMap.get(card.id);
+        if (!progress) {
+          progress = {
+            card_id: card.id,
+            type: deckType,
+            state: State.New,
+            due: now,
+            stability: 0,
+            difficulty: 0,
+            elapsed_days: 0,
+            scheduled_days: 0,
+            reps: 0,
+            lapses: 0,
+            last_review: null
+          };
+        }
+        return { card, progress, type: deckType };
+      });
+    }
     
     // Acak kembali due cards secara menyeluruh agar urutan benar-benar bervariasi antar bab
     const thoroughlyRandomized = shuffleArray(dueCards);
@@ -317,12 +428,19 @@ export default function FlashcardPage() {
       }
     }
     
+    if (isRatingRef.current) return;
+    isRatingRef.current = true;
+
     await FSRSEngine.rateCard(currentCard, rating, durationMs, newUnmasteredState);
     
-    // Flip card back first, then wait for animation to finish before advancing
-    setIsFlipped(false);
+    // Step 1: Smooth micro fade out of current card (110ms)
+    setIsTransitioning(true);
     
     setTimeout(() => {
+      // Step 2: Instantly reset flip state without spinning while invisible
+      setSkipFlipAnimation(true);
+      setIsFlipped(false);
+
       // Determine how many times to re-queue based on rating
       // Again = 3x, Hard = 2x, Good = 1x, Easy = 0 (done)
       const requeueCount = rating === Rating.Again ? 3 
@@ -351,9 +469,19 @@ export default function FlashcardPage() {
         // Easy → card is done, just count as learned
         setStats(s => ({ ...s, learned: s.learned + 1 }));
       }
+
       setCurrentIndex(i => i + 1);
       setCardStartTime(Date.now());
-    }, 400);
+
+      // Step 3: Reveal new card facing front smoothly
+      requestAnimationFrame(() => {
+        setTimeout(() => {
+          setIsTransitioning(false);
+          setSkipFlipAnimation(false);
+          isRatingRef.current = false;
+        }, 30);
+      });
+    }, 110);
   }, [currentIndex, cards, cardStartTime]);
 
   // History Shield: Mencegah browser back tak sengaja (misal dari tombol samping mouse / gesture)
@@ -379,8 +507,8 @@ export default function FlashcardPage() {
         e.preventDefault();
       }
 
-      // Ignore if typing in an input or if shortcut modal is open
-      if (isShortcutModalOpen) return;
+      // Ignore if typing in an input or if shortcut modal is open or during card transition
+      if (isShortcutModalOpen || isTransitioning || isRatingRef.current) return;
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
       
       const keyInputCode: MouseInputCode = `key:${e.code}`;
@@ -430,6 +558,7 @@ export default function FlashcardPage() {
     if (!mouseConfig.enabled || isShortcutModalOpen) return;
 
     const handleMouseDown = (e: MouseEvent) => {
+      if (isTransitioning || isRatingRef.current) return;
       const target = e.target as HTMLElement | null;
       // Jangan trigger jika klik tombol UI, input, link, atau widget
       if (target?.closest("button, input, textarea, a, [role='button'], .mouse-shortcut-widget")) {
@@ -495,6 +624,7 @@ export default function FlashcardPage() {
     };
 
     const handleWheel = (e: WheelEvent) => {
+      if (isTransitioning || isRatingRef.current) return;
       const target = e.target as HTMLElement | null;
       // Izinkan scroll jika user sedang membaca isi contoh yang panjang
       if (target?.closest(".custom-scrollbar, pre, code")) return;
@@ -566,7 +696,7 @@ export default function FlashcardPage() {
       window.removeEventListener("wheel", handleWheel);
       window.removeEventListener("contextmenu", handleContextMenu);
     };
-  }, [mouseConfig, isFlipped, handleRate, isShortcutModalOpen]);
+  }, [mouseConfig, isFlipped, handleRate, isShortcutModalOpen, isTransitioning]);
 
   if (isLoading || !config) {
     return <div className="flex items-center justify-center h-[60vh] font-bold">Memuat kartu...</div>;
@@ -630,7 +760,14 @@ export default function FlashcardPage() {
               Batch Berikutnya 🎲
             </Button>
           )}
-          <Button variant="default" className="flex-1 py-4 text-base font-bold" onClick={() => navigate("/flashcard/setup")}>
+          <Button 
+            variant="default" 
+            className="flex-1 py-4 text-base font-bold" 
+            onClick={() => {
+              const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
+              navigate(isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup");
+            }}
+          >
             Kembali ke Setup
           </Button>
         </div>
@@ -642,7 +779,7 @@ export default function FlashcardPage() {
   const isKanjiData = "onyomi" in card;
   const isBunpou = "formula_template" in card;
   const studyMode = config.studyMode;
-  const data4 = ("data4" in card ? (card as any).data4 : null) as string | undefined | null;
+  const data4 = ("data4" in card ? (card as any).data4 : ("notes" in card ? (card as any).notes : null)) as string | undefined | null;
 
   // Calculate remaining new cards (cards ahead that haven't been seen)
   const remaining = cards.length - currentIndex;
@@ -868,7 +1005,10 @@ export default function FlashcardPage() {
       <div className="w-full max-w-[840px] flex justify-between items-center mb-2.5 sm:mb-3 font-semibold text-sm px-1">
         <div className="flex items-center gap-3 sm:gap-4">
           <button 
-            onClick={() => navigate("/flashcard/setup")}
+            onClick={() => {
+              const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
+              navigate(isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup");
+            }}
             className="flex items-center justify-center p-2 rounded-full bg-[var(--color-bg-nav)] hover:bg-[var(--color-accent)] hover:text-[var(--color-bg-main)] transition-colors border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)] active:translate-y-[1px] active:translate-x-[1px] active:shadow-[0px_0px_0px_var(--color-shadow-main)] mr-1 md:mr-2"
             title="Kembali"
           >
@@ -907,14 +1047,20 @@ export default function FlashcardPage() {
         </div>
       </div>
 
-      {/* Flashcard Area */}
+      {/* Flashcard Area (Zero-spoiler transition) */}
       <div 
-        className="relative w-full max-w-[840px] h-[calc(100dvh-220px)] min-h-[340px] max-h-[520px] cursor-pointer"
+        className={`relative w-full max-w-[840px] h-[calc(100dvh-220px)] min-h-[340px] max-h-[520px] cursor-pointer transition-all duration-150 ${
+          isTransitioning ? "opacity-0 scale-[0.98] pointer-events-none" : "opacity-100 scale-100"
+        }`}
         style={{ perspective: "1000px" }}
-        onClick={() => !isFlipped && setIsFlipped(true)}
+        onClick={() => !isFlipped && !isTransitioning && setIsFlipped(true)}
       >
         <div 
-          className="w-full h-full absolute transition-all duration-500"
+          className={`w-full h-full absolute ${
+            skipFlipAnimation
+              ? "transition-none"
+              : "transition-transform duration-400 ease-out"
+          }`}
           style={{ 
             transformStyle: "preserve-3d",
             transform: isFlipped ? "rotateY(180deg)" : "rotateY(0deg)"

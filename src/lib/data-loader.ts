@@ -1,14 +1,27 @@
 import { appDb } from "./indexeddb";
+import { db } from "./db";
 import type { KotobaItem } from "@/types";
 
 export interface DeckSource {
   id: string;
   title: string;
   type: "kotoba" | "kanji" | "bunpou" | "renshuu";
-  chapters: { id: string; label: string; sub?: string; pathKey: string; file: () => Promise<any> }[];
+  chapters: { id: string; label: string; sub?: string }[];
 }
 
 export const KOTOBA_SOURCES: DeckSource[] = [
+  {
+    id: "minna",
+    title: "Minna no Nihongo",
+    type: "kotoba",
+    chapters: Array.from({ length: 50 }, (_, i) => {
+      const num = String(i + 1).padStart(2, '0');
+      return {
+        id: `minna_${num}`,
+        label: `Bab ${num}`
+      };
+    })
+  },
   {
     id: "irodori_a1",
     title: "Irodori A1",
@@ -17,9 +30,7 @@ export const KOTOBA_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `ir_a1_${num}`,
-        label: `Bab ${num}`,
-        pathKey: `kotoba/irodori-migrated/a1/bab-${num}.json`,
-        file: () => import(`@/data/kotoba/irodori-migrated/a1/bab-${num}.json`)
+        label: `Bab ${num}`
       };
     })
   },
@@ -31,9 +42,7 @@ export const KOTOBA_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `ir_a2_1_${num}`,
-        label: `Bab ${num}`,
-        pathKey: `kotoba/irodori-migrated/a2-1/bab-${num}.json`,
-        file: () => import(`@/data/kotoba/irodori-migrated/a2-1/bab-${num}.json`)
+        label: `Bab ${num}`
       };
     })
   },
@@ -45,23 +54,7 @@ export const KOTOBA_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `ir_a2_2_${num}`,
-        label: `Bab ${num}`,
-        pathKey: `kotoba/irodori-migrated/a2-2/bab-${num}.json`,
-        file: () => import(`@/data/kotoba/irodori-migrated/a2-2/bab-${num}.json`)
-      };
-    })
-  },
-  {
-    id: "minna",
-    title: "Minna no Nihongo",
-    type: "kotoba",
-    chapters: Array.from({ length: 50 }, (_, i) => {
-      const num = String(i + 1).padStart(2, '0');
-      return {
-        id: `minna_${num}`,
-        label: `Bab ${num}`,
-        pathKey: `kotoba/minna-migrated/bab-${num}.json`,
-        file: () => import(`@/data/kotoba/minna-migrated/bab-${num}.json`)
+        label: `Bab ${num}`
       };
     })
   },
@@ -73,9 +66,7 @@ export const KOTOBA_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `n3_${num}`,
-        label: `Bab ${num}`,
-        pathKey: `kotoba/n3-migrated/bab-${num}.json`,
-        file: () => import(`@/data/kotoba/n3-migrated/bab-${num}.json`)
+        label: `Bab ${num}`
       };
     })
   }
@@ -87,23 +78,17 @@ export const KANJI_SOURCES: DeckSource[] = [
     title: "Kanji by Level",
     type: "kanji",
     chapters: [
-      { id: "kj_n5", label: "JLPT N5", pathKey: "kanji/n5.json", file: () => import(`@/data/kanji/n5.json`) },
-      { id: "kj_n4", label: "JLPT N4", pathKey: "kanji/n4.json", file: () => import(`@/data/kanji/n4.json`) },
-      { id: "kj_n3", label: "JLPT N3", pathKey: "kanji/n3.json", file: () => import(`@/data/kanji/n3.json`) },
-      { id: "kj_n2", label: "JLPT N2", pathKey: "kanji/n2.json", file: () => import(`@/data/kanji/n2.json`) },
-      { id: "kj_n1", label: "JLPT N1", pathKey: "kanji/n1.json", file: () => import(`@/data/kanji/n1.json`) },
-      { id: "kj_n3_n2", label: "JLPT N3-N2", pathKey: "kanji/n3_n2.json", file: () => import(`@/data/kanji/n3_n2.json`) },
-      { id: "kj_irodori", label: "Irodori Dasar", pathKey: "kanji/irodorikanjidasar.json", file: () => import(`@/data/kanji/irodorikanjidasar.json`) },
-      { id: "kj_iroa1", label: "Irodori A1", pathKey: "kanji/iroa1.json", file: () => import(`@/data/kanji/iroa1.json`) },
-      { id: "kj_iroa2_1", label: "Irodori A2-1", pathKey: "kanji/iroa2-1.json", file: () => import(`@/data/kanji/iroa2-1.json`) },
-      { id: "kj_iroa2_2", label: "Irodori A2-2", pathKey: "kanji/iroa2_2.json", file: () => import(`@/data/kanji/iroa2_2.json`) },
-      { id: "kj_kanjirodori", label: "Kanji Irodori", pathKey: "kanji/kanjirodori.json", file: () => import(`@/data/kanji/kanjirodori.json`) },
-      { id: "kj_marugoto", label: "Marugoto", pathKey: "kanji/marugoto.json", file: () => import(`@/data/kanji/marugoto.json`) },
-      { id: "kj_jfta2", label: "JFT A2 Kanji", pathKey: "renshuu/jfta2kanji.json", file: () => import(`@/data/renshuu/jfta2kanji.json`) },
-      { id: "kj_jft_1", label: "Kanji for JFT 1", pathKey: "kanji/kanjiforjft_1.json", file: () => import(`@/data/kanji/kanjiforjft_1.json`) },
-      { id: "kj_kotobalatsol1", label: "Kotoba Latsol 1", pathKey: "kanji/kotobalatsol1.json", file: () => import(`@/data/kanji/kotobalatsol1.json`) },
-      { id: "kj_kotobaa1ekstra", label: "Kotoba A1 Ekstra", pathKey: "kanji/kotoba_a1_ekstra.json", file: () => import(`@/data/kanji/kotoba_a1_ekstra.json`) },
-      { id: "kj_sswpm", label: "SSW PM", pathKey: "kanji/sswpm.json", file: () => import(`@/data/kanji/sswpm.json`) }
+      { id: "kj_n5", label: "JLPT N5" },
+      { id: "kj_n4", label: "JLPT N4" },
+      { id: "kj_n3", label: "JLPT N3" },
+      { id: "kj_n2", label: "JLPT N2" },
+      { id: "kj_n1", label: "JLPT N1" },
+      { id: "kj_irodori", label: "Irodori Dasar" },
+      { id: "kj_iroa1", label: "Irodori A1" },
+      { id: "kj_iroa2_1", label: "Irodori A2-1" },
+      { id: "kj_iroa2_2", label: "Irodori A2-2" },
+      { id: "kj_kanjirodori", label: "Kanji Irodori" },
+      { id: "kj_marugoto", label: "Marugoto" }
     ]
   }
 ];
@@ -117,9 +102,7 @@ export const BUNPOU_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `bp_irodori_a1_${num}`,
-        label: `A1 Bab ${num}`,
-        pathKey: `bunpou-migrated/irodori/a1/bab${num}.json`,
-        file: () => import(`@/data/bunpou-migrated/irodori/a1/bab${num}.json`)
+        label: `A1 Bab ${num}`
       };
     })
   },
@@ -131,9 +114,7 @@ export const BUNPOU_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `bp_irodori_a2_1_${num}`,
-        label: `A2-1 Bab ${num}`,
-        pathKey: `bunpou-migrated/irodori/a2.1/bab${num}.json`,
-        file: () => import(`@/data/bunpou-migrated/irodori/a2.1/bab${num}.json`)
+        label: `A2-1 Bab ${num}`
       };
     })
   },
@@ -145,9 +126,7 @@ export const BUNPOU_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `bp_irodori_a2_2_${num}`,
-        label: `A2-2 Bab ${num}`,
-        pathKey: `bunpou-migrated/irodori/a2.2/bab${num}.json`,
-        file: () => import(`@/data/bunpou-migrated/irodori/a2.2/bab${num}.json`)
+        label: `A2-2 Bab ${num}`
       };
     })
   },
@@ -159,9 +138,7 @@ export const BUNPOU_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `bp_minna_${num}`,
-        label: `Bab ${num}`,
-        pathKey: `bunpou-migrated/minna/bab${num}.json`,
-        file: () => import(`@/data/bunpou-migrated/minna/bab${num}.json`)
+        label: `Bab ${num}`
       };
     })
   },
@@ -173,9 +150,7 @@ export const BUNPOU_SOURCES: DeckSource[] = [
       const num = String(i + 1).padStart(2, '0');
       return {
         id: `bp_n3_${num}`,
-        label: `Bab ${num}`,
-        pathKey: `bunpou-migrated/n3/bab${num}.json`,
-        file: () => import(`@/data/bunpou-migrated/n3/bab${num}.json`)
+        label: `Bab ${num}`
       };
     })
   }
@@ -187,71 +162,122 @@ export const RENSHUU_SOURCES: DeckSource[] = [
     title: "JFT-Basic Simulations",
     type: "renshuu",
     chapters: [
-      { id: "batch-01", label: "Paket 01 (Demo)", pathKey: "renshuu/jft-paket-01.json", file: () => import(`@/data/renshuu/jft-paket-01.json`) },
-      { id: "n4-paket-01", label: "Tes Level N4", pathKey: "renshuu/n4-paket-01.json", file: () => import(`@/data/renshuu/n4-paket-01.json`) },
-      { id: "n5-paket-01", label: "Tes Level N5", pathKey: "renshuu/n5-paket-01.json", file: () => import(`@/data/renshuu/n5-paket-01.json`) }
+      { id: "batch-01", label: "Paket 01 (Demo)" },
+      { id: "n4-paket-01", label: "Tes Level N4" },
+      { id: "n5-paket-01", label: "Tes Level N5" }
     ]
   }
 ];
 
-export const SSW_SOURCES: DeckSource[] = [
-  {
-    id: "ssw_pm",
-    title: "SSW Pengolahan Makanan",
-    type: "kanji",
-    chapters: [
-      { id: "ssw_01", label: "Bab 01", sub: "Pengantar", pathKey: "ssw-pm/bab-01.json", file: () => import(`@/data/ssw-pm/bab-01.json`) },
-      { id: "ssw_02", label: "Bab 02", sub: "Dasar Industri", pathKey: "ssw-pm/bab-02.json", file: () => import(`@/data/ssw-pm/bab-02.json`) },
-      { id: "ssw_03", label: "Bab 03", sub: "Faktor Bahaya", pathKey: "ssw-pm/bab-03.json", file: () => import(`@/data/ssw-pm/bab-03.json`) },
-      { id: "ssw_04", label: "Bab 04", sub: "Kebersihan Umum", pathKey: "ssw-pm/bab-04.json", file: () => import(`@/data/ssw-pm/bab-04.json`) },
-      { id: "ssw_05", label: "Bab 05", sub: "HACCP", pathKey: "ssw-pm/bab-05.json", file: () => import(`@/data/ssw-pm/bab-05.json`) },
-      { id: "ssw_06", label: "Bab 06", sub: "Keselamatan Kerja", pathKey: "ssw-pm/bab-06.json", file: () => import(`@/data/ssw-pm/bab-06.json`) },
-      { id: "ssw_extra", label: "Kotoba Ekstra", sub: "Kosakata Tambahan", pathKey: "ssw-pm/extra.json", file: () => import(`@/data/ssw-pm/extra.json`) }
-    ]
-  }
-];
+export const SSW_SOURCES: DeckSource[] = [];
 
 // Helper to fetch cards for selected decks
 export async function fetchSelectedDecks(selectedChapterIds: string[]) {
-  const allChapters = [...KOTOBA_SOURCES, ...KANJI_SOURCES, ...BUNPOU_SOURCES, ...RENSHUU_SOURCES, ...SSW_SOURCES].flatMap(s => s.chapters);
-  const seenIds = new Set<string>();
-  const uniqueChapters = allChapters.filter(c => {
-    if (seenIds.has(c.id)) return false;
-    seenIds.add(c.id);
-    return true;
-  });
-  const toFetch = uniqueChapters.filter(c => selectedChapterIds.includes(c.id));
-  
-  const results = [];
-  for (const chapter of toFetch) {
-    try {
-      let items = null;
+  // Fast path: Query directly from Dexie IndexedDB (cache dari Supabase) jika sudah populated!
+  try {
+    const kotobaCount = await db.kotoba.count();
+    const kanjiCount = await db.kanji.count();
+    const bunpouCount = await db.bunpou.count();
 
-      // 1. Prioritize dynamic import from code/JSON (always fresh)
-      try {
-        const data = await chapter.file();
-        items = data.default || data;
-        // Keep offline cache synced in background
-        if (items && Array.isArray(items)) {
-          appDb.chapters.put({ path: chapter.pathKey, data: items }).catch(() => {});
+    if (kotobaCount > 0 || kanjiCount > 0 || bunpouCount > 0) {
+      const results: any[] = [];
+      const unhandledChapterIds: string[] = [];
+
+      for (const chId of selectedChapterIds) {
+        // Kotoba checks
+        if (chId.startsWith("ir_a1_")) {
+          const ch = "Bab " + chId.replace("ir_a1_", "");
+          const items = await db.kotoba.where("source").equals("irodori_a1").and(k => k.chapter === ch).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("ir_a2_1_")) {
+          const ch = "Bab " + chId.replace("ir_a2_1_", "");
+          const items = await db.kotoba.where("source").equals("irodori_a2_1").and(k => k.chapter === ch).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("ir_a2_2_")) {
+          const ch = "Bab " + chId.replace("ir_a2_2_", "");
+          const items = await db.kotoba.where("source").equals("irodori_a2_2").and(k => k.chapter === ch).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("minna_")) {
+          const ch = "Bab " + chId.replace("minna_", "");
+          const items = await db.kotoba.where("source").equals("minna").and(k => k.chapter === ch).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("n3_")) {
+          const ch = "Bab " + chId.replace("n3_", "");
+          const items = await db.kotoba.where("source").equals("n3").and(k => k.chapter === ch).toArray();
+          results.push(...items);
         }
-      } catch (importErr) {
-        // 2. Fallback to IndexedDB if offline or dynamic import fails
-        console.warn(`Dynamic import failed for ${chapter.id}, falling back to IndexedDB:`, importErr);
-        const fromDb = await appDb.chapters.get(chapter.pathKey);
-        if (fromDb && fromDb.data && Array.isArray(fromDb.data)) {
-          items = fromDb.data;
+        // Bunpou checks
+        else if (chId.startsWith("bp_minna_")) {
+          const ch = "Bab " + chId.replace("bp_minna_", "");
+          const items = await db.bunpou.where("source").equals("minna").and(b => b.chapter === ch).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("bp_n3_")) {
+          const ch = "Bab " + chId.replace("bp_n3_", "");
+          const items = await db.bunpou.where("source").equals("n3").and(b => b.chapter === ch).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("bp_irodori_a1_")) {
+          const ch = "Bab " + chId.replace("bp_irodori_a1_", "");
+          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch && b.level === "A1").toArray();
+          results.push(...items);
+        } else if (chId.startsWith("bp_irodori_a2_1_")) {
+          const ch = "Bab " + chId.replace("bp_irodori_a2_1_", "");
+          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch && b.level.includes("A2.1")).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("bp_irodori_a2_2_")) {
+          const ch = "Bab " + chId.replace("bp_irodori_a2_2_", "");
+          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch && b.level.includes("A2.2")).toArray();
+          results.push(...items);
+        } else if (chId.startsWith("bp_irodori_")) {
+          const ch = "Bab " + chId.replace("bp_irodori_", "");
+          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch).toArray();
+          results.push(...items);
+        }
+        // Kanji checks
+        else if (chId === "kj_n5") {
+          const items = await db.kanji.where("level").equals("N5").and(k => !k.id.includes("irodori")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_n4") {
+          const items = await db.kanji.where("level").equals("N4").toArray();
+          results.push(...items);
+        } else if (chId === "kj_n3") {
+          const items = await db.kanji.where("level").equals("N3").and(k => !k.id.includes("irodori")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_n2") {
+          const items = await db.kanji.where("level").equals("N2").and(k => !k.id.includes("irodori")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_n1") {
+          const items = await db.kanji.where("level").equals("N1").and(k => !k.id.includes("irodori")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_irodori") {
+          const items = await db.kanji.filter(k => k.id.startsWith("irodorikanjidasar")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_iroa1") {
+          const items = await db.kanji.filter(k => k.id.startsWith("kj-ir-a1")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_iroa2_1") {
+          const items = await db.kanji.filter(k => k.id.startsWith("kj-ir-a2-1")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_iroa2_2") {
+          const items = await db.kanji.filter(k => k.id.startsWith("kj-ir-a2-2")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_kanjirodori") {
+          const items = await db.kanji.filter(k => k.id.startsWith("ir-a2-1-99")).toArray();
+          results.push(...items);
+        } else if (chId === "kj_marugoto") {
+          const items = await db.kanji.filter(k => k.id.startsWith("kj-mg")).toArray();
+          results.push(...items);
+        } else {
+          unhandledChapterIds.push(chId);
         }
       }
 
-      if (items && Array.isArray(items)) {
-        results.push(...items);
-      }
-    } catch (e) {
-      console.error(`Failed to load chapter ${chapter.id}`, e);
+      return results;
     }
+  } catch (err) {
+    console.warn("IndexedDB fast path failed, using fallback:", err);
   }
-  return results;
+
+  return [];
 }
 
 let cachedAllCardsMap: Map<string, any> | null = null;
@@ -264,7 +290,30 @@ export async function fetchAllCardsMap(): Promise<Map<string, any>> {
 
   const map = new Map<string, any>();
 
-  // 1. Try fast path: read from appDb if already populated
+  // 1. Try reading directly from Dexie DB (db.kotoba, db.kanji, db.custom_cards)
+  try {
+    const kotobaCount = await db.kotoba.count();
+    if (kotobaCount > 0) {
+      const allKotoba = await db.kotoba.toArray();
+      for (const k of allKotoba) {
+        if (k && k.id) map.set(k.id, k);
+      }
+      const allKanji = await db.kanji.toArray();
+      for (const kj of allKanji) {
+        if (kj && kj.id) map.set(kj.id, kj);
+      }
+      const allCustom = await db.custom_cards.toArray();
+      for (const c of allCustom) {
+        if (c && c.id) map.set(c.id, c);
+      }
+      if (map.size > 0) {
+        cachedAllCardsMap = map;
+        return map;
+      }
+    }
+  } catch (e) {}
+
+  // 2. Try fast path: read from appDb if already populated
   try {
     const count = await appDb.chapters.count();
     if (count > 0) {
@@ -283,7 +332,7 @@ export async function fetchAllCardsMap(): Promise<Map<string, any>> {
     }
   } catch (e) {}
 
-  // 2. Try fetching /all-data.json directly (single fast bundle)
+  // 3. Try fetching /all-data.json directly (single fast bundle)
   try {
     const res = await fetch('/all-data.json');
     if (res.ok) {
@@ -302,26 +351,6 @@ export async function fetchAllCardsMap(): Promise<Map<string, any>> {
       }
     }
   } catch (e) {}
-
-  // 3. Fallback: dynamic imports in parallel batches
-  const allChapters = [...KOTOBA_SOURCES, ...KANJI_SOURCES, ...BUNPOU_SOURCES, ...RENSHUU_SOURCES, ...SSW_SOURCES].flatMap(s => s.chapters);
-  const seenIds = new Set<string>();
-  const uniqueChapters = allChapters.filter(c => {
-    if (seenIds.has(c.id)) return false;
-    seenIds.add(c.id);
-    return true;
-  });
-  const results = await Promise.allSettled(uniqueChapters.map(c => c.file()));
-  for (const res of results) {
-    if (res.status === 'fulfilled') {
-      const items = res.value?.default || res.value;
-      if (Array.isArray(items)) {
-        for (const item of items) {
-          if (item && item.id) map.set(item.id, item);
-        }
-      }
-    }
-  }
 
   cachedAllCardsMap = map;
   return map;
@@ -342,66 +371,31 @@ export async function fetchAllKotobaForSearch(): Promise<UniversalKotobaItem[]> 
     return cachedAllKotobaList;
   }
 
-  const enriched: UniversalKotobaItem[] = [];
-
-  // 1. Try fast bundle fetch from public /all-data.json
+  // 1. Try fast path: read directly from Dexie DB (db.kotoba)
   try {
-    const res = await fetch('/all-data.json');
-    if (res.ok) {
-      const allData = await res.json();
-      for (const source of KOTOBA_SOURCES) {
-        const cat = source.id.startsWith("irodori") ? "irodori" : (source.id as "minna" | "n3");
-        for (const ch of source.chapters) {
-          const rawChapter = allData[ch.pathKey];
-          const items = Array.isArray(rawChapter) ? rawChapter : (rawChapter?.default || []);
-          for (const it of items) {
-            if (it && (it.kanji || it.kana || it.meaning)) {
-              enriched.push({
-                ...it,
-                sourceId: source.id,
-                sourceTitle: source.title,
-                sourceCategory: cat,
-                chapterId: ch.id,
-                chapterLabel: ch.label
-              });
-            }
-          }
-        }
-      }
+    const count = await db.kotoba.count();
+    if (count > 0) {
+      const kotobaItems = await db.kotoba.toArray();
+      const enriched: UniversalKotobaItem[] = kotobaItems.map(it => {
+        const cat = (it.source || "").startsWith("irodori") ? "irodori" : ((it.source as any) || "minna");
+        const title = it.source === "minna" ? "Minna no Nihongo" : (it.source || "").startsWith("irodori") ? "Irodori" : "Sou N3";
+        return {
+          ...it,
+          sourceId: it.source || "minna",
+          sourceTitle: title,
+          sourceCategory: cat,
+          chapterId: `${it.source}_${(it.chapter || "").replace(/[^0-9]/g, "")}`,
+          chapterLabel: it.chapter || "Bab"
+        };
+      });
       if (enriched.length > 0) {
         cachedAllKotobaList = enriched;
         return enriched;
       }
     }
-  } catch (e) {
-    console.warn("Failed to load /all-data.json for search, falling back to dynamic import", e);
-  }
+  } catch (e) {}
 
-  // 2. Fallback: dynamic imports
-  const allKotobaChapters = KOTOBA_SOURCES.flatMap(s => s.chapters.map(ch => ({ source: s, ch })));
-  const results = await Promise.allSettled(allKotobaChapters.map(item => item.ch.file()));
-  for (let i = 0; i < results.length; i++) {
-    const res = results[i];
-    if (res.status === 'fulfilled') {
-      const { source, ch } = allKotobaChapters[i];
-      const cat = source.id.startsWith("irodori") ? "irodori" : (source.id as "minna" | "n3");
-      const items = res.value?.default || res.value;
-      if (Array.isArray(items)) {
-        for (const it of items) {
-          if (it && (it.kanji || it.kana || it.meaning)) {
-            enriched.push({
-              ...it,
-              sourceId: source.id,
-              sourceTitle: source.title,
-              sourceCategory: cat,
-              chapterId: ch.id,
-              chapterLabel: ch.label
-            });
-          }
-        }
-      }
-    }
-  }
+  const enriched: UniversalKotobaItem[] = [];
 
   cachedAllKotobaList = enriched;
   return enriched;

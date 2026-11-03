@@ -28,6 +28,7 @@
     --color-fsrs-hard: #f97316;
     --color-fsrs-good: #22c55e;
     --color-fsrs-easy: #3b82f6;
+    --grid-color: rgba(0, 0, 0, 0.055);
 
     --bw-sm: 2px;
     --bw-md: 3px;
@@ -47,6 +48,7 @@
     --color-border-main: #333333;
     --color-shadow-main: transparent;
     --color-btn-text: #111111;
+    --grid-color: rgba(255, 255, 255, 0.04);
   }
 
   /* Color mapping */
@@ -80,6 +82,18 @@ body {
   font-family: var(--font-outfit);
   background-color: var(--color-bg-main);
   color: var(--color-text-main);
+  background-image: 
+    linear-gradient(to right, var(--grid-color) 1.5px, transparent 1.5px),
+    linear-gradient(to bottom, var(--grid-color) 1.5px, transparent 1.5px);
+  background-size: 32px 32px;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .jp-text {

@@ -7,9 +7,9 @@ const params = generatorParameters({ enable_fuzz: true, maximum_interval: 36500 
 const f = fsrs(params);
 
 export interface ReviewCard {
-  card: KotobaItem | KanjiItem;
+  card: KotobaItem | KanjiItem | any;
   progress: FSRSProgress;
-  type: "kotoba" | "kanji";
+  type: "kotoba" | "kanji" | "custom";
 }
 
 export class FSRSEngine {
@@ -17,7 +17,7 @@ export class FSRSEngine {
    * Mengambil list kartu yang siap direview hari ini (Due <= sekarang)
    * atau kartu baru jika belum mencapai batas harian.
    */
-  static async getDueCards(sourceData: (KotobaItem | KanjiItem)[], type: "kotoba" | "kanji", limit = 50): Promise<ReviewCard[]> {
+  static async getDueCards(sourceData: (KotobaItem | KanjiItem | any)[], type: "kotoba" | "kanji" | "custom", limit = 50): Promise<ReviewCard[]> {
     const now = new Date();
     const sourceIds = sourceData.map(c => c.id);
     
@@ -39,12 +39,13 @@ export class FSRSEngine {
     
     for (const card of sourceData) {
       let progress = progressMap.get(card.id);
+      const cardType: "kotoba" | "kanji" | "custom" = (card as any).type === "custom" ? "custom" : type;
       
       if (!progress) {
         // Kartu baru (New)
         progress = {
           card_id: card.id,
-          type,
+          type: cardType,
           state: State.New,
           due: now,
           stability: 0,
@@ -58,8 +59,8 @@ export class FSRSEngine {
       }
       
       // Jika kartu sudah jatuh tempo (due <= now) atau masih baru
-      if (progress.due <= now) {
-        reviewCards.push({ card, progress, type });
+      if (new Date(progress.due) <= now) {
+        reviewCards.push({ card, progress, type: cardType });
       }
       
       if (reviewCards.length >= limit) break;

@@ -3,10 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node scripts/build-data.mjs && vite",
-    "build": "node scripts/build-data.mjs && tsc -b && vite build",
-    "lint": "eslint",
-    "kelola": "node server_kelola.mjs"
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.116.0",

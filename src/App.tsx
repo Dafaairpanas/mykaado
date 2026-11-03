@@ -1,9 +1,14 @@
-import { Suspense } from 'react';
+import { Suspense, useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
 import { Header } from '@/components/layout/header';
-
+import { syncManager } from '@/lib/sync';
+import { Analytics } from "@vercel/analytics/next"
 
 export function App() {
+  useEffect(() => {
+    syncManager.init().catch(console.error);
+  }, []);
+
   return (
     <>
       <Suspense fallback={<div className="h-16" />}>

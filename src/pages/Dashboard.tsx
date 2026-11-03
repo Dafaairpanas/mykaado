@@ -1,18 +1,17 @@
 import { Link } from "react-router-dom";
 import { Card } from "@/components/ui/card";
-import { useEffect } from "react";
-import { syncAllData } from "@/lib/indexeddb";
 
 export default function Dashboard() {
-  useEffect(() => {
-    // Silently fetch and sync all JSON data to IndexedDB for offline support
-    syncAllData().catch(console.error);
-  }, []);
   const menuItems = [
     {
       title: "Flashcard",
       jpTitle: "日本語",
       href: "/flashcard/setup",
+    },
+    {
+      title: "Progress",
+      jpTitle: "進捗",
+      href: "/progress",
     },
     {
       title: "Kanji Tunggal",

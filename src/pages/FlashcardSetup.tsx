@@ -4,10 +4,11 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Toggle } from "@/components/ui/toggle";
 import { Play, Volume2, RotateCcw, Settings, Shuffle, Check, SlidersHorizontal, ChevronDown } from "lucide-react";
-import { KOTOBA_SOURCES, KANJI_SOURCES, SSW_SOURCES, type DeckSource } from "@/lib/data-loader";
+import { KOTOBA_SOURCES, KANJI_SOURCES, SSW_SOURCES, fetchSelectedDecks, type DeckSource } from "@/lib/data-loader";
 import { db } from "@/lib/db";
 import { Modal } from "@/components/ui/modal";
 import { cn } from "@/lib/utils";
+import { CustomFlashcardSetup } from "@/components/flashcard/CustomFlashcardSetup";
 
 export default function SetupPage() {
   return (
@@ -21,7 +22,7 @@ function SetupPageContent() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const rawFilter = searchParams.get("filter");
-  const activeTab = (rawFilter === "sswpm" ? "ssw-pm" : rawFilter) as "minna" | "irodori" | "n3" | "kanji" | "ssw-pm" || "minna";
+  const activeTab = ((rawFilter === "sswpm" || rawFilter === "ssw-pm" ? "custom" : rawFilter) || "minna") as "minna" | "irodori" | "n3" | "kanji" | "custom";
 
   // State
   const [selectedGrades, setSelectedGrades] = useState<number[]>([1]);
@@ -72,8 +73,8 @@ function SetupPageContent() {
           let targetTab = "minna";
           if (firstDeck.startsWith("ir_")) targetTab = "irodori";
           else if (firstDeck.startsWith("n3_")) targetTab = "n3";
-          else if (firstDeck === "kj_sswpm" || firstDeck.startsWith("ssw_")) targetTab = "ssw-pm";
           else if (firstDeck.startsWith("kj_")) targetTab = "kanji";
+          else if (firstDeck.startsWith("deck-") || firstDeck === "kj_sswpm" || firstDeck.startsWith("ssw_")) targetTab = "custom";
 
           if (!window.location.search.includes("filter") && targetTab !== "minna") {
             navigate(`?filter=${targetTab}`, { replace: true });
@@ -118,7 +119,6 @@ function SetupPageContent() {
   };
 
   const getActiveSources = (): DeckSource[] => {
-    if (activeTab === "ssw-pm") return SSW_SOURCES;
     if (activeTab === "kanji") return KANJI_SOURCES.filter(s => s.id === "kanji_level");
     if (activeTab === "irodori") return KOTOBA_SOURCES.filter(s => s.id.startsWith("irodori_"));
     return KOTOBA_SOURCES.filter(s => s.id === activeTab);
@@ -145,20 +145,7 @@ function SetupPageContent() {
         return;
       }
       
-      let allCards: any[] = [];
-      
-      for (const source of activeSources) {
-        const selectedChapters = source.chapters.filter(c => activeSelectedDecks.includes(c.id));
-        for (const ch of selectedChapters) {
-          try {
-            const mod = await ch.file();
-            allCards = [...allCards, ...(mod.default || mod)];
-          } catch(e) {
-            console.error("Failed to load chapter", ch.id, e);
-          }
-        }
-      }
-      
+      const allCards = await fetchSelectedDecks(activeSelectedDecks);
       const total = allCards.length;
 
       // If Kanji mode, only count cards that actually have kanji
@@ -397,20 +384,6 @@ function SetupPageContent() {
         </div>
       </div>
 
-      {/* Label Bab Toggle */}
-      <div>
-        <div className="flex items-center justify-between p-3 bg-[var(--color-bg-nav)] rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]">
-          <span className="font-bold text-sm">Tampilkan Label Bab</span>
-          <button 
-            type="button"
-            onClick={() => setHideLabel(!hideLabel)}
-            className={`w-12 h-6 rounded-full p-1 transition-colors border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] flex items-center ${!hideLabel ? "bg-[var(--color-text-main)]" : "bg-[var(--color-bg-card)]"}`}
-          >
-            <div className={`w-4 h-4 rounded-full bg-[var(--color-bg-main)] transition-transform border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] ${!hideLabel ? "translate-x-5" : ""}`} />
-          </button>
-        </div>
-      </div>
-
       {/* Hidden Option: Batch Sesi (Discreet / Low-profile) */}
       <div className="pt-0.5">
         <div className="flex items-center justify-between px-1">
@@ -550,7 +523,7 @@ function SetupPageContent() {
       
       {/* Mobile Tabs */}
       <div className="flex md:hidden bg-[var(--color-bg-card)] rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] p-1 shadow-[2px_2px_0px_var(--color-shadow-main)] mb-6 overflow-x-auto hide-scrollbar">
-        {(["minna", "irodori", "n3", "kanji", "ssw-pm"] as const).map(tab => (
+        {(["minna", "irodori", "n3", "kanji", "custom"] as const).map(tab => (
           <Link
             key={tab}
             to={`?filter=${tab}`}
@@ -560,10 +533,27 @@ function SetupPageContent() {
                 : "hover:bg-[var(--color-bg-nav)] text-[var(--color-text-muted)]"
             }`}
           >
-            {tab === "kanji" ? "Kanji" : tab === "n3" ? "Sou N3" : tab === "ssw-pm" ? "SSW PM" : tab.charAt(0).toUpperCase() + tab.slice(1)}
+            {tab === "kanji" ? "Kanji" : tab === "n3" ? "Sou N3" : tab === "custom" ? "Custom" : tab.charAt(0).toUpperCase() + tab.slice(1)}
           </Link>
         ))}
-      </div>      <div className="flex flex-col lg:flex-row gap-6">
+      </div>
+
+      {activeTab === "custom" ? (
+        <CustomFlashcardSetup
+          studyMode={studyMode}
+          setStudyMode={setStudyMode}
+          hideLabel={hideLabel}
+          setHideLabel={setHideLabel}
+          isBatchEnabled={isBatchEnabled}
+          setIsBatchEnabled={setIsBatchEnabled}
+          batchSize={batchSize}
+          setBatchSize={setBatchSize}
+          isHiddenMenuOpen={isHiddenMenuOpen}
+          setIsHiddenMenuOpen={setIsHiddenMenuOpen}
+        />
+      ) : (
+        <>
+          <div className="flex flex-col lg:flex-row gap-6">
         
         {/* Left Column: Control Panel (Desktop Only) */}
         <div className="hidden lg:flex w-[340px] flex-col gap-6 shrink-0">
@@ -690,62 +680,6 @@ function SetupPageContent() {
               </div>
             )}
 
-            {activeTab === "ssw-pm" && (
-              <div className="flex flex-wrap gap-1.5 mb-4">
-                <Button 
-                  variant={selectedDecks.includes("ssw_01") ? "primary" : "default"} 
-                  size="sm" 
-                  onClick={() => selectChapter("ssw_01")}
-                >
-                  Bab 1
-                </Button>
-                <Button 
-                  variant={selectedDecks.includes("ssw_02") ? "primary" : "default"} 
-                  size="sm" 
-                  onClick={() => selectChapter("ssw_02")}
-                >
-                  Bab 2
-                </Button>
-                <Button 
-                  variant={selectedDecks.includes("ssw_03") ? "primary" : "default"} 
-                  size="sm" 
-                  onClick={() => selectChapter("ssw_03")}
-                >
-                  Bab 3
-                </Button>
-                <Button 
-                  variant={selectedDecks.includes("ssw_04") ? "primary" : "default"} 
-                  size="sm" 
-                  onClick={() => selectChapter("ssw_04")}
-                >
-                  Bab 4
-                </Button>
-                <Button 
-                  variant={selectedDecks.includes("ssw_05") ? "primary" : "default"} 
-                  size="sm" 
-                  onClick={() => selectChapter("ssw_05")}
-                >
-                  Bab 5
-                </Button>
-                <Button 
-                  variant={selectedDecks.includes("ssw_06") ? "primary" : "default"} 
-                  size="sm" 
-                  onClick={() => selectChapter("ssw_06")}
-                >
-                  Bab 6
-                </Button>
-                <Button 
-                  variant={selectedDecks.includes("ssw_extra") ? "primary" : "default"} 
-                  size="sm" 
-                  onClick={() => selectChapter("ssw_extra")}
-                >
-                  Ekstra
-                </Button>
-                <Button variant="default" size="sm" onClick={selectAll}>All SSW PM</Button>
-                <Button variant="default" size="sm" onClick={clearSelection} className="text-[var(--color-fsrs-again)] !border-[var(--color-fsrs-again)]">Clear</Button>
-              </div>
-            )}
-
             {/* Grid of Chapters */}
             {/* Grid of Chapters */}
             <div 
@@ -771,20 +705,15 @@ function SetupPageContent() {
                         <button
                           key={chapter.id}
                           data-chapter-id={chapter.id}
-                          title={chapter.sub ? `${chapter.label}: ${chapter.sub}` : chapter.label}
-                          className={`py-2 px-1 rounded-[var(--radius-sm)] border-[1px] border-solid text-center font-bold text-xs transition-all flex flex-col items-center justify-center min-h-[46px]
-                            ${isSelected 
-                              ? "bg-[var(--color-text-main)] border-[var(--color-border-main)] text-[var(--color-bg-main)] shadow-[1px_1px_0px_var(--color-shadow-main)] translate-y-[-1px]" 
+                          title={chapter.label}
+                          className={cn(
+                            "h-9 px-2 rounded-[var(--radius-sm)] border-[1px] border-solid text-center font-bold text-xs transition-all flex items-center justify-center truncate",
+                            isSelected 
+                              ? "bg-[var(--color-text-main)] border-[var(--color-border-main)] text-[var(--color-bg-main)] shadow-[1px_1px_0px_var(--color-shadow-main)] -translate-y-0.5" 
                               : "bg-[var(--color-bg-card)] border-[var(--color-border-main)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-nav)] shadow-[1px_1px_0px_var(--color-shadow-main)]"
-                            }
-                          `}
-                        >
-                          <span className="leading-tight">{chapter.label}</span>
-                          {chapter.sub && (
-                            <span className="text-[9px] font-medium opacity-75 truncate max-w-full px-0.5 mt-0.5">
-                              {chapter.sub}
-                            </span>
                           )}
+                        >
+                          <span className="truncate">{chapter.label}</span>
                         </button>
                       );
                     })}
@@ -827,6 +756,8 @@ function SetupPageContent() {
           {settingsContent}
         </div>
       </Modal>
+        </>
+      )}
 
     </div>
   );
