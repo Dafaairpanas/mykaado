@@ -70,7 +70,7 @@ function BunpouContent() {
       try {
         let count = await db.bunpou.count();
         if (count === 0) {
-          await syncManager.pullAllFromSupabase();
+          await syncManager.pullBunpou();
         }
         const items = await fetchSelectedDecks([selectedChapterId!]);
         setChapterData(items as BunpouItem[] || []);

@@ -4,7 +4,8 @@ import type { KotobaItem, KanjiItem, BunpouItem, CustomDeck, CustomCard } from "
 import nativeDecksData from "@/data/custom-native-decks.json";
 
 class SyncManager {
-  private isSyncing = false;
+  private syncAllPromise: Promise<void> | null = null;
+  private syncBunpouPromise: Promise<void> | null = null;
 
   /**
    * Cek apakah Supabase sudah dikonfigurasi dengan URL & Key asli
@@ -121,50 +122,77 @@ class SyncManager {
   }
 
   /**
-   * Tarik seluruh data (Kotoba, Kanji, Bunpou) dari Supabase ke IndexedDB
+   * Tarik khusus data Bunpou dari Supabase ke IndexedDB secara cepat
+   */
+  async pullBunpou(): Promise<void> {
+    if (this.syncBunpouPromise) return this.syncBunpouPromise;
+    this.syncBunpouPromise = (async () => {
+      try {
+        console.log("[SyncManager] Mengunduh data bunpou dari Supabase...");
+        const bunpouData = await this.fetchAllPaginated<BunpouItem>("bunpou");
+        if (bunpouData.length > 0) {
+          await db.bunpou.clear();
+          await db.bunpou.bulkPut(bunpouData);
+          await db.sync_meta.put({ key: "bunpou", version: 1, updated_at: Date.now() });
+          console.log(`[SyncManager] Disimpan ke IndexedDB: ${bunpouData.length} bunpou`);
+        }
+      } catch (e) {
+        console.error("[SyncManager] Gagal pull bunpou dari Supabase:", e);
+      } finally {
+        this.syncBunpouPromise = null;
+      }
+    })();
+    return this.syncBunpouPromise;
+  }
+
+  /**
+   * Tarik seluruh data (Kotoba, Kanji, Bunpou) secara paralel dari Supabase ke IndexedDB
    */
   async pullAllFromSupabase(): Promise<void> {
-    if (this.isSyncing) return;
-    this.isSyncing = true;
+    if (this.syncAllPromise) return this.syncAllPromise;
 
-    try {
-      console.log("[SyncManager] Mengunduh data kotoba dari Supabase...");
-      const kotobaData = await this.fetchAllPaginated<KotobaItem>("kotoba");
-      if (kotobaData.length > 0) {
-        await db.kotoba.clear();
-        await db.kotoba.bulkPut(kotobaData);
-        console.log(`[SyncManager] Disimpan ke IndexedDB: ${kotobaData.length} kotoba`);
+    this.syncAllPromise = (async () => {
+      try {
+        console.log("[SyncManager] Memulai sinkronisasi data paralel dari Supabase...");
+        await Promise.all([
+          (async () => {
+            const kotobaData = await this.fetchAllPaginated<KotobaItem>("kotoba");
+            if (kotobaData.length > 0) {
+              await db.kotoba.clear();
+              await db.kotoba.bulkPut(kotobaData);
+              await db.sync_meta.put({ key: "kotoba", version: 1, updated_at: Date.now() });
+              console.log(`[SyncManager] Disimpan ke IndexedDB: ${kotobaData.length} kotoba`);
+            }
+          })(),
+          (async () => {
+            const kanjiData = await this.fetchAllPaginated<KanjiItem>("kanji");
+            if (kanjiData.length > 0) {
+              await db.kanji.clear();
+              await db.kanji.bulkPut(kanjiData);
+              await db.sync_meta.put({ key: "kanji", version: 1, updated_at: Date.now() });
+              console.log(`[SyncManager] Disimpan ke IndexedDB: ${kanjiData.length} kanji`);
+            }
+          })(),
+          (async () => {
+            const bunpouData = await this.fetchAllPaginated<BunpouItem>("bunpou");
+            if (bunpouData.length > 0) {
+              await db.bunpou.clear();
+              await db.bunpou.bulkPut(bunpouData);
+              await db.sync_meta.put({ key: "bunpou", version: 1, updated_at: Date.now() });
+              console.log(`[SyncManager] Disimpan ke IndexedDB: ${bunpouData.length} bunpou`);
+            }
+          })()
+        ]);
+
+        console.log("[SyncManager] Sinkronisasi awal dari Supabase ke IndexedDB berhasil!");
+      } catch (e) {
+        console.error("[SyncManager] Gagal pull data dari Supabase:", e);
+      } finally {
+        this.syncAllPromise = null;
       }
+    })();
 
-      console.log("[SyncManager] Mengunduh data kanji dari Supabase...");
-      const kanjiData = await this.fetchAllPaginated<KanjiItem>("kanji");
-      if (kanjiData.length > 0) {
-        await db.kanji.clear();
-        await db.kanji.bulkPut(kanjiData);
-        console.log(`[SyncManager] Disimpan ke IndexedDB: ${kanjiData.length} kanji`);
-      }
-
-      console.log("[SyncManager] Mengunduh data bunpou dari Supabase...");
-      const bunpouData = await this.fetchAllPaginated<BunpouItem>("bunpou");
-      if (bunpouData.length > 0) {
-        await db.bunpou.clear();
-        await db.bunpou.bulkPut(bunpouData);
-        console.log(`[SyncManager] Disimpan ke IndexedDB: ${bunpouData.length} bunpou`);
-      }
-
-      // Update sync meta
-      const now = Date.now();
-      await db.sync_meta.bulkPut([
-        { key: "kotoba", version: 1, updated_at: now },
-        { key: "kanji", version: 1, updated_at: now },
-        { key: "bunpou", version: 1, updated_at: now }
-      ]);
-      console.log("[SyncManager] Sinkronisasi awal dari Supabase ke IndexedDB berhasil!");
-    } catch (e) {
-      console.error("[SyncManager] Gagal pull data dari Supabase:", e);
-    } finally {
-      this.isSyncing = false;
-    }
+    return this.syncAllPromise;
   }
 
   /**

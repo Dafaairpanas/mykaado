@@ -1,10 +1,21 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Link, useLocation, useSearchParams } from "react-router-dom";
 import { Logo } from "@/components/ui/logo";
 import { db } from "@/lib/db";
 
-import { RotateCcw, Moon, Sun, Volume2, VolumeX } from "lucide-react";
+import { RotateCcw, Moon, Sun, Volume2, VolumeX, Palette, Check } from "lucide-react";
 import { cn } from "@/lib/utils";
+
+const PALETTE_COLORS = [
+  { id: "matcha", name: "Matcha", hex: "#C0D684" },
+  { id: "lime", name: "Lime", hex: "#A0D468" },
+  { id: "blue", name: "Blue", hex: "#7BB4F0" },
+  { id: "indigo", name: "Indigo", hex: "#667EEA" },
+  { id: "sakura", name: "Sakura", hex: "#FFB7B2" },
+  { id: "purple", name: "Purple", hex: "#C4B5FD" },
+  { id: "crimson", name: "Crimson", hex: "#FF5A5F" },
+  { id: "amber", name: "Amber", hex: "#F6AD55" },
+];
 
 export function Header() {
   const location = useLocation();
@@ -20,11 +31,36 @@ export function Header() {
   const [isDark, setIsDark] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [isMuted, setIsMuted] = useState(() => localStorage.getItem("mykaado_flashcard_muted") === "true");
+  const [isPaletteOpen, setIsPaletteOpen] = useState(false);
+  const paletteRef = useRef<HTMLDivElement>(null);
+  const [currentColor, setCurrentColor] = useState<string>(() => {
+    return localStorage.getItem("color") || "matcha";
+  });
 
   useEffect(() => {
     setMounted(true);
     setIsDark(document.documentElement.getAttribute('data-theme') === 'dark');
+    const savedColor = localStorage.getItem("color");
+    if (savedColor) {
+      setCurrentColor(savedColor);
+      document.documentElement.setAttribute('data-color', savedColor);
+    }
+
+    const handleClickOutside = (e: MouseEvent) => {
+      if (paletteRef.current && !paletteRef.current.contains(e.target as Node)) {
+        setIsPaletteOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
+
+  const selectColor = (colorId: string) => {
+    setCurrentColor(colorId);
+    document.documentElement.setAttribute('data-color', colorId);
+    localStorage.setItem('color', colorId);
+    setIsPaletteOpen(false);
+  };
 
   const toggleMute = () => {
     const nextMuted = !isMuted;
@@ -38,24 +74,14 @@ export function Header() {
     
     if (isCurrentlyDark) {
       document.documentElement.setAttribute('data-theme', 'light');
-      document.documentElement.setAttribute('data-style', 'neobrutalism');
-      document.documentElement.setAttribute('data-color', 'matcha');
       document.documentElement.classList.remove('dark');
-      
       localStorage.setItem('theme', 'light');
-      localStorage.setItem('style', 'neobrutalism');
-      localStorage.setItem('color', 'matcha');
-      if (typeof setIsDark === 'function') setIsDark(false);
+      setIsDark(false);
     } else {
       document.documentElement.setAttribute('data-theme', 'dark');
-      document.documentElement.setAttribute('data-style', 'modern');
-      document.documentElement.setAttribute('data-color', 'crimson');
       document.documentElement.classList.add('dark');
-      
       localStorage.setItem('theme', 'dark');
-      localStorage.setItem('style', 'modern');
-      localStorage.setItem('color', 'crimson');
-      if (typeof setIsDark === 'function') setIsDark(true);
+      setIsDark(true);
     }
   };
   return (
@@ -121,6 +147,44 @@ export function Header() {
             >
               {isMuted ? <VolumeX className="w-5 h-5 text-red-500" /> : <Volume2 className="w-5 h-5" />}
             </button>
+          )}
+          {mounted && (
+            <div className="relative" ref={paletteRef}>
+              <button 
+                onClick={() => setIsPaletteOpen(prev => !prev)} 
+                className="p-2 rounded-full text-[var(--color-text-main)] hover:bg-[var(--color-bg-nav)] transition-colors" 
+                title="Pilih Tema Warna"
+                aria-label="Pilih Tema Warna"
+              >
+                <Palette className="w-5 h-5" />
+              </button>
+
+              {isPaletteOpen && (
+                <div className="absolute right-0 top-full mt-2 w-48 p-2.5 bg-[var(--color-bg-card)] border-2 border-[var(--color-border-main)] rounded-xl shadow-[4px_4px_0px_var(--color-shadow-main)] z-50 animate-in fade-in zoom-in-95">
+                  <div className="text-[11px] font-bold text-[var(--color-text-muted)] uppercase tracking-wider mb-2 px-1">
+                    Tema Warna
+                  </div>
+                  <div className="grid grid-cols-4 gap-2">
+                    {PALETTE_COLORS.map(c => (
+                      <button
+                        key={c.id}
+                        onClick={() => selectColor(c.id)}
+                        className={cn(
+                          "w-9 h-9 rounded-lg border-2 border-[var(--color-border-main)] flex items-center justify-center transition-transform hover:scale-110 active:scale-95 shadow-[1px_1px_0px_var(--color-shadow-main)]",
+                          currentColor === c.id && "ring-2 ring-offset-1 ring-[var(--color-border-main)] scale-105"
+                        )}
+                        style={{ backgroundColor: c.hex }}
+                        title={c.name}
+                      >
+                        {currentColor === c.id && (
+                          <Check className="w-4 h-4 text-black stroke-[3]" />
+                        )}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
           )}
           {mounted && (
             <button 

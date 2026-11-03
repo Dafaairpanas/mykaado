@@ -88,7 +88,7 @@ export default function RingkasanPage() {
       try {
         let count = await db.bunpou.count();
         if (count === 0) {
-          await syncManager.pullAllFromSupabase();
+          await syncManager.pullBunpou();
           count = await db.bunpou.count();
         }
         if (count > 0) {
@@ -426,7 +426,7 @@ export default function RingkasanPage() {
             return (
               <div
                 key={item.id}
-                className={`transition-all duration-150 rounded-[var(--radius-md)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] select-none overflow-hidden ${
+                className={`group transition-all duration-150 rounded-[var(--radius-md)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] select-none overflow-hidden ${
                   isExpanded
                     ? "bg-[var(--color-bg-card)] border-l-[6px] border-l-[var(--color-accent)] shadow-[4px_4px_0px_var(--color-shadow-main)]"
                     : "bg-[var(--color-bg-card)] hover:bg-[var(--color-bg-nav)]/40 shadow-[2px_2px_0px_var(--color-shadow-main)] hover:shadow-[3px_3px_0px_var(--color-shadow-main)] hover:-translate-y-0.5"
@@ -463,9 +463,9 @@ export default function RingkasanPage() {
 
                   {/* KANAN (Align Right): Arti Indonesia + Audio + Chevron Panah */}
                   <div className="flex items-center gap-2 sm:gap-3 min-w-0 justify-end ml-auto shrink-0 max-w-[45%] sm:max-w-[50%]">
-                    {/* Arti Indonesia: Rata Kanan, Beda Warna, Opacity Lebih Kecil */}
+                    {/* Arti Indonesia: Rata Kanan, Harmonis dengan Tema, Elegan */}
                     <span 
-                      className="font-semibold text-xs sm:text-sm text-emerald-600 dark:text-emerald-400 opacity-75 hover:opacity-100 transition-opacity text-right truncate block"
+                      className="font-medium text-xs sm:text-sm text-[var(--color-text-muted)] group-hover:text-[var(--color-text-main)] transition-colors text-right truncate block"
                       title={item.meaning}
                     >
                       {item.meaning}
