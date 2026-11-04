@@ -25,7 +25,7 @@ import {
   AlertCircle,
   Shuffle,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, hasKanji } from "@/lib/utils";
 
 const DECK_COLORS = [
   "#10b981", "#3b82f6", "#8b5cf6", "#ec4899",
@@ -320,28 +320,28 @@ export function CustomFlashcardSetup({
     }
   }, [activeDeckId, selectedSubdeckIds, studyMode, hideLabel, isBatchEnabled, batchSize, isLoading]);
 
-  // Calculate selected cards count
-  const selectedCardsCount = useMemo(() => {
-    if (selectedSubdeckIds.size === 0) return 0;
-    return allCards.filter((c) => selectedSubdeckIds.has(c.deck_id)).length;
-  }, [allCards, selectedSubdeckIds]);
+  // Calculate selected cards count (memfilter kartu berkanji jika mode Kanji dipilih)
+  const relevantSelectedCards = useMemo(() => {
+    if (selectedSubdeckIds.size === 0) return [];
+    return allCards.filter((c) => {
+      if (!selectedSubdeckIds.has(c.deck_id)) return false;
+      if (studyMode === "Kanji" && !hasKanji(c.kanji)) return false;
+      return true;
+    });
+  }, [allCards, selectedSubdeckIds, studyMode]);
+
+  const selectedCardsCount = relevantSelectedCards.length;
 
   // Calculate learned cards count in selected subdecks
   const [learnedCount, setLearnedCount] = useState<number>(0);
   useEffect(() => {
     async function calcLearned() {
-      if (selectedSubdeckIds.size === 0) {
+      if (relevantSelectedCards.length === 0) {
         setLearnedCount(0);
         return;
       }
       try {
-        const targetCardIds = allCards
-          .filter((c) => selectedSubdeckIds.has(c.deck_id))
-          .map((c) => c.id);
-        if (targetCardIds.length === 0) {
-          setLearnedCount(0);
-          return;
-        }
+        const targetCardIds = relevantSelectedCards.map((c) => c.id);
         const progressList = await db.progress.where("card_id").anyOf(targetCardIds).toArray();
         setLearnedCount(progressList.filter((p) => p.reps > 0).length);
       } catch (e) {
@@ -349,7 +349,7 @@ export function CustomFlashcardSetup({
       }
     }
     calcLearned();
-  }, [allCards, selectedSubdeckIds]);
+  }, [relevantSelectedCards]);
 
   // --- Selection Helpers ---
   const toggleSubdeck = (id: string) => {

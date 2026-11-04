@@ -5,7 +5,8 @@ import { Button } from "@/components/ui/button";
 import { db } from "@/lib/db";
 import { Rating, State } from "ts-fsrs";
 import type { CustomDeck, CustomCard, FSRSProgress } from "@/types";
-import { ArrowLeft, Volume2, Mouse } from "lucide-react";
+import { ArrowLeft, Volume2, Mouse, AlertCircle } from "lucide-react";
+import { hasKanji } from "@/lib/utils";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import type { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
@@ -198,7 +199,16 @@ export default function AnkiStudy() {
       }
 
       // Load all cards from target deck IDs
-      const rawCards = await db.custom_cards.where("deck_id").anyOf(targetDeckIds).toArray();
+      let rawCards = await db.custom_cards.where("deck_id").anyOf(targetDeckIds).toArray();
+      
+      const effectiveMode = (searchParams.get("mode") as StudyMode) || 
+                            (savedConfig ? (() => { try { return JSON.parse(savedConfig).studyMode; } catch { return null; } })() : null) || 
+                            studyMode;
+
+      if (effectiveMode === "Kanji") {
+        rawCards = rawCards.filter((c) => hasKanji(c.kanji));
+      }
+
       if (rawCards.length === 0) {
         setCards([]);
         setIsLoading(false);
@@ -668,6 +678,30 @@ export default function AnkiStudy() {
       <div className="flex flex-col items-center justify-center py-24">
         <div className="w-10 h-10 border-4 border-[var(--color-accent)] border-t-transparent rounded-full animate-spin mb-4" />
         <p className="text-sm text-[var(--color-text-muted)] font-medium">Menyiapkan kartu...</p>
+      </div>
+    );
+  }
+
+  // No matching cards (e.g. Kanji mode selected on deck with no kanji)
+  if (cards.length === 0) {
+    return (
+      <div className="flex flex-col items-center justify-center min-h-[60vh] max-w-md mx-auto text-center px-4 animate-fade-in-up">
+        <div className="w-16 h-16 rounded-full bg-amber-100 dark:bg-amber-950/40 border-2 border-[var(--color-border-main)] flex items-center justify-center mb-4 shadow-[2px_2px_0px_var(--color-shadow-main)]">
+          <AlertCircle className="w-8 h-8 text-amber-600 dark:text-amber-400" />
+        </div>
+        <h2 className="text-2xl font-bold mb-2">Tidak Ada Kartu yang Cocok</h2>
+        <p className="text-[var(--color-text-muted)] mb-6 text-sm leading-relaxed">
+          {studyMode === "Kanji"
+            ? "Deck atau subdeck yang dipilih tidak memiliki kosakata yang mengandung huruf Kanji."
+            : "Tidak ada kartu yang ditemukan untuk kriteria atau deck yang dipilih."}
+        </p>
+        <Button
+          variant="default"
+          onClick={() => navigate("/flashcard/setup?filter=custom")}
+          className="py-3 px-6 font-bold shadow-[2px_2px_0px_var(--color-shadow-main)] bg-[var(--color-text-main)] text-[var(--color-bg-main)]"
+        >
+          Kembali ke Pengaturan Deck
+        </Button>
       </div>
     );
   }

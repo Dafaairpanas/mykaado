@@ -7,7 +7,7 @@ import { fetchSelectedDecks, fetchAllCardsMap } from "@/lib/data-loader";
 import { kanaToRomaji } from "@/lib/romaji";
 import { db } from "@/lib/db";
 import { Rating, State } from "ts-fsrs";
-import { ArrowLeft, Mouse } from "lucide-react";
+import { ArrowLeft, Mouse, AlertCircle } from "lucide-react";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
@@ -336,14 +336,9 @@ export default function FlashcardPage() {
     });
 
     // If Kanji mode, only keep cards that actually contain kanji characters
-    const hasKanji = (str: string) => /[\u4E00-\u9FAF\u3400-\u4DBF]/.test(str);
+    const hasKanji = (str: string) => /[\u4E00-\u9FAF\u3400-\u4DBF\uF900-\uFAFF]/.test(str);
     const finalData = parsedConfig.studyMode === "Kanji"
-      ? filteredData.filter(item => {
-          if ((item as any).type === "custom") {
-            return ("kanji" in item && hasKanji((item as any).kanji || "")) || ("kana" in item && Boolean((item as any).kana));
-          }
-          return "kanji" in item && hasKanji((item as any).kanji || "");
-        })
+      ? filteredData.filter(item => "kanji" in item && hasKanji((item as any).kanji || ""))
       : filteredData;
 
     // Default type to kotoba for FSRS bucket.
@@ -700,6 +695,32 @@ export default function FlashcardPage() {
 
   if (isLoading || !config) {
     return <div className="flex items-center justify-center h-[60vh] font-bold">Memuat kartu...</div>;
+  }
+
+  if (cards.length === 0) {
+    const isKanjiMode = config?.studyMode === "Kanji";
+    const isCustom = window.location.search.includes("custom") || 
+      (config?.selectedDecks && config.selectedDecks.some(id => id.startsWith("deck-") || id.startsWith("custom") || id.startsWith("deck_")));
+    return (
+      <div className="flex flex-col items-center justify-center min-h-[60vh] py-12 px-4 max-w-md mx-auto w-full text-center">
+        <div className="w-16 h-16 rounded-full bg-amber-100 dark:bg-amber-950/40 border-2 border-[var(--color-border-main)] flex items-center justify-center mb-4 shadow-[2px_2px_0px_var(--color-shadow-main)]">
+          <AlertCircle className="w-8 h-8 text-amber-600 dark:text-amber-400" />
+        </div>
+        <h2 className="text-2xl font-bold mb-2">Tidak Ada Kartu yang Cocok</h2>
+        <p className="text-[var(--color-text-muted)] mb-6 text-sm leading-relaxed">
+          {isKanjiMode
+            ? "Deck atau subdeck yang Anda pilih tidak memiliki kosakata yang mengandung huruf Kanji."
+            : "Tidak ada kartu yang ditemukan untuk kriteria atau deck yang dipilih."}
+        </p>
+        <Button
+          variant="primary"
+          onClick={() => navigate(isCustom ? "/flashcard/setup?filter=custom" : "/flashcard/setup")}
+          className="font-bold shadow-[2px_2px_0px_var(--color-shadow-main)]"
+        >
+          Kembali ke Pengaturan Deck
+        </Button>
+      </div>
+    );
   }
 
   if (currentIndex >= cards.length) {
