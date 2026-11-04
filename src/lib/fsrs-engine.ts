@@ -85,7 +85,7 @@ export class FSRSEngine {
     
     // Convert FSRSProgress to ts-fsrs Card format
     const fsrsCard: Card = {
-      due: reviewCard.progress.due,
+      due: new Date(reviewCard.progress.due),
       stability: reviewCard.progress.stability,
       difficulty: reviewCard.progress.difficulty,
       elapsed_days: reviewCard.progress.elapsed_days,
@@ -93,7 +93,7 @@ export class FSRSEngine {
       reps: reviewCard.progress.reps,
       lapses: reviewCard.progress.lapses,
       state: reviewCard.progress.state as State,
-      last_review: reviewCard.progress.last_review || undefined,
+      last_review: reviewCard.progress.last_review ? new Date(reviewCard.progress.last_review) : undefined,
       learning_steps: 0 // Added to satisfy ts-fsrs v3 type
     };
 

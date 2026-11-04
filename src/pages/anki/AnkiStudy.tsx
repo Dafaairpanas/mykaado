@@ -5,8 +5,9 @@ import { Button } from "@/components/ui/button";
 import { db } from "@/lib/db";
 import { Rating, State } from "ts-fsrs";
 import type { CustomDeck, CustomCard, FSRSProgress } from "@/types";
-import { ArrowLeft, Volume2, Mouse, AlertCircle } from "lucide-react";
+import { ArrowLeft, Volume2, Mouse, AlertCircle, Check } from "lucide-react";
 import { hasKanji } from "@/lib/utils";
+import { FSRSEngine } from "@/lib/fsrs-engine";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import type { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
@@ -219,8 +220,12 @@ export default function AnkiStudy() {
       const progressList = await db.progress.where("card_id").anyOf(cardIds).toArray();
       const progressMap = new Map(progressList.map((p) => [p.card_id, p]));
 
+      const scopeParam = searchParams.get("scope");
+      const isAllScope = scopeParam === "all";
+
       const now = new Date();
-      const reviewCards: ReviewCard[] = rawCards.map((card) => {
+      const reviewCards: ReviewCard[] = [];
+      for (const card of rawCards) {
         let progress = progressMap.get(card.id);
         if (!progress) {
           progress = {
@@ -237,8 +242,11 @@ export default function AnkiStudy() {
             last_review: null,
           };
         }
-        return { card, progress };
-      });
+        // Hanya masukkan kartu yang jatuh tempo (due <= now) atau kartu baru, kecuali jika mode scope=all
+        if (isAllScope || new Date(progress.due) <= now) {
+          reviewCards.push({ card, progress });
+        }
+      }
 
       // Thorough shuffle matching Flashcard.tsx
       let shuffled = shuffleArray(reviewCards);
@@ -300,33 +308,16 @@ export default function AnkiStudy() {
       const duration = Date.now() - cardStartTime;
       const now = new Date();
 
-      // Log review into db.history (so it shows in FlashcardHistory!)
+      // Rate with FSRSEngine (FSRS spaced repetition + history logging)
       try {
-        await db.history.add({
-          card_id: currentItem.card.id,
-          rating: rating,
-          review_duration_ms: duration,
-          reviewed_at: now,
-        });
-
-        // Update progress in db.progress
-        const prevProg = currentItem.progress;
-        await db.progress.put({
-          card_id: currentItem.card.id,
-          type: "custom",
-          state: rating === Rating.Easy ? State.Review : State.Learning,
-          due: new Date(now.getTime() + 86400000),
-          stability: 1,
-          difficulty: 5,
-          elapsed_days: 0,
-          scheduled_days: 1,
-          reps: (prevProg.reps || 0) + 1,
-          lapses: rating === Rating.Again ? (prevProg.lapses || 0) + 1 : (prevProg.lapses || 0),
-          last_review: now,
-          unmastered: rating !== Rating.Easy,
-        });
+        await FSRSEngine.rateCard(
+          { card: currentItem.card, progress: currentItem.progress, type: "custom" },
+          rating,
+          duration,
+          rating !== Rating.Easy
+        );
       } catch (err) {
-        console.error("Failed to record history:", err);
+        console.error("Failed to record FSRS rating:", err);
       }
 
       setTotalReviewed((prev) => prev + 1);

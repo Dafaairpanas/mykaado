@@ -224,7 +224,7 @@ export default function AnkiDecks() {
 
   const selectedCardsCount = relevantSelectedCards.length;
 
-  // Calculate learned cards count in selected subdecks
+  // Calculate due/new cards count in selected subdecks (Kartu yang siap/perlu dipelajari hari ini)
   const [learnedCount, setLearnedCount] = useState<number>(0);
   useEffect(() => {
     async function calcLearned() {
@@ -234,10 +234,26 @@ export default function AnkiDecks() {
       }
       try {
         const targetCardIds = relevantSelectedCards.map((c) => c.id);
-        const progressList = await db.progress.where("card_id").anyOf(targetCardIds).toArray();
-        setLearnedCount(progressList.filter((p) => p.reps > 0).length);
+        const chunkSize = 300;
+        let progressList: any[] = [];
+        for (let i = 0; i < targetCardIds.length; i += chunkSize) {
+          const chunk = targetCardIds.slice(i, i + chunkSize);
+          const sub = await db.progress.where("card_id").anyOf(chunk).toArray();
+          progressList.push(...sub);
+        }
+        const progressMap = new Map(progressList.map((p) => [p.card_id, p]));
+
+        const now = new Date();
+        let dueCount = 0;
+        for (const card of relevantSelectedCards) {
+          const p = progressMap.get(card.id);
+          if (!p || new Date(p.due) <= now) {
+            dueCount++;
+          }
+        }
+        setLearnedCount(dueCount);
       } catch (e) {
-        setLearnedCount(0);
+        setLearnedCount(relevantSelectedCards.length);
       }
     }
     calcLearned();

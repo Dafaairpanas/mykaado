@@ -7,7 +7,7 @@ import { fetchSelectedDecks, fetchAllCardsMap } from "@/lib/data-loader";
 import { kanaToRomaji } from "@/lib/romaji";
 import { db } from "@/lib/db";
 import { Rating, State } from "ts-fsrs";
-import { ArrowLeft, Mouse, AlertCircle } from "lucide-react";
+import { ArrowLeft, Mouse, AlertCircle, Check } from "lucide-react";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
@@ -163,7 +163,9 @@ export default function FlashcardPage() {
     return () => window.removeEventListener("flashcard-mute-toggle", handleMuteToggle);
   }, []);
 
-  const loadSessionCards = useCallback(async () => {
+  const allSourceCardsRef = useRef<any[]>([]);
+
+  const loadSessionCards = useCallback(async (isCram: boolean = false) => {
     setIsLoading(true);
     // Baca config baru atau lama (backward compatibility)
     const savedConfig = localStorage.getItem("mykaado_flashcard_config");
@@ -347,13 +349,11 @@ export default function FlashcardPage() {
 
     // PENTING: Acak (randomize) seluruh data kartu dari semua bab terpilih di background terlebih dahulu!
     const randomizedSource = shuffleArray(finalData);
+    allSourceCardsRef.current = randomizedSource;
 
-    // Ambil kartu yang siap direview (due / new)
-    let dueCards = await FSRSEngine.getDueCards(randomizedSource, deckType, randomizedSource.length);
-    
-    // JIKA TIDAK ADA KARTU JATUH TEMPO (misal sudah direview hari ini atau mode custom):
-    // Tetap muat semua kartu terpilih agar pengguna bisa latihan kapan saja!
-    if (dueCards.length === 0 && randomizedSource.length > 0) {
+    let dueCards: ReviewCard[] = [];
+    if (isCram) {
+      // Mode Cram: Latihan bebas seluruh kartu tanpa filter jadwal jatuh tempo
       const now = new Date();
       const cardIds = randomizedSource.map(c => c.id);
       const progressList = await db.progress.where('card_id').anyOf(cardIds).toArray();
@@ -378,6 +378,10 @@ export default function FlashcardPage() {
         }
         return { card, progress, type: deckType };
       });
+    } else {
+      // Mode Standar FSRS: Hanya ambil kartu yang siap direview (due <= now atau kartu baru)
+      // Kartu yang sudah direview Easy (due > now) TIDAK AKAN MUNCUL sampai jadwalnya tiba
+      dueCards = await FSRSEngine.getDueCards(randomizedSource, deckType, randomizedSource.length);
     }
     
     // Acak kembali due cards secara menyeluruh agar urutan benar-benar bervariasi antar bab
@@ -701,24 +705,46 @@ export default function FlashcardPage() {
     const isKanjiMode = config?.studyMode === "Kanji";
     const isCustom = window.location.search.includes("custom") || 
       (config?.selectedDecks && config.selectedDecks.some(id => id.startsWith("deck-") || id.startsWith("custom") || id.startsWith("deck_")));
+    const hasSourceCards = allSourceCardsRef.current.length > 0;
+
     return (
-      <div className="flex flex-col items-center justify-center min-h-[60vh] py-12 px-4 max-w-md mx-auto w-full text-center">
-        <div className="w-16 h-16 rounded-full bg-amber-100 dark:bg-amber-950/40 border-2 border-[var(--color-border-main)] flex items-center justify-center mb-4 shadow-[2px_2px_0px_var(--color-shadow-main)]">
-          <AlertCircle className="w-8 h-8 text-amber-600 dark:text-amber-400" />
+      <div className="flex flex-col items-center justify-center min-h-[60vh] py-12 px-4 max-w-md mx-auto w-full text-center animate-fade-in-up">
+        <div className="w-16 h-16 rounded-full bg-emerald-100 dark:bg-emerald-950/40 border-2 border-[var(--color-border-main)] flex items-center justify-center mb-4 shadow-[2px_2px_0px_var(--color-shadow-main)]">
+          {hasSourceCards ? (
+            <Check className="w-8 h-8 text-emerald-600 dark:text-emerald-400 stroke-[3]" />
+          ) : (
+            <AlertCircle className="w-8 h-8 text-amber-600 dark:text-amber-400" />
+          )}
         </div>
-        <h2 className="text-2xl font-bold mb-2">Tidak Ada Kartu yang Cocok</h2>
+        <h2 className="text-2xl font-bold mb-2">
+          {hasSourceCards ? "Semua Kartu Selesai! 🎉" : "Tidak Ada Kartu yang Cocok"}
+        </h2>
         <p className="text-[var(--color-text-muted)] mb-6 text-sm leading-relaxed">
-          {isKanjiMode
+          {hasSourceCards
+            ? "Hebat! Semua kartu di deck ini sudah Anda review hari ini. Kartu yang dijawab Easy tidak akan muncul lagi sampai jadwal review berikutnya."
+            : isKanjiMode
             ? "Deck atau subdeck yang Anda pilih tidak memiliki kosakata yang mengandung huruf Kanji."
             : "Tidak ada kartu yang ditemukan untuk kriteria atau deck yang dipilih."}
         </p>
-        <Button
-          variant="primary"
-          onClick={() => navigate(isCustom ? "/flashcard/setup?filter=custom" : "/flashcard/setup")}
-          className="font-bold shadow-[2px_2px_0px_var(--color-shadow-main)]"
-        >
-          Kembali ke Pengaturan Deck
-        </Button>
+        <div className="flex flex-col sm:flex-row gap-3 w-full">
+          <Button
+            variant="primary"
+            onClick={() => navigate(isCustom ? "/flashcard/setup?filter=custom" : "/flashcard/setup")}
+            className="flex-1 font-bold shadow-[2px_2px_0px_var(--color-shadow-main)]"
+          >
+            Kembali ke Menu
+          </Button>
+          {hasSourceCards && (
+            <Button
+              variant="default"
+              onClick={() => loadSessionCards(true)}
+              className="flex-1 font-bold border-2 border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]"
+              title="Latihan bebas seluruh kartu di deck ini tanpa menunggu jadwal"
+            >
+              Latihan Bebas (Cram)
+            </Button>
+          )}
+        </div>
       </div>
     );
   }
