@@ -1,6 +1,12 @@
 import Dexie, { type Table } from "dexie";
 import type { FSRSProgress, ReviewHistory, CustomDeck, CustomCard, KotobaItem, KanjiItem, BunpouItem, SyncMeta } from "@/types";
 
+export interface AudioCacheItem {
+  key: string;
+  blob: Blob;
+  created_at: number;
+}
+
 export class MyKaadoDatabase extends Dexie {
   progress!: Table<FSRSProgress, string>;
   history!: Table<ReviewHistory, number>;
@@ -12,6 +18,7 @@ export class MyKaadoDatabase extends Dexie {
   kanji!: Table<KanjiItem, string>;
   bunpou!: Table<BunpouItem, string>;
   sync_meta!: Table<SyncMeta, string>;
+  audio_cache!: Table<AudioCacheItem, string>;
 
   constructor() {
     super("MyKaadoDB");
@@ -41,6 +48,14 @@ export class MyKaadoDatabase extends Dexie {
       kanji: "id, level",
       bunpou: "id, source, chapter, level",
       sync_meta: "key"
+    });
+
+    this.version(6).stores({
+      kotoba: "id, source, chapter, level, priority",
+      kanji: "id, level",
+      bunpou: "id, source, chapter, level",
+      sync_meta: "key",
+      audio_cache: "key, created_at"
     });
   }
 }

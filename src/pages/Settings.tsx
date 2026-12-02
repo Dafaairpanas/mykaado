@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { db } from "@/lib/db";
-import { Volume2, Check, WifiOff, Globe, Sparkles, Play, ChevronDown } from "lucide-react";
+import { Volume2, Check, WifiOff, Globe, Sparkles, Play, ChevronDown, Zap, Trash2, Database } from "lucide-react";
 import {
   TTS_CHARACTERS,
   loadTTSConfig,
@@ -10,8 +10,13 @@ import {
   getAvailableJapaneseVoices,
   subscribeVoicesChanged,
   speakJapanese,
+  prefetchJapaneseAudio,
+  warmupSpeechEngine,
+  getAudioCacheStats,
+  clearAudioCache,
   isSpeechSupported,
   type TTSConfig,
+  type TTSEngineMode,
   type JapaneseVoiceInfo,
 } from "@/lib/tts";
 
@@ -45,6 +50,13 @@ export default function SettingsPage() {
   const [playingCharId, setPlayingCharId] = useState<string | null>(null);
   const [customTestText, setCustomTestText] = useState("明日の朝、七時に起きます。");
   const [showOfflineGuide, setShowOfflineGuide] = useState(false);
+  const [cacheStats, setCacheStats] = useState<{ count: number; totalBytes: number }>({ count: 0, totalBytes: 0 });
+  const [isCachingSamples, setIsCachingSamples] = useState(false);
+
+  const refreshCacheStats = async () => {
+    const stats = await getAudioCacheStats();
+    setCacheStats(stats);
+  };
 
   useEffect(() => {
     // Load initial from html element attributes
@@ -55,7 +67,27 @@ export default function SettingsPage() {
     // Load available Japanese voices (and subscribe for async Chromium loading)
     const refreshVoices = () => setJaVoices(getAvailableJapaneseVoices());
     refreshVoices();
-    return subscribeVoicesChanged(refreshVoices);
+    const unsub = subscribeVoicesChanged(refreshVoices);
+
+    void refreshCacheStats();
+    warmupSpeechEngine();
+
+    // Pre-cache all 6 character samples in background so "Tes Suara" feels 0ms instant
+    if (loadTTSConfig().engine === "neural" && navigator.onLine) {
+      Promise.all(
+        TTS_CHARACTERS.map((ch) =>
+          prefetchJapaneseAudio([ch.sampleText], {
+            characterId: ch.id,
+            rateMultiplier: loadTTSConfig().rateMultiplier,
+            engine: "neural",
+          })
+        )
+      )
+        .then(() => refreshCacheStats())
+        .catch(() => {});
+    }
+
+    return unsub;
   }, []);
 
   const updateTTS = (patch: Partial<TTSConfig>) => {
@@ -69,13 +101,41 @@ export default function SettingsPage() {
   const handleTestCharacter = (charId: string, sampleText: string) => {
     setPlayingCharId(charId);
     speakJapanese(sampleText, {
+      engine: ttsConfig.engine,
       characterId: charId,
       preferredVoiceURI: ttsConfig.preferredVoiceURI,
       rateMultiplier: ttsConfig.rateMultiplier,
       ignoreMute: true,
-      onEnd: () => setPlayingCharId((curr) => (curr === charId ? null : curr)),
+      onEnd: () => {
+        setPlayingCharId((curr) => (curr === charId ? null : curr));
+        void refreshCacheStats();
+      },
       onError: () => setPlayingCharId((curr) => (curr === charId ? null : curr)),
     });
+  };
+
+  const handlePrecacheSamples = async () => {
+    if (isCachingSamples) return;
+    setIsCachingSamples(true);
+    try {
+      await Promise.all(
+        TTS_CHARACTERS.map((ch) =>
+          prefetchJapaneseAudio([ch.sampleText], {
+            characterId: ch.id,
+            rateMultiplier: ttsConfig.rateMultiplier,
+            engine: "neural",
+          })
+        )
+      );
+      await refreshCacheStats();
+    } finally {
+      setIsCachingSamples(false);
+    }
+  };
+
+  const handleClearAudioCache = async () => {
+    await clearAudioCache();
+    await refreshCacheStats();
   };
 
   const offlineVoiceCount = jaVoices.filter((v) => v.localService).length;
@@ -211,11 +271,54 @@ export default function SettingsPage() {
               )
             )}
           </div>
-          <p className="text-[var(--color-text-muted)] text-sm mb-5">
-            Pilih karakter suara Jepang untuk Flashcard dan Ringkasan Bunpou. Berjalan langsung via mesin suara perangkat sehingga hemat kuota dan mendukung mode offline (Web &amp; PWA).
+          <p className="text-[var(--color-text-muted)] text-sm mb-4">
+            Pilih karakter suara Jepang untuk Flashcard dan Ringkasan Bunpou. Mode <strong>Neural AI</strong> menghadirkan 6 pengisi suara ekspresif yang otomatis tersimpan di penyimpanan offline perangkat agar cepat tanpa delay di Web maupun PWA.
           </p>
 
-          {/* 5 Curated Characters Grid */}
+          {/* Engine Mode Selector */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+            {(
+              [
+                {
+                  id: "neural" as TTSEngineMode,
+                  title: "Neural AI Karakter (Rekomendasi)",
+                  desc: "Suara manusia & anime Jepang asli · Auto-cache offline di IndexedDB",
+                  icon: Sparkles,
+                },
+                {
+                  id: "offline" as TTSEngineMode,
+                  title: "Mesin Perangkat Lokal (0 KB)",
+                  desc: "100% langsung dari suara bawaan Windows/HP · Bebas internet sejak awal",
+                  icon: Zap,
+                },
+              ] as const
+            ).map((opt) => {
+              const Icon = opt.icon;
+              const active = ttsConfig.engine === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => updateTTS({ engine: opt.id })}
+                  className={`p-3.5 text-left rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] transition-all flex items-start gap-3 ${
+                    active
+                      ? "bg-[var(--color-accent)] text-[var(--color-btn-text)] shadow-[3px_3px_0px_var(--color-shadow-main)]"
+                      : "bg-[var(--color-bg-card)] text-[var(--color-text-main)] hover:bg-[var(--color-bg-nav)]"
+                  }`}
+                >
+                  <Icon className="w-4 h-4 mt-0.5 shrink-0" />
+                  <div>
+                    <div className="text-xs font-extrabold">{opt.title}</div>
+                    <div className={`text-[11px] mt-0.5 ${active ? "opacity-90" : "text-[var(--color-text-muted)]"}`}>
+                      {opt.desc}
+                    </div>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* 6 Curated Characters Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
             {TTS_CHARACTERS.map((char) => {
               const isSelected = ttsConfig.characterId === char.id;
@@ -355,6 +458,44 @@ export default function SettingsPage() {
               <Sparkles className="w-4 h-4" />
               Putar Uji Coba
             </Button>
+          </div>
+
+          {/* Offline Audio Cache Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-2 p-3 mb-4 rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-card)]">
+            <div className="flex items-center gap-2 text-xs">
+              <Database className="w-4 h-4 text-[var(--color-accent)] shrink-0" />
+              <span className="font-bold">
+                Cache Audio Offline: {cacheStats.count} rekaman
+              </span>
+              <span className="text-[var(--color-text-muted)]">
+                ({(cacheStats.totalBytes / (1024 * 1024)).toFixed(2)} MB)
+              </span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Button
+                type="button"
+                size="sm"
+                variant="default"
+                disabled={isCachingSamples}
+                onClick={handlePrecacheSamples}
+                className="text-xs font-bold h-8 px-2.5"
+              >
+                {isCachingSamples ? "Menyimpan..." : "Simpan 6 Sampel Offline"}
+              </Button>
+              {cacheStats.count > 0 && (
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="default"
+                  onClick={handleClearAudioCache}
+                  className="text-xs font-bold h-8 px-2.5 text-red-500 hover:text-red-600"
+                  title="Hapus semua audio tersimpan di IndexedDB"
+                >
+                  <Trash2 className="w-3.5 h-3.5" />
+                  Hapus
+                </Button>
+              )}
+            </div>
           </div>
 
           {/* Expandable Offline Guide */}

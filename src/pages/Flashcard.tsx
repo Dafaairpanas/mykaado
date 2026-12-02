@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { FSRSEngine, type ReviewCard } from "@/lib/fsrs-engine";
 import { fetchSelectedDecks, fetchAllCardsMap } from "@/lib/data-loader";
 import { kanaToRomaji } from "@/lib/romaji";
-import { speakJapanese, stopSpeaking } from "@/lib/tts";
+import { speakJapanese, stopSpeaking, prefetchJapaneseAudio, warmupSpeechEngine } from "@/lib/tts";
 import { db } from "@/lib/db";
 import { Rating, State } from "ts-fsrs";
 import { ArrowLeft, Mouse, AlertCircle, Check } from "lucide-react";
@@ -123,27 +123,42 @@ export default function FlashcardPage() {
     speakJapanese(text);
   }, []);
 
-  // Audio trigger effect
+  // Audio trigger effect + background prefetch next cards for 0ms instant playback
   useEffect(() => {
     if (cards.length === 0 || currentIndex >= cards.length || !config) return;
-    
-    const currentCard = cards[currentIndex].card;
-    let jpText = "";
-    if ("formula_template" in currentCard) {
-      jpText = (currentCard as any).title || "";
-    } else {
-      jpText = ("kana" in currentCard && currentCard.kana) ? currentCard.kana : (currentCard as any).kanji || "";
-    }
-    if (!jpText) return;
 
-    if (!isFlipped) {
-      if (config.studyMode === "Standard" || config.studyMode === "Audio") {
-        playAudio(jpText);
+    warmupSpeechEngine();
+
+    const extractText = (c: any) => {
+      if (!c) return "";
+      if ("formula_template" in c) return c.title || "";
+      return ("kana" in c && c.kana) ? c.kana : (c.kanji || "");
+    };
+
+    const jpText = extractText(cards[currentIndex].card);
+    if (jpText) {
+      if (!isFlipped) {
+        if (config.studyMode === "Standard" || config.studyMode === "Audio") {
+          playAudio(jpText);
+        }
+      } else {
+        if (config.studyMode === "Kanji" || config.studyMode === "Mix" || config.studyMode === "Reverse") {
+          playAudio(jpText);
+        }
       }
-    } else {
-      if (config.studyMode === "Kanji" || config.studyMode === "Mix" || config.studyMode === "Reverse") {
-        playAudio(jpText);
+    }
+
+    // Prefetch up to 3 upcoming cards silently into IndexedDB & RAM
+    const upcoming: string[] = [];
+    for (let offset = 1; offset <= 3; offset++) {
+      const nextItem = cards[currentIndex + offset];
+      if (nextItem) {
+        const t = extractText(nextItem.card);
+        if (t) upcoming.push(t);
       }
+    }
+    if (upcoming.length > 0 && localStorage.getItem("mykaado_flashcard_muted") !== "true") {
+      void prefetchJapaneseAudio(upcoming);
     }
   }, [currentIndex, isFlipped, cards, config, playAudio]);
 

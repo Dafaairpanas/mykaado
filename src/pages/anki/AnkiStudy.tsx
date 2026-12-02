@@ -8,7 +8,7 @@ import type { CustomDeck, CustomCard, FSRSProgress } from "@/types";
 import { ArrowLeft, Volume2, Mouse, AlertCircle, Check } from "lucide-react";
 import { hasKanji } from "@/lib/utils";
 import { FSRSEngine } from "@/lib/fsrs-engine";
-import { speakJapanese } from "@/lib/tts";
+import { speakJapanese, prefetchJapaneseAudio, warmupSpeechEngine } from "@/lib/tts";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import type { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
@@ -278,22 +278,36 @@ export default function AnkiStudy() {
 
   const currentItem = cards[currentIndex];
 
-  // Audio trigger effect based on study mode and flip state
+  // Audio trigger effect based on study mode and flip state + prefetch next cards
   useEffect(() => {
     if (!currentItem) return;
-    const jpAudio = currentItem.card.kana || currentItem.card.kanji;
-    if (!jpAudio) return;
+    warmupSpeechEngine();
 
-    if (!isFlipped) {
-      if (studyMode === "Standard") {
-        playAudio(jpAudio);
-      }
-    } else {
-      if (studyMode === "Reverse" || studyMode === "Kanji" || studyMode === "Mix") {
-        playAudio(jpAudio);
+    const jpAudio = currentItem.card.kana || currentItem.card.kanji;
+    if (jpAudio) {
+      if (!isFlipped) {
+        if (studyMode === "Standard") {
+          playAudio(jpAudio);
+        }
+      } else {
+        if (studyMode === "Reverse" || studyMode === "Kanji" || studyMode === "Mix") {
+          playAudio(jpAudio);
+        }
       }
     }
-  }, [currentIndex, isFlipped, currentItem, studyMode, playAudio]);
+
+    const upcoming: string[] = [];
+    for (let offset = 1; offset <= 3; offset++) {
+      const next = cards[currentIndex + offset];
+      if (next) {
+        const t = next.card.kana || next.card.kanji;
+        if (t) upcoming.push(t);
+      }
+    }
+    if (upcoming.length > 0 && localStorage.getItem("mykaado_flashcard_muted") !== "true") {
+      void prefetchJapaneseAudio(upcoming);
+    }
+  }, [currentIndex, isFlipped, currentItem, cards, studyMode, playAudio]);
 
   // Handle rating a card (Exact Flashcard.tsx Loop + History Logging)
   const handleRate = useCallback(

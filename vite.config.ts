@@ -1,11 +1,24 @@
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import path from 'path';
+import { handleTTSHttpRequest } from './api/tts';
+
+function localTtsApiPlugin(): Plugin {
+  return {
+    name: 'local-tts-api',
+    configureServer(server) {
+      server.middlewares.use('/api/tts', (req, res) => {
+        void handleTTSHttpRequest(req, res);
+      });
+    },
+  };
+}
 
 export default defineConfig({
   plugins: [
+    localTtsApiPlugin(),
     react(),
     tailwindcss(),
     VitePWA({
@@ -39,7 +52,10 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg,ttf,woff,woff2}'],
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.startsWith('/adminadit') || url.hostname.includes('supabase'),
+            urlPattern: ({ url }) =>
+              url.pathname.startsWith('/adminadit') ||
+              url.pathname.startsWith('/api/') ||
+              url.hostname.includes('supabase'),
             handler: 'NetworkOnly',
           },
         ],
