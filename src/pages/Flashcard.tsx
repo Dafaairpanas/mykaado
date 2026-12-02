@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { FSRSEngine, type ReviewCard } from "@/lib/fsrs-engine";
 import { fetchSelectedDecks, fetchAllCardsMap } from "@/lib/data-loader";
 import { kanaToRomaji } from "@/lib/romaji";
+import { speakJapanese, stopSpeaking } from "@/lib/tts";
 import { db } from "@/lib/db";
 import { Rating, State } from "ts-fsrs";
 import { ArrowLeft, Mouse, AlertCircle, Check } from "lucide-react";
@@ -119,13 +120,7 @@ export default function FlashcardPage() {
   const lastWheelTriggerRef = useRef(0);
 
   const playAudio = useCallback((text: string) => {
-    if (!text || typeof window === 'undefined') return;
-    if (localStorage.getItem("mykaado_flashcard_muted") === "true") return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "ja-JP";
-    utterance.rate = 0.9;
-    window.speechSynthesis.speak(utterance);
+    speakJapanese(text);
   }, []);
 
   // Audio trigger effect
@@ -156,7 +151,7 @@ export default function FlashcardPage() {
   useEffect(() => {
     const handleMuteToggle = (e: any) => {
       if (e.detail?.isMuted) {
-         window.speechSynthesis.cancel();
+        stopSpeaking();
       }
     };
     window.addEventListener("flashcard-mute-toggle", handleMuteToggle);

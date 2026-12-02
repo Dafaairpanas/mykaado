@@ -2,6 +2,7 @@ import { useState, useMemo, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { db } from "@/lib/db";
 import { syncManager } from "@/lib/sync";
+import { speakJapanese } from "@/lib/tts";
 import { 
   ChevronLeft, 
   Search, 
@@ -184,14 +185,7 @@ export default function RingkasanPage() {
 
   // Audio pronunciation
   const playAudio = (text: string) => {
-    if (!text || typeof window === "undefined") return;
-    window.speechSynthesis.cancel();
-    const clean = text.replace(/[〜~]/g, "").trim();
-    if (!clean) return;
-    const utterance = new SpeechSynthesisUtterance(clean);
-    utterance.lang = "ja-JP";
-    utterance.rate = 0.88;
-    window.speechSynthesis.speak(utterance);
+    speakJapanese(text, { ignoreMute: true });
   };
 
   // Toggle ekspansi item

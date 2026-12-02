@@ -2,6 +2,18 @@ import { useState, useEffect } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { db } from "@/lib/db";
+import { Volume2, Check, WifiOff, Globe, Sparkles, Play, ChevronDown } from "lucide-react";
+import {
+  TTS_CHARACTERS,
+  loadTTSConfig,
+  saveTTSConfig,
+  getAvailableJapaneseVoices,
+  subscribeVoicesChanged,
+  speakJapanese,
+  isSpeechSupported,
+  type TTSConfig,
+  type JapaneseVoiceInfo,
+} from "@/lib/tts";
 
 const COLORS = [
   { id: "matcha", label: "Matcha", hex: "#C0D684" },
@@ -27,12 +39,47 @@ export default function SettingsPage() {
   const [style, setStyle] = useState("neobrutalism");
   const [color, setColor] = useState("matcha");
 
+  // TTS Settings State
+  const [ttsConfig, setTtsConfig] = useState<TTSConfig>(loadTTSConfig);
+  const [jaVoices, setJaVoices] = useState<JapaneseVoiceInfo[]>([]);
+  const [playingCharId, setPlayingCharId] = useState<string | null>(null);
+  const [customTestText, setCustomTestText] = useState("明日の朝、七時に起きます。");
+  const [showOfflineGuide, setShowOfflineGuide] = useState(false);
+
   useEffect(() => {
     // Load initial from html element attributes
     setTheme(document.documentElement.getAttribute("data-theme") || "light");
     setStyle(document.documentElement.getAttribute("data-style") || "neobrutalism");
     setColor(document.documentElement.getAttribute("data-color") || "matcha");
+
+    // Load available Japanese voices (and subscribe for async Chromium loading)
+    const refreshVoices = () => setJaVoices(getAvailableJapaneseVoices());
+    refreshVoices();
+    return subscribeVoicesChanged(refreshVoices);
   }, []);
+
+  const updateTTS = (patch: Partial<TTSConfig>) => {
+    setTtsConfig((prev) => {
+      const next = { ...prev, ...patch };
+      saveTTSConfig(next);
+      return next;
+    });
+  };
+
+  const handleTestCharacter = (charId: string, sampleText: string) => {
+    setPlayingCharId(charId);
+    speakJapanese(sampleText, {
+      characterId: charId,
+      preferredVoiceURI: ttsConfig.preferredVoiceURI,
+      rateMultiplier: ttsConfig.rateMultiplier,
+      ignoreMute: true,
+      onEnd: () => setPlayingCharId((curr) => (curr === charId ? null : curr)),
+      onError: () => setPlayingCharId((curr) => (curr === charId ? null : curr)),
+    });
+  };
+
+  const offlineVoiceCount = jaVoices.filter((v) => v.localService).length;
+  const speechAvailable = isSpeechSupported();
 
   const changeTheme = (newTheme: string) => {
     setTheme(newTheme);
@@ -140,6 +187,202 @@ export default function SettingsPage() {
                 <span className="text-[10px] font-bold uppercase">{c.label}</span>
               </button>
             ))}
+          </div>
+        </section>
+
+        {/* Text-to-Speech & Character Voice Settings */}
+        <section className="pb-8 border-b-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)]">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <h2 className="text-sm font-bold text-[var(--color-text-muted)] uppercase tracking-wider flex items-center gap-2">
+              <Volume2 className="w-4 h-4 text-[var(--color-accent)]" />
+              Suara &amp; Karakter (Text-to-Speech)
+            </h2>
+            {speechAvailable && (
+              offlineVoiceCount > 0 ? (
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/30">
+                  <WifiOff className="w-3 h-3" />
+                  Siap Offline ({offlineVoiceCount} Suara Lokal)
+                </span>
+              ) : (
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-400 border border-amber-500/30">
+                  <Globe className="w-3 h-3" />
+                  {jaVoices.length > 0 ? "Mode Online / Fallback OS" : "Suara OS Default"}
+                </span>
+              )
+            )}
+          </div>
+          <p className="text-[var(--color-text-muted)] text-sm mb-5">
+            Pilih karakter suara Jepang untuk Flashcard dan Ringkasan Bunpou. Berjalan langsung via mesin suara perangkat sehingga hemat kuota dan mendukung mode offline (Web &amp; PWA).
+          </p>
+
+          {/* 5 Curated Characters Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+            {TTS_CHARACTERS.map((char) => {
+              const isSelected = ttsConfig.characterId === char.id;
+              const isPlaying = playingCharId === char.id;
+              return (
+                <Card
+                  key={char.id}
+                  onClick={() => updateTTS({ characterId: char.id })}
+                  className={`p-4 cursor-pointer transition-all flex flex-col justify-between gap-3 ${
+                    isSelected
+                      ? "ring-2 ring-[var(--color-accent)] bg-[var(--color-bg-nav)]/60"
+                      : "hover:-translate-y-0.5"
+                  }`}
+                >
+                  <div>
+                    <div className="flex items-start justify-between gap-2 mb-2">
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <div
+                          className={`w-10 h-10 rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] flex items-center justify-center font-extrabold text-xs shrink-0 ${
+                            isSelected
+                              ? "bg-[var(--color-accent)] text-[var(--color-btn-text)]"
+                              : "bg-[var(--color-bg-nav)] text-[var(--color-text-main)]"
+                          }`}
+                        >
+                          {char.gender === "female" ? "女" : "男"}
+                        </div>
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <span className="font-extrabold text-sm text-[var(--color-text-main)] truncate">
+                              {char.name}
+                            </span>
+                            {isSelected && (
+                              <Check className="w-4 h-4 text-[var(--color-accent)] stroke-[3] shrink-0" />
+                            )}
+                          </div>
+                          <div className="text-[11px] font-bold text-[var(--color-text-muted)]">
+                            {char.jpName} · {char.role}
+                          </div>
+                        </div>
+                      </div>
+                      <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-[var(--color-bg-main)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] text-[var(--color-text-main)] shrink-0">
+                        {char.badge}
+                      </span>
+                    </div>
+                    <p className="text-xs text-[var(--color-text-muted)] leading-relaxed">
+                      {char.description}
+                    </p>
+                  </div>
+
+                  <div className="flex items-center justify-between pt-2 border-t border-dashed border-[var(--color-border-main)]/30">
+                    <span className="text-[10px] font-mono text-[var(--color-text-muted)]">
+                      Nada {char.pitch.toFixed(2)} · Tempo {char.baseRate.toFixed(2)}x
+                    </span>
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handleTestCharacter(char.id, char.sampleText);
+                      }}
+                      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] text-xs font-bold transition-colors ${
+                        isPlaying
+                          ? "bg-[var(--color-accent)] text-[var(--color-btn-text)]"
+                          : "bg-[var(--color-bg-card)] hover:bg-[var(--color-bg-nav)] text-[var(--color-text-main)]"
+                      }`}
+                    >
+                      <Play className="w-3 h-3 fill-current" />
+                      {isPlaying ? "Memutar..." : "Tes Suara"}
+                    </button>
+                  </div>
+                </Card>
+              );
+            })}
+          </div>
+
+          {/* Speed & OS Voice Engine Controls */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+            <div>
+              <label className="block text-xs font-bold text-[var(--color-text-muted)] uppercase tracking-wider mb-2">
+                Kecepatan Bicara Global ({ttsConfig.rateMultiplier.toFixed(2)}x)
+              </label>
+              <div className="flex flex-wrap gap-1.5">
+                {[
+                  { label: "0.75x", val: 0.75 },
+                  { label: "0.85x", val: 0.85 },
+                  { label: "1.0x Normal", val: 1.0 },
+                  { label: "1.15x", val: 1.15 },
+                  { label: "1.25x", val: 1.25 },
+                ].map((opt) => (
+                  <Button
+                    key={opt.val}
+                    type="button"
+                    size="sm"
+                    variant={Math.abs(ttsConfig.rateMultiplier - opt.val) < 0.01 ? "primary" : "default"}
+                    onClick={() => updateTTS({ rateMultiplier: opt.val })}
+                    className="text-xs font-bold px-2.5"
+                  >
+                    {opt.label}
+                  </Button>
+                ))}
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-bold text-[var(--color-text-muted)] uppercase tracking-wider mb-2">
+                Mesin Suara Perangkat (OS Voice)
+              </label>
+              <select
+                value={ttsConfig.preferredVoiceURI}
+                onChange={(e) => updateTTS({ preferredVoiceURI: e.target.value })}
+                className="w-full px-3 py-2 text-xs font-bold rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-card)] text-[var(--color-text-main)] focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]"
+              >
+                <option value="auto">Otomatis Sesuai Karakter (Prioritas Offline)</option>
+                {jaVoices.map((v) => (
+                  <option key={v.voiceURI} value={v.voiceURI}>
+                    {v.name} ({v.localService ? "Offline" : "Online"} · {v.lang})
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          {/* Custom Phrase Test */}
+          <div className="flex flex-col sm:flex-row gap-2 mb-4">
+            <input
+              type="text"
+              value={customTestText}
+              onChange={(e) => setCustomTestText(e.target.value)}
+              placeholder="Ketik kata atau kalimat Jepang untuk tes..."
+              className="flex-1 px-3 py-2 text-sm jp-text rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-card)] text-[var(--color-text-main)] focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]"
+            />
+            <Button
+              type="button"
+              variant="primary"
+              onClick={() => handleTestCharacter(ttsConfig.characterId, customTestText)}
+              className="font-bold flex items-center justify-center gap-2 shrink-0"
+            >
+              <Sparkles className="w-4 h-4" />
+              Putar Uji Coba
+            </Button>
+          </div>
+
+          {/* Expandable Offline Guide */}
+          <div className="rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-nav)]/40 overflow-hidden">
+            <button
+              type="button"
+              onClick={() => setShowOfflineGuide((prev) => !prev)}
+              className="w-full px-3.5 py-2.5 flex items-center justify-between text-xs font-bold text-[var(--color-text-main)] hover:bg-[var(--color-bg-nav)]/70 transition-colors"
+            >
+              <span className="flex items-center gap-2">
+                <WifiOff className="w-3.5 h-3.5 text-[var(--color-accent)]" />
+                Tips Agar Suara Tetap Berfungsi 100% Tanpa Internet (Web &amp; PWA)
+              </span>
+              <ChevronDown className={`w-4 h-4 transition-transform ${showOfflineGuide ? "rotate-180" : ""}`} />
+            </button>
+            {showOfflineGuide && (
+              <div className="px-3.5 pb-3.5 pt-1 text-xs text-[var(--color-text-muted)] space-y-1.5 border-t border-[var(--color-border-main)]/20">
+                <p>
+                  <strong>• Windows 10/11:</strong> Buka <em>Settings → Time &amp; Language → Speech → Manage voices → Add voices</em> lalu unduh paket <strong>Japanese (Microsoft Haruka / Ayumi / Ichiro)</strong>. Setelah terunduh, suara langsung muncul sebagai <strong>Offline</strong> di PWA maupun browser.
+                </p>
+                <p>
+                  <strong>• Android:</strong> Buka <em>Setelan → Sistem → Bahasa &amp; Masukan → Output Text-to-Speech → Ikon Gerigi Google → Pasang Data Suara → Jepang</em> agar paket suara offline tersimpan di HP.
+                </p>
+                <p>
+                  <strong>• iPhone / iPad / Mac:</strong> Buka <em>Settings → Accessibility → Spoken Content → Voices → Japanese</em> (suara Kyoko / Otoya otomatis tersimpan lokal).
+                </p>
+              </div>
+            )}
           </div>
         </section>
 

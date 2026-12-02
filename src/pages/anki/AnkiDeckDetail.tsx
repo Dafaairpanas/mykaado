@@ -7,6 +7,7 @@ import { db } from "@/lib/db";
 import { AnkiEngine, formatInterval } from "@/lib/anki-engine";
 import { parseImportText, parseImportJson, exportDeckToTxt, exportDeckToJson, downloadFile } from "@/lib/anki-import";
 import { kanaToRomaji } from "@/lib/romaji";
+import { speakJapanese } from "@/lib/tts";
 import type { CustomDeck, CustomCard, FSRSProgress } from "@/types";
 import { State } from "ts-fsrs";
 import {
@@ -170,13 +171,7 @@ export default function AnkiDeckDetail() {
 
   // Audio speech
   const playAudio = useCallback((text: string) => {
-    if (!text || typeof window === "undefined") return;
-    if (localStorage.getItem("mykaado_flashcard_muted") === "true") return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "ja-JP";
-    utterance.rate = 0.9;
-    window.speechSynthesis.speak(utterance);
+    speakJapanese(text);
   }, []);
 
   // Filter cards by selected subdeck first

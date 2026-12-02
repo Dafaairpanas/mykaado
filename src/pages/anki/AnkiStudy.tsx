@@ -8,6 +8,7 @@ import type { CustomDeck, CustomCard, FSRSProgress } from "@/types";
 import { ArrowLeft, Volume2, Mouse, AlertCircle, Check } from "lucide-react";
 import { hasKanji } from "@/lib/utils";
 import { FSRSEngine } from "@/lib/fsrs-engine";
+import { speakJapanese } from "@/lib/tts";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import type { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
@@ -138,13 +139,7 @@ export default function AnkiStudy() {
 
   // Audio speech
   const playAudio = useCallback((text: string) => {
-    if (!text || typeof window === "undefined") return;
-    if (localStorage.getItem("mykaado_flashcard_muted") === "true") return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = "ja-JP";
-    utterance.rate = 0.9;
-    window.speechSynthesis.speak(utterance);
+    speakJapanese(text);
   }, []);
 
   // Load cards session
