@@ -25,6 +25,7 @@ export function Header() {
   const filter = (rawFilter === "sswpm" || rawFilter === "ssw-pm") ? "custom" : rawFilter;
   const isSetupPage = pathname === "/flashcard/setup";
   const isCustomSetupPage = pathname === "/anki";
+  const isBunpouSetupPage = pathname === "/bunpou/flashcard";
   const isFlashcardPage = pathname === "/flashcard";
   const isStudyPage = isFlashcardPage || pathname.endsWith("/study");
 
@@ -113,16 +114,31 @@ export function Header() {
               ))}
             </div>
           )}
-          {(isSetupPage || isCustomSetupPage) && (
+          {(isSetupPage || isCustomSetupPage || isBunpouSetupPage) && (
             <button 
               onClick={async () => {
                 const isCustom = pathname === "/anki" || (isSetupPage && filter === "custom");
-                const message = isCustom
+                const message = isBunpouSetupPage
+                  ? "Yakin ingin mereset semua progress hafalan Flashcard Bunpou?\n\n(Catatan: Progress Kotoba, Kanji, dan Custom tetap aman dan tidak akan terhapus)"
+                  : isCustom
                   ? "Yakin ingin mereset semua progress hafalan Custom Flashcard?\n\n(Catatan: Deck dan Kotoba Anda TIDAK akan terhapus, hanya status hafalan yang direset kembali ke awal)"
                   : "Yakin ingin mereset semua progress hafalan (Reset Data)?\n\n(Catatan: Riwayat Kotoba TIDAK akan terhapus dan tetap tersimpan)";
 
                 if (window.confirm(message)) {
-                  if (isCustom) {
+                  if (isBunpouSetupPage) {
+                    const allBunpou = await db.bunpou.toArray();
+                    const bunpouIds: string[] = [];
+                    for (const b of allBunpou) {
+                      if (b.source === "minna" || b.source === "irodori") {
+                        bunpouIds.push(b.id);
+                        const exs = Array.isArray(b.examples) ? b.examples : [];
+                        exs.forEach((_, idx) => bunpouIds.push(`${b.id}__ex_${idx}`));
+                      }
+                    }
+                    for (let i = 0; i < bunpouIds.length; i += 300) {
+                      await db.progress.where("card_id").anyOf(bunpouIds.slice(i, i + 300)).delete();
+                    }
+                  } else if (isCustom) {
                     const customCards = await db.custom_cards.toArray();
                     const ids = customCards.map(c => c.id);
                     await db.progress.where('card_id').anyOf(ids).delete();
