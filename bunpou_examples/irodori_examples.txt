@@ -1,12 +1,8 @@
 # A1 Bab 01
-はじめまして。わたしは マルシアです。;Salam kenal. Saya adalah Marcia.
 インドネシアから きました。;Saya berasal dari Indonesia.
 ジャカルタから きました。;Saya berasal dari Jakarta.
-はじめまして。アリです。インドネシアからきました。どうぞよろしく おねがいします。;Salam kenal. Saya Ari. Saya berasal dari Indonesia. Mohon bimbingannya/Senang berkenalan dengan Anda.
 
 # A1 Bab 02
-もういちど、お願いします。;Mohon sekali lagi.
-すみません、もういちどお願いします。;Maaf, mohon diulang sekali lagi.
 これは日本語で何と言いますか？;Bagaimana mengatakan ini dalam bahasa Jepang?
 「ありがとう」は英語で何と言いますか？;Bagaimana mengatakan 'arigatou' dalam bahasa Inggris?
 
@@ -93,9 +89,6 @@ A：私はアリです。 B：お名前は？;A: Saya Ari. B: Nama Anda?
 そこのドライバー、取って。;Ambilin obeng di situ dong.
 窓、閉めて くれる？;Bisa tolong tutupin jendelanya?
 ここに、名前と電話番号を 書いて ください。 ……はい、わかりました。;Tolong tuliskan nama dan nomor telepon Anda di sini. ...... Baik, mengerti.
-これ、コピー、30枚 お願い。 ……はい、30ですね。;Tolong fotokopi ini 30 lembar ya. ...... Siap, 30 lembar ya.
-これ、今日の午後 5時までに お願いします。 ……はい、5時ですね。;Tolong selesaikan ini maksimal jam 5 sore ini ya. ...... Baik, maksimal jam 5 sore ya.
-会議は、1時から です。 ……すみません。何時ですか？ ……1時。13時です。;Rapatnya mulai jam 1. ...... Maaf, jam berapa mulainya? ...... Jam 1. Jam 13:00 siang.
 ホチキス、貸して ください。;Tolong pinjamkan staplernya.
 すみません。借りても いいですか？;Permisi, boleh saya pinjam?
 これ、いいですか？;Ini boleh kupakai nggak?
@@ -220,21 +213,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 お風呂は よかったです。でも、食べ物は あまり おいしく なかったです。;Tempat mandinya bagus. Tapi sayang makanannya nggak begitu enak.
 
 # A2.1 Bab 01
-お久しぶりです。お元気ですか？;Sudah lama tidak bertemu. Apakah Anda sehat?
-久しぶり。元気？;Lama tidak bertemu. Sehat?
-日本に来て1年になります。;Sudah 1 tahun saya datang ke Jepang.
-この会社で働いて3年になります。;Sudah 3 tahun saya bekerja di perusahaan ini.
-去年の9月に来ました。;Saya datang pada bulan September tahun lalu.
-先週来ました。;Saya datang minggu lalu.
-日本では、何をしていますか？;Apa yang Anda lakukan di Jepang? (apa pekerjaan Anda?)
-レストランで働いています。;Saya bekerja di restoran (sedang bekerja).
-
-# A2.1 1
-お久しぶりです。お元気ですか？;Lama kita tidak bertemu. Bagaimana kabar Anda?
-久しぶり。元気？;Lama nggak ketemu nih. Kamu sehat?
-Ａ： お久しぶりです。 / Ｂ： お久しぶりです。;A: Sudah lama kita tidak bertemu. / B: Benar, sudah lama tidak bertemu ya.
-Ａ： 久しぶり。 / Ｂ： ああ、久しぶり。;A: Lama ya kita nggak ketemu. / B: Wah, sudah lama ya.
-Ａ： 久しぶり。 / Ｂ： お久しぶりです。;A: Lama ya kita nggak ketemu. / B: Benar, sudah lama tidak bertemu ya.
 日本に来て1年になります。;Sudah setahun saya di Jepang.
 Ａ： 日本に来て、どのぐらいになりますか？ / Ｂ： ちょうど半年です。;A: Sudah berapa lama Anda di Jepang? / B: Tepat setengah tahun.
 仕事を始めて3か月になります。;Sudah 3 bulan saya bekerja.
@@ -244,20 +222,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 Ａ： 日本では、何をしていますか？ / Ｂ： 働いています。介護の仕事をしています。 / Ｃ： 私は専門学校に通っています。プログラミングを勉強しています。;A: Apa yang Anda lakukan di Jepang? / B: Saya bekerja. Saya bekerja sebagai perawat lansia. / C: Saya bersekolah di sekolah kejuruan. Saya belajar pemrograman.
 
 # A2.1 Bab 02
-趣味は映画を見ることです。;Hobi saya adalah menonton film.
-趣味は料理をすることです。;Hobi saya adalah memasak.
-ゲームをするのが好きです。;Saya suka bermain game.
-音楽を聞くのが好きです。;Saya suka mendengarkan musik.
-友だちと体育館でバドミントンをします。;Saya bermain bulutangkis dengan teman di gedung olahraga.
-家族と公園でピクニックをします。;Saya piknik dengan keluarga di taman.
-バドミントンをして、そのあとご飯を食べます。;Bermain bulutangkis, lalu setelah itu makan.
-家に帰って、テレビを見ます。;Pulang ke rumah, lalu menonton TV.
-いけばなを習っています。;Saya sedang belajar ikebana (sebagai hobi).
-ギターを練習しています。;Saya sedang berlatih gitar (sebagai kebiasaan).
-日本語ができます。;Saya bisa bahasa Jepang.
-英語、日本語、インドネシア語ができます。;Saya bisa bahasa Inggris, Jepang, dan Indonesia.
-
-# A2.1 2
 趣味は映画を見ることです。;Hobiku menonton film.
 Ａ： 趣味は何ですか？ / Ｂ： 趣味？ うーん、音楽を聞くことです。;A: Apa hobimu? / B: Hobi? Hmm... Mendengarkan musik.
 ゲームをするのが好きです。;Saya suka main gim (game).
@@ -277,14 +241,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 私はテニスができます。ピアノもできます。;Saya bisa main tenis. Main piano juga bisa.
 
 # A2.1 Bab 03
-今日はいい天気ですね。;Cuaca hari ini bagus ya.
-昨日はすごい雨でしたね。;Kemarin hujan deras ya.
-今も少し雨が降っています。;Sekarang pun masih hujan sedikit.
-雪が積もっています。;Salju sedang menumpuk.
-明日は晴れるでしょう。;Besok mungkin akan cerah.
-明日は雨でしょう。;Besok mungkin hujan.
-
-# A2.1 3
 春は桜の花が咲きます。暖かくなります。;Pada musim semi, bunga sakura bermekaran. Udara menjadi hangat.
 夏は学校が休みになります。;Pada musim panas sekolah libur.
 花が咲いて、公園がきれいに見りました。;Bunga bermekaran, taman pun menjadi indah.
@@ -306,22 +262,9 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 Ａ： どんなスポーツが好きですか？ / Ｂ： スキーとか、スケートとか、ウィンタースポーツが大好きです。;A: Olahraga apa yang Anda sukai? / B: Saya sangat suka olahraga musim dingin, misalnya ski, ice skating.
 
 # A2.1 Bab 04
-今日はいい天気ですね。;Cuaca hari ini bagus ya.
-いいお天気ですね。;Cuaca yang bagus ya. (lebih sopan dengan お)
-昨日はすごい雨でしたね。;Kemarin hujan deras ya.
-昨日はとても暑かったですね。;Kemarin sangat panas ya.
-今も少し雨が降っています。;Sekarang pun masih hujan sedikit.
-外は雪が降っています。;Di luar sedang turun salju.
-明日は晴れるでしょう。;Besok mungkin akan cerah.
-明日は雨でしょう。;Besok mungkin hujan.
-
-# A2.1 4
 今日はいい天気ですね。;Hari ini cuacanya cerah, ya.
 Ａ： 今日はいい天気ですね。 / Ｂ： そうですね。;A: Hari ini cuacanya cerah, ya. / B: Ya, benar.
 Ａ： だいぶ暖かくなりましたね。 / Ｂ： 本当ですね。;A: Udara sudah jadi hangat sekali, ya. / B: Betul sekali.
-昨日はすごい雨でしたね。;Kemarin hujan deras sekali, ya.
-Ａ： おはようございます。朝から暑いですね。 / Ｂ： そうですね。ゆうべも暑かったですね。;A: Selamat pagi. Dari pagi sudah panas, ya. / B: Betul. Kemarin malam juga panas, ya.
-Ａ： 毎日、よく降りますね。 / Ｂ： 本当ですね。;A: Setiap hari hujan, ya. / B: Betul sekali.
 今も少し雨が降っています。;Sekarang pun masih gerimis.
 今朝は、よく晴れていますね。;Pagi ini cerah sekali, ya.
 外は、風が吹いています。注意してください。;Hati-hati, di luar berangin.
@@ -332,14 +275,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 雨は、今日の夕方にはやむでしょう。;Hujan (diperkirakan) akan reda sore ini.
 
 # A2.1 Bab 05
-この町はにぎやかで便利です。;Kota ini ramai dan praktis. (ナA+ナA)
-この店は安くておいしいです。;Toko ini murah dan enak. (イA+イA)
-場所は不便だけど、きれいですよ。;Tempatnya tidak praktis, tapi bersih/indah lho.
-この町は静かだけど、ちょっと遠いです。;Kota ini tenang, tapi agak jauh.
-一年中、いろいろな花を見ることができます。;Sepanjang tahun, Anda dapat melihat berbagai macam bunga.
-この公園でジョギングをすることができます。;Anda dapat jogging di taman ini.
-
-# A2.1 5
 この町は、とてもにぎやかで、便利です。;Kota ini sangat ramai dan praktis.
 ここは田舎で、のんびりしています。;Di sini adalah kampung dan semuanya santai.
 この辺は緑が多くて、静かでいいですね。;Di sekitar sini sangat asri, sepi, dan menyenangkan, ya.
@@ -353,14 +288,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 丘の上から海と町を見渡すことができます。;Kita dapat memandang laut dan kota dari atas bukit.
 
 # A2.1 Bab 06
-マルイチデパートに行きたいんですが…。;Saya mau pergi ke Departemen Store Maruichi (sebenarnya)...
-郵便局に行きたいんですが、どうやって行きますか？;Saya mau pergi ke kantor pos, bagaimana cara perginya?
-まっすぐ行って、左に曲がってください。;Lurus terus, lalu belok kiri.
-この道をまっすぐ行って、2つ目の信号を右に曲がってください。;Jalan lurus di jalan ini, lalu belok kanan di lampu lalu lintas yang ke-2.
-1つ目じゃなくて、2つ目です。;Bukan yang pertama, tapi yang kedua.
-右じゃなくて、左です。;Bukan kanan, tapi kiri.
-
-# A2.1 6
 マルイチデパートに行きたいんですが…。;Saya ingin pergi ke toserba Maruichi...
 駅はどこですか？;Di manakah stasiun?
 駅は、どう行ったらいいですか？;Bagaimana caranya menuju ke stasiun?
@@ -373,16 +300,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 Ａ： すみません。博物館はどこですか？ / Ｂ： 博物館？ 市立博物館ですか？ / Ａ： いいえ、市立博物館じゃなくて、科学博物館です。;A: Permisi. Museum ada di mana, ya? / B: Museum? Apakah maksudnya museum kota? / A: Tidak. Maksud saya bukan museum kota, tetapi museum sains.
 
 # A2.1 Bab 07
-6時はどうですか？;Bagaimana kalau jam 6?
-日曜日はどうですか？;Bagaimana kalau hari Minggu?
-6時半でもいいですか？;Apakah jam 6.30 juga boleh?
-ここでもいいですか？;Apakah di sini juga boleh?
-事故で電車が止まりました。;Kereta berhenti karena kecelakaan.
-寝坊して、今、起きました。;Karena kesiangan, saya baru bangun sekarang.
-大変でしたね。;Itu berat ya. (simpati)
-遅くなってすみませんね。;Maaf terlambat ya. (dengan rasa bersalah)
-
-# A2.1 7
 6時はどうですか？;Bagaimana kalau pukul 6:00?
 Ａ： 明日の待ち合わせ、どうしますか？ / Ｂ： ホテルのロビーはどうですか？ / Ａ： わかりました。ロビーですね。;A: Bagaimana dengan janji bertemu besok? / B: Bagaimana kalau bertemu di lobi hotel? / A: Baik. Lobi hotel, ya.
 6時半でもいいですか？;Bagaimana kalau pukul 6:30?
@@ -393,18 +310,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 道に迷って、ちょっと遅れます。;Saya datang agak terlambat karena tersesat di jalan.
 
 # A2.1 Bab 08
-新しいアウトレットモール、もう行きましたか？;Apakah sudah pergi ke outlet mall yang baru?
-もう昼ご飯を食べましたか？;Apakah sudah makan siang?
-プロレスを見たことがありますか？;Apakah pernah menonton gulat profesional?
-すしを食べたことがあります。;Saya pernah makan sushi.
-いっしょに食べに行きませんか？;Bagaimana kalau pergi makan bersama?
-映画を見に行きませんか？;Bagaimana kalau pergi menonton film?
-食事の前にお金をおろしたいです。;Saya ingin mengambil uang sebelum makan.
-買い物のあとで、ゲームコーナーに行きませんか？;Setelah belanja, bagaimana kalau pergi ke sudut game?
-ジョギングシューズを買いたいんですが…。;Saya mau membeli sepatu jogging (sebenarnya)...
-新しいスマホを買いたいんですが、何がおすすめですか？;Saya mau membeli smartphone baru, apa rekomendasinya?
-
-# A2.1 8
 新しいアウトレットモール、もう行きましたか？;Apakah Anda sudah pergi ke outlet mall yang baru itu?
 ポートタワー、もう登りましたか？;Apakah Anda sudah naik ke Port Tower?
 Ａ： もう、この町のいろいろなところに行きましたか？ / Ｂ： はい、博物館とお城に行きました。でも、動物園はまだです。;A: Apakah Anda sudah mengunjungi berbagai tempat di kota ini? / B: Ya, saya sudah pergi ke museum dan kastil. Tapi belum ke kebun binatang.
@@ -422,18 +327,6 @@ Smartphoneは、日本語で何ですか？ ……スマホです。;Smartphone 
 Tシャツを買いたいんですが、あのお店、見てもいいですか？;Saya ingin membeli kaus, boleh saya [mampir] ke toko itu?
 
 # A2.1 Bab 09
-アニメで日本語を勉強しました。;Saya belajar bahasa Jepang dengan anime.
-インターネットで調べました。;Saya mencari di internet.
-日本語は文字が難しいです。;Bahasa Jepang memiliki huruf yang sulit (hurufnya sulit).
-この映画はストーリーが面白いです。;Film ini memiliki cerita yang menarik.
-日本語は話すのが大変です。;(Kalau) bahasa Jepang, berbicara itu sulit/berat.
-日本語は読むのが少し難しいです。;(Kalau) bahasa Jepang, membaca itu agak sulit.
-日本語をチェックしてもらえませんか？;Bisakah saya minta tolong untuk memeriksa bahasa Jepang saya?
-この書類を確認してもらえませんか？;Bisakah saya minta tolong untuk memeriksa dokumen ini?
-この書類の書き方がよくわかりません。;Saya tidak begitu mengerti cara mengisi dokumen ini.
-この漢字の読み方を教えてください。;Tolong ajari saya cara membaca kanji ini.
-
-# A2.1 9
 アニメで日本語を勉強しました。;Saya belajar bahasa Jepang dengan menonton anime.
 Ａ： どこで日本語を勉強しましたか？ / Ｂ： 日本語学校で勉強しました。 / Ｃ： 私はネットで勉強しました。;A: Di manakah Anda belajar bahasa Jepang? / B: Saya belajar di sekolah bahasa Jepang. / C: Saya belajar di internet.
 Ａ： どうやって日本語を勉強しましたか？ / Ｂ： アプリで勉強しました。;A: Bagaimana cara Anda belajar bahasa Jepang? / B: Saya belajar dengan menggunakan aplikasi.
@@ -451,7 +344,7 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 日本語のいい練習のし方がありますか？;Apakah Anda mempunyai cara berlatih bahasa Jepang yang baik?
 この辞書の使い方を教えてください。;Tolong ajari cara menggunakan kamus ini.
 
-# A2.1 10
+# A2.1 Bab 10
 合気道をやってみたいんですが…。;Saya ingin mencoba berlatih Aikido.
 Ａ： 書道教室に参加してみたいんですが…。 / Ｂ： 体験教室ですか？ それとも毎週のコースですか？;A: Saya ingin mencoba ikut kelas kaligrafi Jepang. / B: Apakah Anda ingin mengikuti kelas percobaan atau program kursus mingguan?
 日本語クラスは週に1回です。;Kelas bahasa Jepang diadakan seminggu sekali.
@@ -466,7 +359,7 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 暇なとき、日本のドラマを見ます。;Saya menonton drama Jepang ketika senggang.
 若いとき、いろいろな国のことばを習いました。;Saya belajar berbagai bahasa asing ketika masih muda.
 
-# A2.1 11
+# A2.1 Bab 11
 肉と野菜は、私が買って行きますよ。;Saya akan membeli daging dan sayur, lalu membawanya ke sana.
 明日のパーティー、私はデザートを持って行きます。;Saya akan membawa makanan pencuci mulut ke pesta besok.
 国の料理を作って来ました。どうぞ、食べてください。;Saya memasak masakan khas negara saya. Silakan dicicipi.
@@ -481,7 +374,7 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 Ａ： チョコレートケーキとチーズケーキ、どっちがいいですか？ / Ｂ： どっちでもいいです。;A: Manakah yang Anda sukai? Chocolate cake atau cheese cake? / B: Yang mana pun boleh.
 Ａ： からあげは、いくつ買いましょうか？ / Ｂ： いくつでもいいです。;A: Sebaiknya beli karaage berapa potong, ya? / B: Berapa pun boleh.
 
-# A2.1 12
+# A2.1 Bab 12
 そのお弁当、おいしそうですね。;Bekal Anda kelihatannya enak ya.
 Ａ： みかん、ちょっとすっぱそうですね。 / Ｂ： そんなことないわよ。甘いわよ。;A: Jeruk ini kelihatannya agak asam, ya? / B: Tidak kok. Manis, lho.
 それ、辛そうな料理ですね。;Sepertinya itu masakan yang pedas, ya.
@@ -493,14 +386,10 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 よかったら、この卵焼き、食べてみてください。;Kalau Anda mau, silakan cicipi tamagoyaki ini.
 Ａ： 梅干し、食べてみる？ / Ｂ： はい。いただきます。;A: Mau coba cicipi umeboshi? / B: Ya, terima kasih.
 今度、おすしを作ってみます。;Berikutnya, saya akan coba membuat sushi.
-鶏肉とか、エビとか、きのことかが入ってます。;Isinya ayam, udang, dan jamur.
-ときどき、銀杏も入れますよ。;Kadang memasukkan kacang ginkgo juga.
-すき焼きには牛肉、豆腐、ねぎが入っています。ときどき、しいたけを入れます。;Sukiyaki isinya daging sapi, tahu, dan daun bawang. Kadang saya memasukkan jamur shiitake.
-Ａ： 肉が焼けましたよ。食べてください。 / Ｂ： いただきます。 / Ａ： 次は何を焼きますか？;A: Dagingnya sudah matang, silakan dimakan. / B: Terima kasih. / A: Selanjutnya memanggang apa?
 味は、うすくないですか？;Apakah bumbunya tidak kurang terasa?
 Ａ： わさび、辛くないですか？ / Ｂ： だいじょうぶです。わさび、大好きですから。;A: Apakah wasabinya tidak pedas? / B: Tidak apa-apa, saya sangat suka wasabi.
 
-# A2.1 13
+# A2.1 Bab 13
 会議室の電気がつかないんですが…。;Lampu di ruang rapat tidak menyala...
 Ａ： あのう、エアコンがつかないんですが…。 / Ｂ： じゃあ、業者に電話してください。;A: Maaf, AC-nya tidak menyala... / B: Kalau begitu, telepon agennya.
 Ａ： コピーの紙、なくなったんですが…。 / Ｂ： じゃあ、倉庫に取りに行ってくれる？;A: Kertas fotokopinya habis... / B: Kalau begitu, bisa tolong ambilkan di gudang?
@@ -513,10 +402,8 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 このスタートボタンを押すと、コピーが始まります。;Kalau Anda menekan tombol 'mulai' ini, maka mesin akan mulai membuat salinan (kopian).
 このボタンを押すと、カラーコピーができます。;Kalau Anda menekan tombol ini, maka dapat membuat kopian berwarna.
 このトイレは、ここに手をかざすと、水が流れます。;Kalau Anda melambaikan tangan pada bagian ini, maka air toiletnya akan mengalir.
-Ａ： コピー機、使ったことないですか？ / Ｂ： はい、ないです。;A: Apakah Anda belum pernah menggunakan mesin fotokopi sebelumnya? / B: Ya, belum pernah.
-Ａ： この機械、前に使ったことないですか？ / Ｂ： はい、一度もありません。 / Ｃ： いいえ。私は、前に一度使ったことがあります。;A: Apakah Anda belum pernah menggunakan mesin ini sebelumnya? / B: Ya, belum pernah sekalipun. / C: Tidak, sebelumnya saya pernah menggunakannya sekali.
 
-# A2.1 14
+# A2.1 Bab 14
 道が混んでいて、ぜんぜん動きません。;Lalu lintasnya padat (karena macet) dan sama sekali tidak bergerak.
 昨日は、休んですみませんでした。;Saya mohon maaf karena kemarin mengambil cuti (absen).
 事故で、電車が遅れています。;Keretanya terlambat karena ada kecelakaan.
@@ -536,7 +423,7 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 東京から、国の友だちが来るんです。;Teman (senegara) saya akan datang ke sini dari Tokyo.
 Ａ： すみません。来週の月曜日、お休みを取ってもいいでしょうか？ 市役所に行かなければならないんです。 / Ｂ： わかりました。;A: Maaf, apakah hari Senin depan saya boleh mengambil cuti? Karena saya harus ke Balai Kota. / B: Baik, saya mengerti.
 
-# A2.1 15
+# A2.1 Bab 15
 昨日から38度の熱があって、のどがすごく痛いんです。;Sejak kemarin saya demam sampai 38°C dan tenggorokan rasanya sakit sekali.
 医者： 今日は、どうしましたか？ / 患者： 頭が痛くて、吐き気がするんです。 / 医者： いつからですか？;Dokter: Apa yang Anda rasakan hari ini? / Pasien: Saya sakit kepala dan merasa mual. / Dokter: Sejak kapan Anda merasakannya?
 Ａ： 腕のけが、どうしたんですか？ / Ｂ： 自転車で転んだんです。 / Ａ： 気をつけてくださいね。;A: Lengan Anda luka. Apa yang terjadi? / B: Saya jatuh dari sepeda. / A: Lain kali lebih berhati-hati, ya.
@@ -551,7 +438,7 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 Ａ： この薬は、いつ飲みますか？ / Ｂ： 高い熱が出たとき飲んでください。;A: Kapan saya minum obat ini? / B: Minumlah ketika demam tinggi.
 風邪のときは、温かくして、よく休んでください。;Ketika selesma (masuk angin), usahakan menjaga diri Anda tetap hangat dan banyak beristirahat.
 
-# A2.1 16
+# A2.1 Bab 16
 よく眠れないときは、ぬるいお風呂にゆっくり入るといいですよ。;Ketika tidak dapat tidur nyenyak, sebaiknya bersantai sambil mandi berendam di air hangat.
 Ａ： よく眠れないときは、どうすればいいですか？ / Ｂ： 静かな音楽を聞くといいですよ。;A: Apa yang sebaiknya saya lakukan saat tidak bisa tidur nyenyak? / B: Sebaiknya mendengarkan musik yang tenang.
 昨日、飲みすぎました。;Kemarin saya minum terlalu banyak.
@@ -564,7 +451,7 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 健康のために、食べすぎないようにしています。;Untuk alasan kesehatan, saya berusaha untuk tidak makan terlalu banyak.
 Ａ： 健康のために、何か気をつけていますか？ / Ｂ： 私は、できるだけ、早く寝るようにしています。 / Ｃ： 私は、ストレスをためないようにしています。;A: Adakah hal yang Anda lakukan untuk menjaga kesehatan? / B: Saya berusaha sedapat mungkin untuk tidur lebih awal. / C: Saya berusaha agar tidak menumpuk stres.
 
-# A2.1 17
+# A2.1 Bab 17
 ネパールから持って来た飾りです。;Ini adalah pajangan yang saya bawa dari Nepal.
 Ａ： 私が作った料理です。よかったら、どうぞ。 / Ｂ： いただきます。;A: Ini adalah masakan yang saya buat sendiri. Silakan dicicipi kalau Anda mau. / B: Terima kasih.
 これ、北海道で買ったバターです。おいしいですよ。;Ini mentega yang saya beli di Hokkaido. Rasanya enak, lho.
@@ -573,7 +460,7 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 これは、兄がくれたお守りです。;Ini adalah azimat yang saya terima dari kakak laki-laki saya.
 Ａ： その時計、すてきですね。 / Ｂ： 父が誕生日にくれました。;A: Jam itu, bagus ya. / B: Ayah memberikannya pada hari ulang tahun saya.
 
-# A2.1 18
+# A2.1 Bab 18
 お子さんが生まれたそうですね。;Saya dengar anak Anda sudah lahir, ya.
 Ａ： 来月、結婚するそうですね。おめでとうございます。 / Ｂ： ありがとうございます。;A: Saya dengar bulan depan Anda akan menikah. Selamat, ya. / B: Terima kasih.
 アナさんに何かプレゼントをあげませんか？;Bagaimana kalau kita memberikan sesuatu kepada Ana?
@@ -591,8 +478,6 @@ Tシャツを買いたいんですが、あのお店、見てもいいですか�
 この仕事を始めたばかりです。;Saya baru saja memulai pekerjaan ini.
 ベトナムでは、ホテルで働いていました。;Di Vietnam, saya (dulu) bekerja di hotel.
 学生のとき、よく図書館で勉強していました。;Saat masih pelajar, saya sering belajar di perpustakaan.
-ジョグジャカルタという町があります。そこからバスで4時間です。;Ada kota bernama Yogyakarta. Dari sana (Yogyakarta) 4 jam dengan bus.
-新しいレストランがオープンしました。それに行きました。;Restoran baru telah buka. Saya pergi ke itu.
 お茶の畑がたくさんあって、のんびりしています。;Ada banyak kebun teh, dan suasananya santai. (〜て - dan)
 ここは静かだから、勉強しやすいです。;Karena di sini tenang, mudah belajar. (〜から - karena)
 

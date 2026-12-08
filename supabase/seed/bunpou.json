@@ -129,35 +129,6 @@
     ]
   },
   {
-    "id": "minna_minna_bab01_m_bab01_6_6",
-    "source": "minna",
-    "chapter": "Bab 01",
-    "level": "N5",
-    "title": "〜さん",
-    "meaning": "Gelar Kesopanan",
-    "formula": "[Nama/Marga] さん",
-    "explanation": "Gelar kehormatan (honorifik) '~さん' (san) dibubuhkan di belakang marga atau nama orang lain (baik lawan bicara maupun orang ketiga). Tujuannya adalah untuk menunjukkan rasa hormat dan kesopanan.",
-    "examples": [
-      {
-        "jp": "あの方は ミラーさんです。",
-        "id": "Beliau Sdr. Miller."
-      },
-      {
-        "jp": "鈴木：ミラーさんは、学生ですか。",
-        "id": "Suzuki: Apakah Sdr. Miller mahasiswa?"
-      },
-      {
-        "jp": "ミラー：いいえ、会社員です。",
-        "id": "Miller: Bukan, saya pegawai perusahaan."
-      }
-    ],
-    "tags": [
-      "N5",
-      "Sapaan",
-      "Kesopanan"
-    ]
-  },
-  {
     "id": "minna_minna_bab02_m_bab02_1_1",
     "source": "minna",
     "chapter": "Bab 02",
@@ -205,47 +176,6 @@
       "N5",
       "Kata Tunjuk",
       "Penerang"
-    ]
-  },
-  {
-    "id": "minna_minna_bab02_m_bab02_3_3",
-    "source": "minna",
-    "chapter": "Bab 02",
-    "level": "N5",
-    "title": "そうです",
-    "meaning": "Betul/Ya, demikian",
-    "formula": "はい、そうです。",
-    "explanation": "Ungkapan 'そうです' (sou desu) sering digunakan untuk menjawab pertanyaan positif (ya) dari sebuah kalimat tanya nominal (Kata Benda). Ini berarti si penjawab mengiyakan bahwa apa yang ditanyakan itu benar.",
-    "examples": [
-      {
-        "jp": "それは 辞書ですか。",
-        "id": "Apakah itu kamus?"
-      },
-      {
-        "jp": "……はい、そうです。",
-        "id": "……Ya, betul."
-      },
-      {
-        "jp": "それは ミラーさんの ですか。",
-        "id": "Apakah itu punya Sdr. Miller?"
-      },
-      {
-        "jp": "……いいえ、違います。",
-        "id": "……Bukan, (salah)."
-      },
-      {
-        "jp": "それは シャープペンシルですか。",
-        "id": "Apakah itu pensil isi ulang?"
-      },
-      {
-        "jp": "……いいえ、ボールペンです。",
-        "id": "……Bukan, (itu) bolpoin."
-      }
-    ],
-    "tags": [
-      "N5",
-      "Ungkapan",
-      "Jawaban"
     ]
   },
   {
@@ -329,60 +259,6 @@
       "N5",
       "Partikel",
       "Kata Ganti"
-    ]
-  },
-  {
-    "id": "minna_minna_bab02_m_bab02_7_7",
-    "source": "minna",
-    "chapter": "Bab 02",
-    "level": "N5",
-    "title": "Awalan お",
-    "meaning": "Kesopanan / Honorifik",
-    "formula": "お + [Kata Benda]",
-    "explanation": "Huruf awalan 'お' (O) sering dibubuhkan di depan beberapa jenis Kata Benda untuk menunjukkan rasa hormat dan kesopanan (beautification of word) kepada lawan bicara.",
-    "examples": [
-      {
-        "jp": "おみやげ",
-        "id": "Oleh-oleh (bentuk sopan dari miyage)"
-      },
-      {
-        "jp": "おさけ",
-        "id": "Sake / Alkohol (bentuk sopan dari sake)"
-      }
-    ],
-    "tags": [
-      "N5",
-      "Kesopanan",
-      "Awalan"
-    ]
-  },
-  {
-    "id": "minna_minna_bab02_m_bab02_8_8",
-    "source": "minna",
-    "chapter": "Bab 02",
-    "level": "N5",
-    "title": "そうですか",
-    "meaning": "Oh begitu",
-    "formula": "そうですか",
-    "explanation": "Ungkapan 'そうですか' (Sou desu ka) sering digunakan ketika si pembicara baru saja mendapatkan informasi baru dan menyatakan bahwa ia telah mengerti informasi tersebut.",
-    "examples": [
-      {
-        "jp": "この 傘は あなたの ですか。",
-        "id": "Apakah payung ini punya Anda?"
-      },
-      {
-        "jp": "……いいえ、違います。シュミットさんの です。",
-        "id": "……Bukan, salah. Punya Sdr. Schmidt."
-      },
-      {
-        "jp": "そうですか。",
-        "id": "Oh, begitu."
-      }
-    ],
-    "tags": [
-      "N5",
-      "Ungkapan",
-      "Pemahaman"
     ]
   },
   {
@@ -863,31 +739,6 @@
     ]
   },
   {
-    "id": "minna_minna_bab05_m_bab05_7_7",
-    "source": "minna",
-    "chapter": "Bab 05",
-    "level": "N5",
-    "title": "そうですね",
-    "meaning": "Iya ya / Betul",
-    "formula": "そうですね",
-    "explanation": "Ungkapan 'そうですね' digunakan saat Anda menyetujui, sependapat, atau bersimpati dengan pernyataan/pendapat yang baru saja dikatakan oleh lawan bicara.",
-    "examples": [
-      {
-        "jp": "あしたは 日曜日ですね。",
-        "id": "Besok hari Minggu ya."
-      },
-      {
-        "jp": "……あ、そうですね。",
-        "id": "……O, ya betul."
-      }
-    ],
-    "tags": [
-      "N5",
-      "Ungkapan",
-      "Persetujuan"
-    ]
-  },
-  {
     "id": "minna_minna_bab06_m_bab06_1_1",
     "source": "minna",
     "chapter": "Bab 06",
@@ -971,39 +822,6 @@
     ]
   },
   {
-    "id": "minna_minna_bab06_m_bab06_4_4",
-    "source": "minna",
-    "chapter": "Bab 06",
-    "level": "N5",
-    "title": "なん vs なに",
-    "meaning": "Pelafalan \"Apa\"",
-    "formula": "なん (Nan) / なに (Nani)",
-    "explanation": "Huruf kanji (何) memiliki arti \"Apa\", namun cara membacanya terbagi dua (Nan atau Nani) murni berdasarkan aturan huruf yang berada tepat di belakangnya.",
-    "examples": [
-      {
-        "jp": "それは 何ですか。",
-        "id": "Itu apa? (Dibaca: Nan desu ka)"
-      },
-      {
-        "jp": "何の 本ですか。",
-        "id": "Buku apa? (Dibaca: Nan no hon desu ka)"
-      },
-      {
-        "jp": "何歳ですか。",
-        "id": "Berapa usia? (Dibaca: Nan-sai desu ka)"
-      },
-      {
-        "jp": "何を 買いますか。",
-        "id": "Mau membeli apa? (Dibaca: Nani o kaimasuka)"
-      }
-    ],
-    "tags": [
-      "N5",
-      "Pelafalan",
-      "Pengecualian"
-    ]
-  },
-  {
     "id": "minna_minna_bab06_m_bab06_5_5",
     "source": "minna",
     "chapter": "Bab 06",
@@ -1076,31 +894,6 @@
       "N5",
       "Seruan",
       "Ajakan"
-    ]
-  },
-  {
-    "id": "minna_minna_bab06_m_bab06_8_8",
-    "source": "minna",
-    "chapter": "Bab 06",
-    "level": "N5",
-    "title": "〜ですか",
-    "meaning": "Mengulang Fakta",
-    "formula": "[Kata Kunci Baru] ですか",
-    "explanation": "Partikel 'か' kadang hanya digunakan untuk mengulang sepatah dua patah kata penting yang baru saja diucapkan lawan bicara. Tujuannya murni untuk menunjukkan respons simpatik dan bahwa kita mengerti informasi baru tersebut.",
-    "examples": [
-      {
-        "jp": "日曜日 京都へ 行きました。",
-        "id": "Hari Minggu yang lalu pergi ke Kyoto."
-      },
-      {
-        "jp": "……京都ですか。いいですね。",
-        "id": "……Kyoto (ya)? Bagus ya."
-      }
-    ],
-    "tags": [
-      "N5",
-      "Partikel",
-      "Respons"
     ]
   },
   {
@@ -1254,31 +1047,6 @@
       "N5",
       "Waktu",
       "Penyelesaian"
-    ]
-  },
-  {
-    "id": "minna_minna_bab07_m_bab07_6_6",
-    "source": "minna",
-    "chapter": "Bab 07",
-    "level": "N5",
-    "title": "Pengecualian Penghilangan Partikel",
-    "meaning": "Dalam percakapan lisan bahasa Jepang santai sehari-h...",
-    "formula": "[Kata Benda] (tanpa partikel) [Predikat]",
-    "explanation": "Dalam percakapan lisan bahasa Jepang santai sehari-hari, partikel (seperti 'は' dan 'を') sangat sering dihilangkan sama sekali. Hal ini diperbolehkan asalkan hubungan antara objek dan kata kerja tidak menimbulkan ambiguitas atau kesalahpahaman.",
-    "examples": [
-      {
-        "jp": "このスプーン[は]、すてきですね。",
-        "id": "Sendok ini bagus ya."
-      },
-      {
-        "jp": "コーヒー[を]、もう一杯いかがですか。",
-        "id": "Bagaimana kopi secangkir lagi?"
-      }
-    ],
-    "tags": [
-      "N5",
-      "Percakapan",
-      "Lisan"
     ]
   },
   {
@@ -1767,31 +1535,6 @@
     ]
   },
   {
-    "id": "minna_minna_bab10_m_bab10_6_6",
-    "source": "minna",
-    "chapter": "Bab 10",
-    "level": "N5",
-    "title": "Pengulangan Konfirmasi dalam Percakapan",
-    "meaning": "Dalam realitas percakapan bahasa Jepang (pragmatik),...",
-    "formula": "[Kata Kunci Pertanyaan] ですか。",
-    "explanation": "Dalam realitas percakapan bahasa Jepang (pragmatik), lawan bicara sangat jarang langsung menjawab. Mereka sering kali 'mengulang' inti pertanyaan (diikuti ですか) sebagai bentuk konfirmasi dan menunjukkan bahwa mereka sedang memikirkannya.",
-    "examples": [
-      {
-        "jp": "アジアストアは どこですか。",
-        "id": "Di mana Asia Store?"
-      },
-      {
-        "jp": "……アジアストアですか。あの ビルの 中です。",
-        "id": "……(Maksud Anda) Asia Store ya? Ada di dalam gedung itu."
-      }
-    ],
-    "tags": [
-      "N5",
-      "Pragmatik",
-      "Percakapan Lisan"
-    ]
-  },
-  {
     "id": "minna_minna_bab11_m_bab11_1_1",
     "source": "minna",
     "chapter": "Bab 11",
@@ -1818,31 +1561,6 @@
       "N5",
       "Kuantitas",
       "Angka"
-    ]
-  },
-  {
-    "id": "minna_minna_bab11_m_bab11_2_2",
-    "source": "minna",
-    "chapter": "Bab 11",
-    "level": "N5",
-    "title": "Berbagai Kata Bantu Bilangan",
-    "meaning": "Satuan",
-    "formula": "[Angka] + [Kata Bantu Bilangan]",
-    "explanation": "Selain hitungan umum (ひとつ), bahasa Jepang memiliki banyak satuan ukur atau Kata Bantu Bilangan yang wajib disesuaikan dengan jenis fisik bendanya.",
-    "examples": [
-      {
-        "jp": "外国人の 学生が 2人 います。",
-        "id": "Ada dua orang (Futari) mahasiswa asing."
-      },
-      {
-        "jp": "国で 2か月 日本語を 勉強しました。",
-        "id": "Belajar bahasa Jepang di negara asal selama dua bulan."
-      }
-    ],
-    "tags": [
-      "N5",
-      "Kata Bantu Bilangan",
-      "Satuan"
     ]
   },
   {
@@ -2279,35 +1997,6 @@
       "N5",
       "Kesopanan",
       "Honorifik"
-    ]
-  },
-  {
-    "id": "minna_minna_bab14_m_bab14_1_1",
-    "source": "minna",
-    "chapter": "Bab 14",
-    "level": "N5",
-    "title": "Tiga Kelompok Kata Kerja",
-    "meaning": "Golongan",
-    "formula": "Kelompok I, Kelompok II, Kelompok III",
-    "explanation": "Ini adalah materi pondasi paling krusial untuk konjugasi. Kata kerja bahasa Jepang terbagi menjadi 3 kelompok/golongan (Group I, II, III) berdasarkan pola huruf terakhir yang mendahului akhiran '-ます' (masu).",
-    "examples": [
-      {
-        "jp": "飲みます / 書きます / 急ぎます",
-        "id": "Kelompok I (Vokal I)"
-      },
-      {
-        "jp": "食べます / 見せます / 見ます",
-        "id": "Kelompok II (Mayoritas Vokal E + Pengecualian)"
-      },
-      {
-        "jp": "します / 来ます / 散歩します",
-        "id": "Kelompok III (Spesial)"
-      }
-    ],
-    "tags": [
-      "N5",
-      "Klasifikasi",
-      "Kata Kerja"
     ]
   },
   {
@@ -3370,68 +3059,6 @@
       "N5",
       "Kasual Gender",
       "Penghilangan Da"
-    ]
-  },
-  {
-    "id": "minna_minna_bab20_m_bab20_4_4",
-    "source": "minna",
-    "chapter": "Bab 20",
-    "level": "N5",
-    "title": "Penghilangan Partikel Dasar dalam Obrolan",
-    "meaning": "Dalam percakapan kasual yang diucapkan super cepat, ...",
-    "formula": "[Subjek/Objek] (Partikel Hilang) [Predikat]",
-    "explanation": "Dalam percakapan kasual yang diucapkan super cepat, asalkan konteks subjek atau objeknya sudah disadari oleh pembicara dan pendengar, partikel dasar seperti は, を, が, dan へ sering kali 'ditelan' atau dihilangkan seluruhnya.",
-    "examples": [
-      {
-        "jp": "ごはん [を] 食べる？",
-        "id": "Mau makan nasi? (Partikel を lenyap)"
-      },
-      {
-        "jp": "あした 京都 [へ] 行かない？",
-        "id": "Besok tidak pergi ke Kyoto? (Partikel へ lenyap)"
-      },
-      {
-        "jp": "この りんご [は] おいしいね。",
-        "id": "Apel ini enak ya. (Partikel は lenyap)"
-      },
-      {
-        "jp": "そこに はさみ [が] ある？",
-        "id": "Di situ ada gunting? (Partikel が lenyap)"
-      }
-    ],
-    "tags": [
-      "N5",
-      "Obrolan Kasual",
-      "Penghilangan Partikel"
-    ]
-  },
-  {
-    "id": "minna_minna_bab20_m_bab20_5_5",
-    "source": "minna",
-    "chapter": "Bab 20",
-    "level": "N5",
-    "title": "Penghilangan Vokal 'い' pada 〜ている",
-    "meaning": "Pada kalimat present continuous/status '〜て います', ben...",
-    "formula": "[Kata Kerja Bentuk て] (い) る",
-    "explanation": "Pada kalimat present continuous/status '〜て います', bentuk kasualnya adalah '〜て いる'. Saat obrolan berlangsung lepas, huruf vokal 'い' di tengah-tengah itu lazim 'ditelan' tidak diucapkan, sehingga bentuknya merosot menjadi sekadar '〜てる' (teru).",
-    "examples": [
-      {
-        "jp": "辞書、持って [い] る？",
-        "id": "Punya (membawa) kamus? (Aslinya 持って いる？)"
-      },
-      {
-        "jp": "……うん、持って [い] る。",
-        "id": "……Iya, punya. (Dilafalkan: Motteru)"
-      },
-      {
-        "jp": "……ううん、持って [い] ない。",
-        "id": "……Tidak, tidak punya. (Dilafalkan: Mottenai)"
-      }
-    ],
-    "tags": [
-      "N5",
-      "Slang Kasual",
-      "Singkatan Lisan"
     ]
   },
   {
@@ -6739,27 +6366,6 @@
     ]
   },
   {
-    "id": "irodori_a1_bab01_i_bab01_1_1",
-    "source": "irodori",
-    "chapter": "Bab 01",
-    "level": "A1",
-    "title": "はじめまして",
-    "meaning": "Dipakai buat ngasih salam pas baru pertama kali kete...",
-    "formula": "はじめまして。 {A}",
-    "explanation": "Dipakai buat ngasih salam pas baru pertama kali ketemu orang. Mirip kayak 'Salam kenal' atau 'Senang bertemu dengan Anda'. Diucapinnya pas awal banget mau kenalan.",
-    "examples": [
-      {
-        "jp": "はじめまして。わたしは マルシアです。",
-        "id": "Salam kenal. Saya adalah Marcia."
-      }
-    ],
-    "tags": [
-      "A1",
-      "Salam",
-      "Perkenalan"
-    ]
-  },
-  {
     "id": "irodori_a1_bab01_i_bab01_2_2",
     "source": "irodori",
     "chapter": "Bab 01",
@@ -6782,52 +6388,6 @@
       "A1",
       "Perkenalan",
       "Asal Daerah"
-    ]
-  },
-  {
-    "id": "irodori_a1_bab01_i_bab01_3_3",
-    "source": "irodori",
-    "chapter": "Bab 01",
-    "level": "A1",
-    "title": "どうぞ よろしく",
-    "meaning": "お願いします",
-    "formula": "どうぞ よろしく おねがいします。",
-    "explanation": "Ungkapan ini diucapin pas kita udah selesai perkenalan diri. Kalau diartiin perkata emang agak susah, tapi intinya kayak 'Mohon bantuannya ya' atau 'Senang bisa kenalan sama kamu'.",
-    "examples": [
-      {
-        "jp": "はじめまして。アリです。インドネシアからきました。どうぞよろしく おねがいします。",
-        "id": "Salam kenal. Saya Ari. Saya berasal dari Indonesia. Mohon bimbingannya/Senang berkenalan dengan Anda."
-      }
-    ],
-    "tags": [
-      "A1",
-      "Salam",
-      "Perkenalan"
-    ]
-  },
-  {
-    "id": "irodori_a1_bab02_i_bab02_1_1",
-    "source": "irodori",
-    "chapter": "Bab 02",
-    "level": "A1",
-    "title": "もういちど、お願いします",
-    "meaning": "Mou ichido, onegaishimasu",
-    "formula": "もういちど、お願いします。",
-    "explanation": "Dipakai pas kita mau minta lawan bicara ngulangin lagi apa yang baru aja diomongin. Kira-kira artinya 'Bisa tolong ulangin sekali lagi?'. Biasanya diucapin pas kita nggak denger atau kurang paham.",
-    "examples": [
-      {
-        "jp": "もういちど、お願いします。",
-        "id": "Mohon sekali lagi."
-      },
-      {
-        "jp": "すみません、もういちどお願いします。",
-        "id": "Maaf, mohon diulang sekali lagi."
-      }
-    ],
-    "tags": [
-      "A1",
-      "Meminta Pengulangan",
-      "Komunikasi"
     ]
   },
   {
@@ -7715,35 +7275,6 @@
       "A1",
       "Instruksi Komando",
       "Meminta Tolong Tekudasai"
-    ]
-  },
-  {
-    "id": "irodori_a1_bab10_i_a1_bab10_2_2",
-    "source": "irodori",
-    "chapter": "Bab 10",
-    "level": "A1",
-    "title": "Mengkonfirmasi Ulang Instruksi",
-    "meaning": "〜ですね",
-    "formula": "[Poin Penting/Angka yang Dikonfirmasi] + ですね",
-    "explanation": "Cara buat ngulangin omongan atau instruksi dari lawan bicara biar nggak salah paham. Kepakai banget buat mastiin kita udah nangkep pesannya dengan bener.",
-    "examples": [
-      {
-        "jp": "これ、コピー、30枚 お願い。 ……はい、30ですね。",
-        "id": "Tolong fotokopi ini 30 lembar ya. ...... Siap, 30 lembar ya."
-      },
-      {
-        "jp": "これ、今日の午後 5時までに お願いします。 ……はい、5時ですね。",
-        "id": "Tolong selesaikan ini maksimal jam 5 sore ini ya. ...... Baik, maksimal jam 5 sore ya."
-      },
-      {
-        "jp": "会議は、1時から です。 ……すみません。何時ですか？ ……1時。13時です。",
-        "id": "Rapatnya mulai jam 1. ...... Maaf, jam berapa mulainya? ...... Jam 1. Jam 13:00 siang."
-      }
-    ],
-    "tags": [
-      "A1",
-      "Gema Konfirmasi",
-      "Mengulang Info (Desune)"
     ]
   },
   {
@@ -8783,1016 +8314,9 @@
     ]
   },
   {
-    "id": "irodori_a2.1_bab01_i_bab01_1_1",
-    "source": "irodori",
-    "chapter": "Bab 01",
-    "level": "A2.1",
-    "title": "Sopan & Bentuk Biasa",
-    "meaning": "Keigo & Futsuukei",
-    "formula": "Sopan: お久しぶりです。お元気ですか？ / Biasa: 久しぶり。元気？",
-    "explanation": "Dua tingkatan kesopanan dalam bahasa Jepang. Bentuk sopan (keigo) digunakan kepada orang yang lebih tua, atasan, atau yang baru dikenal. Bentuk biasa (futsuukei) digunakan kepada teman dekat atau keluarga. 'お久しぶりです' berarti 'sudah lama tidak bertemu' (sopan), sedangkan '久しぶり' adalah bentuk kasualnya. 'お元気ですか' berarti 'apakah Anda sehat?' (sopan), sedangkan '元気？' adalah bentuk kasualnya.",
-    "examples": [
-      {
-        "jp": "お久しぶりです。お元気ですか？",
-        "id": "Sudah lama tidak bertemu. Apakah Anda sehat?"
-      },
-      {
-        "jp": "久しぶり。元気？",
-        "id": "Lama tidak bertemu. Sehat?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Salam",
-      "Sopan",
-      "Kasual"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab01_i_bab01_2_2",
-    "source": "irodori",
-    "chapter": "Bab 01",
-    "level": "A2.1",
-    "title": "【durasi】になります",
-    "meaning": "[Durasi] ni narimasu",
-    "formula": "{A} に なります",
-    "explanation": "Pola kalimat untuk menyatakan bahwa sudah berapa lama waktu telah berlalu sejak suatu peristiwa terjadi. 'になります' berarti 'menjadi' atau 'sudah mencapai'. Digunakan untuk menyatakan lamanya waktu tinggal atau bekerja di suatu tempat. Artinya 'Sudah [durasi] lamanya'.",
-    "examples": [
-      {
-        "jp": "日本に来て1年になります。",
-        "id": "Sudah 1 tahun saya datang ke Jepang."
-      },
-      {
-        "jp": "この会社で働いて3年になります。",
-        "id": "Sudah 3 tahun saya bekerja di perusahaan ini."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Durasi",
-      "Waktu",
-      "Pengalaman"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab01_i_bab01_3_3",
-    "source": "irodori",
-    "chapter": "Bab 01",
-    "level": "A2.1",
-    "title": "【penanda waktu】",
-    "meaning": "に）来ました ([Penanda waktu] kimashita",
-    "formula": "{A} (に) 来ました",
-    "explanation": "Pola kalimat untuk menyatakan kapan seseorang datang ke suatu tempat. 'に' adalah partikel waktu yang menunjukkan titik waktu spesifik (tanggal, bulan, tahun). '来ました' adalah bentuk lampau sopan dari '来る' (kuru) yang berarti 'datang'. Artinya 'Datang pada [waktu]'.",
-    "examples": [
-      {
-        "jp": "去年の9月に来ました。",
-        "id": "Saya datang pada bulan September tahun lalu."
-      },
-      {
-        "jp": "先週来ました。",
-        "id": "Saya datang minggu lalu."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Waktu",
-      "Kedatangan",
-      "Lampau"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab01_i_bab01_4_4",
-    "source": "irodori",
-    "chapter": "Bab 01",
-    "level": "A2.1",
-    "title": "V-ています ① — Keadaan / Aktivitas Berkelanjutan",
-    "meaning": "Pola kalimat untuk menyatakan aktivitas yang sedang ...",
-    "formula": "{A} います",
-    "explanation": "Pola kalimat untuk menyatakan aktivitas yang sedang berlangsung atau keadaan yang sedang terjadi. 'V-ています' adalah bentuk 'te-iru' yang memiliki dua fungsi utama: (1) menyatakan tindakan yang sedang berlangsung saat ini, dan (2) menyatakan keadaan atau profesi yang sedang dijalani. Artinya 'Sedang melakukan [aktivitas]' atau 'Dalam keadaan [aktivitas]'.",
-    "examples": [
-      {
-        "jp": "日本では、何をしていますか？",
-        "id": "Apa yang Anda lakukan di Jepang? (apa pekerjaan Anda?)"
-      },
-      {
-        "jp": "レストランで働いています。",
-        "id": "Saya bekerja di restoran (sedang bekerja)."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Keadaan",
-      "Aktivitas",
-      "Pekerjaan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab02_i_bab02_1_1",
-    "source": "irodori",
-    "chapter": "Bab 02",
-    "level": "A2.1",
-    "title": "V-ることです — Menyatakan Hobi",
-    "meaning": "Pola kalimat untuk menyatakan suatu kegiatan sebagai...",
-    "formula": "{A} ことです",
-    "explanation": "Pola kalimat untuk menyatakan suatu kegiatan sebagai hobi atau aktivitas yang disukai. 'こと' mengubah kata kerja menjadi kata benda (nominalisasi). Digunakan untuk menjawab pertanyaan 'Apa hobimu?' atau menjelaskan aktivitas tertentu. Artinya 'Adalah melakukan [aktivitas]'.",
-    "examples": [
-      {
-        "jp": "趣味は映画を見ることです。",
-        "id": "Hobi saya adalah menonton film."
-      },
-      {
-        "jp": "趣味は料理をすることです。",
-        "id": "Hobi saya adalah memasak."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Hobi",
-      "Nominalisasi",
-      "Aktivitas"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab02_i_bab02_2_2",
-    "source": "irodori",
-    "chapter": "Bab 02",
-    "level": "A2.1",
-    "title": "V-るのが好きです — Suka Melakukan",
-    "meaning": "Pola kalimat untuk menyatakan bahwa seseorang suka m...",
-    "formula": "{A} のが好きです",
-    "explanation": "Pola kalimat untuk menyatakan bahwa seseorang suka melakukan suatu aktivitas. 'の' berfungsi sebagai nominalisasi (mengubah kata kerja menjadi kata benda), dan 'が好きです' berarti 'suka'. Berbeda dengan 'V-ること', pola ini langsung menyatakan kesukaan. Artinya 'Suka melakukan [aktivitas]'.",
-    "examples": [
-      {
-        "jp": "ゲームをするのが好きです。",
-        "id": "Saya suka bermain game."
-      },
-      {
-        "jp": "音楽を聞くのが好きです。",
-        "id": "Saya suka mendengarkan musik."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Hobi",
-      "Suka",
-      "Preferensi"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab02_i_bab02_3_3",
-    "source": "irodori",
-    "chapter": "Bab 02",
-    "level": "A2.1",
-    "title": "【orang】と【tempat】でV-ます ([Orang] to [tempat] de V-masu) — Melakukan Bersama",
-    "meaning": "Pola kalimat untuk menyatakan bahwa seseorang melaku...",
-    "formula": "{A} と {B} で {C}",
-    "explanation": "Pola kalimat untuk menyatakan bahwa seseorang melakukan aktivitas bersama orang lain di suatu tempat. 'と' berarti 'dengan' (bersama), dan 'で' menunjukkan lokasi aktivitas. Sangat berguna saat menceritakan kegiatan liburan atau hobi yang dilakukan bersama teman. Artinya 'Melakukan [aktivitas] dengan [orang] di [tempat]'.",
-    "examples": [
-      {
-        "jp": "友だちと体育館でバドミントンをします。",
-        "id": "Saya bermain bulutangkis dengan teman di gedung olahraga."
-      },
-      {
-        "jp": "家族と公園でピクニックをします。",
-        "id": "Saya piknik dengan keluarga di taman."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Aktivitas",
-      "Bersama",
-      "Lokasi"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab02_i_bab02_4_4",
-    "source": "irodori",
-    "chapter": "Bab 02",
-    "level": "A2.1",
-    "title": "V1-て、V2 (V1-te, V2) — Melakukan Lalu",
-    "meaning": "Pola kalimat untuk menyatakan urutan tindakan: melak...",
-    "formula": "{A} {B}",
-    "explanation": "Pola kalimat untuk menyatakan urutan tindakan: melakukan V1 terlebih dahulu, lalu melakukan V2. Bentuk 'て' (te-form) digunakan untuk menghubungkan dua kata kerja atau lebih. Sangat berguna saat menceritakan rangkaian kegiatan dalam sehari atau liburan. Artinya 'Lakukan V1, lalu V2'.",
-    "examples": [
-      {
-        "jp": "バドミントンをして、そのあとご飯を食べます。",
-        "id": "Bermain bulutangkis, lalu setelah itu makan."
-      },
-      {
-        "jp": "家に帰って、テレビを見ます。",
-        "id": "Pulang ke rumah, lalu menonton TV."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Urutan",
-      "Rutinitas",
-      "Kata Kerja"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab02_i_bab02_5_5",
-    "source": "irodori",
-    "chapter": "Bab 02",
-    "level": "A2.1",
-    "title": "V-ています ② — Hobi / Kebiasaan",
-    "meaning": "Pola kalimat untuk menyatakan kegiatan yang dilakuka...",
-    "formula": "{A} います (untuk kebiasaan/hobi)",
-    "explanation": "Pola kalimat untuk menyatakan kegiatan yang dilakukan secara rutin sebagai hobi atau kebiasaan (bukan hanya saat ini). Berbeda dengan fungsi pertama (sedang melakukan), fungsi kedua ini menyatakan aktivitas berulang atau kebiasaan yang sedang dijalani. Artinya 'Sedang melakukan [aktivitas] (sebagai kebiasaan/hobi)'.",
-    "examples": [
-      {
-        "jp": "いけばなを習っています。",
-        "id": "Saya sedang belajar ikebana (sebagai hobi)."
-      },
-      {
-        "jp": "ギターを練習しています。",
-        "id": "Saya sedang berlatih gitar (sebagai kebiasaan)."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Hobi",
-      "Kebiasaan",
-      "Keadaan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab02_i_bab02_6_6",
-    "source": "irodori",
-    "chapter": "Bab 02",
-    "level": "A2.1",
-    "title": "Nができます — Bisa N",
-    "meaning": "Pola kalimat untuk menyatakan kemampuan atau keahlia...",
-    "formula": "{A} が できます",
-    "explanation": "Pola kalimat untuk menyatakan kemampuan atau keahlian dalam melakukan sesuatu. 'ができます' berarti 'dapat' atau 'bisa' untuk kata benda (bukan kata kerja). Untuk kata kerja, gunakan bentuk potensial. Sangat berguna saat menyebutkan bahasa yang bisa digunakan atau keahlian khusus. Artinya 'Bisa [N]'.",
-    "examples": [
-      {
-        "jp": "日本語ができます。",
-        "id": "Saya bisa bahasa Jepang."
-      },
-      {
-        "jp": "英語、日本語、インドネシア語ができます。",
-        "id": "Saya bisa bahasa Inggris, Jepang, dan Indonesia."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Kemampuan",
-      "Bahasa",
-      "Keahlian"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab03_i_bab03_1_1",
-    "source": "irodori",
-    "chapter": "Bab 03",
-    "level": "A2.1",
-    "title": "今日はいい天気ですね",
-    "meaning": "Pola kalimat untuk menyatakan cuaca yang sedang berl...",
-    "formula": "{A} は {B} ですね",
-    "explanation": "Pola kalimat untuk menyatakan cuaca yang sedang berlangsung. '今日は' berarti 'hari ini', 'いい天気' berarti 'cuaca bagus', dan 'ですね' di akhir berarti 'ya' (mencari persetujuan). Sangat umum digunakan sebagai sapaan atau pembuka percakapan tentang cuaca. Artinya 'Cuaca hari ini bagus ya.'",
-    "examples": [
-      {
-        "jp": "今日はいい天気ですね。",
-        "id": "Cuaca hari ini bagus ya."
-      },
-      {
-        "jp": "昨日はすごい雨でしたね。",
-        "id": "Kemarin hujan deras ya."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Cuaca",
-      "Salam",
-      "Musim"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab03_i_bab03_2_2",
-    "source": "irodori",
-    "chapter": "Bab 03",
-    "level": "A2.1",
-    "title": "V-ています ③ — Keadaan Berlangsung",
-    "meaning": "Pola kalimat untuk menyatakan bahwa suatu keadaan at...",
-    "formula": "{A} います",
-    "explanation": "Pola kalimat untuk menyatakan bahwa suatu keadaan atau fenomena sedang berlangsung (termasuk cuaca). Fungsi ketiga dari 'V-ています' untuk menyatakan perubahan yang sedang terjadi atau keadaan yang terus berlanjut. Digunakan untuk cuaca dan fenomena alam. Artinya 'Sedang [keadaan]' atau 'Terus [keadaan]'.",
-    "examples": [
-      {
-        "jp": "今も少し雨が降っています。",
-        "id": "Sekarang pun masih hujan sedikit."
-      },
-      {
-        "jp": "雪が積もっています。",
-        "id": "Salju sedang menumpuk."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Cuaca",
-      "Keadaan",
-      "Fenomena Alam"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab03_i_bab03_3_3",
-    "source": "irodori",
-    "chapter": "Bab 03",
-    "level": "A2.1",
-    "title": "N／ナA-／イA-い／ V-る でしょう — Mungkin",
-    "meaning": "Pola kalimat untuk menyatakan prediksi, perkiraan, a...",
-    "formula": "{A} でしょう",
-    "explanation": "Pola kalimat untuk menyatakan prediksi, perkiraan, atau kemungkinan tentang sesuatu di masa depan. 'でしょう' berarti 'mungkin' atau 'akan'. Dapat digunakan dengan kata benda (N), kata sifat-na (ナA), kata sifat-i (イA), atau kata kerja (V). Sangat berguna saat berbicara tentang prakiraan cuaca atau prediksi. Artinya 'Mungkin [N/sifat/aktivitas]'.",
-    "examples": [
-      {
-        "jp": "明日は晴れるでしょう。",
-        "id": "Besok mungkin akan cerah."
-      },
-      {
-        "jp": "明日は雨でしょう。",
-        "id": "Besok mungkin hujan."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Prediksi",
-      "Cuaca",
-      "Kemungkinan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab04_i_bab04_1_1",
-    "source": "irodori",
-    "chapter": "Bab 04",
-    "level": "A2.1",
-    "title": "今日はいい天気ですね",
-    "meaning": "Pola kalimat untuk menyatakan cuaca yang sedang berl...",
-    "formula": "{A} は {B} ですね",
-    "explanation": "Pola kalimat untuk menyatakan cuaca yang sedang berlangsung. '今日は' berarti 'hari ini', 'いい天気' berarti 'cuaca bagus', dan 'ですね' di akhir berarti 'ya' (mencari persetujuan). Sangat umum digunakan sebagai sapaan atau pembuka percakapan tentang cuaca. Artinya 'Cuaca hari ini bagus ya.'",
-    "examples": [
-      {
-        "jp": "今日はいい天気ですね。",
-        "id": "Cuaca hari ini bagus ya."
-      },
-      {
-        "jp": "いいお天気ですね。",
-        "id": "Cuaca yang bagus ya. (lebih sopan dengan お)"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Cuaca",
-      "Salam",
-      "Musim"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab04_i_bab04_2_2",
-    "source": "irodori",
-    "chapter": "Bab 04",
-    "level": "A2.1",
-    "title": "昨日はすごい雨でしたね",
-    "meaning": "Pola kalimat untuk menyatakan cuaca di masa lalu",
-    "formula": "{A} は {B} でしたね",
-    "explanation": "Pola kalimat untuk menyatakan cuaca di masa lalu. '昨日は' berarti 'kemarin', 'すごい雨' berarti 'hujan deras', dan 'でしたね' adalah bentuk lampau sopan + partikel konfirmasi. Digunakan untuk mengingat atau mengomentari cuaca hari sebelumnya. Artinya 'Kemarin hujan deras ya.'",
-    "examples": [
-      {
-        "jp": "昨日はすごい雨でしたね。",
-        "id": "Kemarin hujan deras ya."
-      },
-      {
-        "jp": "昨日はとても暑かったですね。",
-        "id": "Kemarin sangat panas ya."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Cuaca",
-      "Lampau",
-      "Komentar"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab04_i_bab04_3_3",
-    "source": "irodori",
-    "chapter": "Bab 04",
-    "level": "A2.1",
-    "title": "V-ています ③ — Keadaan Cuaca Berlangsung",
-    "meaning": "Pola kalimat untuk menyatakan bahwa fenomena cuaca a...",
-    "formula": "{A} います",
-    "explanation": "Pola kalimat untuk menyatakan bahwa fenomena cuaca atau keadaan alam sedang berlangsung saat ini. Fungsi ketiga dari 'V-ています' untuk menyatakan perubahan atau keadaan yang terus berlanjut, seperti hujan, angin, atau salju yang sedang terjadi. Artinya 'Sedang [cuaca/keadaan]'.",
-    "examples": [
-      {
-        "jp": "今も少し雨が降っています。",
-        "id": "Sekarang pun masih hujan sedikit."
-      },
-      {
-        "jp": "外は雪が降っています。",
-        "id": "Di luar sedang turun salju."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Cuaca",
-      "Keadaan",
-      "Fenomena Alam"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab04_i_bab04_4_4",
-    "source": "irodori",
-    "chapter": "Bab 04",
-    "level": "A2.1",
-    "title": "N／ナA-／イA-い／V-る でしょう — Prediksi",
-    "meaning": "Pola kalimat untuk menyatakan prediksi, perkiraan, a...",
-    "formula": "{A} でしょう",
-    "explanation": "Pola kalimat untuk menyatakan prediksi, perkiraan, atau kemungkinan tentang cuaca atau kejadian di masa depan. 'でしょう' berarti 'mungkin' atau 'akan'. Dapat digunakan dengan kata benda (N), kata sifat-na (ナA), kata sifat-i (イA), atau kata kerja (V). Sangat berguna untuk prakiraan cuaca. Artinya 'Mungkin akan [cuaca/sifat/aktivitas]'.",
-    "examples": [
-      {
-        "jp": "明日は晴れるでしょう。",
-        "id": "Besok mungkin akan cerah."
-      },
-      {
-        "jp": "明日は雨でしょう。",
-        "id": "Besok mungkin hujan."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Prediksi",
-      "Cuaca",
-      "Prakiraan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab05_i_bab05_1_1",
-    "source": "irodori",
-    "chapter": "Bab 05",
-    "level": "A2.1",
-    "title": "Nで、〜 / ナA-で、〜 / イA-くて、〜 — Penghubung Sifat",
-    "meaning": "Pola untuk menggabungkan dua kata sifat atau lebih u...",
-    "formula": "{A} で {B} / {C} → {D} {E}",
-    "explanation": "Pola untuk menggabungkan dua kata sifat atau lebih untuk mendeskripsikan suatu benda atau tempat. Untuk kata benda (N) dan kata sifat-na (ナA), gunakan 'で' sebagai penghubung. Untuk kata sifat-i (イA), ubah 'い' menjadi 'くて'. Sangat berguna saat memberikan kesan tentang suatu tempat. Artinya '[Sifat1], dan [Sifat2]'.",
-    "examples": [
-      {
-        "jp": "この町はにぎやかで便利です。",
-        "id": "Kota ini ramai dan praktis. (ナA+ナA)"
-      },
-      {
-        "jp": "この店は安くておいしいです。",
-        "id": "Toko ini murah dan enak. (イA+イA)"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Penghubung",
-      "Kata Sifat",
-      "Deskripsi"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab05_i_bab05_2_2",
-    "source": "irodori",
-    "chapter": "Bab 05",
-    "level": "A2.1",
-    "title": "Nだ／ナA-だ／イA-い けど、〜 — ... tapi ...",
-    "meaning": "Pola untuk menggabungkan dua kalimat dengan makna ko...",
-    "formula": "{A} けど、{B} / {C} けど、{D}",
-    "explanation": "Pola untuk menggabungkan dua kalimat dengan makna kontras atau bertentangan. 'けど' (atau 'けれども' lebih formal) berarti 'tetapi' atau 'meskipun'. Untuk kata benda (N) dan kata sifat-na (ナA), gunakan 'だ' sebelum 'けど'. Untuk kata sifat-i (イA), langsung tambahkan 'けど'. Artinya '[Kalimat1], tetapi [Kalimat2]'.",
-    "examples": [
-      {
-        "jp": "場所は不便だけど、きれいですよ。",
-        "id": "Tempatnya tidak praktis, tapi bersih/indah lho."
-      },
-      {
-        "jp": "この町は静かだけど、ちょっと遠いです。",
-        "id": "Kota ini tenang, tapi agak jauh."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Kontras",
-      "Penghubung",
-      "Deskripsi"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab05_i_bab05_3_3",
-    "source": "irodori",
-    "chapter": "Bab 05",
-    "level": "A2.1",
-    "title": "V-ることができます — Dapat Melakukan",
-    "meaning": "Pola kalimat untuk menyatakan kemampuan atau kemungk...",
-    "formula": "{A} ことができます",
-    "explanation": "Pola kalimat untuk menyatakan kemampuan atau kemungkinan melakukan suatu tindakan. 'こと' mengubah kata kerja menjadi kata benda, dan 'ができます' berarti 'dapat' atau 'bisa'. Berbeda dengan 'Nができます' (bisa N) yang untuk kata benda, pola ini untuk kata kerja. Artinya 'Dapat melakukan [aktivitas]'.",
-    "examples": [
-      {
-        "jp": "一年中、いろいろな花を見ることができます。",
-        "id": "Sepanjang tahun, Anda dapat melihat berbagai macam bunga."
-      },
-      {
-        "jp": "この公園でジョギングをすることができます。",
-        "id": "Anda dapat jogging di taman ini."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Kemampuan",
-      "Kemungkinan",
-      "Aktivitas"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab06_i_bab06_1_1",
-    "source": "irodori",
-    "chapter": "Bab 06",
-    "level": "A2.1",
-    "title": "Nに行きたいんですが… (N ni ikitai n desu ga…) — Saya Mau Pergi ke N",
-    "meaning": "Pola kalimat untuk menyatakan keinginan pergi ke sua...",
-    "formula": "{A} に 行きたいんですが、{B}",
-    "explanation": "Pola kalimat untuk menyatakan keinginan pergi ke suatu tempat, diikuti dengan pertanyaan atau permintaan bantuan. 'に行きたい' berarti 'ingin pergi ke', 'んですが' adalah bentuk penjelasan + penghubung yang sopan untuk mengantarkan pertanyaan. Sangat berguna saat menanyakan arah atau informasi. Artinya 'Saya mau pergi ke N (sebenarnya)...'.",
-    "examples": [
-      {
-        "jp": "マルイチデパートに行きたいんですが…。",
-        "id": "Saya mau pergi ke Departemen Store Maruichi (sebenarnya)..."
-      },
-      {
-        "jp": "郵便局に行きたいんですが、どうやって行きますか？",
-        "id": "Saya mau pergi ke kantor pos, bagaimana cara perginya?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Arah",
-      "Pertanyaan",
-      "Sopan",
-      "Tujuan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab06_i_bab06_2_2",
-    "source": "irodori",
-    "chapter": "Bab 06",
-    "level": "A2.1",
-    "title": "V-て、〜 — Instruksi / Petunjuk Arah",
-    "meaning": "Pola untuk memberikan instruksi atau petunjuk arah d...",
-    "formula": "{A} {B}",
-    "explanation": "Pola untuk memberikan instruksi atau petunjuk arah dengan menghubungkan beberapa tindakan. Bentuk 'て' dari kata kerja digunakan untuk menyatakan urutan tindakan, sering diikuti dengan 'ください' untuk instruksi sopan. Sangat penting saat memberi atau menerima petunjuk jalan. Artinya 'Lakukan [tindakan1], lalu [tindakan2]'.",
-    "examples": [
-      {
-        "jp": "まっすぐ行って、左に曲がってください。",
-        "id": "Lurus terus, lalu belok kiri."
-      },
-      {
-        "jp": "この道をまっすぐ行って、2つ目の信号を右に曲がってください。",
-        "id": "Jalan lurus di jalan ini, lalu belok kanan di lampu lalu lintas yang ke-2."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Arah",
-      "Instruksi",
-      "Perjalanan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab06_i_bab06_3_3",
-    "source": "irodori",
-    "chapter": "Bab 06",
-    "level": "A2.1",
-    "title": "N1じゃなくて、N2 (N1 janakute, N2) — Bukan N1, tapi N2",
-    "meaning": "Pola untuk mengoreksi atau memperjelas informasi den...",
-    "formula": "{A} じゃなくて、{B}",
-    "explanation": "Pola untuk mengoreksi atau memperjelas informasi dengan mengatakan 'bukan N1, tetapi N2'. 'じゃなくて' adalah bentuk negatif dari 'で' (penghubung) yang berarti 'bukan'. Sangat berguna saat memberikan arah dan mengoreksi kesalahan. Artinya 'Bukan N1, tapi N2'.",
-    "examples": [
-      {
-        "jp": "1つ目じゃなくて、2つ目です。",
-        "id": "Bukan yang pertama, tapi yang kedua."
-      },
-      {
-        "jp": "右じゃなくて、左です。",
-        "id": "Bukan kanan, tapi kiri."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Koreksi",
-      "Arah",
-      "Penjelasan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab07_i_bab07_1_1",
-    "source": "irodori",
-    "chapter": "Bab 07",
-    "level": "A2.1",
-    "title": "Nはどうですか？ — Bagaimana dengan N?",
-    "meaning": "Pola pertanyaan untuk menanyakan pendapat atau perse...",
-    "formula": "{A} は どうですか？",
-    "explanation": "Pola pertanyaan untuk menanyakan pendapat atau persetujuan tentang suatu usulan, terutama waktu atau tempat. 'は' menunjukkan topik yang ditanyakan, dan 'どうですか' berarti 'bagaimana?'. Sangat berguna saat menentukan jadwal pertemuan atau janji. Artinya 'Bagaimana dengan [N]?' atau 'Bagaimana kalau [N]?'.",
-    "examples": [
-      {
-        "jp": "6時はどうですか？",
-        "id": "Bagaimana kalau jam 6?"
-      },
-      {
-        "jp": "日曜日はどうですか？",
-        "id": "Bagaimana kalau hari Minggu?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Janjian",
-      "Pertanyaan",
-      "Usulan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab07_i_bab07_2_2",
-    "source": "irodori",
-    "chapter": "Bab 07",
-    "level": "A2.1",
-    "title": "Nでもいいですか？ — Boleh N juga?",
-    "meaning": "Pola pertanyaan untuk meminta persetujuan tentang su...",
-    "formula": "{A} でも いいですか？",
-    "explanation": "Pola pertanyaan untuk meminta persetujuan tentang suatu usulan alternatif. 'でも' berarti 'bahkan' atau 'juga', dan 'いいですか' berarti 'apakah boleh?'. Digunakan untuk menawarkan alternatif atau mengonfirmasi apakah suatu usulan dapat diterima. Artinya 'Apakah [N] juga boleh?' atau 'Bagaimana kalau [N]?'.",
-    "examples": [
-      {
-        "jp": "6時半でもいいですか？",
-        "id": "Apakah jam 6.30 juga boleh?"
-      },
-      {
-        "jp": "ここでもいいですか？",
-        "id": "Apakah di sini juga boleh?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Janjian",
-      "Persetujuan",
-      "Usulan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab07_i_bab07_3_3",
-    "source": "irodori",
-    "chapter": "Bab 07",
-    "level": "A2.1",
-    "title": "Nで、〜／V-て、〜",
-    "meaning": "Pola untuk menyatakan alasan atau penyebab suatu kej...",
-    "formula": "{A} で、{B} / {C}、{D}",
-    "explanation": "Pola untuk menyatakan alasan atau penyebab suatu kejadian. Untuk kata benda (N), gunakan 'で' yang berarti 'karena [N]'. Untuk kata kerja (V), gunakan bentuk 'て' yang berarti 'karena [V]' atau 'setelah [V]'. Sangat berguna saat menjelaskan keterlambatan atau masalah. Artinya 'Karena [N/V], [akibat]'.",
-    "examples": [
-      {
-        "jp": "事故で電車が止まりました。",
-        "id": "Kereta berhenti karena kecelakaan."
-      },
-      {
-        "jp": "寝坊して、今、起きました。",
-        "id": "Karena kesiangan, saya baru bangun sekarang."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Alasan",
-      "Keterlambatan",
-      "Sebab"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab07_i_bab07_4_4",
-    "source": "irodori",
-    "chapter": "Bab 07",
-    "level": "A2.1",
-    "title": "Sね — Simpati / Empati",
-    "meaning": "Partikel 'ね' di akhir kalimat untuk menunjukkan simp...",
-    "formula": "{A} ね",
-    "explanation": "Partikel 'ね' di akhir kalimat untuk menunjukkan simpati, empati, atau mencari persetujuan. Dalam konteks mendengar cerita orang lain, 'ね' menunjukkan bahwa pembicara memahami dan merasakan apa yang dikatakan lawan bicara. Artinya 'Ya' (dengan nuansa simpati).",
-    "examples": [
-      {
-        "jp": "大変でしたね。",
-        "id": "Itu berat ya. (simpati)"
-      },
-      {
-        "jp": "遅くなってすみませんね。",
-        "id": "Maaf terlambat ya. (dengan rasa bersalah)"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Partikel",
-      "Simpati",
-      "Empati"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab08_i_bab08_1_1",
-    "source": "irodori",
-    "chapter": "Bab 08",
-    "level": "A2.1",
-    "title": "もうV-ましたか？ — Sudah ...?",
-    "meaning": "Pola pertanyaan untuk menanyakan apakah seseorang su...",
-    "formula": "もう {A} か？",
-    "explanation": "Pola pertanyaan untuk menanyakan apakah seseorang sudah melakukan suatu tindakan di masa lalu. 'もう' berarti 'sudah', dan 'V-ましたか' adalah bentuk lampau sopan dari kata kerja. Digunakan untuk menanyakan pengalaman atau status suatu kegiatan. Artinya 'Apakah sudah [melakukan]?'.",
-    "examples": [
-      {
-        "jp": "新しいアウトレットモール、もう行きましたか？",
-        "id": "Apakah sudah pergi ke outlet mall yang baru?"
-      },
-      {
-        "jp": "もう昼ご飯を食べましたか？",
-        "id": "Apakah sudah makan siang?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Pengalaman",
-      "Pertanyaan",
-      "Lampau"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab08_i_bab08_2_2",
-    "source": "irodori",
-    "chapter": "Bab 08",
-    "level": "A2.1",
-    "title": "V-たことがあります — Pernah ...",
-    "meaning": "Pola kalimat untuk menyatakan pengalaman masa lalu",
-    "formula": "{A} ことがあります",
-    "explanation": "Pola kalimat untuk menyatakan pengalaman masa lalu. 'V-た' adalah bentuk lampau dari kata kerja, 'こと' mengubahnya menjadi kata benda, dan 'があります' berarti 'ada'. Digunakan untuk menceritakan pengalaman atau menanyakan apakah seseorang pernah melakukan sesuatu. Artinya 'Pernah [melakukan]'.",
-    "examples": [
-      {
-        "jp": "プロレスを見たことがありますか？",
-        "id": "Apakah pernah menonton gulat profesional?"
-      },
-      {
-        "jp": "すしを食べたことがあります。",
-        "id": "Saya pernah makan sushi."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Pengalaman",
-      "Pertanyaan",
-      "Lampau"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab08_i_bab08_3_3",
-    "source": "irodori",
-    "chapter": "Bab 08",
-    "level": "A2.1",
-    "title": "V-に行きませんか？ — Mau Pergi ...?",
-    "meaning": "Pola ajakan untuk pergi melakukan suatu aktivitas be...",
-    "formula": "{A} に行きませんか？",
-    "explanation": "Pola ajakan untuk pergi melakukan suatu aktivitas bersama. 'V-に' menunjukkan tujuan dari tindakan, dan '行きませんか' berarti 'tidak mau pergi?' yang secara sopan berarti 'mau pergi?'. Sangat berguna saat mengajak teman atau rekan kerja. Artinya 'Bagaimana kalau pergi [melakukan]?'.",
-    "examples": [
-      {
-        "jp": "いっしょに食べに行きませんか？",
-        "id": "Bagaimana kalau pergi makan bersama?"
-      },
-      {
-        "jp": "映画を見に行きませんか？",
-        "id": "Bagaimana kalau pergi menonton film?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Ajakan",
-      "Pergi",
-      "Aktivitas"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab08_i_bab08_4_4",
-    "source": "irodori",
-    "chapter": "Bab 08",
-    "level": "A2.1",
-    "title": "Nの前に／あとで — Sebelum / Sesudah N",
-    "meaning": "Pola kalimat untuk menyatakan urutan waktu: sebelum ...",
-    "formula": "{A} の前に / {B} のあとで",
-    "explanation": "Pola kalimat untuk menyatakan urutan waktu: sebelum atau sesudah melakukan suatu kegiatan. '前に' berarti 'sebelum' dan 'あとで' berarti 'sesudah'. Digunakan untuk merencanakan aktivitas atau menjelaskan urutan tindakan. Artinya 'Sebelum [N]' / 'Setelah [N]'.",
-    "examples": [
-      {
-        "jp": "食事の前にお金をおろしたいです。",
-        "id": "Saya ingin mengambil uang sebelum makan."
-      },
-      {
-        "jp": "買い物のあとで、ゲームコーナーに行きませんか？",
-        "id": "Setelah belanja, bagaimana kalau pergi ke sudut game?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Urutan",
-      "Waktu",
-      "Rencana"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab08_i_bab08_5_5",
-    "source": "irodori",
-    "chapter": "Bab 08",
-    "level": "A2.1",
-    "title": "V-たいんですが… (V-tai n desu ga…) — Saya Mau ...",
-    "meaning": "Pola kalimat untuk menyatakan keinginan melakukan se...",
-    "formula": "{A} たいんですが、{B}",
-    "explanation": "Pola kalimat untuk menyatakan keinginan melakukan sesuatu, diikuti dengan pertanyaan atau permintaan bantuan. 'V-たい' berarti 'ingin melakukan', 'んですが' adalah bentuk penjelasan + penghubung yang sopan. Sangat berguna saat memulai percakapan di toko atau dengan staf. Artinya 'Saya mau [melakukan] (sebenarnya)...'.",
-    "examples": [
-      {
-        "jp": "ジョギングシューズを買いたいんですが…。",
-        "id": "Saya mau membeli sepatu jogging (sebenarnya)..."
-      },
-      {
-        "jp": "新しいスマホを買いたいんですが、何がおすすめですか？",
-        "id": "Saya mau membeli smartphone baru, apa rekomendasinya?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Keinginan",
-      "Berbelanja",
-      "Sopan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab09_i_bab09_1_1",
-    "source": "irodori",
-    "chapter": "Bab 09",
-    "level": "A2.1",
-    "title": "Nで — Dengan / Menggunakan",
-    "meaning": "Pola untuk menyatakan alat, cara, atau media yang di...",
-    "formula": "{A} で {B}",
-    "explanation": "Pola untuk menyatakan alat, cara, atau media yang digunakan untuk melakukan sesuatu. 'で' menunjukkan sarana atau metode. Sangat berguna saat menceritakan bagaimana cara belajar bahasa Jepang atau melakukan suatu aktivitas. Artinya 'Dengan [N]' atau 'Menggunakan [N]'.",
-    "examples": [
-      {
-        "jp": "アニメで日本語を勉強しました。",
-        "id": "Saya belajar bahasa Jepang dengan anime."
-      },
-      {
-        "jp": "インターネットで調べました。",
-        "id": "Saya mencari di internet."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Cara",
-      "Alat",
-      "Belajar"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab09_i_bab09_2_2",
-    "source": "irodori",
-    "chapter": "Bab 09",
-    "level": "A2.1",
-    "title": "N1はN2が 〜です — N1 memiliki N2 yang ...",
-    "meaning": "Pola untuk mendeskripsikan suatu hal dengan menyebut...",
-    "formula": "{A} は {B} が {C} です",
-    "explanation": "Pola untuk mendeskripsikan suatu hal dengan menyebutkan bagian atau aspek tertentu yang menonjol. 'N1は' adalah topik utama, 'N2が' adalah bagian yang dideskripsikan, dan kata sifat di akhir menunjukkan sifatnya. Sangat berguna saat menjelaskan karakteristik bahasa, orang, atau benda. Artinya '[N1] memiliki [N2] yang [sifat]'.",
-    "examples": [
-      {
-        "jp": "日本語は文字が難しいです。",
-        "id": "Bahasa Jepang memiliki huruf yang sulit (hurufnya sulit)."
-      },
-      {
-        "jp": "この映画はストーリーが面白いです。",
-        "id": "Film ini memiliki cerita yang menarik."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Deskripsi",
-      "Karakteristik",
-      "Bahasa"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab09_i_bab09_3_3",
-    "source": "irodori",
-    "chapter": "Bab 09",
-    "level": "A2.1",
-    "title": "NはV-るのが 〜です — Melakukan N itu ...",
-    "meaning": "Pola untuk menyatakan pendapat tentang suatu aktivitas",
-    "formula": "{A} は {B} のが {C} です",
-    "explanation": "Pola untuk menyatakan pendapat tentang suatu aktivitas. 'Nは' adalah topik, 'V-るのが' mengubah kata kerja menjadi kata benda, dan kata sifat di akhir menunjukkan kesan atau pendapat. Sangat berguna saat memberikan komentar tentang belajar bahasa atau aktivitas lain. Artinya 'Melakukan [N] itu [sifat]'.",
-    "examples": [
-      {
-        "jp": "日本語は話すのが大変です。",
-        "id": "(Kalau) bahasa Jepang, berbicara itu sulit/berat."
-      },
-      {
-        "jp": "日本語は読むのが少し難しいです。",
-        "id": "(Kalau) bahasa Jepang, membaca itu agak sulit."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Pendapat",
-      "Aktivitas",
-      "Bahasa"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab09_i_bab09_4_4",
-    "source": "irodori",
-    "chapter": "Bab 09",
-    "level": "A2.1",
-    "title": "V-てもらえませんか？ — Bisa Minta Tolong ...?",
-    "meaning": "Pola permintaan yang sangat sopan untuk meminta bant...",
-    "formula": "{A} もらえませんか？",
-    "explanation": "Pola permintaan yang sangat sopan untuk meminta bantuan seseorang melakukan sesuatu. 'V-てもらう' berarti 'menerima tindakan dari orang lain', dan bentuk negatif tanya 'もらえませんか' berarti 'tidak bisakah saya menerima...?' = 'bisakah Anda...?'. Sangat sopan dan umum digunakan di tempat kerja. Artinya 'Bisakah saya minta tolong [melakukan]?'.",
-    "examples": [
-      {
-        "jp": "日本語をチェックしてもらえませんか？",
-        "id": "Bisakah saya minta tolong untuk memeriksa bahasa Jepang saya?"
-      },
-      {
-        "jp": "この書類を確認してもらえませんか？",
-        "id": "Bisakah saya minta tolong untuk memeriksa dokumen ini?"
-      }
-    ],
-    "tags": [
-      "A2",
-      "Permintaan",
-      "Sopan",
-      "Bantuan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab09_i_bab09_5_5",
-    "source": "irodori",
-    "chapter": "Bab 09",
-    "level": "A2.1",
-    "title": "V-方 — Cara Melakukan V",
-    "meaning": "Pola untuk menyatakan cara atau metode melakukan sua...",
-    "formula": "{A} 方",
-    "explanation": "Pola untuk menyatakan cara atau metode melakukan suatu tindakan. '方' (kata) berarti 'cara', dan digabungkan dengan bentuk 'ます' tanpa 'ます' dari kata kerja. Sangat berguna saat menanyakan cara membaca, menulis, atau melakukan sesuatu. Artinya 'Cara [melakukan V]'.",
-    "examples": [
-      {
-        "jp": "この書類の書き方がよくわかりません。",
-        "id": "Saya tidak begitu mengerti cara mengisi dokumen ini."
-      },
-      {
-        "jp": "この漢字の読み方を教えてください。",
-        "id": "Tolong ajari saya cara membaca kanji ini."
-      }
-    ],
-    "tags": [
-      "A2",
-      "Cara",
-      "Metode",
-      "Pertanyaan"
-    ]
-  },
-  {
-    "id": "irodori_a2.1_bab1_irodori_a2.1_bab1_1_1",
-    "source": "irodori",
-    "chapter": "1",
-    "level": "A2.1",
-    "title": "Sopan; Bentuk Biasa / 丁寧体・普通体",
-    "meaning": "Bentuk Sopan dan Bentuk Biasa",
-    "formula": "",
-    "explanation": "Bentuk Sopan dan Bentuk Biasa",
-    "examples": [
-      {
-        "jp": "お久しぶりです。お元気ですか？",
-        "id": "Lama kita tidak bertemu. Bagaimana kabar Anda?",
-        "romaji": "Ohisashiburi desu. Ogenki desu ka?"
-      },
-      {
-        "jp": "久しぶり。元気？",
-        "id": "Lama nggak ketemu nih. Kamu sehat?",
-        "romaji": "Hisashiburi. Genki?"
-      },
-      {
-        "jp": "Ａ： お久しぶりです。\nＢ： お久しぶりです。",
-        "id": "A: Sudah lama kita tidak bertemu.\nB: Benar, sudah lama tidak bertemu ya.",
-        "romaji": "A: Ohisashiburi desu.\nB: Ohisashiburi desu."
-      },
-      {
-        "jp": "Ａ： 久しぶり。\nＢ： ああ、久しぶり。",
-        "id": "A: Lama ya kita nggak ketemu.\nB: Wah, sudah lama ya.",
-        "romaji": "A: Hisashiburi.\nB: Aa, hisashiburi."
-      },
-      {
-        "jp": "Ａ： 久しぶり。\nＢ： お久しぶりです。",
-        "id": "A: Lama ya kita nggak ketemu.\nB: Benar, sudah lama tidak bertemu ya.",
-        "romaji": "A: Hisashiburi.\nB: Ohisashiburi desu."
-      }
-    ],
-    "tags": [
-      "irodori",
-      "A2.1",
-      "bab 1",
-      "bentuk sopan",
-      "bentuk biasa"
-    ]
-  },
-  {
     "id": "irodori_a2.1_bab1_irodori_a2.1_bab1_2_2",
     "source": "irodori",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "level": "A2.1",
     "title": "【durasi waktu / 期間】になります",
     "meaning": "Sudah [durasi waktu]",
@@ -9826,7 +8350,7 @@
   {
     "id": "irodori_a2.1_bab1_irodori_a2.1_bab1_3_3",
     "source": "irodori",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "level": "A2.1",
     "title": "【penanda waktu / 時点】（に）来ました",
     "meaning": "Datang pada [waktu]",
@@ -9854,7 +8378,7 @@
   {
     "id": "irodori_a2.1_bab1_irodori_a2.1_bab1_4_4",
     "source": "irodori",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "level": "A2.1",
     "title": "V-ています ①",
     "meaning": "Sedang [V] / Kondisi saat ini",
@@ -9883,7 +8407,7 @@
   {
     "id": "irodori_a2.1_bab10_irodori_a2.1_bab10_1_1",
     "source": "irodori",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "level": "A2.1",
     "title": "V-てみたいんですが…",
     "meaning": "Saya ingin mencoba [V], (apa bisa?)",
@@ -9912,7 +8436,7 @@
   {
     "id": "irodori_a2.1_bab10_irodori_a2.1_bab10_2_2",
     "source": "irodori",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "level": "A2.1",
     "title": "【Durasi Waktu / 期間】",
     "meaning": "に）～回（かい",
@@ -9947,7 +8471,7 @@
   {
     "id": "irodori_a2.1_bab10_irodori_a2.1_bab10_3_3",
     "source": "irodori",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "level": "A2.1",
     "title": "V-ましょうか？",
     "meaning": "Apakah perlu saya [V]-kan? / Mari saya [V]-kan",
@@ -9976,7 +8500,7 @@
   {
     "id": "irodori_a2.1_bab10_irodori_a2.1_bab10_4_4",
     "source": "irodori",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "level": "A2.1",
     "title": "Balik bertanya / 聞き返し",
     "meaning": "Maaf, apa artinya [",
@@ -10006,7 +8530,7 @@
   {
     "id": "irodori_a2.1_bab10_irodori_a2.1_bab10_5_5",
     "source": "irodori",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "level": "A2.1",
     "title": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～",
     "meaning": "Ketika [N / Kata Sifat],",
@@ -10046,7 +8570,7 @@
   {
     "id": "irodori_a2.1_bab11_irodori_a2.1_bab11_1_1",
     "source": "irodori",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "level": "A2.1",
     "title": "V-て行きます / 来ます",
     "meaning": "Melakukan [V] lalu Pergi / Datang",
@@ -10086,7 +8610,7 @@
   {
     "id": "irodori_a2.1_bab11_irodori_a2.1_bab11_2_2",
     "source": "irodori",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "level": "A2.1",
     "title": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？",
     "meaning": "Antara N1 dan N2, mana yang lebih baik/disuka?",
@@ -10126,7 +8650,7 @@
   {
     "id": "irodori_a2.1_bab11_irodori_a2.1_bab11_3_3",
     "source": "irodori",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "level": "A2.1",
     "title": "N のほうがいいです",
     "meaning": "Lebih baik [N] / Lebih suka [N]",
@@ -10155,7 +8679,7 @@
   {
     "id": "irodori_a2.1_bab11_irodori_a2.1_bab11_4_4",
     "source": "irodori",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "level": "A2.1",
     "title": "【kata tanya / 疑問詞】でもいいです",
     "meaning": "[Kata Tanya] pun boleh / terserah",
@@ -10190,7 +8714,7 @@
   {
     "id": "irodori_a2.1_bab12_irodori_a2.1_bab12_1_1",
     "source": "irodori",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "level": "A2.1",
     "title": "[ナA]-そうです / [イA]-そうです",
     "meaning": "Kelihatannya [Kata Sifat]",
@@ -10220,7 +8744,7 @@
   {
     "id": "irodori_a2.1_bab12_irodori_a2.1_bab12_2_2",
     "source": "irodori",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "level": "A2.1",
     "title": "[ナA]-そうな N / [イA]-そうな N",
     "meaning": "[N] yang Kelihatannya [Kata Sifat]",
@@ -10249,7 +8773,7 @@
   {
     "id": "irodori_a2.1_bab12_irodori_a2.1_bab12_3_3",
     "source": "irodori",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "level": "A2.1",
     "title": "[イA]-くて、～ / [イA]-くなくて、～",
     "meaning": "Karena [Kata Sifat-i / Tidak Kata Sifat-i],",
@@ -10289,7 +8813,7 @@
   {
     "id": "irodori_a2.1_bab12_irodori_a2.1_bab12_4_4",
     "source": "irodori",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "level": "A2.1",
     "title": "V-てみます",
     "meaning": "Mencoba untuk [V] (Merasakan/Melakukan untuk pertama...",
@@ -10321,49 +8845,9 @@
     ]
   },
   {
-    "id": "irodori_a2.1_bab12_irodori_a2.1_bab12_5_5",
-    "source": "irodori",
-    "chapter": "12",
-    "level": "A2.1",
-    "title": "Verba Intransitif",
-    "meaning": "自動詞) / Verba Transitif (他動詞",
-    "formula": "",
-    "explanation": "Kata Kerja Intransitif vs Transitif",
-    "examples": [
-      {
-        "jp": "鶏肉とか、エビとか、きのことかが入ってます。",
-        "id": "Isinya ayam, udang, dan jamur.",
-        "romaji": "Toriniku toka, ebi toka, kinoko toka ga haittemasu."
-      },
-      {
-        "jp": "ときどき、銀杏も入れますよ。",
-        "id": "Kadang memasukkan kacang ginkgo juga.",
-        "romaji": "Tokidoki, ginnan mo iremasu yo."
-      },
-      {
-        "jp": "すき焼きには牛肉、豆腐、ねぎが入っています。ときどき、しいたけを入れます。",
-        "id": "Sukiyaki isinya daging sapi, tahu, dan daun bawang. Kadang saya memasukkan jamur shiitake.",
-        "romaji": "Sukiyaki ni wa gyuuniku, toufu, negi ga haitte imasu. Tokidoki, shiitake o iremasu."
-      },
-      {
-        "jp": "Ａ： 肉が焼けましたよ。食べてください。\nＢ： いただきます。\nＡ： 次は何を焼きますか？",
-        "id": "A: Dagingnya sudah matang, silakan dimakan.\nB: Terima kasih.\nA: Selanjutnya memanggang apa?",
-        "romaji": "A: Niku ga yakemashita yo. Tabete kudasai.\nB: Itadakimasu.\nA: Tsugi wa nani o yakimasu ka?"
-      }
-    ],
-    "tags": [
-      "irodori",
-      "A2.1",
-      "bab 12",
-      "intransitif",
-      "transitif",
-      "pasangan verba"
-    ]
-  },
-  {
     "id": "irodori_a2.1_bab12_irodori_a2.1_bab12_6_6",
     "source": "irodori",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "level": "A2.1",
     "title": "[イA]-くないですか？",
     "meaning": "Apakah tidak terlalu [Kata Sifat-i]?",
@@ -10392,7 +8876,7 @@
   {
     "id": "irodori_a2.1_bab13_irodori_a2.1_bab13_1_1",
     "source": "irodori",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "level": "A2.1",
     "title": "～んですが…",
     "meaning": "[Kalimat Kondisi / Masalah]",
@@ -10432,7 +8916,7 @@
   {
     "id": "irodori_a2.1_bab13_irodori_a2.1_bab13_2_2",
     "source": "irodori",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "level": "A2.1",
     "title": "V-そうです",
     "meaning": "Kelihatannya akan [V] (Perkiraan)",
@@ -10467,7 +8951,7 @@
   {
     "id": "irodori_a2.1_bab13_irodori_a2.1_bab13_3_3",
     "source": "irodori",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "level": "A2.1",
     "title": "V-たいとき、～",
     "meaning": "Saat ingin [V], (bagaimana?)",
@@ -10497,7 +8981,7 @@
   {
     "id": "irodori_a2.1_bab13_irodori_a2.1_bab13_4_4",
     "source": "irodori",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "level": "A2.1",
     "title": "V-ると、～",
     "meaning": "Kalau / Jika [V], (maka)",
@@ -10531,40 +9015,9 @@
     ]
   },
   {
-    "id": "irodori_a2.1_bab13_irodori_a2.1_bab13_5_5",
-    "source": "irodori",
-    "chapter": "13",
-    "level": "A2.1",
-    "title": "はい、【Kalimat Negatif】 / いいえ、【Kalimat Positif】",
-    "meaning": "Ya (untuk setuju pada negatif) / Tidak (untuk memban...",
-    "formula": "",
-    "explanation": "Ya (untuk setuju pada negatif) / Tidak (untuk membantah negatif)",
-    "examples": [
-      {
-        "jp": "Ａ： コピー機、使ったことないですか？\nＢ： はい、ないです。",
-        "id": "A: Apakah Anda belum pernah menggunakan mesin fotokopi sebelumnya?\nB: Ya, belum pernah.",
-        "romaji": "A: Kopii ki, tsukatta koto nai desu ka?\nB: Hai, nai desu."
-      },
-      {
-        "jp": "Ａ： この機械、前に使ったことないですか？\nＢ： はい、一度もありません。\nＣ： いいえ。私は、前に一度使ったことがあります。",
-        "id": "A: Apakah Anda belum pernah menggunakan mesin ini sebelumnya?\nB: Ya, belum pernah sekalipun.\nC: Tidak, sebelumnya saya pernah menggunakannya sekali.",
-        "romaji": "A: Kono kikai, mae ni tsukatta koto nai desu ka?\nB: Hai, ichido mo arimasen.\nC: Iie. Watashi wa, mae ni ichido tsukatta koto ga arimasu."
-      }
-    ],
-    "tags": [
-      "irodori",
-      "A2.1",
-      "bab 13",
-      "jawaban",
-      "hai",
-      "iie",
-      "negatif"
-    ]
-  },
-  {
     "id": "irodori_a2.1_bab14_irodori_a2.1_bab14_1_1",
     "source": "irodori",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "level": "A2.1",
     "title": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉",
     "meaning": "Karena [N / Kata Sifat / V], (maka)",
@@ -10609,7 +9062,7 @@
   {
     "id": "irodori_a2.1_bab14_irodori_a2.1_bab14_2_2",
     "source": "irodori",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "level": "A2.1",
     "title": "S1。それで、S2",
     "meaning": "[S1]",
@@ -10644,7 +9097,7 @@
   {
     "id": "irodori_a2.1_bab14_irodori_a2.1_bab14_3_3",
     "source": "irodori",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "level": "A2.1",
     "title": "V-てもいいですか？",
     "meaning": "Bolehkah saya [V]?",
@@ -10678,7 +9131,7 @@
   {
     "id": "irodori_a2.1_bab14_irodori_a2.1_bab14_4_4",
     "source": "irodori",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "level": "A2.1",
     "title": "V-てもいいでしょうか？",
     "meaning": "Apakah saya boleh [V]?",
@@ -10707,7 +9160,7 @@
   {
     "id": "irodori_a2.1_bab14_irodori_a2.1_bab14_5_5",
     "source": "irodori",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "level": "A2.1",
     "title": "V-なければなりません",
     "meaning": "Harus [V]",
@@ -10742,7 +9195,7 @@
   {
     "id": "irodori_a2.1_bab14_irodori_a2.1_bab14_6_6",
     "source": "irodori",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "level": "A2.1",
     "title": "～んです ①",
     "meaning": "(Faktanya / Karena)",
@@ -10772,7 +9225,7 @@
   {
     "id": "irodori_a2.1_bab15_irodori_a2.1_bab15_1_1",
     "source": "irodori",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "level": "A2.1",
     "title": "～んです ②",
     "meaning": "(Faktanya kondisinya)",
@@ -10807,7 +9260,7 @@
   {
     "id": "irodori_a2.1_bab15_irodori_a2.1_bab15_2_2",
     "source": "irodori",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "level": "A2.1",
     "title": "V-ないでください",
     "meaning": "Tolong jangan [V]",
@@ -10837,7 +9290,7 @@
   {
     "id": "irodori_a2.1_bab15_irodori_a2.1_bab15_3_3",
     "source": "irodori",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "level": "A2.1",
     "title": "V (Bentuk Biasa) + N ①",
     "meaning": "[N] yang fungsinya untuk [V]",
@@ -10866,7 +9319,7 @@
   {
     "id": "irodori_a2.1_bab15_irodori_a2.1_bab15_4_4",
     "source": "irodori",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "level": "A2.1",
     "title": "V-る 前（まえ）に、～ / V-た あと、～",
     "meaning": "Sebelum [V1],",
@@ -10901,7 +9354,7 @@
   {
     "id": "irodori_a2.1_bab15_irodori_a2.1_bab15_5_5",
     "source": "irodori",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "level": "A2.1",
     "title": "～とき（に）、～",
     "meaning": "Ketika / Pada saat",
@@ -10936,7 +9389,7 @@
   {
     "id": "irodori_a2.1_bab16_irodori_a2.1_bab16_1_1",
     "source": "irodori",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "level": "A2.1",
     "title": "V-るといいです",
     "meaning": "よ",
@@ -10966,7 +9419,7 @@
   {
     "id": "irodori_a2.1_bab16_irodori_a2.1_bab16_2_2",
     "source": "irodori",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "level": "A2.1",
     "title": "V-すぎます",
     "meaning": "Terlalu banyak [V] / Melewati batas [V]",
@@ -11001,7 +9454,7 @@
   {
     "id": "irodori_a2.1_bab16_irodori_a2.1_bab16_3_3",
     "source": "irodori",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "level": "A2.1",
     "title": "V1-たり、V2-たり",
     "meaning": "します",
@@ -11035,7 +9488,7 @@
   {
     "id": "irodori_a2.1_bab16_irodori_a2.1_bab16_4_4",
     "source": "irodori",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "level": "A2.1",
     "title": "V-る ようにしています / V-ない ようにしています",
     "meaning": "Berusaha (agar) / Mengupayakan untuk",
@@ -11070,7 +9523,7 @@
   {
     "id": "irodori_a2.1_bab17_irodori_a2.1_bab17_1_1",
     "source": "irodori",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "level": "A2.1",
     "title": "V (Bentuk Biasa) + N ②",
     "meaning": "[N] yang di-[V]",
@@ -11104,7 +9557,7 @@
   {
     "id": "irodori_a2.1_bab17_irodori_a2.1_bab17_2_2",
     "source": "irodori",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "level": "A2.1",
     "title": "【Orang】に【Benda】をもらいます",
     "meaning": "Menerima [Benda] dari [Orang]",
@@ -11133,7 +9586,7 @@
   {
     "id": "irodori_a2.1_bab17_irodori_a2.1_bab17_3_3",
     "source": "irodori",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "level": "A2.1",
     "title": "【Orang】が【Benda】をくれます",
     "meaning": "[Orang] memberikan [Benda] (kepada saya)",
@@ -11162,7 +9615,7 @@
   {
     "id": "irodori_a2.1_bab18_irodori_a2.1_bab18_1_1",
     "source": "irodori",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "level": "A2.1",
     "title": "S (Bentuk Biasa) そうです",
     "meaning": "Saya dengar / Katanya",
@@ -11192,7 +9645,7 @@
   {
     "id": "irodori_a2.1_bab18_irodori_a2.1_bab18_2_2",
     "source": "irodori",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "level": "A2.1",
     "title": "【Orang】に【Barang】をあげます",
     "meaning": "Memberikan [Benda] kepada [Orang]",
@@ -11221,7 +9674,7 @@
   {
     "id": "irodori_a2.1_bab18_irodori_a2.1_bab18_3_3",
     "source": "irodori",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "level": "A2.1",
     "title": "S (Bentuk Biasa) と言っていました",
     "meaning": "[Seseorang] berkata bahwa",
@@ -11251,7 +9704,7 @@
   {
     "id": "irodori_a2.1_bab18_irodori_a2.1_bab18_4_4",
     "source": "irodori",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "level": "A2.1",
     "title": "S (Bentuk Biasa) と思います",
     "meaning": "Saya rasa / Saya pikir",
@@ -11286,7 +9739,7 @@
   {
     "id": "irodori_a2.1_bab2_irodori_a2.1_bab2_1_1",
     "source": "irodori",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "level": "A2.1",
     "title": "V-ることです",
     "meaning": "Adalah [V] (Menyatakan hobi/aktivitas)",
@@ -11315,7 +9768,7 @@
   {
     "id": "irodori_a2.1_bab2_irodori_a2.1_bab2_2_2",
     "source": "irodori",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "level": "A2.1",
     "title": "V-るのが好きです",
     "meaning": "Suka [V]",
@@ -11349,7 +9802,7 @@
   {
     "id": "irodori_a2.1_bab2_irodori_a2.1_bab2_3_3",
     "source": "irodori",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "level": "A2.1",
     "title": "【orang / 人】と 【tempat / 場所】で V-ます",
     "meaning": "Melakukan [V] bersama [Orang] di [Tempat]",
@@ -11379,7 +9832,7 @@
   {
     "id": "irodori_a2.1_bab2_irodori_a2.1_bab2_4_4",
     "source": "irodori",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "level": "A2.1",
     "title": "V1-て、V2",
     "meaning": "Melakukan V1, lalu V2 (Berurutan)",
@@ -11413,7 +9866,7 @@
   {
     "id": "irodori_a2.1_bab2_irodori_a2.1_bab2_5_5",
     "source": "irodori",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "level": "A2.1",
     "title": "V-ています ②",
     "meaning": "Sedang/Rutin [V] (Kebiasaan jangka panjang)",
@@ -11452,7 +9905,7 @@
   {
     "id": "irodori_a2.1_bab2_irodori_a2.1_bab2_6_6",
     "source": "irodori",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "level": "A2.1",
     "title": "Nができます",
     "meaning": "Bisa / Mampu melakukan [N]",
@@ -11486,7 +9939,7 @@
   {
     "id": "irodori_a2.1_bab3_irodori_a2.1_bab3_1_1",
     "source": "irodori",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "level": "A2.1",
     "title": "N に / [ナA]-に / [イA]-く なります",
     "meaning": "Menjadi [N/Kata Sifat] (Perubahan)",
@@ -11525,7 +9978,7 @@
   {
     "id": "irodori_a2.1_bab3_irodori_a2.1_bab3_2_2",
     "source": "irodori",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "level": "A2.1",
     "title": "いちばん [ナA]-です / [イA]-いです",
     "meaning": "Paling [Kata Sifat]",
@@ -11560,7 +10013,7 @@
   {
     "id": "irodori_a2.1_bab3_irodori_a2.1_bab3_3_3",
     "source": "irodori",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "level": "A2.1",
     "title": "[イA]-い のが好きです / 苦手です",
     "meaning": "Suka / Tidak tahan dengan yang [Kata Sifat]",
@@ -11590,7 +10043,7 @@
   {
     "id": "irodori_a2.1_bab3_irodori_a2.1_bab3_4_4",
     "source": "irodori",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "level": "A2.1",
     "title": "[ナA]-ですから / [イA]-いですから",
     "meaning": "Karena [Kata Sifat]",
@@ -11620,7 +10073,7 @@
   {
     "id": "irodori_a2.1_bab3_irodori_a2.1_bab3_5_5",
     "source": "irodori",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "level": "A2.1",
     "title": "S1から、S2",
     "meaning": "Karena S1, maka S2",
@@ -11655,7 +10108,7 @@
   {
     "id": "irodori_a2.1_bab3_irodori_a2.1_bab3_6_6",
     "source": "irodori",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "level": "A2.1",
     "title": "N1やN2",
     "meaning": "N1, N2, dan lain-lain (Memberi contoh)",
@@ -11685,7 +10138,7 @@
   {
     "id": "irodori_a2.1_bab3_irodori_a2.1_bab3_7_7",
     "source": "irodori",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "level": "A2.1",
     "title": "N1とか",
     "meaning": "N2とか",
@@ -11720,7 +10173,7 @@
   {
     "id": "irodori_a2.1_bab4_irodori_a2.1_bab4_1_1",
     "source": "irodori",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "level": "A2.1",
     "title": "Sね 〈Simpati / 共感〉",
     "meaning": "[Kalimat], ya",
@@ -11752,44 +10205,9 @@
     ]
   },
   {
-    "id": "irodori_a2.1_bab4_irodori_a2.1_bab4_2_2",
-    "source": "irodori",
-    "chapter": "4",
-    "level": "A2.1",
-    "title": "Non-lampau / Lampau",
-    "meaning": "非過去・過去",
-    "formula": "",
-    "explanation": "Perubahan Waktu untuk Cuaca",
-    "examples": [
-      {
-        "jp": "昨日はすごい雨でしたね。",
-        "id": "Kemarin hujan deras sekali, ya.",
-        "romaji": "Kinou wa sugoi ame deshita ne."
-      },
-      {
-        "jp": "Ａ： おはようございます。朝から暑いですね。\nＢ： そうですね。ゆうべも暑かったですね。",
-        "id": "A: Selamat pagi. Dari pagi sudah panas, ya.\nB: Betul. Kemarin malam juga panas, ya.",
-        "romaji": "A: Ohayou gozaimasu. Asa kara atsui desu ne.\nB: Sou desu ne. Yuube mo atsukatta desu ne."
-      },
-      {
-        "jp": "Ａ： 毎日、よく降りますね。\nＢ： 本当ですね。",
-        "id": "A: Setiap hari hujan, ya.\nB: Betul sekali.",
-        "romaji": "A: Mainichi, yoku furimasu ne.\nB: Hontou desu ne."
-      }
-    ],
-    "tags": [
-      "irodori",
-      "A2.1",
-      "bab 4",
-      "lampau",
-      "non-lampau",
-      "cuaca"
-    ]
-  },
-  {
     "id": "irodori_a2.1_bab4_irodori_a2.1_bab4_3_3",
     "source": "irodori",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "level": "A2.1",
     "title": "V-ています ③",
     "meaning": "Sedang [V] (Kondisi saat ini / Cuaca)",
@@ -11829,7 +10247,7 @@
   {
     "id": "irodori_a2.1_bab4_irodori_a2.1_bab4_4_4",
     "source": "irodori",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "level": "A2.1",
     "title": "N / [ナA]- / [イA]-い / V-る でしょう",
     "meaning": "Pasti / Kemungkinan besar [Akan",
@@ -11869,7 +10287,7 @@
   {
     "id": "irodori_a2.1_bab5_irodori_a2.1_bab5_1_1",
     "source": "irodori",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "level": "A2.1",
     "title": "N で、～ / [ナA]-で、～ / [イA]-くて、～",
     "meaning": "[Kalimat 1], dan [Kalimat 2] (Penyambungan sejajar)",
@@ -11908,7 +10326,7 @@
   {
     "id": "irodori_a2.1_bab5_irodori_a2.1_bab5_2_2",
     "source": "irodori",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "level": "A2.1",
     "title": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～",
     "meaning": "[Kalimat 1], tapi [Kalimat 2] (Perlawanan)",
@@ -11947,7 +10365,7 @@
   {
     "id": "irodori_a2.1_bab5_irodori_a2.1_bab5_3_3",
     "source": "irodori",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "level": "A2.1",
     "title": "V-ることができます",
     "meaning": "Bisa / Dapat [Melakukan Sesuatu di Suatu Tempat/Kond...",
@@ -11982,7 +10400,7 @@
   {
     "id": "irodori_a2.1_bab6_irodori_a2.1_bab6_1_1",
     "source": "irodori",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "level": "A2.1",
     "title": "Ｎに行きたいんですが…",
     "meaning": "Saya ingin pergi ke [N]",
@@ -12021,7 +10439,7 @@
   {
     "id": "irodori_a2.1_bab6_irodori_a2.1_bab6_2_2",
     "source": "irodori",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "level": "A2.1",
     "title": "V-て、～",
     "meaning": "Mengarahkan Jalan",
@@ -12060,7 +10478,7 @@
   {
     "id": "irodori_a2.1_bab6_irodori_a2.1_bab6_3_3",
     "source": "irodori",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "level": "A2.1",
     "title": "N1じゃなくて、N2",
     "meaning": "Bukan [N1], tapi [N2]",
@@ -12089,7 +10507,7 @@
   {
     "id": "irodori_a2.1_bab7_irodori_a2.1_bab7_1_1",
     "source": "irodori",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "level": "A2.1",
     "title": "Nはどうですか？",
     "meaning": "Bagaimana kalau [N]?",
@@ -12118,7 +10536,7 @@
   {
     "id": "irodori_a2.1_bab7_irodori_a2.1_bab7_2_2",
     "source": "irodori",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "level": "A2.1",
     "title": "Nでもいいですか？",
     "meaning": "Apakah boleh kalau [N]?",
@@ -12147,7 +10565,7 @@
   {
     "id": "irodori_a2.1_bab7_irodori_a2.1_bab7_3_3",
     "source": "irodori",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "level": "A2.1",
     "title": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉",
     "meaning": "Karena [N / V], (maka)",
@@ -12187,7 +10605,7 @@
   {
     "id": "irodori_a2.1_bab8_irodori_a2.1_bab8_1_1",
     "source": "irodori",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "level": "A2.1",
     "title": "もう V-ましたか",
     "meaning": "Apakah sudah [V]?",
@@ -12221,7 +10639,7 @@
   {
     "id": "irodori_a2.1_bab8_irodori_a2.1_bab8_2_2",
     "source": "irodori",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "level": "A2.1",
     "title": "V-たことがあります",
     "meaning": "Pernah [V] / (Pengalaman)",
@@ -12251,7 +10669,7 @@
   {
     "id": "irodori_a2.1_bab8_irodori_a2.1_bab8_3_3",
     "source": "irodori",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "level": "A2.1",
     "title": "V-に行きませんか？",
     "meaning": "Maukah Anda pergi untuk [V]?",
@@ -12285,7 +10703,7 @@
   {
     "id": "irodori_a2.1_bab8_irodori_a2.1_bab8_4_4",
     "source": "irodori",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "level": "A2.1",
     "title": "Nの前（まえ）に、～ / Ｎのあと（で）、～",
     "meaning": "Sebelum [N],",
@@ -12325,7 +10743,7 @@
   {
     "id": "irodori_a2.1_bab8_irodori_a2.1_bab8_5_5",
     "source": "irodori",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "level": "A2.1",
     "title": "V-たいんですが…",
     "meaning": "Saya ingin [V], jadi (bagaimana?)",
@@ -12360,7 +10778,7 @@
   {
     "id": "irodori_a2.1_bab9_irodori_a2.1_bab9_1_1",
     "source": "irodori",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "level": "A2.1",
     "title": "N で 〈cara / 手段〉",
     "meaning": "Dengan [N] / Menggunakan [N] (Cara/Metode)",
@@ -12395,7 +10813,7 @@
   {
     "id": "irodori_a2.1_bab9_irodori_a2.1_bab9_2_2",
     "source": "irodori",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "level": "A2.1",
     "title": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～",
     "meaning": "[Topik (N1)] itu, bagian [N2 / V]-nya yang [Kata Sifat]",
@@ -12434,7 +10852,7 @@
   {
     "id": "irodori_a2.1_bab9_irodori_a2.1_bab9_3_3",
     "source": "irodori",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "level": "A2.1",
     "title": "N1は、～。 （でも、） N2は、～。 〈perbandingan / 対比〉",
     "meaning": "Kalau [N1] itu",
@@ -12469,7 +10887,7 @@
   {
     "id": "irodori_a2.1_bab9_irodori_a2.1_bab9_4_4",
     "source": "irodori",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "level": "A2.1",
     "title": "V-てもらえませんか？",
     "meaning": "Apakah Anda bersedia untuk [V] untuk saya?",
@@ -12503,7 +10921,7 @@
   {
     "id": "irodori_a2.1_bab9_irodori_a2.1_bab9_5_5",
     "source": "irodori",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "level": "A2.1",
     "title": "V-方",
     "meaning": "かた",
@@ -12610,32 +11028,6 @@
       "Lampau",
       "Kebiasaan",
       "Pengalaman"
-    ]
-  },
-  {
-    "id": "irodori_a2.2_bab01_i_bab01_4_4",
-    "source": "irodori",
-    "chapter": "Bab 01",
-    "level": "A2.2",
-    "title": "それ／そこ — Kata Penunjuk Kontekstual",
-    "meaning": "Kata penunjuk yang merujuk pada sesuatu yang sudah d...",
-    "formula": "{A} → それ / そこ",
-    "explanation": "Kata penunjuk yang merujuk pada sesuatu yang sudah disebutkan sebelumnya dalam percakapan atau teks. 'それ' digunakan untuk benda/informasi, 'そこ' digunakan untuk tempat. Sangat berguna untuk menghindari pengulangan kata dan membuat kalimat lebih alami. Artinya 'Itu' / 'Di situ'.",
-    "examples": [
-      {
-        "jp": "ジョグジャカルタという町があります。そこからバスで4時間です。",
-        "id": "Ada kota bernama Yogyakarta. Dari sana (Yogyakarta) 4 jam dengan bus."
-      },
-      {
-        "jp": "新しいレストランがオープンしました。それに行きました。",
-        "id": "Restoran baru telah buka. Saya pergi ke itu."
-      }
-    ],
-    "tags": [
-      "B1",
-      "Penunjuk",
-      "Konteks",
-      "Referensi"
     ]
   },
   {

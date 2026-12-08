@@ -209,9 +209,24 @@ class SyncManager {
           console.log(`[SyncManager] Versi baru ditemukan untuk ${row.table_name} (v${row.version}). Memperbarui...`);
           const freshData = await this.fetchAllPaginated<any>(row.table_name);
           if (freshData && freshData.length > 0) {
-            if (row.table_name === "kotoba") await db.kotoba.bulkPut(freshData);
-            if (row.table_name === "kanji") await db.kanji.bulkPut(freshData);
-            if (row.table_name === "bunpou") await db.bunpou.bulkPut(freshData);
+            if (row.table_name === "kotoba") {
+              await db.transaction("rw", db.kotoba, async () => {
+                await db.kotoba.clear();
+                await db.kotoba.bulkPut(freshData);
+              });
+            }
+            if (row.table_name === "kanji") {
+              await db.transaction("rw", db.kanji, async () => {
+                await db.kanji.clear();
+                await db.kanji.bulkPut(freshData);
+              });
+            }
+            if (row.table_name === "bunpou") {
+              await db.transaction("rw", db.bunpou, async () => {
+                await db.bunpou.clear();
+                await db.bunpou.bulkPut(freshData);
+              });
+            }
             await db.sync_meta.put({
               key: row.table_name,
               version: row.version,

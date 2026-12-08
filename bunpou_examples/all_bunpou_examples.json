@@ -143,45 +143,6 @@
     "pattern": "A の B"
   },
   {
-    "jp": "あの方は ミラーさんです。",
-    "id": "Beliau Sdr. Miller.",
-    "kanji": "あの方は ミラーさんです。",
-    "kana": "あの方は ミラーさんです。",
-    "meaning": "Beliau Sdr. Miller.",
-    "notes": "〜さん ([Nama/Marga] さん)",
-    "subdeck": "Bab 01",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 01",
-    "pattern": "〜さん"
-  },
-  {
-    "jp": "鈴木：ミラーさんは、学生ですか。",
-    "id": "Suzuki: Apakah Sdr. Miller mahasiswa?",
-    "kanji": "鈴木：ミラーさんは、学生ですか。",
-    "kana": "鈴木：ミラーさんは、学生ですか。",
-    "meaning": "Suzuki: Apakah Sdr. Miller mahasiswa?",
-    "notes": "〜さん ([Nama/Marga] さん)",
-    "subdeck": "Bab 01",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 01",
-    "pattern": "〜さん"
-  },
-  {
-    "jp": "ミラー：いいえ、会社員です。",
-    "id": "Miller: Bukan, saya pegawai perusahaan.",
-    "kanji": "ミラー：いいえ、会社員です。",
-    "kana": "ミラー：いいえ、会社員です。",
-    "meaning": "Miller: Bukan, saya pegawai perusahaan.",
-    "notes": "〜さん ([Nama/Marga] さん)",
-    "subdeck": "Bab 01",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 01",
-    "pattern": "〜さん"
-  },
-  {
     "jp": "それは 辞書ですか。",
     "id": "Apakah itu kamus?",
     "kanji": "それは 辞書ですか。",
@@ -232,84 +193,6 @@
     "level": "N5",
     "chapter": "Bab 02",
     "pattern": "この / その / あの"
-  },
-  {
-    "jp": "それは 辞書ですか。",
-    "id": "Apakah itu kamus?",
-    "kanji": "それは 辞書ですか。",
-    "kana": "それは 辞書ですか。",
-    "meaning": "Apakah itu kamus?",
-    "notes": "そうです (はい、そうです。)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうです"
-  },
-  {
-    "jp": "……はい、そうです。",
-    "id": "……Ya, betul.",
-    "kanji": "……はい、そうです。",
-    "kana": "……はい、そうです。",
-    "meaning": "……Ya, betul.",
-    "notes": "そうです (はい、そうです。)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうです"
-  },
-  {
-    "jp": "それは ミラーさんの ですか。",
-    "id": "Apakah itu punya Sdr. Miller?",
-    "kanji": "それは ミラーさんの ですか。",
-    "kana": "それは ミラーさんの ですか。",
-    "meaning": "Apakah itu punya Sdr. Miller?",
-    "notes": "そうです (はい、そうです。)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうです"
-  },
-  {
-    "jp": "……いいえ、違います。",
-    "id": "……Bukan, (salah).",
-    "kanji": "……いいえ、違います。",
-    "kana": "……いいえ、違います。",
-    "meaning": "……Bukan, (salah).",
-    "notes": "そうです (はい、そうです。)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうです"
-  },
-  {
-    "jp": "それは シャープペンシルですか。",
-    "id": "Apakah itu pensil isi ulang?",
-    "kanji": "それは シャープペンシルですか。",
-    "kana": "それは シャープペンシルですか。",
-    "meaning": "Apakah itu pensil isi ulang?",
-    "notes": "そうです (はい、そうです。)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうです"
-  },
-  {
-    "jp": "……いいえ、ボールペンです。",
-    "id": "……Bukan, (itu) bolpoin.",
-    "kanji": "……いいえ、ボールペンです。",
-    "kana": "……いいえ、ボールペンです。",
-    "meaning": "……Bukan, (itu) bolpoin.",
-    "notes": "そうです (はい、そうです。)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうです"
   },
   {
     "jp": "これは 「9」ですか、「7」ですか。",
@@ -414,71 +297,6 @@
     "level": "N5",
     "chapter": "Bab 02",
     "pattern": "〜の Sebagai Pengganti Kata Benda"
-  },
-  {
-    "jp": "おみやげ",
-    "id": "Oleh-oleh (bentuk sopan dari miyage)",
-    "kanji": "おみやげ",
-    "kana": "おみやげ",
-    "meaning": "Oleh-oleh (bentuk sopan dari miyage)",
-    "notes": "Awalan お (お + [Kata Benda])",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "Awalan お"
-  },
-  {
-    "jp": "おさけ",
-    "id": "Sake / Alkohol (bentuk sopan dari sake)",
-    "kanji": "おさけ",
-    "kana": "おさけ",
-    "meaning": "Sake / Alkohol (bentuk sopan dari sake)",
-    "notes": "Awalan お (お + [Kata Benda])",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "Awalan お"
-  },
-  {
-    "jp": "この 傘は あなたの ですか。",
-    "id": "Apakah payung ini punya Anda?",
-    "kanji": "この 傘は あなたの ですか。",
-    "kana": "この 傘は あなたの ですか。",
-    "meaning": "Apakah payung ini punya Anda?",
-    "notes": "そうですか (そうですか)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうですか"
-  },
-  {
-    "jp": "……いいえ、違います。シュミットさんの です。",
-    "id": "……Bukan, salah. Punya Sdr. Schmidt.",
-    "kanji": "……いいえ、違います。シュミットさんの です。",
-    "kana": "……いいえ、違います。シュミットさんの です。",
-    "meaning": "……Bukan, salah. Punya Sdr. Schmidt.",
-    "notes": "そうですか (そうですか)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうですか"
-  },
-  {
-    "jp": "そうですか。",
-    "id": "Oh, begitu.",
-    "kanji": "そうですか。",
-    "kana": "そうですか。",
-    "meaning": "Oh, begitu.",
-    "notes": "そうですか (そうですか)",
-    "subdeck": "Bab 02",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 02",
-    "pattern": "そうですか"
   },
   {
     "jp": "お手洗いは あそこです。",
@@ -1092,32 +910,6 @@
     "pattern": "〜Akhir よ"
   },
   {
-    "jp": "あしたは 日曜日ですね。",
-    "id": "Besok hari Minggu ya.",
-    "kanji": "あしたは 日曜日ですね。",
-    "kana": "あしたは 日曜日ですね。",
-    "meaning": "Besok hari Minggu ya.",
-    "notes": "そうですね (そうですね)",
-    "subdeck": "Bab 05",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 05",
-    "pattern": "そうですね"
-  },
-  {
-    "jp": "……あ、そうですね。",
-    "id": "……O, ya betul.",
-    "kanji": "……あ、そうですね。",
-    "kana": "……あ、そうですね。",
-    "meaning": "……O, ya betul.",
-    "notes": "そうですね (そうですね)",
-    "subdeck": "Bab 05",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 05",
-    "pattern": "そうですね"
-  },
-  {
     "jp": "ジュースを 飲みます。",
     "id": "Minum jus. ('Jus' adalah objek penderita yang diminum)",
     "kanji": "ジュースを 飲みます。",
@@ -1222,58 +1014,6 @@
     "pattern": "何を しますか"
   },
   {
-    "jp": "それは 何ですか。",
-    "id": "Itu apa? (Dibaca: Nan desu ka)",
-    "kanji": "それは 何ですか。",
-    "kana": "それは 何ですか。",
-    "meaning": "Itu apa? (Dibaca: Nan desu ka)",
-    "notes": "なん vs なに (なん (Nan) / なに (Nani))",
-    "subdeck": "Bab 06",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 06",
-    "pattern": "なん vs なに"
-  },
-  {
-    "jp": "何の 本ですか。",
-    "id": "Buku apa? (Dibaca: Nan no hon desu ka)",
-    "kanji": "何の 本ですか。",
-    "kana": "何の 本ですか。",
-    "meaning": "Buku apa? (Dibaca: Nan no hon desu ka)",
-    "notes": "なん vs なに (なん (Nan) / なに (Nani))",
-    "subdeck": "Bab 06",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 06",
-    "pattern": "なん vs なに"
-  },
-  {
-    "jp": "何歳ですか。",
-    "id": "Berapa usia? (Dibaca: Nan-sai desu ka)",
-    "kanji": "何歳ですか。",
-    "kana": "何歳ですか。",
-    "meaning": "Berapa usia? (Dibaca: Nan-sai desu ka)",
-    "notes": "なん vs なに (なん (Nan) / なに (Nani))",
-    "subdeck": "Bab 06",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 06",
-    "pattern": "なん vs なに"
-  },
-  {
-    "jp": "何を 買いますか。",
-    "id": "Mau membeli apa? (Dibaca: Nani o kaimasuka)",
-    "kanji": "何を 買いますか。",
-    "kana": "何を 買いますか。",
-    "meaning": "Mau membeli apa? (Dibaca: Nani o kaimasuka)",
-    "notes": "なん vs なに (なん (Nan) / なに (Nani))",
-    "subdeck": "Bab 06",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 06",
-    "pattern": "なん vs なに"
-  },
-  {
     "jp": "駅で 新聞を 買います。",
     "id": "Membeli surat kabar DI stasiun.",
     "kanji": "駅で 新聞を 買います。",
@@ -1350,32 +1090,6 @@
     "level": "N5",
     "chapter": "Bab 06",
     "pattern": "〜ましょう"
-  },
-  {
-    "jp": "日曜日 京都へ 行きました。",
-    "id": "Hari Minggu yang lalu pergi ke Kyoto.",
-    "kanji": "日曜日 京都へ 行きました。",
-    "kana": "日曜日 京都へ 行きました。",
-    "meaning": "Hari Minggu yang lalu pergi ke Kyoto.",
-    "notes": "〜ですか ([Kata Kunci Baru] ですか)",
-    "subdeck": "Bab 06",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 06",
-    "pattern": "〜ですか"
-  },
-  {
-    "jp": "……京都ですか。いいですね。",
-    "id": "……Kyoto (ya)? Bagus ya.",
-    "kanji": "……京都ですか。いいですね。",
-    "kana": "……京都ですか。いいですね。",
-    "meaning": "……Kyoto (ya)? Bagus ya.",
-    "notes": "〜ですか ([Kata Kunci Baru] ですか)",
-    "subdeck": "Bab 06",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 06",
-    "pattern": "〜ですか"
   },
   {
     "jp": "はしで 食べます。",
@@ -1597,32 +1311,6 @@
     "level": "N5",
     "chapter": "Bab 07",
     "pattern": "もう Kata Kerja ました"
-  },
-  {
-    "jp": "このスプーン[は]、すてきですね。",
-    "id": "Sendok ini bagus ya.",
-    "kanji": "このスプーン[は]、すてきですね。",
-    "kana": "このスプーン[は]、すてきですね。",
-    "meaning": "Sendok ini bagus ya.",
-    "notes": "Pengecualian Penghilangan Partikel ([Kata Benda] (tanpa partikel) [Predikat])",
-    "subdeck": "Bab 07",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 07",
-    "pattern": "Pengecualian Penghilangan Partikel"
-  },
-  {
-    "jp": "コーヒー[を]、もう一杯いかがですか。",
-    "id": "Bagaimana kopi secangkir lagi?",
-    "kanji": "コーヒー[を]、もう一杯いかがですか。",
-    "kana": "コーヒー[を]、もう一杯いかがですか。",
-    "meaning": "Bagaimana kopi secangkir lagi?",
-    "notes": "Pengecualian Penghilangan Partikel ([Kata Benda] (tanpa partikel) [Predikat])",
-    "subdeck": "Bab 07",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 07",
-    "pattern": "Pengecualian Penghilangan Partikel"
   },
   {
     "jp": "ワット先生は 親切です。",
@@ -2262,32 +1950,6 @@
     "pattern": "Benda や Benda"
   },
   {
-    "jp": "アジアストアは どこですか。",
-    "id": "Di mana Asia Store?",
-    "kanji": "アジアストアは どこですか。",
-    "kana": "アジアストアは どこですか。",
-    "meaning": "Di mana Asia Store?",
-    "notes": "Pengulangan Konfirmasi dalam Percakapan ([Kata Kunci Pertanyaan] ですか。)",
-    "subdeck": "Bab 10",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 10",
-    "pattern": "Pengulangan Konfirmasi dalam Percakapan"
-  },
-  {
-    "jp": "……アジアストアですか。あの ビルの 中です。",
-    "id": "……(Maksud Anda) Asia Store ya? Ada di dalam gedung itu.",
-    "kanji": "……アジアストアですか。あの ビルの 中です。",
-    "kana": "……アジアストアですか。あの ビルの 中です。",
-    "meaning": "……(Maksud Anda) Asia Store ya? Ada di dalam gedung itu.",
-    "notes": "Pengulangan Konfirmasi dalam Percakapan ([Kata Kunci Pertanyaan] ですか。)",
-    "subdeck": "Bab 10",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 10",
-    "pattern": "Pengulangan Konfirmasi dalam Percakapan"
-  },
-  {
     "jp": "りんごを 4つ 買いました。",
     "id": "Membeli empat buah apel. (Yottsu)",
     "kanji": "りんごを 4つ 買いました。",
@@ -2325,32 +1987,6 @@
     "level": "N5",
     "chapter": "Bab 11",
     "pattern": "Cara Menghitung Kuantitas"
-  },
-  {
-    "jp": "外国人の 学生が 2人 います。",
-    "id": "Ada dua orang (Futari) mahasiswa asing.",
-    "kanji": "外国人の 学生が 2人 います。",
-    "kana": "外国人の 学生が 2人 います。",
-    "meaning": "Ada dua orang (Futari) mahasiswa asing.",
-    "notes": "Berbagai Kata Bantu Bilangan ([Angka] + [Kata Bantu Bilangan])",
-    "subdeck": "Bab 11",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 11",
-    "pattern": "Berbagai Kata Bantu Bilangan"
-  },
-  {
-    "jp": "国で 2か月 日本語を 勉強しました。",
-    "id": "Belajar bahasa Jepang di negara asal selama dua bulan.",
-    "kanji": "国で 2か月 日本語を 勉強しました。",
-    "kana": "国で 2か月 日本語を 勉強しました。",
-    "meaning": "Belajar bahasa Jepang di negara asal selama dua bulan.",
-    "notes": "Berbagai Kata Bantu Bilangan ([Angka] + [Kata Bantu Bilangan])",
-    "subdeck": "Bab 11",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 11",
-    "pattern": "Berbagai Kata Bantu Bilangan"
   },
   {
     "jp": "切手を 5枚 買いました。",
@@ -2884,45 +2520,6 @@
     "level": "N5",
     "chapter": "Bab 13",
     "pattern": "Awalan ご"
-  },
-  {
-    "jp": "飲みます / 書きます / 急ぎます",
-    "id": "Kelompok I (Vokal I)",
-    "kanji": "飲みます / 書きます / 急ぎます",
-    "kana": "飲みます / 書きます / 急ぎます",
-    "meaning": "Kelompok I (Vokal I)",
-    "notes": "Tiga Kelompok Kata Kerja (Kelompok I, Kelompok II, Kelompok III)",
-    "subdeck": "Bab 14",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 14",
-    "pattern": "Tiga Kelompok Kata Kerja"
-  },
-  {
-    "jp": "食べます / 見せます / 見ます",
-    "id": "Kelompok II (Mayoritas Vokal E + Pengecualian)",
-    "kanji": "食べます / 見せます / 見ます",
-    "kana": "食べます / 見せます / 見ます",
-    "meaning": "Kelompok II (Mayoritas Vokal E + Pengecualian)",
-    "notes": "Tiga Kelompok Kata Kerja (Kelompok I, Kelompok II, Kelompok III)",
-    "subdeck": "Bab 14",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 14",
-    "pattern": "Tiga Kelompok Kata Kerja"
-  },
-  {
-    "jp": "します / 来ます / 散歩します",
-    "id": "Kelompok III (Spesial)",
-    "kanji": "します / 来ます / 散歩します",
-    "kana": "します / 来ます / 散歩します",
-    "meaning": "Kelompok III (Spesial)",
-    "notes": "Tiga Kelompok Kata Kerja (Kelompok I, Kelompok II, Kelompok III)",
-    "subdeck": "Bab 14",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 14",
-    "pattern": "Tiga Kelompok Kata Kerja"
   },
   {
     "jp": "待ちます -> 待って",
@@ -4275,97 +3872,6 @@
     "level": "N5",
     "chapter": "Bab 20",
     "pattern": "Sifat-na & Benda Kasual"
-  },
-  {
-    "jp": "ごはん [を] 食べる？",
-    "id": "Mau makan nasi? (Partikel を lenyap)",
-    "kanji": "ごはん [を] 食べる？",
-    "kana": "ごはん [を] 食べる？",
-    "meaning": "Mau makan nasi? (Partikel を lenyap)",
-    "notes": "Penghilangan Partikel Dasar dalam Obrolan ([Subjek/Objek] (Partikel Hilang) [Predikat])",
-    "subdeck": "Bab 20",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 20",
-    "pattern": "Penghilangan Partikel Dasar dalam Obrolan"
-  },
-  {
-    "jp": "あした 京都 [へ] 行かない？",
-    "id": "Besok tidak pergi ke Kyoto? (Partikel へ lenyap)",
-    "kanji": "あした 京都 [へ] 行かない？",
-    "kana": "あした 京都 [へ] 行かない？",
-    "meaning": "Besok tidak pergi ke Kyoto? (Partikel へ lenyap)",
-    "notes": "Penghilangan Partikel Dasar dalam Obrolan ([Subjek/Objek] (Partikel Hilang) [Predikat])",
-    "subdeck": "Bab 20",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 20",
-    "pattern": "Penghilangan Partikel Dasar dalam Obrolan"
-  },
-  {
-    "jp": "この りんご [は] おいしいね。",
-    "id": "Apel ini enak ya. (Partikel は lenyap)",
-    "kanji": "この りんご [は] おいしいね。",
-    "kana": "この りんご [は] おいしいね。",
-    "meaning": "Apel ini enak ya. (Partikel は lenyap)",
-    "notes": "Penghilangan Partikel Dasar dalam Obrolan ([Subjek/Objek] (Partikel Hilang) [Predikat])",
-    "subdeck": "Bab 20",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 20",
-    "pattern": "Penghilangan Partikel Dasar dalam Obrolan"
-  },
-  {
-    "jp": "そこに はさみ [が] ある？",
-    "id": "Di situ ada gunting? (Partikel が lenyap)",
-    "kanji": "そこに はさみ [が] ある？",
-    "kana": "そこに はさみ [が] ある？",
-    "meaning": "Di situ ada gunting? (Partikel が lenyap)",
-    "notes": "Penghilangan Partikel Dasar dalam Obrolan ([Subjek/Objek] (Partikel Hilang) [Predikat])",
-    "subdeck": "Bab 20",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 20",
-    "pattern": "Penghilangan Partikel Dasar dalam Obrolan"
-  },
-  {
-    "jp": "辞書、持って [い] る？",
-    "id": "Punya (membawa) kamus? (Aslinya 持って いる？)",
-    "kanji": "辞書、持って [い] る？",
-    "kana": "辞書、持って [い] る？",
-    "meaning": "Punya (membawa) kamus? (Aslinya 持って いる？)",
-    "notes": "Penghilangan Vokal 'い' pada 〜ている ([Kata Kerja Bentuk て] (い) る)",
-    "subdeck": "Bab 20",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 20",
-    "pattern": "Penghilangan Vokal 'い' pada 〜ている"
-  },
-  {
-    "jp": "……うん、持って [い] る。",
-    "id": "……Iya, punya. (Dilafalkan: Motteru)",
-    "kanji": "……うん、持って [い] る。",
-    "kana": "……うん、持って [い] る。",
-    "meaning": "……Iya, punya. (Dilafalkan: Motteru)",
-    "notes": "Penghilangan Vokal 'い' pada 〜ている ([Kata Kerja Bentuk て] (い) る)",
-    "subdeck": "Bab 20",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 20",
-    "pattern": "Penghilangan Vokal 'い' pada 〜ている"
-  },
-  {
-    "jp": "……ううん、持って [い] ない。",
-    "id": "……Tidak, tidak punya. (Dilafalkan: Mottenai)",
-    "kanji": "……ううん、持って [い] ない。",
-    "kana": "……ううん、持って [い] ない。",
-    "meaning": "……Tidak, tidak punya. (Dilafalkan: Mottenai)",
-    "notes": "Penghilangan Vokal 'い' pada 〜ている ([Kata Kerja Bentuk て] (い) る)",
-    "subdeck": "Bab 20",
-    "source": "minna",
-    "level": "N5",
-    "chapter": "Bab 20",
-    "pattern": "Penghilangan Vokal 'い' pada 〜ている"
   },
   {
     "jp": "その カレー おいしい？",
@@ -8255,19 +7761,6 @@
     "pattern": "Kata Merendah (Kenjougo II) - Tingkat Umum"
   },
   {
-    "jp": "はじめまして。わたしは マルシアです。",
-    "id": "Salam kenal. Saya adalah Marcia.",
-    "kanji": "はじめまして。わたしは マルシアです。",
-    "kana": "はじめまして。わたしは マルシアです。",
-    "meaning": "Salam kenal. Saya adalah Marcia.",
-    "notes": "はじめまして (はじめまして。 {A})",
-    "subdeck": "A1 Bab 01",
-    "source": "irodori",
-    "level": "A1",
-    "chapter": "Bab 01",
-    "pattern": "はじめまして"
-  },
-  {
     "jp": "インドネシアから きました。",
     "id": "Saya berasal dari Indonesia.",
     "kanji": "インドネシアから きました。",
@@ -8292,45 +7785,6 @@
     "level": "A1",
     "chapter": "Bab 01",
     "pattern": "～から きました"
-  },
-  {
-    "jp": "はじめまして。アリです。インドネシアからきました。どうぞよろしく おねがいします。",
-    "id": "Salam kenal. Saya Ari. Saya berasal dari Indonesia. Mohon bimbingannya/Senang berkenalan dengan Anda.",
-    "kanji": "はじめまして。アリです。インドネシアからきました。どうぞよろしく おねがいします。",
-    "kana": "はじめまして。アリです。インドネシアからきました。どうぞよろしく おねがいします。",
-    "meaning": "Salam kenal. Saya Ari. Saya berasal dari Indonesia. Mohon bimbingannya/Senang berkenalan dengan Anda.",
-    "notes": "どうぞ よろしく (どうぞ よろしく おねがいします。)",
-    "subdeck": "A1 Bab 01",
-    "source": "irodori",
-    "level": "A1",
-    "chapter": "Bab 01",
-    "pattern": "どうぞ よろしく"
-  },
-  {
-    "jp": "もういちど、お願いします。",
-    "id": "Mohon sekali lagi.",
-    "kanji": "もういちど、お願いします。",
-    "kana": "もういちど、お願いします。",
-    "meaning": "Mohon sekali lagi.",
-    "notes": "もういちど、お願いします (もういちど、お願いします。)",
-    "subdeck": "A1 Bab 02",
-    "source": "irodori",
-    "level": "A1",
-    "chapter": "Bab 02",
-    "pattern": "もういちど、お願いします"
-  },
-  {
-    "jp": "すみません、もういちどお願いします。",
-    "id": "Maaf, mohon diulang sekali lagi.",
-    "kanji": "すみません、もういちどお願いします。",
-    "kana": "すみません、もういちどお願いします。",
-    "meaning": "Maaf, mohon diulang sekali lagi.",
-    "notes": "もういちど、お願いします (もういちど、お願いします。)",
-    "subdeck": "A1 Bab 02",
-    "source": "irodori",
-    "level": "A1",
-    "chapter": "Bab 02",
-    "pattern": "もういちど、お願いします"
   },
   {
     "jp": "これは日本語で何と言いますか？",
@@ -9241,45 +8695,6 @@
     "level": "A1",
     "chapter": "Bab 10",
     "pattern": "Meminta Tolong / Instruksi"
-  },
-  {
-    "jp": "これ、コピー、30枚 お願い。 ……はい、30ですね。",
-    "id": "Tolong fotokopi ini 30 lembar ya. ...... Siap, 30 lembar ya.",
-    "kanji": "これ、コピー、30枚 お願い。 ……はい、30ですね。",
-    "kana": "これ、コピー、30枚 お願い。 ……はい、30ですね。",
-    "meaning": "Tolong fotokopi ini 30 lembar ya. ...... Siap, 30 lembar ya.",
-    "notes": "Mengkonfirmasi Ulang Instruksi ([Poin Penting/Angka yang Dikonfirmasi] + ですね)",
-    "subdeck": "A1 Bab 10",
-    "source": "irodori",
-    "level": "A1",
-    "chapter": "Bab 10",
-    "pattern": "Mengkonfirmasi Ulang Instruksi"
-  },
-  {
-    "jp": "これ、今日の午後 5時までに お願いします。 ……はい、5時ですね。",
-    "id": "Tolong selesaikan ini maksimal jam 5 sore ini ya. ...... Baik, maksimal jam 5 sore ya.",
-    "kanji": "これ、今日の午後 5時までに お願いします。 ……はい、5時ですね。",
-    "kana": "これ、今日の午後 5時までに お願いします。 ……はい、5時ですね。",
-    "meaning": "Tolong selesaikan ini maksimal jam 5 sore ini ya. ...... Baik, maksimal jam 5 sore ya.",
-    "notes": "Mengkonfirmasi Ulang Instruksi ([Poin Penting/Angka yang Dikonfirmasi] + ですね)",
-    "subdeck": "A1 Bab 10",
-    "source": "irodori",
-    "level": "A1",
-    "chapter": "Bab 10",
-    "pattern": "Mengkonfirmasi Ulang Instruksi"
-  },
-  {
-    "jp": "会議は、1時から です。 ……すみません。何時ですか？ ……1時。13時です。",
-    "id": "Rapatnya mulai jam 1. ...... Maaf, jam berapa mulainya? ...... Jam 1. Jam 13:00 siang.",
-    "kanji": "会議は、1時から です。 ……すみません。何時ですか？ ……1時。13時です。",
-    "kana": "会議は、1時から です。 ……すみません。何時ですか？ ……1時。13時です。",
-    "meaning": "Rapatnya mulai jam 1. ...... Maaf, jam berapa mulainya? ...... Jam 1. Jam 13:00 siang.",
-    "notes": "Mengkonfirmasi Ulang Instruksi ([Poin Penting/Angka yang Dikonfirmasi] + ですね)",
-    "subdeck": "A1 Bab 10",
-    "source": "irodori",
-    "level": "A1",
-    "chapter": "Bab 10",
-    "pattern": "Mengkonfirmasi Ulang Instruksi"
   },
   {
     "jp": "ホチキス、貸して ください。",
@@ -10660,185 +10075,16 @@
     "pattern": "それに、"
   },
   {
-    "jp": "お久しぶりです。お元気ですか？",
-    "id": "Sudah lama tidak bertemu. Apakah Anda sehat?",
-    "kanji": "お久しぶりです。お元気ですか？",
-    "kana": "お久しぶりです。お元気ですか？",
-    "meaning": "Sudah lama tidak bertemu. Apakah Anda sehat?",
-    "notes": "Sopan & Bentuk Biasa (Sopan: お久しぶりです。お元気ですか？ / Biasa: 久しぶり。元気？)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "Sopan & Bentuk Biasa"
-  },
-  {
-    "jp": "久しぶり。元気？",
-    "id": "Lama tidak bertemu. Sehat?",
-    "kanji": "久しぶり。元気？",
-    "kana": "久しぶり。元気？",
-    "meaning": "Lama tidak bertemu. Sehat?",
-    "notes": "Sopan & Bentuk Biasa (Sopan: お久しぶりです。お元気ですか？ / Biasa: 久しぶり。元気？)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "Sopan & Bentuk Biasa"
-  },
-  {
-    "jp": "日本に来て1年になります。",
-    "id": "Sudah 1 tahun saya datang ke Jepang.",
-    "kanji": "日本に来て1年になります。",
-    "kana": "日本に来て1年になります。",
-    "meaning": "Sudah 1 tahun saya datang ke Jepang.",
-    "notes": "【durasi】になります ({A} に なります)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "【durasi】になります"
-  },
-  {
-    "jp": "この会社で働いて3年になります。",
-    "id": "Sudah 3 tahun saya bekerja di perusahaan ini.",
-    "kanji": "この会社で働いて3年になります。",
-    "kana": "この会社で働いて3年になります。",
-    "meaning": "Sudah 3 tahun saya bekerja di perusahaan ini.",
-    "notes": "【durasi】になります ({A} に なります)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "【durasi】になります"
-  },
-  {
-    "jp": "去年の9月に来ました。",
-    "id": "Saya datang pada bulan September tahun lalu.",
-    "kanji": "去年の9月に来ました。",
-    "kana": "去年の9月に来ました。",
-    "meaning": "Saya datang pada bulan September tahun lalu.",
-    "notes": "【penanda waktu】 ({A} (に) 来ました)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "【penanda waktu】"
-  },
-  {
-    "jp": "先週来ました。",
-    "id": "Saya datang minggu lalu.",
-    "kanji": "先週来ました。",
-    "kana": "先週来ました。",
-    "meaning": "Saya datang minggu lalu.",
-    "notes": "【penanda waktu】 ({A} (に) 来ました)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "【penanda waktu】"
-  },
-  {
-    "jp": "日本では、何をしていますか？",
-    "id": "Apa yang Anda lakukan di Jepang? (apa pekerjaan Anda?)",
-    "kanji": "日本では、何をしていますか？",
-    "kana": "日本では、何をしていますか？",
-    "meaning": "Apa yang Anda lakukan di Jepang? (apa pekerjaan Anda?)",
-    "notes": "V-ています ① — Keadaan / Aktivitas Berkelanjutan ({A} います)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "V-ています ① — Keadaan / Aktivitas Berkelanjutan"
-  },
-  {
-    "jp": "レストランで働いています。",
-    "id": "Saya bekerja di restoran (sedang bekerja).",
-    "kanji": "レストランで働いています。",
-    "kana": "レストランで働いています。",
-    "meaning": "Saya bekerja di restoran (sedang bekerja).",
-    "notes": "V-ています ① — Keadaan / Aktivitas Berkelanjutan ({A} います)",
-    "subdeck": "A2.1 Bab 01",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 01",
-    "pattern": "V-ています ① — Keadaan / Aktivitas Berkelanjutan"
-  },
-  {
-    "jp": "お久しぶりです。お元気ですか？",
-    "id": "Lama kita tidak bertemu. Bagaimana kabar Anda?",
-    "kanji": "お久しぶりです。お元気ですか？",
-    "kana": "お久しぶりです。お元気ですか？",
-    "meaning": "Lama kita tidak bertemu. Bagaimana kabar Anda?",
-    "notes": "Sopan; Bentuk Biasa / 丁寧体・普通体",
-    "subdeck": "A2.1 1",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "1",
-    "pattern": "Sopan; Bentuk Biasa / 丁寧体・普通体"
-  },
-  {
-    "jp": "久しぶり。元気？",
-    "id": "Lama nggak ketemu nih. Kamu sehat?",
-    "kanji": "久しぶり。元気？",
-    "kana": "久しぶり。元気？",
-    "meaning": "Lama nggak ketemu nih. Kamu sehat?",
-    "notes": "Sopan; Bentuk Biasa / 丁寧体・普通体",
-    "subdeck": "A2.1 1",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "1",
-    "pattern": "Sopan; Bentuk Biasa / 丁寧体・普通体"
-  },
-  {
-    "jp": "Ａ： お久しぶりです。 / Ｂ： お久しぶりです。",
-    "id": "A: Sudah lama kita tidak bertemu. / B: Benar, sudah lama tidak bertemu ya.",
-    "kanji": "Ａ： お久しぶりです。 / Ｂ： お久しぶりです。",
-    "kana": "Ａ： お久しぶりです。 / Ｂ： お久しぶりです。",
-    "meaning": "A: Sudah lama kita tidak bertemu. / B: Benar, sudah lama tidak bertemu ya.",
-    "notes": "Sopan; Bentuk Biasa / 丁寧体・普通体",
-    "subdeck": "A2.1 1",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "1",
-    "pattern": "Sopan; Bentuk Biasa / 丁寧体・普通体"
-  },
-  {
-    "jp": "Ａ： 久しぶり。 / Ｂ： ああ、久しぶり。",
-    "id": "A: Lama ya kita nggak ketemu. / B: Wah, sudah lama ya.",
-    "kanji": "Ａ： 久しぶり。 / Ｂ： ああ、久しぶり。",
-    "kana": "Ａ： 久しぶり。 / Ｂ： ああ、久しぶり。",
-    "meaning": "A: Lama ya kita nggak ketemu. / B: Wah, sudah lama ya.",
-    "notes": "Sopan; Bentuk Biasa / 丁寧体・普通体",
-    "subdeck": "A2.1 1",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "1",
-    "pattern": "Sopan; Bentuk Biasa / 丁寧体・普通体"
-  },
-  {
-    "jp": "Ａ： 久しぶり。 / Ｂ： お久しぶりです。",
-    "id": "A: Lama ya kita nggak ketemu. / B: Benar, sudah lama tidak bertemu ya.",
-    "kanji": "Ａ： 久しぶり。 / Ｂ： お久しぶりです。",
-    "kana": "Ａ： 久しぶり。 / Ｂ： お久しぶりです。",
-    "meaning": "A: Lama ya kita nggak ketemu. / B: Benar, sudah lama tidak bertemu ya.",
-    "notes": "Sopan; Bentuk Biasa / 丁寧体・普通体",
-    "subdeck": "A2.1 1",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "1",
-    "pattern": "Sopan; Bentuk Biasa / 丁寧体・普通体"
-  },
-  {
     "jp": "日本に来て1年になります。",
     "id": "Sudah setahun saya di Jepang.",
     "kanji": "日本に来て1年になります。",
     "kana": "日本に来て1年になります。",
     "meaning": "Sudah setahun saya di Jepang.",
     "notes": "【durasi waktu / 期間】になります (Durasi Waktu + になります)",
-    "subdeck": "A2.1 1",
+    "subdeck": "A2.1 Bab 01",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "pattern": "【durasi waktu / 期間】になります"
   },
   {
@@ -10848,10 +10094,10 @@
     "kana": "Ａ： 日本に来て、どのぐらいになりますか？ / Ｂ： ちょうど半年です。",
     "meaning": "A: Sudah berapa lama Anda di Jepang? / B: Tepat setengah tahun.",
     "notes": "【durasi waktu / 期間】になります (Durasi Waktu + になります)",
-    "subdeck": "A2.1 1",
+    "subdeck": "A2.1 Bab 01",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "pattern": "【durasi waktu / 期間】になります"
   },
   {
@@ -10861,10 +10107,10 @@
     "kana": "仕事を始めて3か月になります。",
     "meaning": "Sudah 3 bulan saya bekerja.",
     "notes": "【durasi waktu / 期間】になります (Durasi Waktu + になります)",
-    "subdeck": "A2.1 1",
+    "subdeck": "A2.1 Bab 01",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "pattern": "【durasi waktu / 期間】になります"
   },
   {
@@ -10874,10 +10120,10 @@
     "kana": "去年の9月に来ました。",
     "meaning": "Saya datang pada bulan September tahun lalu.",
     "notes": "【penanda waktu / 時点】（に）来ました (Penanda Waktu + (に) + 来ました)",
-    "subdeck": "A2.1 1",
+    "subdeck": "A2.1 Bab 01",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "pattern": "【penanda waktu / 時点】（に）来ました"
   },
   {
@@ -10887,10 +10133,10 @@
     "kana": "Ａ： いつ、日本に来ましたか？ / Ｂ： 先月、来ました。 / Ｃ： 私は、先週の日曜日に来ました。",
     "meaning": "A: Kapan Anda datang ke Jepang? / B: Saya datang bulan lalu. / C: Saya datang pada hari Minggu pekan lalu.",
     "notes": "【penanda waktu / 時点】（に）来ました (Penanda Waktu + (に) + 来ました)",
-    "subdeck": "A2.1 1",
+    "subdeck": "A2.1 Bab 01",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "pattern": "【penanda waktu / 時点】（に）来ました"
   },
   {
@@ -10900,10 +10146,10 @@
     "kana": "日本では、何をしていますか？",
     "meaning": "Apa yang Anda lakukan di Jepang?",
     "notes": "V-ています ① (V-て + います)",
-    "subdeck": "A2.1 1",
+    "subdeck": "A2.1 Bab 01",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "pattern": "V-ています ①"
   },
   {
@@ -10913,167 +10159,11 @@
     "kana": "Ａ： 日本では、何をしていますか？ / Ｂ： 働いています。介護の仕事をしています。 / Ｃ： 私は専門学校に通っています。プログラミングを勉強しています。",
     "meaning": "A: Apa yang Anda lakukan di Jepang? / B: Saya bekerja. Saya bekerja sebagai perawat lansia. / C: Saya bersekolah di sekolah kejuruan. Saya belajar pemrograman.",
     "notes": "V-ています ① (V-て + います)",
-    "subdeck": "A2.1 1",
+    "subdeck": "A2.1 Bab 01",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "1",
+    "chapter": "Bab 01",
     "pattern": "V-ています ①"
-  },
-  {
-    "jp": "趣味は映画を見ることです。",
-    "id": "Hobi saya adalah menonton film.",
-    "kanji": "趣味は映画を見ることです。",
-    "kana": "趣味は映画を見ることです。",
-    "meaning": "Hobi saya adalah menonton film.",
-    "notes": "V-ることです — Menyatakan Hobi ({A} ことです)",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V-ることです — Menyatakan Hobi"
-  },
-  {
-    "jp": "趣味は料理をすることです。",
-    "id": "Hobi saya adalah memasak.",
-    "kanji": "趣味は料理をすることです。",
-    "kana": "趣味は料理をすることです。",
-    "meaning": "Hobi saya adalah memasak.",
-    "notes": "V-ることです — Menyatakan Hobi ({A} ことです)",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V-ることです — Menyatakan Hobi"
-  },
-  {
-    "jp": "ゲームをするのが好きです。",
-    "id": "Saya suka bermain game.",
-    "kanji": "ゲームをするのが好きです。",
-    "kana": "ゲームをするのが好きです。",
-    "meaning": "Saya suka bermain game.",
-    "notes": "V-るのが好きです — Suka Melakukan ({A} のが好きです)",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V-るのが好きです — Suka Melakukan"
-  },
-  {
-    "jp": "音楽を聞くのが好きです。",
-    "id": "Saya suka mendengarkan musik.",
-    "kanji": "音楽を聞くのが好きです。",
-    "kana": "音楽を聞くのが好きです。",
-    "meaning": "Saya suka mendengarkan musik.",
-    "notes": "V-るのが好きです — Suka Melakukan ({A} のが好きです)",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V-るのが好きです — Suka Melakukan"
-  },
-  {
-    "jp": "友だちと体育館でバドミントンをします。",
-    "id": "Saya bermain bulutangkis dengan teman di gedung olahraga.",
-    "kanji": "友だちと体育館でバドミントンをします。",
-    "kana": "友だちと体育館でバドミントンをします。",
-    "meaning": "Saya bermain bulutangkis dengan teman di gedung olahraga.",
-    "notes": "【orang】と【tempat】でV-ます ([Orang] to [tempat] de V-masu) — Melakukan Bersama ({A} と {B} で {C})",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "【orang】と【tempat】でV-ます ([Orang] to [tempat] de V-masu) — Melakukan Bersama"
-  },
-  {
-    "jp": "家族と公園でピクニックをします。",
-    "id": "Saya piknik dengan keluarga di taman.",
-    "kanji": "家族と公園でピクニックをします。",
-    "kana": "家族と公園でピクニックをします。",
-    "meaning": "Saya piknik dengan keluarga di taman.",
-    "notes": "【orang】と【tempat】でV-ます ([Orang] to [tempat] de V-masu) — Melakukan Bersama ({A} と {B} で {C})",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "【orang】と【tempat】でV-ます ([Orang] to [tempat] de V-masu) — Melakukan Bersama"
-  },
-  {
-    "jp": "バドミントンをして、そのあとご飯を食べます。",
-    "id": "Bermain bulutangkis, lalu setelah itu makan.",
-    "kanji": "バドミントンをして、そのあとご飯を食べます。",
-    "kana": "バドミントンをして、そのあとご飯を食べます。",
-    "meaning": "Bermain bulutangkis, lalu setelah itu makan.",
-    "notes": "V1-て、V2 (V1-te, V2) — Melakukan Lalu ({A} {B})",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V1-て、V2 (V1-te, V2) — Melakukan Lalu"
-  },
-  {
-    "jp": "家に帰って、テレビを見ます。",
-    "id": "Pulang ke rumah, lalu menonton TV.",
-    "kanji": "家に帰って、テレビを見ます。",
-    "kana": "家に帰って、テレビを見ます。",
-    "meaning": "Pulang ke rumah, lalu menonton TV.",
-    "notes": "V1-て、V2 (V1-te, V2) — Melakukan Lalu ({A} {B})",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V1-て、V2 (V1-te, V2) — Melakukan Lalu"
-  },
-  {
-    "jp": "いけばなを習っています。",
-    "id": "Saya sedang belajar ikebana (sebagai hobi).",
-    "kanji": "いけばなを習っています。",
-    "kana": "いけばなを習っています。",
-    "meaning": "Saya sedang belajar ikebana (sebagai hobi).",
-    "notes": "V-ています ② — Hobi / Kebiasaan ({A} います (untuk kebiasaan/hobi))",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V-ています ② — Hobi / Kebiasaan"
-  },
-  {
-    "jp": "ギターを練習しています。",
-    "id": "Saya sedang berlatih gitar (sebagai kebiasaan).",
-    "kanji": "ギターを練習しています。",
-    "kana": "ギターを練習しています。",
-    "meaning": "Saya sedang berlatih gitar (sebagai kebiasaan).",
-    "notes": "V-ています ② — Hobi / Kebiasaan ({A} います (untuk kebiasaan/hobi))",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "V-ています ② — Hobi / Kebiasaan"
-  },
-  {
-    "jp": "日本語ができます。",
-    "id": "Saya bisa bahasa Jepang.",
-    "kanji": "日本語ができます。",
-    "kana": "日本語ができます。",
-    "meaning": "Saya bisa bahasa Jepang.",
-    "notes": "Nができます — Bisa N ({A} が できます)",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "Nができます — Bisa N"
-  },
-  {
-    "jp": "英語、日本語、インドネシア語ができます。",
-    "id": "Saya bisa bahasa Inggris, Jepang, dan Indonesia.",
-    "kanji": "英語、日本語、インドネシア語ができます。",
-    "kana": "英語、日本語、インドネシア語ができます。",
-    "meaning": "Saya bisa bahasa Inggris, Jepang, dan Indonesia.",
-    "notes": "Nができます — Bisa N ({A} が できます)",
-    "subdeck": "A2.1 Bab 02",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 02",
-    "pattern": "Nができます — Bisa N"
   },
   {
     "jp": "趣味は映画を見ることです。",
@@ -11082,10 +10172,10 @@
     "kana": "趣味は映画を見ることです。",
     "meaning": "Hobiku menonton film.",
     "notes": "V-ることです (V-る (Kamus) + こと + です)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-ることです"
   },
   {
@@ -11095,10 +10185,10 @@
     "kana": "Ａ： 趣味は何ですか？ / Ｂ： 趣味？ うーん、音楽を聞くことです。",
     "meaning": "A: Apa hobimu? / B: Hobi? Hmm... Mendengarkan musik.",
     "notes": "V-ることです (V-る (Kamus) + こと + です)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-ることです"
   },
   {
@@ -11108,10 +10198,10 @@
     "kana": "ゲームをするのが好きです。",
     "meaning": "Saya suka main gim (game).",
     "notes": "V-るのが好きです (V-る (Kamus) + のが + 好きです)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-るのが好きです"
   },
   {
@@ -11121,10 +10211,10 @@
     "kana": "テニスは、するのも見るのも大好きです。",
     "meaning": "Saya suka bermain dan menonton tenis.",
     "notes": "V-るのが好きです (V-る (Kamus) + のが + 好きです)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-るのが好きです"
   },
   {
@@ -11134,10 +10224,10 @@
     "kana": "出かけるのは、あまり好きじゃないです。",
     "meaning": "Saya tidak begitu suka bepergian.",
     "notes": "V-るのが好きです (V-る (Kamus) + のが + 好きです)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-るのが好きです"
   },
   {
@@ -11147,10 +10237,10 @@
     "kana": "休みの日は、たいてい友だちと体育館でバドミントンをします。",
     "meaning": "Pada hari libur, saya biasanya bermain bulu tangkis bersama teman di gedung olahraga.",
     "notes": "【orang / 人】と 【tempat / 場所】で V-ます (Orang + と + Tempat + で + V-ます)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "【orang / 人】と 【tempat / 場所】で V-ます"
   },
   {
@@ -11160,10 +10250,10 @@
     "kana": "Ａ： いつも、どこでサッカーをしますか？ / Ｂ： 公園でします。 / Ａ： だれとしますか？ / Ｂ： 会社の友だちとです。",
     "meaning": "A: Di mana biasanya kamu bermain sepak bola? / B: Di taman. / A: Dengan siapa? / B: Dengan teman kantor.",
     "notes": "【orang / 人】と 【tempat / 場所】で V-ます (Orang + と + Tempat + で + V-ます)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "【orang / 人】と 【tempat / 場所】で V-ます"
   },
   {
@@ -11173,10 +10263,10 @@
     "kana": "毎週、夕方までバドミントンをして、そのあと、みんなでご飯を食べます。",
     "meaning": "Setiap minggu kami main bulu tangkis sampai sore, setelah itu makan bersama.",
     "notes": "V1-て、V2 (V1-て, V2)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V1-て、V2"
   },
   {
@@ -11186,10 +10276,10 @@
     "kana": "昨日は、バドミントンをして、そのあと、みんなでご飯を食べました。",
     "meaning": "Kemarin kami main bulu tangkis, setelah itu makan bersama.",
     "notes": "V1-て、V2 (V1-て, V2)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V1-て、V2"
   },
   {
@@ -11199,10 +10289,10 @@
     "kana": "来週の日曜日は、バドミントンをして、そのあと、みんなでご飯を食べたいです。",
     "meaning": "Hari Minggu pekan depan kami ingin main bulu tangkis, setelah itu makan bersama.",
     "notes": "V1-て、V2 (V1-て, V2)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V1-て、V2"
   },
   {
@@ -11212,10 +10302,10 @@
     "kana": "いけばなを習っています。",
     "meaning": "Saya sedang belajar merangkai bunga.",
     "notes": "V-ています ② (V-て + います)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-ています ②"
   },
   {
@@ -11225,10 +10315,10 @@
     "kana": "週に1回、中国語を勉強しています。",
     "meaning": "Saya belajar bahasa Mandarin seminggu sekali.",
     "notes": "V-ています ② (V-て + います)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-ています ②"
   },
   {
@@ -11238,10 +10328,10 @@
     "kana": "去年から、空手を習っています。",
     "meaning": "Saya belajar karate sejak setahun yang lalu.",
     "notes": "V-ています ② (V-て + います)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-ています ②"
   },
   {
@@ -11251,10 +10341,10 @@
     "kana": "毎朝、ジョギングをしています。",
     "meaning": "Saya joging setiap pagi.",
     "notes": "V-ています ② (V-て + います)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "V-ています ②"
   },
   {
@@ -11264,10 +10354,10 @@
     "kana": "日本語、英語、フィリピノ語、スペイン語ができます。",
     "meaning": "Saya bisa bahasa Jepang, Inggris, Filipina, dan Spanyol.",
     "notes": "Nができます (N + が + できます)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "Nができます"
   },
   {
@@ -11277,10 +10367,10 @@
     "kana": "Ａ： 日本語ができますか？ / Ｂ： はい、少しできます。",
     "meaning": "A: Apakah kamu bisa bahasa Jepang? / B: Ya, bisa sedikit.",
     "notes": "Nができます (N + が + できます)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "Nができます"
   },
   {
@@ -11290,89 +10380,11 @@
     "kana": "私はテニスができます。ピアノもできます。",
     "meaning": "Saya bisa main tenis. Main piano juga bisa.",
     "notes": "Nができます (N + が + できます)",
-    "subdeck": "A2.1 2",
+    "subdeck": "A2.1 Bab 02",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "2",
+    "chapter": "Bab 02",
     "pattern": "Nができます"
-  },
-  {
-    "jp": "今日はいい天気ですね。",
-    "id": "Cuaca hari ini bagus ya.",
-    "kanji": "今日はいい天気ですね。",
-    "kana": "今日はいい天気ですね。",
-    "meaning": "Cuaca hari ini bagus ya.",
-    "notes": "今日はいい天気ですね ({A} は {B} ですね)",
-    "subdeck": "A2.1 Bab 03",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 03",
-    "pattern": "今日はいい天気ですね"
-  },
-  {
-    "jp": "昨日はすごい雨でしたね。",
-    "id": "Kemarin hujan deras ya.",
-    "kanji": "昨日はすごい雨でしたね。",
-    "kana": "昨日はすごい雨でしたね。",
-    "meaning": "Kemarin hujan deras ya.",
-    "notes": "今日はいい天気ですね ({A} は {B} ですね)",
-    "subdeck": "A2.1 Bab 03",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 03",
-    "pattern": "今日はいい天気ですね"
-  },
-  {
-    "jp": "今も少し雨が降っています。",
-    "id": "Sekarang pun masih hujan sedikit.",
-    "kanji": "今も少し雨が降っています。",
-    "kana": "今も少し雨が降っています。",
-    "meaning": "Sekarang pun masih hujan sedikit.",
-    "notes": "V-ています ③ — Keadaan Berlangsung ({A} います)",
-    "subdeck": "A2.1 Bab 03",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 03",
-    "pattern": "V-ています ③ — Keadaan Berlangsung"
-  },
-  {
-    "jp": "雪が積もっています。",
-    "id": "Salju sedang menumpuk.",
-    "kanji": "雪が積もっています。",
-    "kana": "雪が積もっています。",
-    "meaning": "Salju sedang menumpuk.",
-    "notes": "V-ています ③ — Keadaan Berlangsung ({A} います)",
-    "subdeck": "A2.1 Bab 03",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 03",
-    "pattern": "V-ています ③ — Keadaan Berlangsung"
-  },
-  {
-    "jp": "明日は晴れるでしょう。",
-    "id": "Besok mungkin akan cerah.",
-    "kanji": "明日は晴れるでしょう。",
-    "kana": "明日は晴れるでしょう。",
-    "meaning": "Besok mungkin akan cerah.",
-    "notes": "N／ナA-／イA-い／ V-る でしょう — Mungkin ({A} でしょう)",
-    "subdeck": "A2.1 Bab 03",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 03",
-    "pattern": "N／ナA-／イA-い／ V-る でしょう — Mungkin"
-  },
-  {
-    "jp": "明日は雨でしょう。",
-    "id": "Besok mungkin hujan.",
-    "kanji": "明日は雨でしょう。",
-    "kana": "明日は雨でしょう。",
-    "meaning": "Besok mungkin hujan.",
-    "notes": "N／ナA-／イA-い／ V-る でしょう — Mungkin ({A} でしょう)",
-    "subdeck": "A2.1 Bab 03",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 03",
-    "pattern": "N／ナA-／イA-い／ V-る でしょう — Mungkin"
   },
   {
     "jp": "春は桜の花が咲きます。暖かくなります。",
@@ -11381,10 +10393,10 @@
     "kana": "春は桜の花が咲きます。暖かくなります。",
     "meaning": "Pada musim semi, bunga sakura bermekaran. Udara menjadi hangat.",
     "notes": "N に / [ナA]-に / [イA]-く なります (N に / ナA-に / イA-く + なります)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N に / [ナA]-に / [イA]-く なります"
   },
   {
@@ -11394,10 +10406,10 @@
     "kana": "夏は学校が休みになります。",
     "meaning": "Pada musim panas sekolah libur.",
     "notes": "N に / [ナA]-に / [イA]-く なります (N に / ナA-に / イA-く + なります)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N に / [ナA]-に / [イA]-く なります"
   },
   {
@@ -11407,10 +10419,10 @@
     "kana": "花が咲いて、公園がきれいに見りました。",
     "meaning": "Bunga bermekaran, taman pun menjadi indah.",
     "notes": "N に / [ナA]-に / [イA]-く なります (N に / ナA-に / イA-く + なります)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N に / [ナA]-に / [イA]-く なります"
   },
   {
@@ -11420,10 +10432,10 @@
     "kana": "Ａ： ちょっと、すずしくなりましたね。 / Ｂ： そうですね。",
     "meaning": "A: Sudah mulai dingin, ya? / B: Ya.",
     "notes": "N に / [ナA]-に / [イA]-く なります (N に / ナA-に / イA-く + なります)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N に / [ナA]-に / [イA]-く なります"
   },
   {
@@ -11433,10 +10445,10 @@
     "kana": "秋がいちばん好きです。",
     "meaning": "Saya paling suka musim gugur.",
     "notes": "いちばん [ナA]-です / [イA]-いです (いちばん + Kata Sifat + です)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "いちばん [ナA]-です / [イA]-いです"
   },
   {
@@ -11446,10 +10458,10 @@
     "kana": "Ａ： 好きな季節はいつですか？ / Ｂ： 春がいちばん好きです。",
     "meaning": "A: Musim apakah yang Anda sukai? / B: Saya paling suka musim semi.",
     "notes": "いちばん [ナA]-です / [イA]-いです (いちばん + Kata Sifat + です)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "いちばん [ナA]-です / [イA]-いです"
   },
   {
@@ -11459,10 +10471,10 @@
     "kana": "日本では、8月がいちばん暑いです。",
     "meaning": "Bulan Agustus adalah bulan terpanas di Jepang.",
     "notes": "いちばん [ナA]-です / [イA]-いです (いちばん + Kata Sifat + です)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "いちばん [ナA]-です / [イA]-いです"
   },
   {
@@ -11472,10 +10484,10 @@
     "kana": "私は暑いのが好きです。寒いのが苦手です。",
     "meaning": "Saya suka cuaca panas. Tidak tahan dengan cuaca dingin.",
     "notes": "[イA]-い のが好きです / 苦手です (イA-い + のが + 好きです / 苦手です)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "[イA]-い のが好きです / 苦手です"
   },
   {
@@ -11485,10 +10497,10 @@
     "kana": "寒いのはあまり好きじゃないです。",
     "meaning": "Saya tidak begitu suka cuaca dingin.",
     "notes": "[イA]-い のが好きです / 苦手です (イA-い + のが + 好きです / 苦手です)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "[イA]-い のが好きです / 苦手です"
   },
   {
@@ -11498,10 +10510,10 @@
     "kana": "秋が好きです。もみじの景色がきれいですから。",
     "meaning": "Saya suka musim gugur, karena pemandangan dedaunan yang memerah [momiji] sangat indah.",
     "notes": "[ナA]-ですから / [イA]-いですから (Kata Sifat + です + から)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "[ナA]-ですから / [イA]-いですから"
   },
   {
@@ -11511,10 +10523,10 @@
     "kana": "Ａ： 好きな季節はいつですか？ / Ｂ： 秋です。 / Ａ： どうしてですか？ / Ｂ： 果物がおいしいですから。",
     "meaning": "A: Musim apa yang Anda sukai? / B: Musim gugur. / A: Mengapa? / B: Karena buah-buahan terasa lebih enak.",
     "notes": "[ナA]-ですから / [イA]-いですから (Kata Sifat + です + から)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "[ナA]-ですから / [イA]-いですから"
   },
   {
@@ -11524,10 +10536,10 @@
     "kana": "暑いのが大好きですから、夏が好きです。",
     "meaning": "Saya suka musim panas, karena sangat menyukai cuaca panas.",
     "notes": "S1から、S2 (Kalimat 1 (Alasan) + から, Kalimat 2 (Akibat))",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "S1から、S2"
   },
   {
@@ -11537,10 +10549,10 @@
     "kana": "果物がおいしいですから、秋が好きです。",
     "meaning": "Saya suka musim gugur karena buah-buahan terasa lebih enak.",
     "notes": "S1から、S2 (Kalimat 1 (Alasan) + から, Kalimat 2 (Akibat))",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "S1から、S2"
   },
   {
@@ -11550,10 +10562,10 @@
     "kana": "夏休みがありますから、夏がいちばん好きです。",
     "meaning": "Saya paling suka musim panas karena ada liburan musim panas.",
     "notes": "S1から、S2 (Kalimat 1 (Alasan) + から, Kalimat 2 (Akibat))",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "S1から、S2"
   },
   {
@@ -11563,10 +10575,10 @@
     "kana": "海や山で遊ぶのも楽しいです。",
     "meaning": "Menyenangkan juga main di laut dan di gunung (serta tempat lain).",
     "notes": "N1やN2 (N1 + や + N2)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N1やN2"
   },
   {
@@ -11576,10 +10588,10 @@
     "kana": "春は、桜やチューリップなどの花が咲きます。",
     "meaning": "Pada musim semi, bunga-bunga seperti sakura, tulip, dan lain-lain bermekaran.",
     "notes": "N1やN2 (N1 + や + N2)",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N1やN2"
   },
   {
@@ -11589,10 +10601,10 @@
     "kana": "秋は果物がおいしいですよね。ぶどうとか梨とか。",
     "meaning": "Pada musim gugur buah-buahan memang enak, ya? Misalnya buah anggur, pir.",
     "notes": "N1とか (N1 + とか (+ N2 + とか))",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N1とか"
   },
   {
@@ -11602,10 +10614,10 @@
     "kana": "夏休みに、どこか旅行に行きたいですね。北海道とか。",
     "meaning": "Rasanya ingin jalan-jalan ya saat liburan musim panas nanti. Misalnya ke Hokkaido.",
     "notes": "N1とか (N1 + とか (+ N2 + とか))",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N1とか"
   },
   {
@@ -11615,115 +10627,11 @@
     "kana": "Ａ： どんなスポーツが好きですか？ / Ｂ： スキーとか、スケートとか、ウィンタースポーツが大好きです。",
     "meaning": "A: Olahraga apa yang Anda sukai? / B: Saya sangat suka olahraga musim dingin, misalnya ski, ice skating.",
     "notes": "N1とか (N1 + とか (+ N2 + とか))",
-    "subdeck": "A2.1 3",
+    "subdeck": "A2.1 Bab 03",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "3",
+    "chapter": "Bab 03",
     "pattern": "N1とか"
-  },
-  {
-    "jp": "今日はいい天気ですね。",
-    "id": "Cuaca hari ini bagus ya.",
-    "kanji": "今日はいい天気ですね。",
-    "kana": "今日はいい天気ですね。",
-    "meaning": "Cuaca hari ini bagus ya.",
-    "notes": "今日はいい天気ですね ({A} は {B} ですね)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "今日はいい天気ですね"
-  },
-  {
-    "jp": "いいお天気ですね。",
-    "id": "Cuaca yang bagus ya. (lebih sopan dengan お)",
-    "kanji": "いいお天気ですね。",
-    "kana": "いいお天気ですね。",
-    "meaning": "Cuaca yang bagus ya. (lebih sopan dengan お)",
-    "notes": "今日はいい天気ですね ({A} は {B} ですね)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "今日はいい天気ですね"
-  },
-  {
-    "jp": "昨日はすごい雨でしたね。",
-    "id": "Kemarin hujan deras ya.",
-    "kanji": "昨日はすごい雨でしたね。",
-    "kana": "昨日はすごい雨でしたね。",
-    "meaning": "Kemarin hujan deras ya.",
-    "notes": "昨日はすごい雨でしたね ({A} は {B} でしたね)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "昨日はすごい雨でしたね"
-  },
-  {
-    "jp": "昨日はとても暑かったですね。",
-    "id": "Kemarin sangat panas ya.",
-    "kanji": "昨日はとても暑かったですね。",
-    "kana": "昨日はとても暑かったですね。",
-    "meaning": "Kemarin sangat panas ya.",
-    "notes": "昨日はすごい雨でしたね ({A} は {B} でしたね)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "昨日はすごい雨でしたね"
-  },
-  {
-    "jp": "今も少し雨が降っています。",
-    "id": "Sekarang pun masih hujan sedikit.",
-    "kanji": "今も少し雨が降っています。",
-    "kana": "今も少し雨が降っています。",
-    "meaning": "Sekarang pun masih hujan sedikit.",
-    "notes": "V-ています ③ — Keadaan Cuaca Berlangsung ({A} います)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "V-ています ③ — Keadaan Cuaca Berlangsung"
-  },
-  {
-    "jp": "外は雪が降っています。",
-    "id": "Di luar sedang turun salju.",
-    "kanji": "外は雪が降っています。",
-    "kana": "外は雪が降っています。",
-    "meaning": "Di luar sedang turun salju.",
-    "notes": "V-ています ③ — Keadaan Cuaca Berlangsung ({A} います)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "V-ています ③ — Keadaan Cuaca Berlangsung"
-  },
-  {
-    "jp": "明日は晴れるでしょう。",
-    "id": "Besok mungkin akan cerah.",
-    "kanji": "明日は晴れるでしょう。",
-    "kana": "明日は晴れるでしょう。",
-    "meaning": "Besok mungkin akan cerah.",
-    "notes": "N／ナA-／イA-い／V-る でしょう — Prediksi ({A} でしょう)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "N／ナA-／イA-い／V-る でしょう — Prediksi"
-  },
-  {
-    "jp": "明日は雨でしょう。",
-    "id": "Besok mungkin hujan.",
-    "kanji": "明日は雨でしょう。",
-    "kana": "明日は雨でしょう。",
-    "meaning": "Besok mungkin hujan.",
-    "notes": "N／ナA-／イA-い／V-る でしょう — Prediksi ({A} でしょう)",
-    "subdeck": "A2.1 Bab 04",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 04",
-    "pattern": "N／ナA-／イA-い／V-る でしょう — Prediksi"
   },
   {
     "jp": "今日はいい天気ですね。",
@@ -11732,10 +10640,10 @@
     "kana": "今日はいい天気ですね。",
     "meaning": "Hari ini cuacanya cerah, ya.",
     "notes": "Sね 〈Simpati / 共感〉 (Kalimat + ね)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "Sね 〈Simpati / 共感〉"
   },
   {
@@ -11745,10 +10653,10 @@
     "kana": "Ａ： 今日はいい天気ですね。 / Ｂ： そうですね。",
     "meaning": "A: Hari ini cuacanya cerah, ya. / B: Ya, benar.",
     "notes": "Sね 〈Simpati / 共感〉 (Kalimat + ね)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "Sね 〈Simpati / 共感〉"
   },
   {
@@ -11758,50 +10666,11 @@
     "kana": "Ａ： だいぶ暖かくなりましたね。 / Ｂ： 本当ですね。",
     "meaning": "A: Udara sudah jadi hangat sekali, ya. / B: Betul sekali.",
     "notes": "Sね 〈Simpati / 共感〉 (Kalimat + ね)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "Sね 〈Simpati / 共感〉"
-  },
-  {
-    "jp": "昨日はすごい雨でしたね。",
-    "id": "Kemarin hujan deras sekali, ya.",
-    "kanji": "昨日はすごい雨でしたね。",
-    "kana": "昨日はすごい雨でしたね。",
-    "meaning": "Kemarin hujan deras sekali, ya.",
-    "notes": "Non-lampau / Lampau",
-    "subdeck": "A2.1 4",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "4",
-    "pattern": "Non-lampau / Lampau"
-  },
-  {
-    "jp": "Ａ： おはようございます。朝から暑いですね。 / Ｂ： そうですね。ゆうべも暑かったですね。",
-    "id": "A: Selamat pagi. Dari pagi sudah panas, ya. / B: Betul. Kemarin malam juga panas, ya.",
-    "kanji": "Ａ： おはようございます。朝から暑いですね。 / Ｂ： そうですね。ゆうべも暑かったですね。",
-    "kana": "Ａ： おはようございます。朝から暑いですね。 / Ｂ： そうですね。ゆうべも暑かったですね。",
-    "meaning": "A: Selamat pagi. Dari pagi sudah panas, ya. / B: Betul. Kemarin malam juga panas, ya.",
-    "notes": "Non-lampau / Lampau",
-    "subdeck": "A2.1 4",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "4",
-    "pattern": "Non-lampau / Lampau"
-  },
-  {
-    "jp": "Ａ： 毎日、よく降りますね。 / Ｂ： 本当ですね。",
-    "id": "A: Setiap hari hujan, ya. / B: Betul sekali.",
-    "kanji": "Ａ： 毎日、よく降りますね。 / Ｂ： 本当ですね。",
-    "kana": "Ａ： 毎日、よく降りますね。 / Ｂ： 本当ですね。",
-    "meaning": "A: Setiap hari hujan, ya. / B: Betul sekali.",
-    "notes": "Non-lampau / Lampau",
-    "subdeck": "A2.1 4",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "4",
-    "pattern": "Non-lampau / Lampau"
   },
   {
     "jp": "今も少し雨が降っています。",
@@ -11810,10 +10679,10 @@
     "kana": "今も少し雨が降っています。",
     "meaning": "Sekarang pun masih gerimis.",
     "notes": "V-ています ③ (V-て + います)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "V-ています ③"
   },
   {
@@ -11823,10 +10692,10 @@
     "kana": "今朝は、よく晴れていますね。",
     "meaning": "Pagi ini cerah sekali, ya.",
     "notes": "V-ています ③ (V-て + います)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "V-ています ③"
   },
   {
@@ -11836,10 +10705,10 @@
     "kana": "外は、風が吹いています。注意してください。",
     "meaning": "Hati-hati, di luar berangin.",
     "notes": "V-ています ③ (V-て + います)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "V-ています ③"
   },
   {
@@ -11849,10 +10718,10 @@
     "kana": "今日はくもっていて、あまり天気がよくないですね。",
     "meaning": "Hari ini cuaca tidak begitu baik, ya. Berawan.",
     "notes": "V-ています ③ (V-て + います)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "V-ています ③"
   },
   {
@@ -11862,10 +10731,10 @@
     "kana": "明日は晴れるでしょう。",
     "meaning": "Besok cuaca (akan) cerah.",
     "notes": "N / [ナA]- / [イA]-い / V-る でしょう (Kata Benda / Kata Sifat / Kata Kerja Kamus + でしょう)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "N / [ナA]- / [イA]-い / V-る でしょう"
   },
   {
@@ -11875,10 +10744,10 @@
     "kana": "明日は晴れでしょう。",
     "meaning": "Besok cuaca (pasti) cerah.",
     "notes": "N / [ナA]- / [イA]-い / V-る でしょう (Kata Benda / Kata Sifat / Kata Kerja Kamus + でしょう)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "N / [ナA]- / [イA]-い / V-る でしょう"
   },
   {
@@ -11888,10 +10757,10 @@
     "kana": "明日も寒いでしょう。",
     "meaning": "Besok pun udara (kemungkinan) akan dingin.",
     "notes": "N / [ナA]- / [イA]-い / V-る でしょう (Kata Benda / Kata Sifat / Kata Kerja Kamus + でしょう)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "N / [ナA]- / [イA]-い / V-る でしょう"
   },
   {
@@ -11901,89 +10770,11 @@
     "kana": "雨は、今日の夕方にはやむでしょう。",
     "meaning": "Hujan (diperkirakan) akan reda sore ini.",
     "notes": "N / [ナA]- / [イA]-い / V-る でしょう (Kata Benda / Kata Sifat / Kata Kerja Kamus + でしょう)",
-    "subdeck": "A2.1 4",
+    "subdeck": "A2.1 Bab 04",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "4",
+    "chapter": "Bab 04",
     "pattern": "N / [ナA]- / [イA]-い / V-る でしょう"
-  },
-  {
-    "jp": "この町はにぎやかで便利です。",
-    "id": "Kota ini ramai dan praktis. (ナA+ナA)",
-    "kanji": "この町はにぎやかで便利です。",
-    "kana": "この町はにぎやかで便利です。",
-    "meaning": "Kota ini ramai dan praktis. (ナA+ナA)",
-    "notes": "Nで、〜 / ナA-で、〜 / イA-くて、〜 — Penghubung Sifat ({A} で {B} / {C} → {D} {E})",
-    "subdeck": "A2.1 Bab 05",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 05",
-    "pattern": "Nで、〜 / ナA-で、〜 / イA-くて、〜 — Penghubung Sifat"
-  },
-  {
-    "jp": "この店は安くておいしいです。",
-    "id": "Toko ini murah dan enak. (イA+イA)",
-    "kanji": "この店は安くておいしいです。",
-    "kana": "この店は安くておいしいです。",
-    "meaning": "Toko ini murah dan enak. (イA+イA)",
-    "notes": "Nで、〜 / ナA-で、〜 / イA-くて、〜 — Penghubung Sifat ({A} で {B} / {C} → {D} {E})",
-    "subdeck": "A2.1 Bab 05",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 05",
-    "pattern": "Nで、〜 / ナA-で、〜 / イA-くて、〜 — Penghubung Sifat"
-  },
-  {
-    "jp": "場所は不便だけど、きれいですよ。",
-    "id": "Tempatnya tidak praktis, tapi bersih/indah lho.",
-    "kanji": "場所は不便だけど、きれいですよ。",
-    "kana": "場所は不便だけど、きれいですよ。",
-    "meaning": "Tempatnya tidak praktis, tapi bersih/indah lho.",
-    "notes": "Nだ／ナA-だ／イA-い けど、〜 — ... tapi ... ({A} けど、{B} / {C} けど、{D})",
-    "subdeck": "A2.1 Bab 05",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 05",
-    "pattern": "Nだ／ナA-だ／イA-い けど、〜 — ... tapi ..."
-  },
-  {
-    "jp": "この町は静かだけど、ちょっと遠いです。",
-    "id": "Kota ini tenang, tapi agak jauh.",
-    "kanji": "この町は静かだけど、ちょっと遠いです。",
-    "kana": "この町は静かだけど、ちょっと遠いです。",
-    "meaning": "Kota ini tenang, tapi agak jauh.",
-    "notes": "Nだ／ナA-だ／イA-い けど、〜 — ... tapi ... ({A} けど、{B} / {C} けど、{D})",
-    "subdeck": "A2.1 Bab 05",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 05",
-    "pattern": "Nだ／ナA-だ／イA-い けど、〜 — ... tapi ..."
-  },
-  {
-    "jp": "一年中、いろいろな花を見ることができます。",
-    "id": "Sepanjang tahun, Anda dapat melihat berbagai macam bunga.",
-    "kanji": "一年中、いろいろな花を見ることができます。",
-    "kana": "一年中、いろいろな花を見ることができます。",
-    "meaning": "Sepanjang tahun, Anda dapat melihat berbagai macam bunga.",
-    "notes": "V-ることができます — Dapat Melakukan ({A} ことができます)",
-    "subdeck": "A2.1 Bab 05",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 05",
-    "pattern": "V-ることができます — Dapat Melakukan"
-  },
-  {
-    "jp": "この公園でジョギングをすることができます。",
-    "id": "Anda dapat jogging di taman ini.",
-    "kanji": "この公園でジョギングをすることができます。",
-    "kana": "この公園でジョギングをすることができます。",
-    "meaning": "Anda dapat jogging di taman ini.",
-    "notes": "V-ることができます — Dapat Melakukan ({A} ことができます)",
-    "subdeck": "A2.1 Bab 05",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 05",
-    "pattern": "V-ることができます — Dapat Melakukan"
   },
   {
     "jp": "この町は、とてもにぎやかで、便利です。",
@@ -11992,10 +10783,10 @@
     "kana": "この町は、とてもにぎやかで、便利です。",
     "meaning": "Kota ini sangat ramai dan praktis.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ (Kata Benda / Kata Sifat-ナ で, ～ ATAU Kata Sifat-イ くて, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～"
   },
   {
@@ -12005,10 +10796,10 @@
     "kana": "ここは田舎で、のんびりしています。",
     "meaning": "Di sini adalah kampung dan semuanya santai.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ (Kata Benda / Kata Sifat-ナ で, ～ ATAU Kata Sifat-イ くて, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～"
   },
   {
@@ -12018,10 +10809,10 @@
     "kana": "この辺は緑が多くて、静かでいいですね。",
     "meaning": "Di sekitar sini sangat asri, sepi, dan menyenangkan, ya.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ (Kata Benda / Kata Sifat-ナ で, ～ ATAU Kata Sifat-イ くて, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～"
   },
   {
@@ -12031,10 +10822,10 @@
     "kana": "この町はバスが少なくて、ちょっと不便です。",
     "meaning": "Kota ini jumlah busnya sedikit, agak kurang praktis.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ (Kata Benda / Kata Sifat-ナ で, ～ ATAU Kata Sifat-イ くて, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～"
   },
   {
@@ -12044,10 +10835,10 @@
     "kana": "たちばな公園は、場所は不便だけど、きれいですよ。",
     "meaning": "Lokasi Taman Tachibana agak kurang praktis, tapi indah, lho.",
     "notes": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～ (Kata Benda / Kata Sifat-ナ + だけど, ～ ATAU Kata Sifat-イ + けど, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～"
   },
   {
@@ -12057,10 +10848,10 @@
     "kana": "都会だけど、緑が多いですね。",
     "meaning": "Ini kota besar, tapi sangat asri, ya?",
     "notes": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～ (Kata Benda / Kata Sifat-ナ + だけど, ～ ATAU Kata Sifat-イ + けど, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～"
   },
   {
@@ -12070,10 +10861,10 @@
     "kana": "この辺りは静かだけど、ちょっと不便です。",
     "meaning": "Di sekitar sini memang tenang, tapi agak kurang praktis.",
     "notes": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～ (Kata Benda / Kata Sifat-ナ + だけど, ～ ATAU Kata Sifat-イ + けど, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～"
   },
   {
@@ -12083,10 +10874,10 @@
     "kana": "ここからちょっと遠いけど、バスがあります。",
     "meaning": "Ada bus dari sini, tapi tempatnya agak jauh.",
     "notes": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～ (Kata Benda / Kata Sifat-ナ + だけど, ～ ATAU Kata Sifat-イ + けど, ～)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "N だけど、～ / [ナA]-だけど、～ / [イA]-い けど、～"
   },
   {
@@ -12096,10 +10887,10 @@
     "kana": "一年中、いろいろな花を見ることができます。",
     "meaning": "Kita bisa melihat berbagai bunga sepanjang tahun.",
     "notes": "V-ることができます (V-る (Kamus) + ことが + できます)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "V-ることができます"
   },
   {
@@ -12109,10 +10900,10 @@
     "kana": "この店では、地元の料理を食べることができます。",
     "meaning": "Pada restoran ini kita bisa menyantap masakan daerah setempat.",
     "notes": "V-ることができます (V-る (Kamus) + ことが + できます)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "V-ることができます"
   },
   {
@@ -12122,89 +10913,11 @@
     "kana": "丘の上から海と町を見渡すことができます。",
     "meaning": "Kita dapat memandang laut dan kota dari atas bukit.",
     "notes": "V-ることができます (V-る (Kamus) + ことが + できます)",
-    "subdeck": "A2.1 5",
+    "subdeck": "A2.1 Bab 05",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "5",
+    "chapter": "Bab 05",
     "pattern": "V-ることができます"
-  },
-  {
-    "jp": "マルイチデパートに行きたいんですが…。",
-    "id": "Saya mau pergi ke Departemen Store Maruichi (sebenarnya)...",
-    "kanji": "マルイチデパートに行きたいんですが…。",
-    "kana": "マルイチデパートに行きたいんですが…。",
-    "meaning": "Saya mau pergi ke Departemen Store Maruichi (sebenarnya)...",
-    "notes": "Nに行きたいんですが… (N ni ikitai n desu ga…) — Saya Mau Pergi ke N ({A} に 行きたいんですが、{B})",
-    "subdeck": "A2.1 Bab 06",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 06",
-    "pattern": "Nに行きたいんですが… (N ni ikitai n desu ga…) — Saya Mau Pergi ke N"
-  },
-  {
-    "jp": "郵便局に行きたいんですが、どうやって行きますか？",
-    "id": "Saya mau pergi ke kantor pos, bagaimana cara perginya?",
-    "kanji": "郵便局に行きたいんですが、どうやって行きますか？",
-    "kana": "郵便局に行きたいんですが、どうやって行きますか？",
-    "meaning": "Saya mau pergi ke kantor pos, bagaimana cara perginya?",
-    "notes": "Nに行きたいんですが… (N ni ikitai n desu ga…) — Saya Mau Pergi ke N ({A} に 行きたいんですが、{B})",
-    "subdeck": "A2.1 Bab 06",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 06",
-    "pattern": "Nに行きたいんですが… (N ni ikitai n desu ga…) — Saya Mau Pergi ke N"
-  },
-  {
-    "jp": "まっすぐ行って、左に曲がってください。",
-    "id": "Lurus terus, lalu belok kiri.",
-    "kanji": "まっすぐ行って、左に曲がってください。",
-    "kana": "まっすぐ行って、左に曲がってください。",
-    "meaning": "Lurus terus, lalu belok kiri.",
-    "notes": "V-て、〜 — Instruksi / Petunjuk Arah ({A} {B})",
-    "subdeck": "A2.1 Bab 06",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 06",
-    "pattern": "V-て、〜 — Instruksi / Petunjuk Arah"
-  },
-  {
-    "jp": "この道をまっすぐ行って、2つ目の信号を右に曲がってください。",
-    "id": "Jalan lurus di jalan ini, lalu belok kanan di lampu lalu lintas yang ke-2.",
-    "kanji": "この道をまっすぐ行って、2つ目の信号を右に曲がってください。",
-    "kana": "この道をまっすぐ行って、2つ目の信号を右に曲がってください。",
-    "meaning": "Jalan lurus di jalan ini, lalu belok kanan di lampu lalu lintas yang ke-2.",
-    "notes": "V-て、〜 — Instruksi / Petunjuk Arah ({A} {B})",
-    "subdeck": "A2.1 Bab 06",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 06",
-    "pattern": "V-て、〜 — Instruksi / Petunjuk Arah"
-  },
-  {
-    "jp": "1つ目じゃなくて、2つ目です。",
-    "id": "Bukan yang pertama, tapi yang kedua.",
-    "kanji": "1つ目じゃなくて、2つ目です。",
-    "kana": "1つ目じゃなくて、2つ目です。",
-    "meaning": "Bukan yang pertama, tapi yang kedua.",
-    "notes": "N1じゃなくて、N2 (N1 janakute, N2) — Bukan N1, tapi N2 ({A} じゃなくて、{B})",
-    "subdeck": "A2.1 Bab 06",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 06",
-    "pattern": "N1じゃなくて、N2 (N1 janakute, N2) — Bukan N1, tapi N2"
-  },
-  {
-    "jp": "右じゃなくて、左です。",
-    "id": "Bukan kanan, tapi kiri.",
-    "kanji": "右じゃなくて、左です。",
-    "kana": "右じゃなくて、左です。",
-    "meaning": "Bukan kanan, tapi kiri.",
-    "notes": "N1じゃなくて、N2 (N1 janakute, N2) — Bukan N1, tapi N2 ({A} じゃなくて、{B})",
-    "subdeck": "A2.1 Bab 06",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 06",
-    "pattern": "N1じゃなくて、N2 (N1 janakute, N2) — Bukan N1, tapi N2"
   },
   {
     "jp": "マルイチデパートに行きたいんですが…。",
@@ -12213,10 +10926,10 @@
     "kana": "マルイチデパートに行きたいんですが…。",
     "meaning": "Saya ingin pergi ke toserba Maruichi...",
     "notes": "Ｎに行きたいんですが… (Tempat (N) + に行きたいんですが…)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "Ｎに行きたいんですが…"
   },
   {
@@ -12226,10 +10939,10 @@
     "kana": "駅はどこですか？",
     "meaning": "Di manakah stasiun?",
     "notes": "Ｎに行きたいんですが… (Tempat (N) + に行きたいんですが…)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "Ｎに行きたいんですが…"
   },
   {
@@ -12239,10 +10952,10 @@
     "kana": "駅は、どう行ったらいいですか？",
     "meaning": "Bagaimana caranya menuju ke stasiun?",
     "notes": "Ｎに行きたいんですが… (Tempat (N) + に行きたいんですが…)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "Ｎに行きたいんですが…"
   },
   {
@@ -12252,10 +10965,10 @@
     "kana": "駅に行きたいんですが…。",
     "meaning": "Saya ingin pergi ke stasiun...",
     "notes": "Ｎに行きたいんですが… (Tempat (N) + に行きたいんですが…)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "Ｎに行きたいんですが…"
   },
   {
@@ -12265,10 +10978,10 @@
     "kana": "この道をまっすぐ行って、2つ目の信号を左に曲がってください。",
     "meaning": "Dari jalan ini lurus terus, lalu belok kiri di lampu lalu lintas kedua.",
     "notes": "V-て、～ (V-て, ～)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "V-て、～"
   },
   {
@@ -12278,10 +10991,10 @@
     "kana": "マルイチデパートは、あの信号を右に曲がって、そのあと、ずっとまっすぐですよ。",
     "meaning": "Untuk mencapai toserba Maruichi, belok kanan di lampu lalu lintas itu, setelah itu lurus saja.",
     "notes": "V-て、～ (V-て, ～)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "V-て、～"
   },
   {
@@ -12291,10 +11004,10 @@
     "kana": "科学博物館は、ここをまっすぐ行って、橋を渡って、すぐ右に曲がったところにあります。",
     "meaning": "Untuk mencapai museum sains, dari sini lurus terus, seberangi jembatan, dan museumnya berada tepat setelah Anda berbelok kanan.",
     "notes": "V-て、～ (V-て, ～)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "V-て、～"
   },
   {
@@ -12304,10 +11017,10 @@
     "kana": "Ａ： 家はどの辺ですか？ / Ｂ： 小島高校の近くです。 / Ａ： もうすぐ小島高校だけど…。 / Ｂ： この先に、白くて大きな家があります。その角を右に入ってください。",
     "meaning": "A: Rumahmu di daerah mana? / B: Dekat SMA Kojima. / A: Sebentar lagi kita sampai di SMA Kojima... / B: Di depan ada rumah putih yang besar. Tolong belok kanan di tikungan itu.",
     "notes": "V-て、～ (V-て, ～)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "V-て、～"
   },
   {
@@ -12317,10 +11030,10 @@
     "kana": "1つ目じゃなくて、2つ目です。",
     "meaning": "Bukan yang pertama, tapi yang kedua.",
     "notes": "N1じゃなくて、N2 (N1 + じゃなくて + N2)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "N1じゃなくて、N2"
   },
   {
@@ -12330,115 +11043,11 @@
     "kana": "Ａ： すみません。博物館はどこですか？ / Ｂ： 博物館？ 市立博物館ですか？ / Ａ： いいえ、市立博物館じゃなくて、科学博物館です。",
     "meaning": "A: Permisi. Museum ada di mana, ya? / B: Museum? Apakah maksudnya museum kota? / A: Tidak. Maksud saya bukan museum kota, tetapi museum sains.",
     "notes": "N1じゃなくて、N2 (N1 + じゃなくて + N2)",
-    "subdeck": "A2.1 6",
+    "subdeck": "A2.1 Bab 06",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "6",
+    "chapter": "Bab 06",
     "pattern": "N1じゃなくて、N2"
-  },
-  {
-    "jp": "6時はどうですか？",
-    "id": "Bagaimana kalau jam 6?",
-    "kanji": "6時はどうですか？",
-    "kana": "6時はどうですか？",
-    "meaning": "Bagaimana kalau jam 6?",
-    "notes": "Nはどうですか？ — Bagaimana dengan N? ({A} は どうですか？)",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Nはどうですか？ — Bagaimana dengan N?"
-  },
-  {
-    "jp": "日曜日はどうですか？",
-    "id": "Bagaimana kalau hari Minggu?",
-    "kanji": "日曜日はどうですか？",
-    "kana": "日曜日はどうですか？",
-    "meaning": "Bagaimana kalau hari Minggu?",
-    "notes": "Nはどうですか？ — Bagaimana dengan N? ({A} は どうですか？)",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Nはどうですか？ — Bagaimana dengan N?"
-  },
-  {
-    "jp": "6時半でもいいですか？",
-    "id": "Apakah jam 6.30 juga boleh?",
-    "kanji": "6時半でもいいですか？",
-    "kana": "6時半でもいいですか？",
-    "meaning": "Apakah jam 6.30 juga boleh?",
-    "notes": "Nでもいいですか？ — Boleh N juga? ({A} でも いいですか？)",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Nでもいいですか？ — Boleh N juga?"
-  },
-  {
-    "jp": "ここでもいいですか？",
-    "id": "Apakah di sini juga boleh?",
-    "kanji": "ここでもいいですか？",
-    "kana": "ここでもいいですか？",
-    "meaning": "Apakah di sini juga boleh?",
-    "notes": "Nでもいいですか？ — Boleh N juga? ({A} でも いいですか？)",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Nでもいいですか？ — Boleh N juga?"
-  },
-  {
-    "jp": "事故で電車が止まりました。",
-    "id": "Kereta berhenti karena kecelakaan.",
-    "kanji": "事故で電車が止まりました。",
-    "kana": "事故で電車が止まりました。",
-    "meaning": "Kereta berhenti karena kecelakaan.",
-    "notes": "Nで、〜／V-て、〜 ({A} で、{B} / {C}、{D})",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Nで、〜／V-て、〜"
-  },
-  {
-    "jp": "寝坊して、今、起きました。",
-    "id": "Karena kesiangan, saya baru bangun sekarang.",
-    "kanji": "寝坊して、今、起きました。",
-    "kana": "寝坊して、今、起きました。",
-    "meaning": "Karena kesiangan, saya baru bangun sekarang.",
-    "notes": "Nで、〜／V-て、〜 ({A} で、{B} / {C}、{D})",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Nで、〜／V-て、〜"
-  },
-  {
-    "jp": "大変でしたね。",
-    "id": "Itu berat ya. (simpati)",
-    "kanji": "大変でしたね。",
-    "kana": "大変でしたね。",
-    "meaning": "Itu berat ya. (simpati)",
-    "notes": "Sね — Simpati / Empati ({A} ね)",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Sね — Simpati / Empati"
-  },
-  {
-    "jp": "遅くなってすみませんね。",
-    "id": "Maaf terlambat ya. (dengan rasa bersalah)",
-    "kanji": "遅くなってすみませんね。",
-    "kana": "遅くなってすみませんね。",
-    "meaning": "Maaf terlambat ya. (dengan rasa bersalah)",
-    "notes": "Sね — Simpati / Empati ({A} ね)",
-    "subdeck": "A2.1 Bab 07",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 07",
-    "pattern": "Sね — Simpati / Empati"
   },
   {
     "jp": "6時はどうですか？",
@@ -12447,10 +11056,10 @@
     "kana": "6時はどうですか？",
     "meaning": "Bagaimana kalau pukul 6:00?",
     "notes": "Nはどうですか？ (Kata Benda (Waktu/Tempat) + はどうですか？)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "Nはどうですか？"
   },
   {
@@ -12460,10 +11069,10 @@
     "kana": "Ａ： 明日の待ち合わせ、どうしますか？ / Ｂ： ホテルのロビーはどうですか？ / Ａ： わかりました。ロビーですね。",
     "meaning": "A: Bagaimana dengan janji bertemu besok? / B: Bagaimana kalau bertemu di lobi hotel? / A: Baik. Lobi hotel, ya.",
     "notes": "Nはどうですか？ (Kata Benda (Waktu/Tempat) + はどうですか？)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "Nはどうですか？"
   },
   {
@@ -12473,10 +11082,10 @@
     "kana": "6時半でもいいですか？",
     "meaning": "Bagaimana kalau pukul 6:30?",
     "notes": "Nでもいいですか？ (Kata Benda (Waktu/Tempat) + でもいいですか？)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "Nでもいいですか？"
   },
   {
@@ -12486,10 +11095,10 @@
     "kana": "Ａ： 明日の待ち合わせ、「平和の鳥」の像の前はどうですか？ / Ｂ： ちょっとわかりません。駅の改札でもいいですか？ / Ａ： いいですよ。",
     "meaning": "A: Untuk janji bertemu besok, bagaimana kalau kita bertemu di depan patung Heiwa no Tori? / B: Saya tidak tahu tempat itu. Bagaimana kalau kita bertemu di area gerbang tiket stasiun? / A: Baik.",
     "notes": "Nでもいいですか？ (Kata Benda (Waktu/Tempat) + でもいいですか？)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "Nでもいいですか？"
   },
   {
@@ -12499,10 +11108,10 @@
     "kana": "事故で電車が止まりました。",
     "meaning": "Kereta berhenti karena kecelakaan.",
     "notes": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉 (Kata Benda + で, ～ ATAU Kata Kerja-て, ～)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉"
   },
   {
@@ -12512,10 +11121,10 @@
     "kana": "ねぼうして、今、起きました。",
     "meaning": "Saya baru saja bangun, karena bangun kesiangan.",
     "notes": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉 (Kata Benda + で, ～ ATAU Kata Kerja-て, ～)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉"
   },
   {
@@ -12525,10 +11134,10 @@
     "kana": "渋滞で、30分ぐらい遅れます。",
     "meaning": "Saya akan terlambat sekitar 30 menit karena macet.",
     "notes": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉 (Kata Benda + で, ～ ATAU Kata Kerja-て, ～)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉"
   },
   {
@@ -12538,141 +11147,11 @@
     "kana": "道に迷って、ちょっと遅れます。",
     "meaning": "Saya datang agak terlambat karena tersesat di jalan.",
     "notes": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉 (Kata Benda + で, ～ ATAU Kata Kerja-て, ～)",
-    "subdeck": "A2.1 7",
+    "subdeck": "A2.1 Bab 07",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "7",
+    "chapter": "Bab 07",
     "pattern": "N で、～ / V-て、～ 〈penyebab / alasan / 原因・理由〉"
-  },
-  {
-    "jp": "新しいアウトレットモール、もう行きましたか？",
-    "id": "Apakah sudah pergi ke outlet mall yang baru?",
-    "kanji": "新しいアウトレットモール、もう行きましたか？",
-    "kana": "新しいアウトレットモール、もう行きましたか？",
-    "meaning": "Apakah sudah pergi ke outlet mall yang baru?",
-    "notes": "もうV-ましたか？ — Sudah ...? (もう {A} か？)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "もうV-ましたか？ — Sudah ...?"
-  },
-  {
-    "jp": "もう昼ご飯を食べましたか？",
-    "id": "Apakah sudah makan siang?",
-    "kanji": "もう昼ご飯を食べましたか？",
-    "kana": "もう昼ご飯を食べましたか？",
-    "meaning": "Apakah sudah makan siang?",
-    "notes": "もうV-ましたか？ — Sudah ...? (もう {A} か？)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "もうV-ましたか？ — Sudah ...?"
-  },
-  {
-    "jp": "プロレスを見たことがありますか？",
-    "id": "Apakah pernah menonton gulat profesional?",
-    "kanji": "プロレスを見たことがありますか？",
-    "kana": "プロレスを見たことがありますか？",
-    "meaning": "Apakah pernah menonton gulat profesional?",
-    "notes": "V-たことがあります — Pernah ... ({A} ことがあります)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "V-たことがあります — Pernah ..."
-  },
-  {
-    "jp": "すしを食べたことがあります。",
-    "id": "Saya pernah makan sushi.",
-    "kanji": "すしを食べたことがあります。",
-    "kana": "すしを食べたことがあります。",
-    "meaning": "Saya pernah makan sushi.",
-    "notes": "V-たことがあります — Pernah ... ({A} ことがあります)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "V-たことがあります — Pernah ..."
-  },
-  {
-    "jp": "いっしょに食べに行きませんか？",
-    "id": "Bagaimana kalau pergi makan bersama?",
-    "kanji": "いっしょに食べに行きませんか？",
-    "kana": "いっしょに食べに行きませんか？",
-    "meaning": "Bagaimana kalau pergi makan bersama?",
-    "notes": "V-に行きませんか？ — Mau Pergi ...? ({A} に行きませんか？)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "V-に行きませんか？ — Mau Pergi ...?"
-  },
-  {
-    "jp": "映画を見に行きませんか？",
-    "id": "Bagaimana kalau pergi menonton film?",
-    "kanji": "映画を見に行きませんか？",
-    "kana": "映画を見に行きませんか？",
-    "meaning": "Bagaimana kalau pergi menonton film?",
-    "notes": "V-に行きませんか？ — Mau Pergi ...? ({A} に行きませんか？)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "V-に行きませんか？ — Mau Pergi ...?"
-  },
-  {
-    "jp": "食事の前にお金をおろしたいです。",
-    "id": "Saya ingin mengambil uang sebelum makan.",
-    "kanji": "食事の前にお金をおろしたいです。",
-    "kana": "食事の前にお金をおろしたいです。",
-    "meaning": "Saya ingin mengambil uang sebelum makan.",
-    "notes": "Nの前に／あとで — Sebelum / Sesudah N ({A} の前に / {B} のあとで)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "Nの前に／あとで — Sebelum / Sesudah N"
-  },
-  {
-    "jp": "買い物のあとで、ゲームコーナーに行きませんか？",
-    "id": "Setelah belanja, bagaimana kalau pergi ke sudut game?",
-    "kanji": "買い物のあとで、ゲームコーナーに行きませんか？",
-    "kana": "買い物のあとで、ゲームコーナーに行きませんか？",
-    "meaning": "Setelah belanja, bagaimana kalau pergi ke sudut game?",
-    "notes": "Nの前に／あとで — Sebelum / Sesudah N ({A} の前に / {B} のあとで)",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "Nの前に／あとで — Sebelum / Sesudah N"
-  },
-  {
-    "jp": "ジョギングシューズを買いたいんですが…。",
-    "id": "Saya mau membeli sepatu jogging (sebenarnya)...",
-    "kanji": "ジョギングシューズを買いたいんですが…。",
-    "kana": "ジョギングシューズを買いたいんですが…。",
-    "meaning": "Saya mau membeli sepatu jogging (sebenarnya)...",
-    "notes": "V-たいんですが… (V-tai n desu ga…) — Saya Mau ... ({A} たいんですが、{B})",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "V-たいんですが… (V-tai n desu ga…) — Saya Mau ..."
-  },
-  {
-    "jp": "新しいスマホを買いたいんですが、何がおすすめですか？",
-    "id": "Saya mau membeli smartphone baru, apa rekomendasinya?",
-    "kanji": "新しいスマホを買いたいんですが、何がおすすめですか？",
-    "kana": "新しいスマホを買いたいんですが、何がおすすめですか？",
-    "meaning": "Saya mau membeli smartphone baru, apa rekomendasinya?",
-    "notes": "V-たいんですが… (V-tai n desu ga…) — Saya Mau ... ({A} たいんですが、{B})",
-    "subdeck": "A2.1 Bab 08",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 08",
-    "pattern": "V-たいんですが… (V-tai n desu ga…) — Saya Mau ..."
   },
   {
     "jp": "新しいアウトレットモール、もう行きましたか？",
@@ -12681,10 +11160,10 @@
     "kana": "新しいアウトレットモール、もう行きましたか？",
     "meaning": "Apakah Anda sudah pergi ke outlet mall yang baru itu?",
     "notes": "もう V-ましたか (もう + V-ました + か)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "もう V-ましたか"
   },
   {
@@ -12694,10 +11173,10 @@
     "kana": "ポートタワー、もう登りましたか？",
     "meaning": "Apakah Anda sudah naik ke Port Tower?",
     "notes": "もう V-ましたか (もう + V-ました + か)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "もう V-ましたか"
   },
   {
@@ -12707,10 +11186,10 @@
     "kana": "Ａ： もう、この町のいろいろなところに行きましたか？ / Ｂ： はい、博物館とお城に行きました。でも、動物園はまだです。",
     "meaning": "A: Apakah Anda sudah mengunjungi berbagai tempat di kota ini? / B: Ya, saya sudah pergi ke museum dan kastil. Tapi belum ke kebun binatang.",
     "notes": "もう V-ましたか (もう + V-ました + か)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "もう V-ましたか"
   },
   {
@@ -12720,10 +11199,10 @@
     "kana": "Ａ： プロレスを見たことがありますか？ / Ｂ： いいえ、見たことないです。",
     "meaning": "A: Apakah Anda pernah menonton gulat profesional? / B: Tidak, saya belum pernah.",
     "notes": "V-たことがあります (V-た (Bentuk Lampau) + ことが + あります)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-たことがあります"
   },
   {
@@ -12733,10 +11212,10 @@
     "kana": "Ａ： あそこのアジアレストラン、行ったことある？ / Ｂ： はい、一度あります。 / Ｃ： 私は、ありません。",
     "meaning": "A: Apakah kamu pernah pergi ke Restoran Asia di sana itu? / B: Ya, pernah satu kali. / C: Saya tidak pernah.",
     "notes": "V-たことがあります (V-た (Bentuk Lampau) + ことが + あります)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-たことがあります"
   },
   {
@@ -12746,10 +11225,10 @@
     "kana": "いっしょに食べに行きませんか？",
     "meaning": "Maukah Anda pergi makan bersama?",
     "notes": "V-に行きませんか？ (V-ます (Coret 'masu') + に + 行きませんか？)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-に行きませんか？"
   },
   {
@@ -12759,10 +11238,10 @@
     "kana": "Ａ： プロレス、いっしょに見に行きませんか？ / Ｂ： いいですね。行きましょう。",
     "meaning": "A: Maukah Anda menonton gulat profesional bersama? / B: Wah menarik. Ayo!",
     "notes": "V-に行きませんか？ (V-ます (Coret 'masu') + に + 行きませんか？)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-に行きませんか？"
   },
   {
@@ -12772,10 +11251,10 @@
     "kana": "Ａ： 今度、映画見に行かない？ / Ｂ： ぜひ。",
     "meaning": "A: Maukah kamu menonton film bersama? / B: Pastinya.",
     "notes": "V-に行きませんか？ (V-ます (Coret 'masu') + に + 行きませんか？)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-に行きませんか？"
   },
   {
@@ -12785,10 +11264,10 @@
     "kana": "食事の前に、お金をおろしたいんですが…。",
     "meaning": "Saya ingin mengambil uang sebelum kita makan...",
     "notes": "Nの前（まえ）に、～ / Ｎのあと（で）、～ (Kata Benda + の前に / のあと(で) + , ～)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "Nの前（まえ）に、～ / Ｎのあと（で）、～"
   },
   {
@@ -12798,10 +11277,10 @@
     "kana": "買い物のあとで、ゲームコーナーに行きませんか？",
     "meaning": "Maukah pergi ke game corner setelah berbelanja?",
     "notes": "Nの前（まえ）に、～ / Ｎのあと（で）、～ (Kata Benda + の前に / のあと(で) + , ～)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "Nの前（まえ）に、～ / Ｎのあと（で）、～"
   },
   {
@@ -12811,10 +11290,10 @@
     "kana": "映画の前に、カフェでお茶をしましょう。",
     "meaning": "Ayo kita minum teh di kafe dulu sebelum nonton.",
     "notes": "Nの前（まえ）に、～ / Ｎのあと（で）、～ (Kata Benda + の前に / のあと(で) + , ～)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "Nの前（まえ）に、～ / Ｎのあと（で）、～"
   },
   {
@@ -12824,10 +11303,10 @@
     "kana": "仕事のあとで、みんなでボウリングに行きませんか？",
     "meaning": "Maukah kamu bermain boling bersama teman-teman setelah bekerja?",
     "notes": "Nの前（まえ）に、～ / Ｎのあと（で）、～ (Kata Benda + の前に / のあと(で) + , ～)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "Nの前（まえ）に、～ / Ｎのあと（で）、～"
   },
   {
@@ -12837,10 +11316,10 @@
     "kana": "ジョギングシューズを買いたいんですが…。",
     "meaning": "Saya ingin membeli sepatu joging...",
     "notes": "V-たいんですが… (V-ます (Coret 'masu') + たいんですが…)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-たいんですが…"
   },
   {
@@ -12850,10 +11329,10 @@
     "kana": "Ａ： ちょっと休みたいんですが…。 / Ｂ： じゃあ、あそこのカフェに入りましょう。",
     "meaning": "A: Saya ingin istirahat sebentar... / B: Oh, kalau begitu ayo kita masuk ke kafe itu.",
     "notes": "V-たいんですが… (V-ます (Coret 'masu') + たいんですが…)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-たいんですが…"
   },
   {
@@ -12863,141 +11342,11 @@
     "kana": "Tシャツを買いたいんですが、あのお店、見てもいいですか？",
     "meaning": "Saya ingin membeli kaus, boleh saya [mampir] ke toko itu?",
     "notes": "V-たいんですが… (V-ます (Coret 'masu') + たいんですが…)",
-    "subdeck": "A2.1 8",
+    "subdeck": "A2.1 Bab 08",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "8",
+    "chapter": "Bab 08",
     "pattern": "V-たいんですが…"
-  },
-  {
-    "jp": "アニメで日本語を勉強しました。",
-    "id": "Saya belajar bahasa Jepang dengan anime.",
-    "kanji": "アニメで日本語を勉強しました。",
-    "kana": "アニメで日本語を勉強しました。",
-    "meaning": "Saya belajar bahasa Jepang dengan anime.",
-    "notes": "Nで — Dengan / Menggunakan ({A} で {B})",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "Nで — Dengan / Menggunakan"
-  },
-  {
-    "jp": "インターネットで調べました。",
-    "id": "Saya mencari di internet.",
-    "kanji": "インターネットで調べました。",
-    "kana": "インターネットで調べました。",
-    "meaning": "Saya mencari di internet.",
-    "notes": "Nで — Dengan / Menggunakan ({A} で {B})",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "Nで — Dengan / Menggunakan"
-  },
-  {
-    "jp": "日本語は文字が難しいです。",
-    "id": "Bahasa Jepang memiliki huruf yang sulit (hurufnya sulit).",
-    "kanji": "日本語は文字が難しいです。",
-    "kana": "日本語は文字が難しいです。",
-    "meaning": "Bahasa Jepang memiliki huruf yang sulit (hurufnya sulit).",
-    "notes": "N1はN2が 〜です — N1 memiliki N2 yang ... ({A} は {B} が {C} です)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "N1はN2が 〜です — N1 memiliki N2 yang ..."
-  },
-  {
-    "jp": "この映画はストーリーが面白いです。",
-    "id": "Film ini memiliki cerita yang menarik.",
-    "kanji": "この映画はストーリーが面白いです。",
-    "kana": "この映画はストーリーが面白いです。",
-    "meaning": "Film ini memiliki cerita yang menarik.",
-    "notes": "N1はN2が 〜です — N1 memiliki N2 yang ... ({A} は {B} が {C} です)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "N1はN2が 〜です — N1 memiliki N2 yang ..."
-  },
-  {
-    "jp": "日本語は話すのが大変です。",
-    "id": "(Kalau) bahasa Jepang, berbicara itu sulit/berat.",
-    "kanji": "日本語は話すのが大変です。",
-    "kana": "日本語は話すのが大変です。",
-    "meaning": "(Kalau) bahasa Jepang, berbicara itu sulit/berat.",
-    "notes": "NはV-るのが 〜です — Melakukan N itu ... ({A} は {B} のが {C} です)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "NはV-るのが 〜です — Melakukan N itu ..."
-  },
-  {
-    "jp": "日本語は読むのが少し難しいです。",
-    "id": "(Kalau) bahasa Jepang, membaca itu agak sulit.",
-    "kanji": "日本語は読むのが少し難しいです。",
-    "kana": "日本語は読むのが少し難しいです。",
-    "meaning": "(Kalau) bahasa Jepang, membaca itu agak sulit.",
-    "notes": "NはV-るのが 〜です — Melakukan N itu ... ({A} は {B} のが {C} です)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "NはV-るのが 〜です — Melakukan N itu ..."
-  },
-  {
-    "jp": "日本語をチェックしてもらえませんか？",
-    "id": "Bisakah saya minta tolong untuk memeriksa bahasa Jepang saya?",
-    "kanji": "日本語をチェックしてもらえませんか？",
-    "kana": "日本語をチェックしてもらえませんか？",
-    "meaning": "Bisakah saya minta tolong untuk memeriksa bahasa Jepang saya?",
-    "notes": "V-てもらえませんか？ — Bisa Minta Tolong ...? ({A} もらえませんか？)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "V-てもらえませんか？ — Bisa Minta Tolong ...?"
-  },
-  {
-    "jp": "この書類を確認してもらえませんか？",
-    "id": "Bisakah saya minta tolong untuk memeriksa dokumen ini?",
-    "kanji": "この書類を確認してもらえませんか？",
-    "kana": "この書類を確認してもらえませんか？",
-    "meaning": "Bisakah saya minta tolong untuk memeriksa dokumen ini?",
-    "notes": "V-てもらえませんか？ — Bisa Minta Tolong ...? ({A} もらえませんか？)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "V-てもらえませんか？ — Bisa Minta Tolong ...?"
-  },
-  {
-    "jp": "この書類の書き方がよくわかりません。",
-    "id": "Saya tidak begitu mengerti cara mengisi dokumen ini.",
-    "kanji": "この書類の書き方がよくわかりません。",
-    "kana": "この書類の書き方がよくわかりません。",
-    "meaning": "Saya tidak begitu mengerti cara mengisi dokumen ini.",
-    "notes": "V-方 — Cara Melakukan V ({A} 方)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "V-方 — Cara Melakukan V"
-  },
-  {
-    "jp": "この漢字の読み方を教えてください。",
-    "id": "Tolong ajari saya cara membaca kanji ini.",
-    "kanji": "この漢字の読み方を教えてください。",
-    "kana": "この漢字の読み方を教えてください。",
-    "meaning": "Tolong ajari saya cara membaca kanji ini.",
-    "notes": "V-方 — Cara Melakukan V ({A} 方)",
-    "subdeck": "A2.1 Bab 09",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "Bab 09",
-    "pattern": "V-方 — Cara Melakukan V"
   },
   {
     "jp": "アニメで日本語を勉強しました。",
@@ -13006,10 +11355,10 @@
     "kana": "アニメで日本語を勉強しました。",
     "meaning": "Saya belajar bahasa Jepang dengan menonton anime.",
     "notes": "N で 〈cara / 手段〉 (Kata Benda (Alat/Metode) + で)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N で 〈cara / 手段〉"
   },
   {
@@ -13019,10 +11368,10 @@
     "kana": "Ａ： どこで日本語を勉強しましたか？ / Ｂ： 日本語学校で勉強しました。 / Ｃ： 私はネットで勉強しました。",
     "meaning": "A: Di manakah Anda belajar bahasa Jepang? / B: Saya belajar di sekolah bahasa Jepang. / C: Saya belajar di internet.",
     "notes": "N で 〈cara / 手段〉 (Kata Benda (Alat/Metode) + で)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N で 〈cara / 手段〉"
   },
   {
@@ -13032,10 +11381,10 @@
     "kana": "Ａ： どうやって日本語を勉強しましたか？ / Ｂ： アプリで勉強しました。",
     "meaning": "A: Bagaimana cara Anda belajar bahasa Jepang? / B: Saya belajar dengan menggunakan aplikasi.",
     "notes": "N で 〈cara / 手段〉 (Kata Benda (Alat/Metode) + で)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N で 〈cara / 手段〉"
   },
   {
@@ -13045,10 +11394,10 @@
     "kana": "日本語は文字が難しいです。",
     "meaning": "Bagian yang sulit dari bahasa Jepang adalah hurufnya.",
     "notes": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～ (N1 は N2 が Kata Sifat です ATAU N1 は V-るのが Kata Sifat です)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～"
   },
   {
@@ -13058,10 +11407,10 @@
     "kana": "日本語は話すのが大変です。",
     "meaning": "Bagian yang susah (sukar) dari bahasa Jepang adalah berbicara.",
     "notes": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～ (N1 は N2 が Kata Sifat です ATAU N1 は V-るのが Kata Sifat です)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～"
   },
   {
@@ -13071,10 +11420,10 @@
     "kana": "英語は文法が簡単です。",
     "meaning": "Bagian yang mudah dari bahasa Inggris adalah tata bahasanya.",
     "notes": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～ (N1 は N2 が Kata Sifat です ATAU N1 は V-るのが Kata Sifat です)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～"
   },
   {
@@ -13084,10 +11433,10 @@
     "kana": "タイ語は文字を覚えるのが難しいです。",
     "meaning": "Bagian yang sulit dari bahasa Thailand adalah menghafalkan hurufnya.",
     "notes": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～ (N1 は N2 が Kata Sifat です ATAU N1 は V-るのが Kata Sifat です)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N1 は N2 が [ナA]-です / [イA]-いです ① / N は V-る の が ～"
   },
   {
@@ -13097,10 +11446,10 @@
     "kana": "日本語は、読むのは少し難しいです。でも、会話は得意です。",
     "meaning": "Bagian yang agak sulit dari bahasa Jepang adalah membaca. Tetapi, saya terampil berbicara.",
     "notes": "N1は、～。 （でも、） N2は、～。 〈perbandingan / 対比〉 (N1 は ～. (でも,) N2 は ～.)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N1は、～。 （でも、） N2は、～。 〈perbandingan / 対比〉"
   },
   {
@@ -13110,10 +11459,10 @@
     "kana": "ひらがなは好きです。カタカナは苦手です。",
     "meaning": "Saya menyukai huruf Hiragana. Saya tidak begitu pandai huruf Katakana.",
     "notes": "N1は、～。 （でも、） N2は、～。 〈perbandingan / 対比〉 (N1 は ～. (でも,) N2 は ～.)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N1は、～。 （でも、） N2は、～。 〈perbandingan / 対比〉"
   },
   {
@@ -13123,10 +11472,10 @@
     "kana": "英語は文法は簡単です。でも、単語を覚えるのは大変です。",
     "meaning": "Bagian yang mudah dari bahasa Inggris adalah tata bahasanya. Tetapi, yang susah (sukar) adalah menghafalkan kosakatanya.",
     "notes": "N1は、～。 （でも、） N2は、～。 〈perbandingan / 対比〉 (N1 は ～. (でも,) N2 は ～.)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "N1は、～。 （でも、） N2は、～。 〈perbandingan / 対比〉"
   },
   {
@@ -13136,10 +11485,10 @@
     "kana": "日本語をチェックしてもらえませんか？",
     "meaning": "Apakah Anda bersedia memeriksa bahasa Jepang saya?",
     "notes": "V-てもらえませんか？ (V-て (Bentuk-te) + もらえませんか？)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "V-てもらえませんか？"
   },
   {
@@ -13149,10 +11498,10 @@
     "kana": "この漢字の読み方を教えてもらえませんか？",
     "meaning": "Apakah Anda bersedia memberi tahu cara baca huruf Kanji ini?",
     "notes": "V-てもらえませんか？ (V-て (Bentuk-te) + もらえませんか？)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "V-てもらえませんか？"
   },
   {
@@ -13162,10 +11511,10 @@
     "kana": "新しい教科書、ちょっと見せてもらえませんか？",
     "meaning": "Apakah Anda bersedia memperlihatkan sebentar buku pelajaran baru itu?",
     "notes": "V-てもらえませんか？ (V-て (Bentuk-te) + もらえませんか？)",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "V-てもらえませんか？"
   },
   {
@@ -13175,10 +11524,10 @@
     "kana": "この書類の書き方がよくわかりません。",
     "meaning": "Saya tidak mengerti cara menulis dokumen ini.",
     "notes": "V-方 (V-ます (Coret 'masu') + 方 (かた))",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "V-方"
   },
   {
@@ -13188,10 +11537,10 @@
     "kana": "日本語のいい練習のし方がありますか？",
     "meaning": "Apakah Anda mempunyai cara berlatih bahasa Jepang yang baik?",
     "notes": "V-方 (V-ます (Coret 'masu') + 方 (かた))",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "V-方"
   },
   {
@@ -13201,10 +11550,10 @@
     "kana": "この辞書の使い方を教えてください。",
     "meaning": "Tolong ajari cara menggunakan kamus ini.",
     "notes": "V-方 (V-ます (Coret 'masu') + 方 (かた))",
-    "subdeck": "A2.1 9",
+    "subdeck": "A2.1 Bab 09",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "9",
+    "chapter": "Bab 09",
     "pattern": "V-方"
   },
   {
@@ -13214,10 +11563,10 @@
     "kana": "合気道をやってみたいんですが…。",
     "meaning": "Saya ingin mencoba berlatih Aikido.",
     "notes": "V-てみたいんですが… (V-て (Bentuk-te) + みたいんですが…)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "V-てみたいんですが…"
   },
   {
@@ -13227,10 +11576,10 @@
     "kana": "Ａ： 書道教室に参加してみたいんですが…。 / Ｂ： 体験教室ですか？ それとも毎週のコースですか？",
     "meaning": "A: Saya ingin mencoba ikut kelas kaligrafi Jepang. / B: Apakah Anda ingin mengikuti kelas percobaan atau program kursus mingguan?",
     "notes": "V-てみたいんですが… (V-て (Bentuk-te) + みたいんですが…)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "V-てみたいんですが…"
   },
   {
@@ -13240,10 +11589,10 @@
     "kana": "日本語クラスは週に1回です。",
     "meaning": "Kelas bahasa Jepang diadakan seminggu sekali.",
     "notes": "【Durasi Waktu / 期間】 (Durasi Waktu + (に) + Angka + 回 (kai))",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "【Durasi Waktu / 期間】"
   },
   {
@@ -13253,10 +11602,10 @@
     "kana": "月に2回、国際交流会があります。",
     "meaning": "Pertemuan pertukaran internasional diadakan sebulan dua kali.",
     "notes": "【Durasi Waktu / 期間】 (Durasi Waktu + (に) + Angka + 回 (kai))",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "【Durasi Waktu / 期間】"
   },
   {
@@ -13266,10 +11615,10 @@
     "kana": "オリンピックは4年に1回あります。",
     "meaning": "Olimpiade diadakan setiap 4 tahun sekali.",
     "notes": "【Durasi Waktu / 期間】 (Durasi Waktu + (に) + Angka + 回 (kai))",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "【Durasi Waktu / 期間】"
   },
   {
@@ -13279,10 +11628,10 @@
     "kana": "教室のチラシを持って来ましょうか？",
     "meaning": "Apakah perlu saya ambilkan selebaran untuk informasi kelas?",
     "notes": "V-ましょうか？ (V-ます (Coret 'masu') + ましょうか？)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "V-ましょうか？"
   },
   {
@@ -13292,10 +11641,10 @@
     "kana": "Ａ： よかったら、手伝いましょうか？ / Ｂ： ありがとうございます。",
     "meaning": "A: Kalau Anda bersedia, boleh saya membantu? / B: Terima kasih.",
     "notes": "V-ましょうか？ (V-ます (Coret 'masu') + ましょうか？)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "V-ましょうか？"
   },
   {
@@ -13305,10 +11654,10 @@
     "kana": "すみません。「ぼご」はどういう意味ですか？",
     "meaning": "Maaf, apa artinya 「ぼご」?",
     "notes": "Balik bertanya / 聞き返し (Kata yang ditanyakan + はどういう意味ですか？ / は何ですか？)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "Balik bertanya / 聞き返し"
   },
   {
@@ -13318,10 +11667,10 @@
     "kana": "Ａ： 合気道の道着、持ってますか？ / Ｂ： どうぎ？ / Ａ： 合気道の服です。",
     "meaning": "A: Apakah Anda sudah punya doogi Aikido? / B: Doogi? / A: Pakaian untuk berlatih Aikido.",
     "notes": "Balik bertanya / 聞き返し (Kata yang ditanyakan + はどういう意味ですか？ / は何ですか？)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "Balik bertanya / 聞き返し"
   },
   {
@@ -13331,10 +11680,10 @@
     "kana": "高校のとき、少し日本語を勉強しました。",
     "meaning": "Saya (pernah) sedikit belajar bahasa Jepang saat SMA.",
     "notes": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～ (Kata Benda の / ナA-な / イA-い + とき, ～)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～"
   },
   {
@@ -13344,10 +11693,10 @@
     "kana": "買い物のとき、お店の人と日本語で話します。",
     "meaning": "Saya berbicara dalam bahasa Jepang dengan pegawai toko ketika berbelanja.",
     "notes": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～ (Kata Benda の / ナA-な / イA-い + とき, ～)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～"
   },
   {
@@ -13357,10 +11706,10 @@
     "kana": "暇なとき、日本のドラマを見ます。",
     "meaning": "Saya menonton drama Jepang ketika senggang.",
     "notes": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～ (Kata Benda の / ナA-な / イA-い + とき, ～)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～"
   },
   {
@@ -13370,10 +11719,10 @@
     "kana": "若いとき、いろいろな国のことばを習いました。",
     "meaning": "Saya belajar berbagai bahasa asing ketika masih muda.",
     "notes": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～ (Kata Benda の / ナA-な / イA-い + とき, ～)",
-    "subdeck": "A2.1 10",
+    "subdeck": "A2.1 Bab 10",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "10",
+    "chapter": "Bab 10",
     "pattern": "Nのとき、～ / [ナA]-なとき、～ / [イA]-いとき、～"
   },
   {
@@ -13383,10 +11732,10 @@
     "kana": "肉と野菜は、私が買って行きますよ。",
     "meaning": "Saya akan membeli daging dan sayur, lalu membawanya ke sana.",
     "notes": "V-て行きます / 来ます (V-て + 行きます / 来ます)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "V-て行きます / 来ます"
   },
   {
@@ -13396,10 +11745,10 @@
     "kana": "明日のパーティー、私はデザートを持って行きます。",
     "meaning": "Saya akan membawa makanan pencuci mulut ke pesta besok.",
     "notes": "V-て行きます / 来ます (V-て + 行きます / 来ます)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "V-て行きます / 来ます"
   },
   {
@@ -13409,10 +11758,10 @@
     "kana": "国の料理を作って来ました。どうぞ、食べてください。",
     "meaning": "Saya memasak masakan khas negara saya. Silakan dicicipi.",
     "notes": "V-て行きます / 来ます (V-て + 行きます / 来ます)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "V-て行きます / 来ます"
   },
   {
@@ -13422,10 +11771,10 @@
     "kana": "飲み物を買って来ましたよ。",
     "meaning": "Saya sudah membeli minuman.",
     "notes": "V-て行きます / 来ます (V-て + 行きます / 来ます)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "V-て行きます / 来ます"
   },
   {
@@ -13435,10 +11784,10 @@
     "kana": "チョコレートケーキとチーズケーキ、どっちがいいですか？",
     "meaning": "Manakah yang Anda sukai? Chocolate cake atau cheese cake?",
     "notes": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？ (N1 と N2 (と)、どっちがいいですか？)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？"
   },
   {
@@ -13448,10 +11797,10 @@
     "kana": "お茶、いろいろありますね。どれがいいですか？",
     "meaning": "Ada berbagai macam teh, ya. Manakah yang Anda sukai?",
     "notes": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？ (N1 と N2 (と)、どっちがいいですか？)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？"
   },
   {
@@ -13461,10 +11810,10 @@
     "kana": "ジュースとお茶と、どちらがいいですか？",
     "meaning": "Manakah yang Anda sukai? Jus atau teh (hijau)?",
     "notes": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？ (N1 と N2 (と)、どっちがいいですか？)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？"
   },
   {
@@ -13474,10 +11823,10 @@
     "kana": "アイスはチョコとバニラとストロベリー味があります。どれがいいですか？",
     "meaning": "Es krimnya ada rasa coklat, vanila, dan stroberi. Manakah yang Anda sukai?",
     "notes": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？ (N1 と N2 (と)、どっちがいいですか？)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "N1 と N2（と）、どっちがいいですか？ / S。どれがいいですか？"
   },
   {
@@ -13487,10 +11836,10 @@
     "kana": "塩のほうがいいです。",
     "meaning": "Saya lebih suka garam.",
     "notes": "N のほうがいいです (Kata Benda (N) + のほうが + いいです)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "N のほうがいいです"
   },
   {
@@ -13500,10 +11849,10 @@
     "kana": "Ａ： 肉と魚、どっちがいいですか？ / Ｂ： 肉がいいです。",
     "meaning": "A: Manakah yang Anda sukai? Daging atau ikan? / B: Saya lebih suka daging.",
     "notes": "N のほうがいいです (Kata Benda (N) + のほうが + いいです)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "N のほうがいいです"
   },
   {
@@ -13513,10 +11862,10 @@
     "kana": "Ａ： 何が食べたいですか？ / Ｂ： 何でもいいです。",
     "meaning": "A: Anda ingin makan apa? / B: Apa pun boleh.",
     "notes": "【kata tanya / 疑問詞】でもいいです (Kata Tanya + でもいいです)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "【kata tanya / 疑問詞】でもいいです"
   },
   {
@@ -13526,10 +11875,10 @@
     "kana": "Ａ： チョコレートケーキとチーズケーキ、どっちがいいですか？ / Ｂ： どっちでもいいです。",
     "meaning": "A: Manakah yang Anda sukai? Chocolate cake atau cheese cake? / B: Yang mana pun boleh.",
     "notes": "【kata tanya / 疑問詞】でもいいです (Kata Tanya + でもいいです)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "【kata tanya / 疑問詞】でもいいです"
   },
   {
@@ -13539,10 +11888,10 @@
     "kana": "Ａ： からあげは、いくつ買いましょうか？ / Ｂ： いくつでもいいです。",
     "meaning": "A: Sebaiknya beli karaage berapa potong, ya? / B: Berapa pun boleh.",
     "notes": "【kata tanya / 疑問詞】でもいいです (Kata Tanya + でもいいです)",
-    "subdeck": "A2.1 11",
+    "subdeck": "A2.1 Bab 11",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "11",
+    "chapter": "Bab 11",
     "pattern": "【kata tanya / 疑問詞】でもいいです"
   },
   {
@@ -13552,10 +11901,10 @@
     "kana": "そのお弁当、おいしそうですね。",
     "meaning": "Bekal Anda kelihatannya enak ya.",
     "notes": "[ナA]-そうです / [イA]-そうです (Kata Sifat (Coret 'i' / 'na') + そうです)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[ナA]-そうです / [イA]-そうです"
   },
   {
@@ -13565,10 +11914,10 @@
     "kana": "Ａ： みかん、ちょっとすっぱそうですね。 / Ｂ： そんなことないわよ。甘いわよ。",
     "meaning": "A: Jeruk ini kelihatannya agak asam, ya? / B: Tidak kok. Manis, lho.",
     "notes": "[ナA]-そうです / [イA]-そうです (Kata Sifat (Coret 'i' / 'na') + そうです)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[ナA]-そうです / [イA]-そうです"
   },
   {
@@ -13578,10 +11927,10 @@
     "kana": "それ、辛そうな料理ですね。",
     "meaning": "Sepertinya itu masakan yang pedas, ya.",
     "notes": "[ナA]-そうな N / [イA]-そうな N (Kata Sifat (Coret 'i' / 'na') + そうな + Kata Benda (N))",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[ナA]-そうな N / [イA]-そうな N"
   },
   {
@@ -13591,10 +11940,10 @@
     "kana": "おいしそうなケーキですね。",
     "meaning": "Kue yang terlihat lezat, ya.",
     "notes": "[ナA]-そうな N / [イA]-そうな N (Kata Sifat (Coret 'i' / 'na') + そうな + Kata Benda (N))",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[ナA]-そうな N / [イA]-そうな N"
   },
   {
@@ -13604,10 +11953,10 @@
     "kana": "この卵焼き、甘くて、おいしいですね。",
     "meaning": "Tamagoyaki ini enak karena manis.",
     "notes": "[イA]-くて、～ / [イA]-くなくて、～ (イA-くて, ～ ATAU イA-くなくて, ～)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[イA]-くて、～ / [イA]-くなくて、～"
   },
   {
@@ -13617,10 +11966,10 @@
     "kana": "茶碗蒸し、甘くなくて、おいしいですよ。",
     "meaning": "Chawanmushi-nya enak karena tidak manis, lho.",
     "notes": "[イA]-くて、～ / [イA]-くなくて、～ (イA-くて, ～ ATAU イA-くなくて, ～)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[イA]-くて、～ / [イA]-くなくて、～"
   },
   {
@@ -13630,10 +11979,10 @@
     "kana": "梅干しはすっぱくて、苦手です。",
     "meaning": "Saya tidak suka umeboshi, karena asam.",
     "notes": "[イA]-くて、～ / [イA]-くなくて、～ (イA-くて, ～ ATAU イA-くなくて, ～)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[イA]-くて、～ / [イA]-くなくて、～"
   },
   {
@@ -13643,10 +11992,10 @@
     "kana": "この料理は辛くなくて、子どもも食べることができます。",
     "meaning": "Anak-anak pun bisa makan masakan ini karena tidak pedas.",
     "notes": "[イA]-くて、～ / [イA]-くなくて、～ (イA-くて, ～ ATAU イA-くなくて, ～)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[イA]-くて、～ / [イA]-くなくて、～"
   },
   {
@@ -13656,10 +12005,10 @@
     "kana": "よかったら、この卵焼き、食べてみてください。",
     "meaning": "Kalau Anda mau, silakan cicipi tamagoyaki ini.",
     "notes": "V-てみます (V-て (Bentuk-te) + みます)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "V-てみます"
   },
   {
@@ -13669,10 +12018,10 @@
     "kana": "Ａ： 梅干し、食べてみる？ / Ｂ： はい。いただきます。",
     "meaning": "A: Mau coba cicipi umeboshi? / B: Ya, terima kasih.",
     "notes": "V-てみます (V-て (Bentuk-te) + みます)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "V-てみます"
   },
   {
@@ -13682,63 +12031,11 @@
     "kana": "今度、おすしを作ってみます。",
     "meaning": "Berikutnya, saya akan coba membuat sushi.",
     "notes": "V-てみます (V-て (Bentuk-te) + みます)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "V-てみます"
-  },
-  {
-    "jp": "鶏肉とか、エビとか、きのことかが入ってます。",
-    "id": "Isinya ayam, udang, dan jamur.",
-    "kanji": "鶏肉とか、エビとか、きのことかが入ってます。",
-    "kana": "鶏肉とか、エビとか、きのことかが入ってます。",
-    "meaning": "Isinya ayam, udang, dan jamur.",
-    "notes": "Verba Intransitif",
-    "subdeck": "A2.1 12",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "12",
-    "pattern": "Verba Intransitif"
-  },
-  {
-    "jp": "ときどき、銀杏も入れますよ。",
-    "id": "Kadang memasukkan kacang ginkgo juga.",
-    "kanji": "ときどき、銀杏も入れますよ。",
-    "kana": "ときどき、銀杏も入れますよ。",
-    "meaning": "Kadang memasukkan kacang ginkgo juga.",
-    "notes": "Verba Intransitif",
-    "subdeck": "A2.1 12",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "12",
-    "pattern": "Verba Intransitif"
-  },
-  {
-    "jp": "すき焼きには牛肉、豆腐、ねぎが入っています。ときどき、しいたけを入れます。",
-    "id": "Sukiyaki isinya daging sapi, tahu, dan daun bawang. Kadang saya memasukkan jamur shiitake.",
-    "kanji": "すき焼きには牛肉、豆腐、ねぎが入っています。ときどき、しいたけを入れます。",
-    "kana": "すき焼きには牛肉、豆腐、ねぎが入っています。ときどき、しいたけを入れます。",
-    "meaning": "Sukiyaki isinya daging sapi, tahu, dan daun bawang. Kadang saya memasukkan jamur shiitake.",
-    "notes": "Verba Intransitif",
-    "subdeck": "A2.1 12",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "12",
-    "pattern": "Verba Intransitif"
-  },
-  {
-    "jp": "Ａ： 肉が焼けましたよ。食べてください。 / Ｂ： いただきます。 / Ａ： 次は何を焼きますか？",
-    "id": "A: Dagingnya sudah matang, silakan dimakan. / B: Terima kasih. / A: Selanjutnya memanggang apa?",
-    "kanji": "Ａ： 肉が焼けましたよ。食べてください。 / Ｂ： いただきます。 / Ａ： 次は何を焼きますか？",
-    "kana": "Ａ： 肉が焼けましたよ。食べてください。 / Ｂ： いただきます。 / Ａ： 次は何を焼きますか？",
-    "meaning": "A: Dagingnya sudah matang, silakan dimakan. / B: Terima kasih. / A: Selanjutnya memanggang apa?",
-    "notes": "Verba Intransitif",
-    "subdeck": "A2.1 12",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "12",
-    "pattern": "Verba Intransitif"
   },
   {
     "jp": "味は、うすくないですか？",
@@ -13747,10 +12044,10 @@
     "kana": "味は、うすくないですか？",
     "meaning": "Apakah bumbunya tidak kurang terasa?",
     "notes": "[イA]-くないですか？ (イA-くないですか？)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[イA]-くないですか？"
   },
   {
@@ -13760,10 +12057,10 @@
     "kana": "Ａ： わさび、辛くないですか？ / Ｂ： だいじょうぶです。わさび、大好きですから。",
     "meaning": "A: Apakah wasabinya tidak pedas? / B: Tidak apa-apa, saya sangat suka wasabi.",
     "notes": "[イA]-くないですか？ (イA-くないですか？)",
-    "subdeck": "A2.1 12",
+    "subdeck": "A2.1 Bab 12",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "12",
+    "chapter": "Bab 12",
     "pattern": "[イA]-くないですか？"
   },
   {
@@ -13773,10 +12070,10 @@
     "kana": "会議室の電気がつかないんですが…。",
     "meaning": "Lampu di ruang rapat tidak menyala...",
     "notes": "～んですが… (Bentuk Kamus / Bentuk-ta / Bentuk-nai + んですが…)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "～んですが…"
   },
   {
@@ -13786,10 +12083,10 @@
     "kana": "Ａ： あのう、エアコンがつかないんですが…。 / Ｂ： じゃあ、業者に電話してください。",
     "meaning": "A: Maaf, AC-nya tidak menyala... / B: Kalau begitu, telepon agennya.",
     "notes": "～んですが… (Bentuk Kamus / Bentuk-ta / Bentuk-nai + んですが…)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "～んですが…"
   },
   {
@@ -13799,10 +12096,10 @@
     "kana": "Ａ： コピーの紙、なくなったんですが…。 / Ｂ： じゃあ、倉庫に取りに行ってくれる？",
     "meaning": "A: Kertas fotokopinya habis... / B: Kalau begitu, bisa tolong ambilkan di gudang?",
     "notes": "～んですが… (Bentuk Kamus / Bentuk-ta / Bentuk-nai + んですが…)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "～んですが…"
   },
   {
@@ -13812,10 +12109,10 @@
     "kana": "コンピュータが動かないんですが…。",
     "meaning": "Komputernya tidak berfungsi...",
     "notes": "～んですが… (Bentuk Kamus / Bentuk-ta / Bentuk-nai + んですが…)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "～んですが…"
   },
   {
@@ -13825,10 +12122,10 @@
     "kana": "どのぐらいかかりそうですか？",
     "meaning": "Kelihatannya perlu waktu berapa lama?",
     "notes": "V-そうです (V-ます (Coret 'masu') + そうです)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-そうです"
   },
   {
@@ -13838,10 +12135,10 @@
     "kana": "あと10分ぐらいで終わりそうです。",
     "meaning": "Kelihatannya akan selesai sekitar 10 menit lagi.",
     "notes": "V-そうです (V-ます (Coret 'masu') + そうです)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-そうです"
   },
   {
@@ -13851,10 +12148,10 @@
     "kana": "Ａ： 1人で、できそうですか？ / Ｂ： はい、だいじょうぶです。",
     "meaning": "A: Apakah kelihatannya Anda bisa mengerjakannya sendiri? / B: Ya, tidak apa-apa (saya bisa).",
     "notes": "V-そうです (V-ます (Coret 'masu') + そうです)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-そうです"
   },
   {
@@ -13864,10 +12161,10 @@
     "kana": "両面コピーしたいときは、どうすればいいですか？",
     "meaning": "Apa yang harus dilakukan saat ingin memfotokopi bolak-balik (dua sisi kertas)?",
     "notes": "V-たいとき、～ (V-たい + とき, ～)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-たいとき、～"
   },
   {
@@ -13877,10 +12174,10 @@
     "kana": "Ａ： 拡大コピーしたいときは、どうすればいいですか？ / Ｂ： このボタンを押してください。",
     "meaning": "A: Apa yang harus dilakukan saat ingin memfotokopi dengan hasil salinan yang diperbesar? / B: Silakan tekan tombol ini.",
     "notes": "V-たいとき、～ (V-たい + とき, ～)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-たいとき、～"
   },
   {
@@ -13890,10 +12187,10 @@
     "kana": "このスタートボタンを押すと、コピーが始まります。",
     "meaning": "Kalau Anda menekan tombol 'mulai' ini, maka mesin akan mulai membuat salinan (kopian).",
     "notes": "V-ると、～ (V-る (Bentuk Kamus) + と, ～)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-ると、～"
   },
   {
@@ -13903,10 +12200,10 @@
     "kana": "このボタンを押すと、カラーコピーができます。",
     "meaning": "Kalau Anda menekan tombol ini, maka dapat membuat kopian berwarna.",
     "notes": "V-ると、～ (V-る (Bentuk Kamus) + と, ～)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-ると、～"
   },
   {
@@ -13916,37 +12213,11 @@
     "kana": "このトイレは、ここに手をかざすと、水が流れます。",
     "meaning": "Kalau Anda melambaikan tangan pada bagian ini, maka air toiletnya akan mengalir.",
     "notes": "V-ると、～ (V-る (Bentuk Kamus) + と, ～)",
-    "subdeck": "A2.1 13",
+    "subdeck": "A2.1 Bab 13",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "13",
+    "chapter": "Bab 13",
     "pattern": "V-ると、～"
-  },
-  {
-    "jp": "Ａ： コピー機、使ったことないですか？ / Ｂ： はい、ないです。",
-    "id": "A: Apakah Anda belum pernah menggunakan mesin fotokopi sebelumnya? / B: Ya, belum pernah.",
-    "kanji": "Ａ： コピー機、使ったことないですか？ / Ｂ： はい、ないです。",
-    "kana": "Ａ： コピー機、使ったことないですか？ / Ｂ： はい、ないです。",
-    "meaning": "A: Apakah Anda belum pernah menggunakan mesin fotokopi sebelumnya? / B: Ya, belum pernah.",
-    "notes": "はい、【Kalimat Negatif】 / いいえ、【Kalimat Positif】",
-    "subdeck": "A2.1 13",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "13",
-    "pattern": "はい、【Kalimat Negatif】 / いいえ、【Kalimat Positif】"
-  },
-  {
-    "jp": "Ａ： この機械、前に使ったことないですか？ / Ｂ： はい、一度もありません。 / Ｃ： いいえ。私は、前に一度使ったことがあります。",
-    "id": "A: Apakah Anda belum pernah menggunakan mesin ini sebelumnya? / B: Ya, belum pernah sekalipun. / C: Tidak, sebelumnya saya pernah menggunakannya sekali.",
-    "kanji": "Ａ： この機械、前に使ったことないですか？ / Ｂ： はい、一度もありません。 / Ｃ： いいえ。私は、前に一度使ったことがあります。",
-    "kana": "Ａ： この機械、前に使ったことないですか？ / Ｂ： はい、一度もありません。 / Ｃ： いいえ。私は、前に一度使ったことがあります。",
-    "meaning": "A: Apakah Anda belum pernah menggunakan mesin ini sebelumnya? / B: Ya, belum pernah sekalipun. / C: Tidak, sebelumnya saya pernah menggunakannya sekali.",
-    "notes": "はい、【Kalimat Negatif】 / いいえ、【Kalimat Positif】",
-    "subdeck": "A2.1 13",
-    "source": "irodori",
-    "level": "A2.1",
-    "chapter": "13",
-    "pattern": "はい、【Kalimat Negatif】 / いいえ、【Kalimat Positif】"
   },
   {
     "jp": "道が混んでいて、ぜんぜん動きません。",
@@ -13955,10 +12226,10 @@
     "kana": "道が混んでいて、ぜんぜん動きません。",
     "meaning": "Lalu lintasnya padat (karena macet) dan sama sekali tidak bergerak.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉 (Bentuk-te)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉"
   },
   {
@@ -13968,10 +12239,10 @@
     "kana": "昨日は、休んですみませんでした。",
     "meaning": "Saya mohon maaf karena kemarin mengambil cuti (absen).",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉 (Bentuk-te)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉"
   },
   {
@@ -13981,10 +12252,10 @@
     "kana": "事故で、電車が遅れています。",
     "meaning": "Keretanya terlambat karena ada kecelakaan.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉 (Bentuk-te)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉"
   },
   {
@@ -13994,10 +12265,10 @@
     "kana": "道が複雑で、よくわかりません。",
     "meaning": "Saya tersasar karena jalannya ruwet.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉 (Bentuk-te)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉"
   },
   {
@@ -14007,10 +12278,10 @@
     "kana": "熱があって、会社を休みました。",
     "meaning": "Saya tidak masuk kantor karena demam.",
     "notes": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉 (Bentuk-te)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "N で、～ / [ナA]-で、～ / [イA]-くて、～ / V-て、～ 〈Penyebab / Alasan / 原因・理由〉"
   },
   {
@@ -14020,10 +12291,10 @@
     "kana": "これから病院に行きます。それで、少し遅刻します。",
     "meaning": "Saya akan ke rumah sakit sekarang. Karena itu, saya akan sedikit terlambat.",
     "notes": "S1。それで、S2 (Kalimat 1. それで, Kalimat 2)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "S1。それで、S2"
   },
   {
@@ -14033,10 +12304,10 @@
     "kana": "家に財布を忘れました。これから取りに帰ります。それで、少し遅れます。",
     "meaning": "Dompet saya tertinggal di rumah. Sekarang saya akan kembali ke rumah untuk mengambilnya. Karena itu, saya datang agak terlambat.",
     "notes": "S1。それで、S2 (Kalimat 1. それで, Kalimat 2)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "S1。それで、S2"
   },
   {
@@ -14046,10 +12317,10 @@
     "kana": "Ａ： すみません。昨日から熱があります。それで、今日は1日休みたいんですが…。 / Ｂ： わかりました。お大事に。",
     "meaning": "A: Maaf, saya demam sejak kemarin. Karena itu, saya izin tidak masuk hari ini... / B: Baik, saya mengerti. Semoga lekas sembuh.",
     "notes": "S1。それで、S2 (Kalimat 1. それで, Kalimat 2)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "S1。それで、S2"
   },
   {
@@ -14059,10 +12330,10 @@
     "kana": "トイレに行って来てもいいですか？",
     "meaning": "Bolehkah saya permisi ke toilet?",
     "notes": "V-てもいいですか？ (V-て (Bentuk-te) + もいいですか？)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-てもいいですか？"
   },
   {
@@ -14072,10 +12343,10 @@
     "kana": "Ａ： あのう、ちょっと休憩してもいいですか？ / Ｂ： どうぞ。",
     "meaning": "A: Maaf, bolehkah saya beristirahat sebentar? / B: Silakan.",
     "notes": "V-てもいいですか？ (V-て (Bentuk-te) + もいいですか？)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-てもいいですか？"
   },
   {
@@ -14085,10 +12356,10 @@
     "kana": "Ａ： ちょっと、質問してもいいですか？ / Ｂ： すみませんが、あとにしてもらえませんか？",
     "meaning": "A: Maaf, bolehkah saya bertanya? / B: Maaf, bisakah nanti saja (bertanyanya)?",
     "notes": "V-てもいいですか？ (V-て (Bentuk-te) + もいいですか？)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-てもいいですか？"
   },
   {
@@ -14098,10 +12369,10 @@
     "kana": "明日の午後、早退してもいいでしょうか？",
     "meaning": "Apakah besok siang saya boleh izin pulang lebih awal?",
     "notes": "V-てもいいでしょうか？ (V-て (Bentuk-te) + もいいでしょうか？)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-てもいいでしょうか？"
   },
   {
@@ -14111,10 +12382,10 @@
     "kana": "Ａ： すみません。ちょっと質問してもいいでしょうか？ / Ｂ： はい、何ですか？",
     "meaning": "A: Maaf, apakah saya boleh bertanya? / B: Ya, ada apa?",
     "notes": "V-てもいいでしょうか？ (V-て (Bentuk-te) + もいいでしょうか？)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-てもいいでしょうか？"
   },
   {
@@ -14124,10 +12395,10 @@
     "kana": "ちょっと、役所に行かなければならないんです。",
     "meaning": "Saya harus pergi ke Balai Kota.",
     "notes": "V-なければなりません (V-ない (Bentuk-nai Coret 'nai') + なければなりません)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-なければなりません"
   },
   {
@@ -14137,10 +12408,10 @@
     "kana": "Ａ： すみません。明日の午後、早退してもいいでしょうか？ 病院に行かなければならないんです。 / Ｂ： わかりました。",
     "meaning": "A: Maaf, bolehkah besok siang saya izin pulang lebih awal? Karena saya harus ke rumah sakit. / B: Baik, saya mengerti.",
     "notes": "V-なければなりません (V-ない (Bentuk-nai Coret 'nai') + なければなりません)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-なければなりません"
   },
   {
@@ -14150,10 +12421,10 @@
     "kana": "今日はガスの点検があって、午前中は家にいなければなりません。",
     "meaning": "Pagi ini saya harus berada di rumah, karena hari ini akan ada pemeriksaan layanan gas.",
     "notes": "V-なければなりません (V-ない (Bentuk-nai Coret 'nai') + なければなりません)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "V-なければなりません"
   },
   {
@@ -14163,10 +12434,10 @@
     "kana": "東京から、国の友だちが来るんです。",
     "meaning": "Teman (senegara) saya akan datang ke sini dari Tokyo.",
     "notes": "～んです ① (Bentuk Biasa + んです)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "～んです ①"
   },
   {
@@ -14176,10 +12447,10 @@
     "kana": "Ａ： すみません。来週の月曜日、お休みを取ってもいいでしょうか？ 市役所に行かなければならないんです。 / Ｂ： わかりました。",
     "meaning": "A: Maaf, apakah hari Senin depan saya boleh mengambil cuti? Karena saya harus ke Balai Kota. / B: Baik, saya mengerti.",
     "notes": "～んです ① (Bentuk Biasa + んです)",
-    "subdeck": "A2.1 14",
+    "subdeck": "A2.1 Bab 14",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "14",
+    "chapter": "Bab 14",
     "pattern": "～んです ①"
   },
   {
@@ -14189,10 +12460,10 @@
     "kana": "昨日から38度の熱があって、のどがすごく痛いんです。",
     "meaning": "Sejak kemarin saya demam sampai 38°C dan tenggorokan rasanya sakit sekali.",
     "notes": "～んです ② (N な / ナA-な / イA-い / V + んです)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "～んです ②"
   },
   {
@@ -14202,10 +12473,10 @@
     "kana": "医者： 今日は、どうしましたか？ / 患者： 頭が痛くて、吐き気がするんです。 / 医者： いつからですか？",
     "meaning": "Dokter: Apa yang Anda rasakan hari ini? / Pasien: Saya sakit kepala dan merasa mual. / Dokter: Sejak kapan Anda merasakannya?",
     "notes": "～んです ② (N な / ナA-な / イA-い / V + んです)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "～んです ②"
   },
   {
@@ -14215,10 +12486,10 @@
     "kana": "Ａ： 腕のけが、どうしたんですか？ / Ｂ： 自転車で転んだんです。 / Ａ： 気をつけてくださいね。",
     "meaning": "A: Lengan Anda luka. Apa yang terjadi? / B: Saya jatuh dari sepeda. / A: Lain kali lebih berhati-hati, ya.",
     "notes": "～んです ② (N な / ナA-な / イA-い / V + んです)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "～んです ②"
   },
   {
@@ -14228,10 +12499,10 @@
     "kana": "今週は仕事を休んで、できるだけ人に会わないでください。",
     "meaning": "Pekan ini Anda sebaiknya cuti kerja dan sebisa mungkin jangan bertemu orang lain.",
     "notes": "V-ないでください (V-ない (Bentuk-nai) + でください)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "V-ないでください"
   },
   {
@@ -14241,10 +12512,10 @@
     "kana": "Ａ： 風邪ですね。しばらく、激しい運動をしないでください。 / Ｂ： お風呂に入ってもいいですか？ / Ａ： 熱がありますから、今日は、入らないでください。",
     "meaning": "A: Anda menderita selesma (masuk angin). Untuk sementara waktu, jangan melakukan olahraga berat dulu. / B: Apakah saya boleh mandi? / A: Karena saat ini Anda demam, hari ini jangan mandi dulu.",
     "notes": "V-ないでください (V-ない (Bentuk-nai) + でください)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "V-ないでください"
   },
   {
@@ -14254,10 +12525,10 @@
     "kana": "こちらは、せきを抑える薬です。",
     "meaning": "Ini adalah obat untuk meredakan batuk.",
     "notes": "V (Bentuk Biasa) + N ① (V-る (Bentuk Kamus) + N)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "V (Bentuk Biasa) + N ①"
   },
   {
@@ -14267,10 +12538,10 @@
     "kana": "Ａ： これは何の薬ですか？ / Ｂ： 熱を下げる薬です。胃を守る薬と一緒に飲んでください。",
     "meaning": "A: Ini obat apa? / B: Obat penurun panas. Minumlah bersama obat (pelindung) lambung.",
     "notes": "V (Bentuk Biasa) + N ① (V-る (Bentuk Kamus) + N)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "V (Bentuk Biasa) + N ①"
   },
   {
@@ -14280,10 +12551,10 @@
     "kana": "1日1回、寝る前に飲んでください。",
     "meaning": "Minumlah satu hari sekali sebelum tidur.",
     "notes": "V-る 前（まえ）に、～ / V-た あと、～ (V-る + 前に, ～ / V-た + あと, ～)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "V-る 前（まえ）に、～ / V-た あと、～"
   },
   {
@@ -14293,10 +12564,10 @@
     "kana": "飲むと、眠くなります。飲んだあと、運転しないでくださいね。",
     "meaning": "Kalau diminum, obat ini akan menyebabkan kantuk. Mohon jangan berkendara setelah minum obat ini, ya.",
     "notes": "V-る 前（まえ）に、～ / V-た あと、～ (V-る + 前に, ～ / V-た + あと, ～)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "V-る 前（まえ）に、～ / V-た あと、～"
   },
   {
@@ -14306,10 +12577,10 @@
     "kana": "Ａ： この薬は、いつ飲みますか？ / Ｂ： 白い薬は、ご飯を食べたあと、飲んでください。カプセルは、寝る前に、飲んでください。",
     "meaning": "A: Kapan saya harus minum obat ini? / B: Obat berwarna putih diminum setelah makan. Obat berbentuk kapsul diminum sebelum tidur.",
     "notes": "V-る 前（まえ）に、～ / V-た あと、～ (V-る + 前に, ～ / V-た + あと, ～)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "V-る 前（まえ）に、～ / V-た あと、～"
   },
   {
@@ -14319,10 +12590,10 @@
     "kana": "この薬は、痛くてがまんできないときに、飲んでください。",
     "meaning": "Minumlah obat ini ketika merasa sakit yang sangat amat (tidak tertahankan).",
     "notes": "～とき（に）、～ (Bentuk Kamus / Bentuk-ta / Bentuk-nai + とき)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "～とき（に）、～"
   },
   {
@@ -14332,10 +12603,10 @@
     "kana": "Ａ： この薬は、いつ飲みますか？ / Ｂ： 高い熱が出たとき飲んでください。",
     "meaning": "A: Kapan saya minum obat ini? / B: Minumlah ketika demam tinggi.",
     "notes": "～とき（に）、～ (Bentuk Kamus / Bentuk-ta / Bentuk-nai + とき)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "～とき（に）、～"
   },
   {
@@ -14345,10 +12616,10 @@
     "kana": "風邪のときは、温かくして、よく休んでください。",
     "meaning": "Ketika selesma (masuk angin), usahakan menjaga diri Anda tetap hangat dan banyak beristirahat.",
     "notes": "～とき（に）、～ (Bentuk Kamus / Bentuk-ta / Bentuk-nai + とき)",
-    "subdeck": "A2.1 15",
+    "subdeck": "A2.1 Bab 15",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "15",
+    "chapter": "Bab 15",
     "pattern": "～とき（に）、～"
   },
   {
@@ -14358,10 +12629,10 @@
     "kana": "よく眠れないときは、ぬるいお風呂にゆっくり入るといいですよ。",
     "meaning": "Ketika tidak dapat tidur nyenyak, sebaiknya bersantai sambil mandi berendam di air hangat.",
     "notes": "V-るといいです (V-る (Bentuk Kamus) + といいです(よ))",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-るといいです"
   },
   {
@@ -14371,10 +12642,10 @@
     "kana": "Ａ： よく眠れないときは、どうすればいいですか？ / Ｂ： 静かな音楽を聞くといいですよ。",
     "meaning": "A: Apa yang sebaiknya saya lakukan saat tidak bisa tidur nyenyak? / B: Sebaiknya mendengarkan musik yang tenang.",
     "notes": "V-るといいです (V-る (Bentuk Kamus) + といいです(よ))",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-るといいです"
   },
   {
@@ -14384,10 +12655,10 @@
     "kana": "昨日、飲みすぎました。",
     "meaning": "Kemarin saya minum terlalu banyak.",
     "notes": "V-すぎます (V-ます (Coret 'masu') + すぎます)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-すぎます"
   },
   {
@@ -14397,10 +12668,10 @@
     "kana": "食べすぎて、お腹が痛いです。",
     "meaning": "Saya sakit perut karena terlalu banyak makan.",
     "notes": "V-すぎます (V-ます (Coret 'masu') + すぎます)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-すぎます"
   },
   {
@@ -14410,10 +12681,10 @@
     "kana": "スマホの画面を見すぎて、目が痛くなりました。",
     "meaning": "Mata saya menjadi sakit karena terlalu banyak menatap layar ponsel.",
     "notes": "V-すぎます (V-ます (Coret 'masu') + すぎます)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-すぎます"
   },
   {
@@ -14423,10 +12694,10 @@
     "kana": "ジョギングしたり、ときどき家でヨガをしたりしてます。",
     "meaning": "Saya joging dan kadang-kadang melakukan yoga di rumah.",
     "notes": "V1-たり、V2-たり (V1-た (Bentuk-ta) + り, V2-た + り + します)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V1-たり、V2-たり"
   },
   {
@@ -14436,10 +12707,10 @@
     "kana": "Ａ： 健康のために、何か気をつけていますか？ / Ｂ： ジムに行ったり、ウォーキングをしたりしています。",
     "meaning": "A: Adakah sesuatu yang Anda lakukan untuk menjaga kesehatan? / B: Saya pergi berolahraga ke gym dan melakukan walking (jalan santai).",
     "notes": "V1-たり、V2-たり (V1-た (Bentuk-ta) + り, V2-た + り + します)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V1-たり、V2-たり"
   },
   {
@@ -14449,10 +12720,10 @@
     "kana": "休みは、テレビを見たり、音楽を聞いたりして、ゆっくり過ごします。",
     "meaning": "Saya bersantai di hari libur, misalnya dengan menonton tv dan mendengarkan musik.",
     "notes": "V1-たり、V2-たり (V1-た (Bentuk-ta) + り, V2-た + り + します)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V1-たり、V2-たり"
   },
   {
@@ -14462,10 +12733,10 @@
     "kana": "できるだけ、野菜をたくさん食べるようにしています。",
     "meaning": "Saya berusaha sedapat mungkin untuk selalu banyak makan sayuran.",
     "notes": "V-る ようにしています / V-ない ようにしています (V-る / V-ない + ようにしています)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-る ようにしています / V-ない ようにしています"
   },
   {
@@ -14475,10 +12746,10 @@
     "kana": "健康のために、食べすぎないようにしています。",
     "meaning": "Untuk alasan kesehatan, saya berusaha untuk tidak makan terlalu banyak.",
     "notes": "V-る ようにしています / V-ない ようにしています (V-る / V-ない + ようにしています)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-る ようにしています / V-ない ようにしています"
   },
   {
@@ -14488,10 +12759,10 @@
     "kana": "Ａ： 健康のために、何か気をつけていますか？ / Ｂ： 私は、できるだけ、早く寝るようにしています。 / Ｃ： 私は、ストレスをためないようにしています。",
     "meaning": "A: Adakah hal yang Anda lakukan untuk menjaga kesehatan? / B: Saya berusaha sedapat mungkin untuk tidur lebih awal. / C: Saya berusaha agar tidak menumpuk stres.",
     "notes": "V-る ようにしています / V-ない ようにしています (V-る / V-ない + ようにしています)",
-    "subdeck": "A2.1 16",
+    "subdeck": "A2.1 Bab 16",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "16",
+    "chapter": "Bab 16",
     "pattern": "V-る ようにしています / V-ない ようにしています"
   },
   {
@@ -14501,10 +12772,10 @@
     "kana": "ネパールから持って来た飾りです。",
     "meaning": "Ini adalah pajangan yang saya bawa dari Nepal.",
     "notes": "V (Bentuk Biasa) + N ② (V-た (Bentuk-ta) + N)",
-    "subdeck": "A2.1 17",
+    "subdeck": "A2.1 Bab 17",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "pattern": "V (Bentuk Biasa) + N ②"
   },
   {
@@ -14514,10 +12785,10 @@
     "kana": "Ａ： 私が作った料理です。よかったら、どうぞ。 / Ｂ： いただきます。",
     "meaning": "A: Ini adalah masakan yang saya buat sendiri. Silakan dicicipi kalau Anda mau. / B: Terima kasih.",
     "notes": "V (Bentuk Biasa) + N ② (V-た (Bentuk-ta) + N)",
-    "subdeck": "A2.1 17",
+    "subdeck": "A2.1 Bab 17",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "pattern": "V (Bentuk Biasa) + N ②"
   },
   {
@@ -14527,10 +12798,10 @@
     "kana": "これ、北海道で買ったバターです。おいしいですよ。",
     "meaning": "Ini mentega yang saya beli di Hokkaido. Rasanya enak, lho.",
     "notes": "V (Bentuk Biasa) + N ② (V-た (Bentuk-ta) + N)",
-    "subdeck": "A2.1 17",
+    "subdeck": "A2.1 Bab 17",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "pattern": "V (Bentuk Biasa) + N ②"
   },
   {
@@ -14540,10 +12811,10 @@
     "kana": "このマグカップ、誕生日に、友だちにもらったんです。",
     "meaning": "Mug ini saya dapatkan dari teman sewaktu ulang tahun.",
     "notes": "【Orang】に【Benda】をもらいます (Pemberi (Orang) + に + Benda + を + もらいます)",
-    "subdeck": "A2.1 17",
+    "subdeck": "A2.1 Bab 17",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "pattern": "【Orang】に【Benda】をもらいます"
   },
   {
@@ -14553,10 +12824,10 @@
     "kana": "Ａ： 今年の誕生日に、何かまらいましたか？ / Ｂ： 父に時計をもらいました。",
     "meaning": "A: Apakah Anda menerima sesuatu pada hari ulang tahun kali ini? / B: Saya menerima jam tangan dari ayah.",
     "notes": "【Orang】に【Benda】をもらいます (Pemberi (Orang) + に + Benda + を + もらいます)",
-    "subdeck": "A2.1 17",
+    "subdeck": "A2.1 Bab 17",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "pattern": "【Orang】に【Benda】をもらいます"
   },
   {
@@ -14566,10 +12837,10 @@
     "kana": "これは、兄がくれたお守りです。",
     "meaning": "Ini adalah azimat yang saya terima dari kakak laki-laki saya.",
     "notes": "【Orang】が【Benda】をくれます (Pemberi (Orang) + が + Benda + を + くれます)",
-    "subdeck": "A2.1 17",
+    "subdeck": "A2.1 Bab 17",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "pattern": "【Orang】が【Benda】をくれます"
   },
   {
@@ -14579,10 +12850,10 @@
     "kana": "Ａ： その時計、すてきですね。 / Ｂ： 父が誕生日にくれました。",
     "meaning": "A: Jam itu, bagus ya. / B: Ayah memberikannya pada hari ulang tahun saya.",
     "notes": "【Orang】が【Benda】をくれます (Pemberi (Orang) + が + Benda + を + くれます)",
-    "subdeck": "A2.1 17",
+    "subdeck": "A2.1 Bab 17",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "17",
+    "chapter": "Bab 17",
     "pattern": "【Orang】が【Benda】をくれます"
   },
   {
@@ -14592,10 +12863,10 @@
     "kana": "お子さんが生まれたそうですね。",
     "meaning": "Saya dengar anak Anda sudah lahir, ya.",
     "notes": "S (Bentuk Biasa) そうです (Kalimat Bentuk Biasa + そうです)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "S (Bentuk Biasa) そうです"
   },
   {
@@ -14605,10 +12876,10 @@
     "kana": "Ａ： 来月、結婚するそうですね。おめでとうございます。 / Ｂ： ありがとうございます。",
     "meaning": "A: Saya dengar bulan depan Anda akan menikah. Selamat, ya. / B: Terima kasih.",
     "notes": "S (Bentuk Biasa) そうです (Kalimat Bentuk Biasa + そうです)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "S (Bentuk Biasa) そうです"
   },
   {
@@ -14618,10 +12889,10 @@
     "kana": "アナさんに何かプレゼントをあげませんか？",
     "meaning": "Bagaimana kalau kita memberikan sesuatu kepada Ana?",
     "notes": "【Orang】に【Barang】をあげます (Penerima (Orang) + に + Benda + を + あげます)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "【Orang】に【Barang】をあげます"
   },
   {
@@ -14631,10 +12902,10 @@
     "kana": "Ａ： 明日は、トアンさんの誕生日ですね。みんなで、何かあげませんか？ / Ｂ： いいですね。じゃあ、ケーキと花をあげましょう。",
     "meaning": "A: Besok hari ulang tahun Toan, ya. Bagaimana kalau kita semua memberikan sesuatu untuk Toan? / B: Bagus juga. Kalau begitu, mari kita berikan kue dan bunga untuk Toan.",
     "notes": "【Orang】に【Barang】をあげます (Penerima (Orang) + に + Benda + を + あげます)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "【Orang】に【Barang】をあげます"
   },
   {
@@ -14644,10 +12915,10 @@
     "kana": "アナさん、前に、焼き鳥が大好きだと言っていました。",
     "meaning": "Ana pernah mengatakan bahwa dia sangat menyukai yakitori.",
     "notes": "S (Bentuk Biasa) と言っていました (Kalimat Bentuk Biasa + と言っていました)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "S (Bentuk Biasa) と言っていました"
   },
   {
@@ -14657,10 +12928,10 @@
     "kana": "Ａ： さっき、山田さんから電話がありましたよ。 / Ｂ： 何か言ってましたか？ / Ａ： またあとで電話すると言ってました。",
     "meaning": "A: Tadi ada telepon dari Yamada, lho. / B: Apa katanya? / A: Dia mengatakan nanti akan menelepon kembali.",
     "notes": "S (Bentuk Biasa) と言っていました (Kalimat Bentuk Biasa + と言っていました)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "S (Bentuk Biasa) と言っていました"
   },
   {
@@ -14670,10 +12941,10 @@
     "kana": "もっと、思い出に残るものがいいと思います。",
     "meaning": "Saya rasa lebih baik kita memberikan sesuatu yang bisa jadi kenang-kenangan (berkesan).",
     "notes": "S (Bentuk Biasa) と思います (Kalimat Bentuk Biasa + と思います)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "S (Bentuk Biasa) と思います"
   },
   {
@@ -14683,10 +12954,10 @@
     "kana": "Ａ： 明日のパーティーは何人ぐらい来ますか？ / Ｂ： 10人ぐらいだと思います。",
     "meaning": "A: Kira-kira berapa orang yang akan datang pada pesta besok? / B: Saya rasa sekitar 10 orang.",
     "notes": "S (Bentuk Biasa) と思います (Kalimat Bentuk Biasa + と思います)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "S (Bentuk Biasa) と思います"
   },
   {
@@ -14696,10 +12967,10 @@
     "kana": "Ａ： 佐藤さん、来るでしょうか？ / Ｂ： 忙しいと言っていましたから、来ないと思いますよ。",
     "meaning": "A: Sato akan datang, kan? / B: Saya rasa dia tidak akan datang, karena dia mengatakan bahwa dia sedang sibuk.",
     "notes": "S (Bentuk Biasa) と思います (Kalimat Bentuk Biasa + と思います)",
-    "subdeck": "A2.1 18",
+    "subdeck": "A2.1 Bab 18",
     "source": "irodori",
     "level": "A2.1",
-    "chapter": "18",
+    "chapter": "Bab 18",
     "pattern": "S (Bentuk Biasa) と思います"
   },
   {
@@ -14779,32 +13050,6 @@
     "level": "A2.2",
     "chapter": "Bab 01",
     "pattern": "V-ていました — Sedang Melakukan / Kebiasaan Lampau"
-  },
-  {
-    "jp": "ジョグジャカルタという町があります。そこからバスで4時間です。",
-    "id": "Ada kota bernama Yogyakarta. Dari sana (Yogyakarta) 4 jam dengan bus.",
-    "kanji": "ジョグジャカルタという町があります。そこからバスで4時間です。",
-    "kana": "ジョグジャカルタという町があります。そこからバスで4時間です。",
-    "meaning": "Ada kota bernama Yogyakarta. Dari sana (Yogyakarta) 4 jam dengan bus.",
-    "notes": "それ／そこ — Kata Penunjuk Kontekstual ({A} → それ / そこ)",
-    "subdeck": "A2.2 Bab 01",
-    "source": "irodori",
-    "level": "A2.2",
-    "chapter": "Bab 01",
-    "pattern": "それ／そこ — Kata Penunjuk Kontekstual"
-  },
-  {
-    "jp": "新しいレストランがオープンしました。それに行きました。",
-    "id": "Restoran baru telah buka. Saya pergi ke itu.",
-    "kanji": "新しいレストランがオープンしました。それに行きました。",
-    "kana": "新しいレストランがオープンしました。それに行きました。",
-    "meaning": "Restoran baru telah buka. Saya pergi ke itu.",
-    "notes": "それ／そこ — Kata Penunjuk Kontekstual ({A} → それ / そこ)",
-    "subdeck": "A2.2 Bab 01",
-    "source": "irodori",
-    "level": "A2.2",
-    "chapter": "Bab 01",
-    "pattern": "それ／そこ — Kata Penunjuk Kontekstual"
   },
   {
     "jp": "お茶の畑がたくさんあって、のんびりしています。",
