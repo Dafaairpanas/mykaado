@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo, Suspense } from "react";
 import { useNavigate, useSearchParams, useLocation } from "react-router-dom";
-import { Search, ChevronLeft, Eye } from "lucide-react";
+import { Search, ChevronLeft, Eye, Layers } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Modal } from "@/components/ui/modal";
 import { Toggle } from "@/components/ui/toggle";
@@ -109,25 +109,38 @@ function BunpouContent() {
             <p className="text-[var(--color-text-muted)] font-medium">Referensi tata bahasa berdasarkan bab</p>
           </div>
           
-          <div className="flex gap-2 bg-[var(--color-bg-nav)] p-1.5 rounded-full border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] self-start md:self-auto overflow-x-auto max-w-full hide-scrollbar">
-            <button
-              onClick={() => setActiveTab("minna")}
-              className={`px-5 py-2 rounded-full font-bold text-sm transition-all whitespace-nowrap ${activeTab === "minna" ? "bg-[var(--color-text-main)] text-[var(--color-bg-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]" : "text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-card)]"}`}
-            >
-              Minna
-            </button>
-            <button
-              onClick={() => setActiveTab("irodori")}
-              className={`px-5 py-2 rounded-full font-bold text-sm transition-all whitespace-nowrap ${activeTab === "irodori" ? "bg-[var(--color-text-main)] text-[var(--color-bg-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]" : "text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-card)]"}`}
-            >
-              Irodori
-            </button>
-            <button
-              onClick={() => setActiveTab("n3")}
-              className={`px-5 py-2 rounded-full font-bold text-sm transition-all whitespace-nowrap ${activeTab === "n3" ? "bg-[var(--color-text-main)] text-[var(--color-bg-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]" : "text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-card)]"}`}
-            >
-              Sou N3
-            </button>
+          <div className="flex flex-wrap items-center gap-3 self-start md:self-auto max-w-full">
+            {(activeTab === "minna" || activeTab === "irodori") && (
+              <Button
+                variant="primary"
+                onClick={() => navigate(`/bunpou/flashcard?source=${activeTab}`)}
+                className="rounded-full font-extrabold text-sm px-5 h-10 shadow-[2px_2px_0px_var(--color-shadow-main)]"
+              >
+                <Layers className="w-4 h-4" />
+                Flashcard
+              </Button>
+            )}
+
+            <div className="flex gap-2 bg-[var(--color-bg-nav)] p-1.5 rounded-full border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] overflow-x-auto max-w-full hide-scrollbar">
+              <button
+                onClick={() => setActiveTab("minna")}
+                className={`px-5 py-2 rounded-full font-bold text-sm transition-all whitespace-nowrap ${activeTab === "minna" ? "bg-[var(--color-text-main)] text-[var(--color-bg-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]" : "text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-card)]"}`}
+              >
+                Minna
+              </button>
+              <button
+                onClick={() => setActiveTab("irodori")}
+                className={`px-5 py-2 rounded-full font-bold text-sm transition-all whitespace-nowrap ${activeTab === "irodori" ? "bg-[var(--color-text-main)] text-[var(--color-bg-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]" : "text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-card)]"}`}
+              >
+                Irodori
+              </button>
+              <button
+                onClick={() => setActiveTab("n3")}
+                className={`px-5 py-2 rounded-full font-bold text-sm transition-all whitespace-nowrap ${activeTab === "n3" ? "bg-[var(--color-text-main)] text-[var(--color-bg-main)] shadow-[2px_2px_0px_var(--color-shadow-main)]" : "text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] hover:bg-[var(--color-bg-card)]"}`}
+              >
+                Sou N3
+              </button>
+            </div>
           </div>
         </div>
         
@@ -174,8 +187,24 @@ function BunpouContent() {
           </div>
         </div>
         
-        {/* Dropdown to switch chapter in the same source */}
-        <div className="flex items-center w-full md:w-auto shrink-0">
+        {/* Dropdown & Flashcard shortcut */}
+        <div className="flex items-center gap-2 w-full md:w-auto shrink-0">
+          {!selectedChapterId.startsWith("bp_n3_") && (
+            <Button
+              variant="primary"
+              onClick={() =>
+                navigate(
+                  `/bunpou/flashcard?source=${
+                    selectedChapterId.startsWith("bp_irodori") ? "irodori" : "minna"
+                  }&chapter=${selectedChapterId}`
+                )
+              }
+              className="h-10 px-4 font-extrabold text-sm shrink-0 shadow-[2px_2px_0px_var(--color-shadow-main)]"
+            >
+              <Layers className="w-4 h-4" />
+              Flashcard
+            </Button>
+          )}
            <select 
              className="w-full md:w-auto px-4 py-2.5 rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-card)] font-bold text-sm outline-none cursor-pointer focus:shadow-[2px_2px_0px_var(--color-shadow-main)]"
              value={selectedChapterId}

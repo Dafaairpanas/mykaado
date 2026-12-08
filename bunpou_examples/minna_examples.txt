@@ -1,0 +1,734 @@
+# Bab 01
+わたしは マイク・ミラーです。;Saya (adalah) Mike Miller.
+わたしは 会社員です。;Saya (adalah) pegawai perusahaan.
+サントスさんは 学生じゃ ありません。;Sdr. Santos bukan(lah) mahasiswa.
+ミラーさんは アメリカ人ですか。;Apakah Sdr. Miller orang Amerika?
+はい、アメリカ人です。;Ya, (beliau) orang Amerika.
+ミラーさんは 先生ですか。;Apakah Sdr. Miller guru?
+いいえ、先生じゃ ありません。;Bukan, (dia) bukan guru.
+あの方は どなたですか。;Siapakah orang itu (beliau)?
+[あの方は] ミラーさんです。;[Beliau] (adalah) Sdr. Miller.
+ミラーさんは 会社員です。グプタさんも 会社員です。;Sdr. Miller pegawai perusahaan. Sdr. Gupta juga pegawai perusahaan.
+ミラーさんは IMCの 社員です。;Sdr. Miller (adalah) pegawai perusahaan IMC.
+あの方は ミラーさんです。;Beliau Sdr. Miller.
+鈴木：ミラーさんは、学生ですか。;Suzuki: Apakah Sdr. Miller mahasiswa?
+ミラー：いいえ、会社員です。;Miller: Bukan, saya pegawai perusahaan.
+
+# Bab 02
+それは 辞書ですか。;Apakah itu kamus?
+これは だれの 傘ですか。;Ini payung siapa?
+この 本は わたしの です。;Buku ini (adalah) kepunyaan saya.
+あの方は どなたですか。;Siapakah orang itu (beliau)?
+それは 辞書ですか。;Apakah itu kamus?
+……はい、そうです。;……Ya, betul.
+それは ミラーさんの ですか。;Apakah itu punya Sdr. Miller?
+……いいえ、違います。;……Bukan, (salah).
+それは シャープペンシルですか。;Apakah itu pensil isi ulang?
+……いいえ、ボールペンです。;……Bukan, (itu) bolpoin.
+これは 「9」ですか、「7」ですか。;Apakah ini '9' atau '7'?
+……「9」です。;……'9'.
+これは コンピューターの 本です。;Ini (adalah) buku komputer. (Penjelasan Isi/Ragam)
+これは わたしの 本です。;Ini (adalah) buku saya. (Kepemilikan)
+あれは だれの かばんですか。;Itu tas siapa?
+……佐藤さんの です。;……Kepunyaan (punya) Sdr. Sato.
+この かばんは あなたの ですか。;Apakah tas ini punya Anda?
+……いいえ、わたしの じゃ ありません。;……Bukan, (itu) bukan punya saya.
+おみやげ;Oleh-oleh (bentuk sopan dari miyage)
+おさけ;Sake / Alkohol (bentuk sopan dari sake)
+この 傘は あなたの ですか。;Apakah payung ini punya Anda?
+……いいえ、違います。シュミットさんの です。;……Bukan, salah. Punya Sdr. Schmidt.
+そうですか。;Oh, begitu.
+
+# Bab 03
+お手洗いは あそこです。;Kamar kecil di sana.
+エレベーターは どちらですか。;Lift di sebelah mana?
+……あちらです。;……Di sebelah sana.
+電話は 2階です。;Telepon (berada) di lantai dua.
+山田さんは 事務所です。;Sdr. Yamada (berada) di kantor.
+お手洗いは どこですか。;Di mana kamar kecil?
+学校は どこですか。;Sekolah di mana?
+会社は どちらですか。;Perusahaan mana? (Berasal dari perusahaan apa?)
+これは どこの コンピューターですか。;Ini komputer buatan mana?
+……日本の コンピューターです。;……Komputer buatan Jepang.
+……パワー電気の コンピューターです。;……Komputer (buatan) Power Elektronik.
+お国は どちらですか。;(Anda) berasal dari mana? / Negaranya (di) mana?
+
+# Bab 04
+今 何時ですか。;Sekarang pukul berapa?
+……7時 10分です。;……Pukul 7 lewat 10 menit (Ju-ppun).
+わたしは 毎日 勉強します。;Saya belajar (rutinitas) setiap hari.
+あした 6時に 起きます。;Besok saya (akan) bangun pukul enam.
+けさ 6時に 起きました。;Tadi pagi saya (sudah) bangun pukul enam.
+きのう 勉強しましたか。;Kemarin (apakah Anda) belajar?
+……いいえ、勉強しませんでした。;……Tidak, (saya) tidak belajar.
+6時半に 起きます。;Bangun PADA pukul setengah tujuh.
+7月2日に 日本へ 来ました。;Datang ke Jepang PADA tanggal 2 Juli yang lalu.
+日曜日[に] 奈良へ 行きます。;PADA hari Minggu pergi ke Nara.
+9時から 5時まで 勉強します。;Belajar DARI pukul 9 SAMPAI DENGAN pukul 5.
+9時から 働きます。;Bekerja DARI pukul 9.
+銀行は 9時から 3時までです。;Bank (buka) DARI pukul 9 SAMPAI pukul 3.
+銀行の 休みは 土曜日と 日曜日です。;Hari libur bank adalah hari Sabtu DAN hari Minggu.
+毎日 10時まで 勉強します。;Setiap hari belajar sampai pukul 10.
+……大変ですね。;……Berat/susah YA.
+電話番号は 871の 6813ですね。;Nomor teleponnya 871-6813 KAN.
+
+# Bab 05
+京都へ 行きます。;Pergi ke Kyoto.
+日本へ 来ました。;Datang ke Jepang.
+うちへ 帰ります。;Pulang ke rumah.
+どこ[へ]も 行きません。;Tidak pergi ke mana-mana.
+何も 食べません。;Tidak makan apa-apa. (Sebagai referensi)
+だれも 来ませんでした。;Tidak datang siapa-siapa. (Sebagai referensi)
+電車で 行きます。;Pergi dengan/naik kereta rel listrik.
+タクシーで 来ました。;Datang dengan/naik taksi.
+駅から 歩いて 帰りました。;Pulang dengan jalan kaki dari stasiun.
+家族と 日本へ 来ました。;Datang ke Jepang bersama dengan keluarga.
+一人で 東京へ 行きます。;Pergi ke Tokyo sendirian.
+いつ 日本へ 来ましたか。;Kapan datang ke Jepang?
+……3月25日に 来ました。;……Datang pada tanggal 25 Maret.
+いつ 広島へ 行きますか。;Kapan pergi ke Hiroshima?
+……来週 行きます。;……Pergi minggu depan.
+いいえ、行きません。次の「普通」ですよ。;Tidak, tidak pergi. [Kereta] yang 'Biasa' berikutnya lho.
+北海道に 馬が たくさん いますよ。;Di Hokkaido ada banyak kuda lho.
+この アイスクリーム、おいしいですよ。;Es krim ini enak lho.
+あしたは 日曜日ですね。;Besok hari Minggu ya.
+……あ、そうですね。;……O, ya betul.
+
+# Bab 06
+ジュースを 飲みます。;Minum jus. ('Jus' adalah objek penderita yang diminum)
+サッカーを します。;Bermain sepak bola.
+パーティーを します。;Berpesta / mengadakan pesta.
+仕事を します。;Bekerja.
+月曜日、何を しますか。;Hari Senin melakukan apa?
+……京都へ 行きます。;……Pergi ke Kyoto.
+きのう 何を しましたか。;Kemarin melakukan apa?
+……サッカーを しました。;……Bermain sepak bola.
+それは 何ですか。;Itu apa? (Dibaca: Nan desu ka)
+何の 本ですか。;Buku apa? (Dibaca: Nan no hon desu ka)
+何歳ですか。;Berapa usia? (Dibaca: Nan-sai desu ka)
+何を 買いますか。;Mau membeli apa? (Dibaca: Nani o kaimasuka)
+駅で 新聞を 買います。;Membeli surat kabar DI stasiun.
+いっしょに 京都へ 行きませんか。;Bagaimana (kalau) kita pergi ke Kyoto bersama-sama?
+……ええ、いいですね。;……Ya, bagus ya.
+ちょっと 休みましょう。;Mari (ayo) istirahat sebentar.
+いっしょに 昼ごはんを 食べませんか。;Bagaimana kita makan siang bersama-sama?
+……ええ、食べましょう。;……Ya, ayo kita makan.
+日曜日 京都へ 行きました。;Hari Minggu yang lalu pergi ke Kyoto.
+……京都ですか。いいですね。;……Kyoto (ya)? Bagus ya.
+
+# Bab 07
+はしで 食べます。;Makan dengan (menggunakan) sumpit.
+日本語で レポートを 書きます。;Menulis laporan dalam (menggunakan) bahasa Jepang.
+「ありがとう」は 英語で 何ですか。;Apa bahasa Inggris dari 'Arigatou'?
+……「Thank you」です。;……'Thank you'.
+「Thank you」は 日本語で 何ですか。;Apa bahasa Jepang dari 'Thank you'?
+……「ありがとう」です。;……'Arigatou'.
+わたしは 木村さんに 花を あげました。;Saya memberikan bunga kepada (target) Sdr. Kimura.
+李さんに 本を 貸しました。;Saya meminjamkan buku kepada (target) Sdr. Lee.
+山田さんに 英語を 教えます。;Saya mengajarkan bahasa Inggris kepada (target) Sdr. Yamada.
+わたしは 山田さんに 花を もらいました。;Saya mendapatkan bunga dari Sdr. Yamada.
+カリナさんに CDを 借りました。;Saya meminjam CD dari Karina.
+ワンさんに 中国語を 習います。;Saya belajar bahasa Tionghoa dari Sdr. Wang.
+山田さんから 花を もらいました。;Saya mendapatkan bunga dari Sdr. Yamada.
+銀行から お金を 借りました。;Saya meminjam uang dari (sumber) bank.
+もう 荷物を 送りましたか。;Apakah barang sudah (selesai) dikirim?
+……はい、もう 送りました。;……Ya, sudah dikirim.
+……いいえ、まだです。;……Belum (masih ditunda).
+このスプーン[は]、すてきですね。;Sendok ini bagus ya.
+コーヒー[を]、もう一杯いかがですか。;Bagaimana kopi secangkir lagi?
+
+# Bab 08
+ワット先生は 親切です。;Bapak Watt baik hati.
+富士山は 高いです。;Gunung Fuji tinggi.
+あそこは 静かじゃ ありません。;Di sana tidak sunyi/sepi. (Sifat-na)
+この本は おもしろくないです。;Buku ini tidak menarik. (Sifat-i)
+ワット先生は 親切な 先生です。;Bapak Watt adalah guru yang baik hati.
+富士山は 高い 山です。;Gunung Fuji adalah gunung yang tinggi.
+日本の 食べ物は おいしいですが、高いです。;Makanan Jepang enak, TETAPI mahal.
+ペキンは とても 寒いです。;Beijing SANGAT dingin.
+これは とても 有名な 映画です。;Ini film yang SANGAT terkenal.
+シャンハイは あまり 寒くないです。;Shanghai TIDAK BEGITU dingin.
+さくら大学は あまり 有名な 大学じゃ ありません。;Universitas Sakura adalah universitas yang TIDAK BEGITU terkenal.
+日本の 生活は どうですか。;Bagaimana kehidupan di Jepang (menurutmu)?
+……楽しいです。;……Menyenangkan.
+奈良は どんな 町ですか。;Nara itu kota (yang) BAGAIMANA?
+……古い 町です。;……(Nara adalah) Kota yang tua/kuno.
+
+# Bab 09
+わたしは イタリア料理が 好きです。;Saya suka masakan Italia. (Bukan イタリア料理を)
+わたしは 日本語が わかります。;Saya mengerti bahasa Jepang.
+わたしは 車が あります。;Saya memiliki (ada) mobil.
+どんな スポーツが 好きですか。;Suka olahraga (yang/jenis) apa?
+……サッカーが 好きです。;……Suka sepak bola.
+英語が よく わかります。;Mengerti bahasa Inggris dengan baik (sangat paham).
+英語が 少し わかります。;Mengerti bahasa Inggris sedikit.
+英語が あまり わかりません。;Tidak begitu mengerti bahasa Inggris.
+お金が 全然 ありません。;Sama sekali tidak ada uang.
+あの 映画は 全然 おもしろくないです。;Film itu sama sekali tidak menarik. (ぜんぜん menerangkan kata sifat)
+時間が ありませんから、新聞を 読みません。;KARENA tidak ada waktu, (maka akibatnya) tidak membaca surat kabar.
+毎朝 新聞を 読みますか。;Apakah membaca surat kabar setiap pagi?
+……いいえ、読みません。時間が ありませんから。;……Tidak, tidak membaca. KARENA tidak ada waktu.
+どうして 朝 新聞を 読みませんか。;MENGAPA pada pagi hari tidak membaca surat kabar?
+……時間が ありませんから。;……KARENA tidak ada waktu.
+きょうは 早く 帰ります。;Hari ini cepat pulang.
+……どうしてですか。;……MENGAPA (begitu)?
+……子どもの 誕生日ですから。;……KARENA hari ulang tahun anak.
+
+# Bab 10
+コンピューターが あります。;Ada komputer.
+桜が あります。;Ada (pohon) sakura.
+男の 人が います。;Ada orang laki-laki.
+犬が います。;Ada anjing.
+わたしの 部屋に 机が あります。;Di kamar saya ada meja.
+事務所に ミラーさんが います。;Di kantor ada Sdr. Miller.
+地下に 何が ありますか。;Di lantai basemen ada apa?
+受付に だれが いますか。;Di resepsionis ada siapa?
+東京ディズニーランドは 千葉県に あります。;Tokyo Disneyland terletak/ada di prefektur Chiba.
+ミラーさんは 事務所に います。;Sdr. Miller (saat ini) ada di kantor.
+ミラーさんは どこに いますか。;Sdr. Miller ada di mana?
+机の 上に 写真が あります。;Di atas(nya) meja ada foto.
+郵便局は 銀行の 隣に あります。;Kantor pos ada di sebelah(nya) bank.
+本屋は 花屋と スーパーの 間に あります。;Toko buku ada di antara(nya) toko bunga dan pasar swalayan.
+箱の 中に 手紙や 写真が あります。;Di dalam kotak ada surat dan foto (dan lainnya yang tidak disebut).
+箱の 中に 手紙や 写真などが あります。;Di dalam kotak ada surat, foto, dan lain-lainnya.
+アジアストアは どこですか。;Di mana Asia Store?
+……アジアストアですか。あの ビルの 中です。;……(Maksud Anda) Asia Store ya? Ada di dalam gedung itu.
+
+# Bab 11
+りんごを 4つ 買いました。;Membeli empat buah apel. (Yottsu)
+みかんを いくつ 買いましたか。;Membeli berapa buah jeruk?
+……8つ 買いました。;……Membeli delapan buah. (Yattsu)
+外国人の 学生が 2人 います。;Ada dua orang (Futari) mahasiswa asing.
+国で 2か月 日本語を 勉強しました。;Belajar bahasa Jepang di negara asal selama dua bulan.
+切手を 5枚 買いました。;Membeli lima lembar prangko.
+外国人が 5人 います。;Ada lima orang asing.
+毎晩 何時間 日本語を 勉強しますか。;Setiap malam belajar bahasa Jepang BERAPA JAM?
+どのくらい 日本語を 勉強しましたか。;BERAPA LAMA belajar bahasa Jepang?
+大阪から 東京まで どのくらい かかりますか。;Dari Osaka sampai Tokyo memerlukan waktu BERAPA LAMA?
+学校に 先生が 30人ぐらい います。;Di sekolah ada KIRA-KIRA 30 orang guru.
+15分ぐらい かかります。;Memerlukan waktu KIRA-KIRA 15 menit.
+1か月に 2回 映画を 見ます。;Sebulan dua kali menonton film. (Dalam 1 bulan, 2 kali)
+外国人の 社員が 1人だけ います。;HANYA ada satu orang pegawai asing.
+休みは 日曜日だけ です。;Hari libur HANYA hari Minggu saja.
+
+# Bab 12
+きのうは 雨でした。;Kemarin hujan. (Lampau Positif)
+きのうの 試験は 簡単じゃありませんでした。;Ujian kemarin tidak mudah. (Lampau Negatif)
+きのうは 暑かったです。;Kemarin panas.
+きのうの パーティーは あまり 楽しくなかったです。;Pesta kemarin tidak begitu menyenangkan.
+この 車は あの 車より 大きいです。;Mobil ini LEBIH besar DARIPADA mobil itu.
+サッカーと 野球と どちらが おもしろいですか。;YANG MANA (lebih) menarik, sepak bola ATAU bisbol?
+……サッカーの ほうが おもしろいです。;……Sepak bola YANG (lebih) menarik.
+春と 秋と どちらが 好きですか。;Musim semi dan musim gugur, YANG MANA yang Anda suka?
+日本料理[の中]で 何が いちばん おいしいですか。;Di antara masakan Jepang, APA YANG PALING enak?
+……てんぷらが いちばん おいしいです。;……Tenpura YANG PALING enak.
+ヨーロッパで どこが いちばん よかったですか。;Di Eropa (lingkup tempat), DAERAH MANA YANG PALING bagus?
+……スイスが いちばん よかったです。;……Swiss YANG PALING bagus.
+1年で いつが いちばん 寒いですか。;Dalam setahun (lingkup waktu), KAPAN YANG PALING dingin?
+……2月が いちばん 寒いです。;……Bulan Februari YANG PALING dingin.
+カリナさんの かばんは どれですか。;Tas Sdr. Karina yang mana?
+……あの 赤くて、大きいの です。;……[Tas] YANG merah dan YANG besar itu.
+
+# Bab 13
+わたしは 友達が ほしいです。;Saya ingin/mendambakan punya teman.
+今 何が いちばん ほしいですか。;Sekarang (benda) apa yang paling Anda inginkan?
+……車が ほしいです。;……Ingin punya mobil.
+子どもが ほしいですか。;Apakah Anda ingin punya anak?
+……いいえ、ほしくないです。;……Tidak, saya tidak menginginkannya.
+わたしは 沖縄へ 行きたいです。;Saya INGIN PERGI ke Okinawa.
+わたしは てんぷらを 食べたいです。;Saya INGIN MAKAN tenpura.
+おなかが 痛いですから、何も 食べたくないです。;Karena perut sakit, (saya) TIDAK MAU/INGIN MAKAN apa-apa.
+神戸へ インド料理を 食べに 行きます。;Pergi ke Kobe UNTUK MAKAN masakan India.
+神戸へ 買い物に 行きます。;Pergi ke Kobe UNTUK BELANJA.
+日本へ 美術の 勉強に 来ました。;Datang ke Jepang UNTUK (KEPERLUAN) BELAJAR seni.
+明日 京都の お祭りに 行きます。;Besok pergi ke (untuk menonton/merayakan) FESTIVAL di Kyoto.
+冬休みは どこか[へ] 行きましたか。;Pada liburan musim dingin, apakah (Anda) pergi ke SUATU TEMPAT?
+のどが かわきましたから、何か[を] 飲みたいです。;Karena tenggorokan haus, (saya) ingin minum SESUATU.
+ご注文は？;(Mohon maaf,) PESANAN (Anda) apa? (Memperhalus sapaan tamu)
+
+# Bab 14
+飲みます / 書きます / 急ぎます;Kelompok I (Vokal I)
+食べます / 見せます / 見ます;Kelompok II (Mayoritas Vokal E + Pengecualian)
+します / 来ます / 散歩します;Kelompok III (Spesial)
+待ちます -> 待って;Menunggu (Gol. 1: akhiran ち -> って)
+呼びます -> 呼んで;Memanggil (Gol. 1: akhiran び -> んで)
+来ます -> 来て;Datang (Gol. 3: spesial)
+すみませんが、この 漢字の 読み方を 教えて ください。;Permisi, TOLONG AJARKAN cara membaca kanji ini.
+ボールペンで 名前を 書いて ください。;TOLONG TULISKAN nama dengan pulpen (Instruksi).
+どうぞ たくさん 食べて ください。;SILAKAN MAKAN yang banyak (Ajakan tamu).
+ミラーさんは 今 電話を かけて います。;Sdr. Miller sekarang SEDANG MENELEPON.
+今 雨が 降って いますか。;Apakah sekarang SEDANG TURUN hujan?
+……はい、降って います。;……Ya, (sedang) turun hujan.
+……いいえ、降って いません。;……Tidak, (sedang) tidak turun hujan.
+傘を 貸しましょうか。;BAGAIMANA KALAU SAYA PINJAMKAN payung?
+……すみません。お願い します。;……Terima kasih. Tolong pinjamkan (Ya).
+荷物を 持ちましょうか。;BAGAIMANA KALAU SAYA BAWAKAN barang (Anda)?
+……いいえ、けっこうです。;……Tidak usah, terima kasih (Tidak).
+雨が 降って います。;Hujan (sedang) turun.
+ミラーさんが いませんね。;Eh, Sdr. Miller tidak ada ya (baru menyadari realita tersebut).
+すみませんが、塩を 取って ください。;Maaf, (bisa) tolong ambilkan garam?
+失礼ですが、お名前は？;Maaf/Permisi, (boleh tahu) siapa namanya?
+
+# Bab 15
+写真を 撮っても いいですか。;Apakah BOLEH mengambil foto?
+……ええ、[撮っても] いいですよ。;……Ya, BOLEH [mengambil foto].
+……すみません、ちょっと……。;……Maaf, agak (tidak boleh, mohon pengertiannya).
+ここで たばこを 吸っては いけません。禁煙ですから。;TIDAK BOLEH/DILARANG merokok di sini. Sebab kawasan bebas asap rokok.
+わたしは 結婚して います。;Saya (statusnya) SUDAH MENIKAH.
+市役所の 電話番号を 知って いますか。;Apakah (statusnya) TAHU nomor telepon balai kota?
+……いいえ、知りません。;……Tidak, saya TIDAK TAHU (Pengecualian khusus).
+わたしは カメラを 持って います。;Saya MEMILIKI (status menyimpan) kamera.
+ミラーさんは IMCで 働いて います。;Sdr. Miller (rutinitas harian/profesinya) BEKERJA di IMC.
+IMCは コンピューターソフトを 作って います。;IMC (rutinitas usahanya) MEMPRODUKSI perangkat lunak komputer.
+ここに 入っては いけません。;Tidak boleh masuk KE sini (Titik landing).
+ここに 座っても いいですか。;Boleh duduk DI sini (Menempel pada kursi ini)?
+16番の バスに 乗ります。;Naik KE [dalam] bus nomor 16.
+ここに 車を 止めて ください。;Tolong hentikan/parkirkan mobil DI SINI (Melekat di tanah ini).
+ここに 住所を 書いて ください。;Tolong tuliskan alamat DI SINI (Tinta menempel di kotak formulir ini).
+
+# Bab 16
+朝 ジョギングを して、シャワーを 浴びて、会社へ 行きます。;Pagi hari joging (dulu), mandi (lalu), kemudian pergi ke perusahaan (di masa depan/rutinitas).
+神戸へ 行って、映画を 見て、お茶を 飲みました。;Pergi ke Kobe, menonton film, kemudian minum teh (Menceritakan masa lampau).
+ミラーさんは 若くて、元気です。;Sdr. Miller muda (wakai -> wakakute) DAN sehat.
+きのうは 天気が よくて、暑かったです。;Kemarin cuaca baik (ii -> yokute) DAN panas.
+ミラーさんは ハンサムで、親切です。;Sdr. Miller ganteng DAN baik hati (Sifat-na).
+奈良は 静かで、きれいな 町です。;Nara adalah kota yang tenang DAN indah.
+カリナさんは インドネシア人で、富士大学の 留学生です。;Sdr. Karina adalah orang Indonesia, DAN pelajar asing dari Universitas Fuji (Kata Benda).
+お金を 入れてから、ボタンを 押して ください。;Tekanlah tombol (hanya) SETELAH (benar-benar) memasukkan uang.
+もう 昼ごはんを 食べましたか。;Sudah makan siang?
+……この 仕事が 終わってから、食べます。;……SETELAH SELESAI pekerjaan ini, (baru) saya mau makan.
+大阪は 食べ物が おいしいです。;Osaka, MAKANANNYA enak.
+マリアさんは 髪が 長いです。;Sdr. Maria, RAMBUTNYA panjang.
+7時に うちを 出ます。;Pada pukul tujuh keluar/berangkat DARI (meninggalkan area) rumah.
+梅田で 電車を 降りました。;Turun DARI (meninggalkan kabin) kereta listrik di Umeda.
+大学まで どうやって 行きますか。;BAGAIMANA CARA/RUTE PERJALANAN-nya pergi ke universitas?
+……京都駅から 16番の バスに 乗って、大学前で 降ります。;……Dari stasiun Kyoto, naik bus 16, lalu turun di Universitas.
+ミラーさんの 傘は どれですか。;Payung Sdr. Miller YANG MANA?
+……あの 青い 傘です。;……Payung biru yang itu.
+サントスさんは どの 人ですか。;Sdr. Santos ORANG YANG MANA? (Bukan どれ人)
+……あの 背が 高くて、髪が 黒い 人です。;……Orang yang badannya tinggi dan berambut hitam (Pola penyorotan).
+
+# Bab 17
+書きます -> 書かない;Tidak menulis (Gol 1: ki->ka)
+買います -> 買わない;Tidak membeli (Gol 1 Pengecualian: i->wa)
+食べます -> 食べない;Tidak makan (Gol 2)
+来ます -> こない (Konai);Tidak datang (Gol 3 Spesial)
+ここで 写真を 撮らないで ください。;Tolong JANGAN mengambil foto di sini.
+わたしは 元気ですから、心配しないで ください。;Karena saya sehat, tolong JANGAN khawatir.
+薬を 飲まなければ なりません。;HARUS (Wajib) minum obat.
+あした 来なくても いいです。;Besok TIDAK PERLU / Boleh tidak datang.
+ここに 荷物を 置かないで ください。;Tolong jangan letakkan barang di sini. (Standar)
+荷物は ここに 置かないで ください。;BARANG, tolong jangan diletakkan di sini. (Objek ditopikkan)
+昼ごはんは 会社の 食堂で 食べます。;MAKAN SIANGNYA, (saya) makan di kantin perusahaan.
+会議は 5時までに 終わります。;Rapat (akan) selesai SEBELUM/SELAMBAT-LAMBATNYA pukul lima.
+土曜日までに 本を 返さなければ なりません。;Harus mengembalikan buku PALING LAMBAT hari Sabtu.
+
+# Bab 18
+急ぎます -> 急ぐ (isogu);Buru-buru (Gol 1: gi -> gu)
+食べます -> 食べる (taberu);Makan (Gol 2: masu -> ru)
+来ます -> くる (kuru);Datang (Gol 3 Spesial)
+ミラーさんは 日本語が できます。;Sdr. Miller BISA (mampu) [berbahasa] Jepang.
+雪が たくさん 降りましたから、今年は スキーが できます。;Karena salju turun banyak, tahun ini BISA (memungkinkan bermain) ski.
+ミラーさんは 漢字を 読む ことが できます。;Sdr. Miller BISA membaca kanji (Aksi baca dinominalisasi).
+カードで 払う ことが できます。;BISA / DIMUNGKINKAN membayar dengan kartu.
+わたしの 趣味は 音楽を 聴く ことです。;Hobi saya ADALAH MENDENGARKAN musik.
+日本へ 来る まえに、日本語を 勉強しました。;SEBELUM DATANG ke Jepang, (saya sudah merampungkan) belajar bahasa Jepang.
+寝る まえに、本を 読みます。;SEBELUM TIDUR, saya (biasa rutin) membaca buku.
+食事の まえに、手を 洗います。;SEBELUM MAKAN (Acara makan), mencuci tangan.
+田中さんは 1時間 まえに、出かけました。;Sdr. Tanaka telah keluar 1 JAM YANG LALU (Sejam sebelum detik ini).
+日本では なかなか 馬を 見る ことが できません。;Di Jepang, TIDAK MUDAH / JARANG BISA (berkesempatan) melihat kuda.
+ぜひ 北海道へ 行きたいです。;SUNGGUH ingin sekali (pasti akan/harga mati) pergi ke Hokkaido.
+ぜひ 遊びに 来て ください。;TOLONG SEKALI (saya memohon dengan sungguh-sungguh) untuk datang bermain.
+
+# Bab 19
+書きます -> 書いて -> 書いた;Telah menulis (Gol 1)
+急ぎます -> 急いで -> 急いだ;Telah bergegas (Gol 1)
+食べます -> 食べて -> 食べた;Telah makan (Gol 2)
+来ます -> 来て -> 来た;Telah datang (Gol 3)
+馬に 乗った ことが あります。;(Saya) PERNAH berkuda.
+北海道へ 行った ことが ありますか。;APAKAH (Anda) PERNAH pergi ke Hokkaido?
+……はい、1度 あります。;……Ya, pernah satu kali.
+……いいえ、1度も ありません。;……Tidak, BELUM PERNAH (sama sekali).
+日曜日は テニスを したり、映画を 見たり します。;Pada hari Minggu (rutinitas harian), (saya sering kali melakukan X lalu Y) BERMAIN TENIS, dan MENONTON FILM.
+日曜日は テニスを したり、映画を 見たり しました。;Pada hari Minggu (YANG LALU), (waktu itu saya sibuk) BERMAIN TENIS, dan MENONTON FILM.
+寒く なります。;MENJADI (semakin) dingin.
+元気に なります。;MENJADI (kembali) sehat.
+25歳に なります。;MENJADI (berusia) 25 tahun.
+
+# Bab 20
+あした 東京へ 行きます。 -> あした 東京へ 行く。;Besok pergi ke Tokyo. (Sopan -> Kasual)
+毎日 忙しいです。 -> 毎日 忙しい。;Tiap hari sibuk. (Sopan -> Kasual)
+相撲が 好きです。 -> 相撲が 好きだ。;Suka olahraga sumo. (Sopan -> Kasual)
+行った ことが ありません。 -> 行った ことが ない。;Belum pernah pergi. (Sopan -> Kasual)
+コーヒーを 飲む？ (Tone naik);Mau minum kopi?
+……うん、飲む。 (Tone datar);……Iya, (mau) minum.
+今晩 暇？ (BUKAN 暇だ？);Nanti malam (kamu) luang?
+……うん、暇だ / 暇だよ。;……Iya, luang. (Gaya bahasa Pria)
+……うん、暇 / 暇よ。;……Iya, luang. (Gaya bahasa Wanita)
+……ううん、暇じゃ ない。;……Tidak, tidak luang (Netral gender).
+ごはん [を] 食べる？;Mau makan nasi? (Partikel を lenyap)
+あした 京都 [へ] 行かない？;Besok tidak pergi ke Kyoto? (Partikel へ lenyap)
+この りんご [は] おいしいね。;Apel ini enak ya. (Partikel は lenyap)
+そこに はさみ [が] ある？;Di situ ada gunting? (Partikel が lenyap)
+辞書、持って [い] る？;Punya (membawa) kamus? (Aslinya 持って いる？)
+……うん、持って [い] る。;……Iya, punya. (Dilafalkan: Motteru)
+……ううん、持って [い] ない。;……Tidak, tidak punya. (Dilafalkan: Mottenai)
+その カレー おいしい？;Kare itu enak?
+……うん、辛いけど、おいしい。;……Iya, pedas TETAPI enak.
+相撲の チケット あるけど、いっしょに 行かない？;Saya punya tiket sumo [Ini bantalan kalimat saja], (bagaimana kalau) kita pergi bareng?
+
+# Bab 21
+あした 雨が 降ると 思います。;SAYA KIRA besok hujan turun. (Dugaan alam)
+テレーザちゃんは もう 寝たと 思います。;SAYA KIRA Teresa sudah tidur. (Dugaan kejadian)
+日本は 物価が 高いと 思います。;SAYA PIKIR Jepang harga barangnya mahal. (Pendapat)
+新しい 空港に ついて どう 思いますか。;MENGENAI bandara baru, BAGAIMANA MENURUT ANDA?
+寝る まえに、「お休みなさい」と 言います。;Sebelum tidur MENGUCAPKAN 「Selamat tidur」. (Kutipan Langsung)
+ミラーさんは 「来週 東京へ 出張します」と 言いました。;Sdr. Miller BERKATA 「Minggu depan dinas ke Tokyo」. (Langsung)
+ミラーさんは 東京へ 出張すると 言いました。;Sdr. Miller MENGATAKAN BAHWA dia dinas ke Tokyo. (Tidak Langsung - Bentuk Biasa)
+父に 留学したいと 言いました。;Saya BERKATA KEPADA ayah BAHWA ingin belajar di luar negeri.
+あした パーティーに 行く でしょう？;Besok pergi ke pesta, BUKAN/KAN?
+北海道は 寒かった でしょう？;Hokkaido dingin (waktu itu), BUKAN/KAN?
+東京で 日本と ブラジルの サッカーの 試合が あります。;DI Tokyo DIADAKAN pertandingan sepak bola antara Jepang dan Brasil.
+ちょっと ビールでも 飲みませんか。;Bagaimana kalau minum bir ATAU SEMACAMNYA (sebentar)?
+もう 帰らないと……。;Aduh, (aku) sudah HARUS pulang nih...
+
+# Bab 22
+行く 人 / 行かない 人 / 行った 人;Orang YANG (akan) pergi / Orang YANG tidak (akan) pergi / Orang YANG (telah) pergi.
+背が 高くて、髪が 黒い 人;Orang YANG badannya tinggi dan berambut hitam.
+これは ミラーさんが 住んで いた うちです。;Ini adalah rumah YANG (dulu) DIHUNI Sdr. Miller.
+ミラーさんが 住んで いた うちを 買いました。;Membeli rumah YANG (dulu) DIHUNI Sdr. Miller (Pola ini bisa menempati objek kalimat).
+これは ミラーさんが 作った ケーキです。;Ini adalah kue YANG DIBUAT (OLEH) SDR. MILLER.
+わたしは カリナさんが かいた 絵が 好きです。;Saya (Topik Utama は) suka lukisan YANG DILUKIS (OLEH) SDR. KARINA (Subjek Anak Kalimat が).
+[あなたは] 彼が 生まれた 所を 知って いますか。;Apakah [Anda (は)] tahu tempat DIA (が) LAHIR?
+わたしは 朝ごはんを 食べる 時間が ありません。;Saya tidak ada (memiliki) waktu UNTUK MAKAN sarapan.
+わたしは 友達と 映画を 見る 約束が あります。;Saya ada janji dengan teman UNTUK MENONTON film.
+きょうは 市役所へ 行く 用事が あります。;Hari ini (saya) ada urusan UNTUK PERGI ke balai kota.
+
+# Bab 23
+図書館で 本を 借りる とき、カードが 要ります。;KETIKA (hendak) meminjam buku di perpustakaan, diperlukan kartu. (K.Kerja)
+使い方が わからない とき、わたしに 聞いて ください。;JIKA/SAAT tidak tahu cara pemakaiannya, tanyalah pada saya. (Bentuk Nai)
+暇な とき、うちへ 遊びに 来ませんか。;PADA WAKTU (status) luang, maukah main ke rumah? (Sifat-na)
+妻が 病気の とき、会社を 休みます。;JIKA/SAAT istri (statusnya) sakit, saya libur kerja. (Kata Benda)
+子どもの とき、よく 川で 泳ぎました。;WAKTU (masih menjadi) anak-anak, (aku) sering berenang di sungai. (Kata Benda)
+パリへ 行く とき、かばんを 買いました。;WAKTU MAU PERGI (sebelum sampai) ke Paris, saya membeli tas.
+パリへ 行った とき、かばんを 買いました。;WAKTU (SETELAH) PERGI/TIBA ke Paris, saya membeli tas.
+この ボタンを 押すと、お釣りが 出ます。;KALAU menekan tombol ini, (pasti mekanis) uang kembalian keluar.
+これを開すと、音が 大きく なります。;KALAU memutar ini, suara (pasti) membesar.
+右へ 曲がると、郵便局が あります。;KALAU (Anda) belok kanan, (jalanannya pasti berujung) ada kantor pos.
+公園を 散歩します。;Berjalan-jalan (santai melintasi areal) taman.
+道を 渡ります。;Menyeberangi jalan.
+交差点を 右へ 曲がります。;Di perempatan (menjadikannya tumpuan poros) berbelok ke kanan.
+
+# Bab 24
+佐藤さんは わたしに クリスマスカードを くれました。;Sdr. Sato MEMBERIKAN (mengirim masuk) KEPADAKU kartu Natal.
+佐藤さんは 妹に お菓子を くれました。;Sdr. Sato MEMBERIKAN KEPADA ADIKKU kue.
+[この ワインは] 佐藤さんが くれました。;[Anggur ini] Sdr. Sato YANG MEMBERIKAN (kepadaku).
+わたしは 木村さんに 本を 貸して あげました。;Saya (berkebaikan hati) MEMINJAMKAN Sdr. Kimura buku.
+わたしは 山田さんに 図書館の 電話番号を 教えて もらいました。;Saya DIBERITAHU/DIAJARKAN nomor telepon perpustakaan OLEH Sdr. Yamada.
+母は [わたしに] セーターを 送って くれました。;Ibu (berbaik hati) MENGIRIMKAN [kepadaku] sweter.
+[誰かが わたしを] 大阪城へ 連れて 行って くれます。;(Orang itu berbaik hati) MENGANTARKAN (saya) ke Benteng Osaka. (Pengecualian pakai を)
+[誰かが] わたしの 引っ越しを 手伝って くれます。;(Orang itu rela) MEMBANTU proses pindahan rumahku.
+
+# Bab 25
+お金が あったら、旅行します。;Kalau punya uang, berwisata.
+時間が なかったら、テレビを見ません。;Kalau tidak ada waktu, tidak menonton TV.
+安かったら、パソコンを買いたいです。;Kalau murah, ingin membeli komputer.
+暇だったら、手伝ってください。;Kalau sedang luang, tolong bantu saya.
+いい天気だったら、散歩しませんか。;Kalau cuaca baik, bagaimana kita jalan-jalan?
+10時に なったら、出かけましょう。;Kalau sudah sampai pukul sepuluh, kita berangkat.
+うちへ 帰ったら、すぐシャワーを 浴びます。;Kalau pulang ke rumah, saya langung mandi.
+雨が 降っても、洗濯します。;Walaupun hujan, mencuci pakaian.
+安くても、わたしは グループ旅行が 嫌いです。;Walaupun murah, saya tidak suka tur rombongan.
+便利でも、パソコンを 使いません。;Walaupun praktis, tidak memakai komputer.
+日曜日でも、働きます。;Walaupun hari Minggu, bekerja.
+もし 1億円 あったら、いろいろな 国を 旅行したいです。;Kalau (seandainya) punya seratus juta yen, ingin berwisata di berbagai negara.
+友達が 約束の 時間に 来なかったら、どうしますか。;Kalau teman tidak datang pada waktu janji, bagaimana?
+友達が 来る まえに、部屋を 掃除します。;Sebelum teman datang, membersihkan kamar. (Sebagai referensi)
+妻が 病気の とき、会社を 休みます。;Waktu istri sakit, saya tidak masuk kerja. (Sebagai referensi)
+
+# Bab 26
+雨が 降って いるんですか。;(Melihat orang bawa payung basah) Apakah (karena) hujan turun?
+どこで 買ったんですか。;Beli di mana?
+どうして 遅れたんですか。;Kenapa terlambat?
+……バスが 来なかったんです。;……Soalnya bus tidak datang.
+どうしたんですか。;Ada apa? / Kenapa (terlihat pucat)?
+……ちょっと 気分が 悪いんです。;……Badan saya sedikit tidak enak.
+頭が 痛いんですが、帰っても いいですか。;Saya sakit kepala, apakah boleh saya pulang?
+来週 友達と スキーに 行くんですが、ミラーさんも いっしょに 行きませんか。;Minggu depan saya mau main ski, apakah Sdr. Miller mau ikut?
+お湯が 出ないんですが……。;Maaf, air panasnya tidak keluar... (Mohon dibantu).
+いい 先生を 紹介して いただけませんか。;Bisakah Anda memperkenalkan saya pada guru yang baik?
+どこで カメラを 買ったら いいですか。;Sebaiknya saya membeli kamera di mana?
+国会議事堂を 見学したいんですが、どう したら いいですか。;(Intro) Saya ingin mengunjungi Gedung Parlemen, apa yang sebaiknya saya lakukan?
+……直接 行ったら いいですよ。;……(Pemberian saran) Sebaiknya Anda langsung menuju ke sana saja.
+よく カラオケに 行きますか。;Apakah Anda sering pergi karaoke?
+……いいえ、あまり 行きません。カラオケは 好きじゃ ないんです。;……Tidak terlalu sering. Kalau karaoke, saya kurang suka.
+
+# Bab 27
+わたしは 漢字が 読めます。;Saya bisa membaca huruf kanji.
+一人で 病院へ 行けますか。;Apakah Anda bisa pergi ke rumah sakit sendirian?
+田中さんに 会えませんでした。;Saya tidak bisa bertemu dengan Sdr. Tanaka.
+日本語を 話します -> 日本語が 話せます。;Berbicara bahasa Jepang -> Bisa berbicara bahasa Jepang.
+この 銀行で ドルが 換えられます。;Di bank ini dolar bisa ditukar.
+新幹線から 富士山が 見えます。;Dari Shinkansen terlihat Gunung Fuji.
+ラジオの 音が 聞こえます。;Terdengar suara radio.
+新宿で 今 黒澤の 映画が 見られます。;Di Shinjuku sekarang kita bisa menonton film Kurosawa.
+駅の 前に 大きい スーパーが できました。;Di depan stasiun, telah selesai dibangun sebuah pasar swalayan besar.
+時計の 修理は いつ できますか。;Perbaikan jam ini kapan akan selesai?
+ローマ字 しか 書けません。;Saya hanya bisa menulis huruf Romaji saja (kurang dari yang diharapkan).
+
+# Bab 28
+音楽を 聞きながら、食事します。;Makan sambil mendengarkan musik. (Fokus utama: Makan)
+働きながら、日本語を 勉強して います。;Belajar bahasa Jepang sambil bekerja. (Bisa merujuk pada rentang waktu panjang)
+運転しながら、ガムを 食べます。;Makan permen karet sambil menyetir. (Fokus utama: Makan permen)
+毎朝 ジョギングを して います。;Setiap pagi, saya rutin jogging.
+子どもの とき、毎晩 8時に 寝て いました。;Ketika masih anak-anak, saya rutin tidur pada pukul 8 malam.
+休みの 日は いつも 絵を かいて います。;Di hari libur, biasanya saya melukis.
+鈴木さんは ピアノも 弾けるし、歌も 歌えるし、ダンスも できます。;Sdr. Suzuki (sudah) bisa main piano, bisa menyanyi, dan bisa menari pula.
+田中さんは まじめだし、中国語も 上手だし、それに 経験も あります。;Sdr. Tanaka (sudah) rajin, pandai bahasa mandarin, ditambah lagi ia berpengalaman.
+ここは 値段も 安いし、魚も 新しいし、よく 食べに 来ます。;Di sini harganya (sudah) murah, ikannya juga segar, oleh karena itu saya sering datang untuk makan.
+将来 小説家に なりたいです。それで 今は アルバイトを しながら 小説を 書いて います。;Kelak saya ingin menjadi novelis. Oleh karena itu, sekarang saya menulis novel sambil melakukan pekerjaan paruh waktu.
+ここは コーヒーも おいしいし、食事も できるし… ……それで 人気があるんですね。;Di sini kopinya enak, dan kita juga bisa makan... ……Oleh karena itu (pantas saja) tempat ini populer.
+
+# Bab 29
+窓の ガラスが 割れて います。;Kaca jendela dalam keadaan retak/pecah.
+電気が ついて います。;Listrik dalam keadaan menyala.
+この いすは 壊れて います。;Kursi ini dalam keadaan rusak. (Kata bantu は dipakai karena 'kursi' dijadikan topik pembicaraan).
+ワインは みんなで 飲んで しまいました。;Anggurnya sudah habis diminum bersama-sama.
+漢字の 宿題は もう やって しまいました。;PR huruf Kanji sudah selesai saya kerjakan seluruhnya.
+昼ごはんまでに レポートを 書いて しまいます。;Saya akan menyelesaikan penulisan laporan ini sebelum waktu makan siang tiba.
+パスポートを なくして しまいました。;Saya telah (tanpa sengaja) menghilangkan paspor (dan saya menyesalinya).
+どこかで 財布を 落として しまったんです。;Saya telah menjatuhkan dompet entah di mana.
+パソコンが 故障して しまいました。;Komputer saya rusak (kejadian sial yang disayangkan).
+あ、[かばんが] ありましたよ。;Ah, [tasnya] ketemu (ada di sini rupanya)!
+どこかで 財布を なくして しまいました。;Saya menghilangkan dompet di suatu tempat (entah di mana kejadiannya).
+どこかに 電話が ありますか。;Apakah ada telepon di suatu tempat (di sekitar sini)?
+
+# Bab 30
+机の上に メモが 置いて あります。;Di atas meja (telah sengaja) diletakkan catatan.
+カレンダーに 今月の 予定が 書いて あります。;Pada kalender (telah sengaja) dituliskan jadwal bulan ini (sebagai pengingat).
+窓が 閉めて あります。;Jendela telah sengaja ditutup. (Berbeda dengan 閉まっています yang sekadar mendeskripsikan jendela tertutup secara alami/tidak diketahui siapa pelakunya).
+メモは どこですか。 ……机の上に 置いて あります。;Catatannya (Topik) ada di mana? …… Sudah diletakkan di atas meja.
+旅行の まえに、切符を 買って おきます。;Sebelum pergi berwisata, saya membeli tiket terlebih dahulu (sebagai persiapan).
+次の 会議までに 何を して おいたら いいですか。;Sebelum rapat berikutnya, apa yang sebaiknya saya persiapkan?
+……この 資料を 読んで おいて ください。;……Tolong bacalah materi ini terlebih dahulu (untuk persiapan).
+はさみを 使ったら、元の 所に 戻して おいて ください。;Jika selesai menggunakan gunting, tolong kembalikan ke tempat asalnya.
+あした 会議が ありますから、いすは このままに して おいて ください。;Karena besok ada rapat, tolong biarkan kursinya tetap begini saja (tidak perlu dirapikan).
+そこに 置いといて (置いて おいて) ください。;Tolong biarkan/geletakkan saja di situ.
+まだ 雨が 降って います。;(Hingga saat ini) Hujan masih turun.
+道具を 片づけましょうか。 ……まだ 使って いますから、そのままに して おいて ください。;Mau saya bereskan alatnya? …… (Jangan,) karena masih dipakai, tolong biarkan saja.
+どんな スポーツを して いますか。 ……テニスとか 水泳とか……。;Olahraga apa saja yang Anda lakukan? …… (Misalnya) Tenis atau renang, dan lain-lain.
+
+# Bab 31
+ちょっと 休まない？ ……うん、休もう。;Bagaimana kalau kita istirahat sebentar? ……Ya, mari istirahat.
+手伝おうか。;Biar saya bantu ya?
+傘を 持って 行こうか。;Apakah sebaiknya kita membawa payung?
+週末は 海へ 行こうと 思って います。;Pada akhir minggu ini saya bermaksud pergi ke laut.
+今から 銀行へ 行こうと 思います。;Sekarang (mendadak terpikir) saya mau pergi ke bank.
+彼は 学校を 作ろうと 思って います。;Dia (orang ketiga) bermaksud/memiliki rencana untuk membangun sekolah.
+国へ 帰っても、日本語の 勉強を 続ける つもりです。;Meskipun sudah pulang ke tanah air, saya bertekad akan terus melanjutkan belajar bahasa Jepang.
+あしたからは たばこを 吸わない つもりです。;Mulai besok (dan seterusnya), saya bertekad untuk tidak merokok lagi.
+7月の 終わりに ドイツへ 出張する 予定です。;Telah dijadwalkan pada akhir bulan Juli, saya akan pergi dinas ke Jerman.
+旅行は 1週間ぐらいの 予定です。;Perjalanan wisatanya dijadwalkan memakan waktu kurang lebih satu minggu.
+銀行は まだ 開いて いません。;Bank masih belum buka.
+レポートは もう 書きましたか。 ……いいえ、まだ 書いて いません。;Apakah laporannya sudah ditulis? ……Belum, masih belum saya tulis.
+
+# Bab 32
+毎日 運動した ほうが いいですよ。;Sebaiknya Anda berolahraga setiap hari.
+熱が あるんです。 ……じゃ、お風呂に 入らない ほうが いいですよ。;Saya sedang demam. ……Kalau begitu, sebaiknya jangan mandi dulu.
+あしたは 雨が 降る でしょう。;Besok mungkin akan turun hujan. (Prediksi)
+タワポンさんは 合格する でしょうか。 ……きっと 合格する でしょう。;Apakah sdr. Thawapon bakalan lulus? ……(Menurut dugaan saya) Pasti akan lulus.
+約束の 時間に 間に 合わない かもしれません。;Ada kemungkinan (kecil) kita tidak akan tepat waktu sesuai jam yang dijanjikan.
+もしかしたら 病気 かもしれません。;Jangan-jangan (ada kemungkinan) dia sedang sakit.
+
+# Bab 33
+早く 寝ろ！;Cepat tidur sana!
+逃げろ！ エレベーターを 使うな！;Cepat menghindar! Jangan gunakan lift!
+頑張れ！ 負けるな！;Semangat! Jangan menyerah!
+止まれ。入るな。;Berhenti. Dilarang masuk. (Biasa ada pada papan rambu)
+あの 漢字は 何と 読むんですか。;Huruf Kanji itu cara membacanya bagaimana?
+あそこに 「止まれ」と 書いて あります。;Di sana tertulis kalimat "Berhenti".
+「立入禁止」は 入るなと いう 意味です。;"Tachiiri Kinshi" itu memiliki arti "Jangan Masuk".
+この マークは どういう 意味ですか。 ……洗濯機で 洗えると いう 意味です。;Tanda ini apa artinya? …… Artinya adalah (baju ini) boleh dicuci menggunakan mesin cuci.
+田中さんは 「あした 休みます」と 言って いました。;Katanya Sdr. Tanaka, "Besok saya mau libur".
+田中さんは あした 休むと 言って いました。;Katanya Sdr. Tanaka (tadi ia berpesan bahwa) besok ia mau libur.
+ワンさんに 「あとで 電話を ください」と 伝えて いただけませんか。;Sudi kiranya Anda sampaikan kepada Sdr. Wang (pesan saya) bahwa "Nanti tolong telepon saya balik ya".
+渡辺さんに あしたの パーティーは 6時からだと 伝えて いただけませんか。;Bolehkah saya minta tolong Anda sampaikan kepada Sdri. Watanabe bahwa pesta besok dimulai dari pukul enam?
+
+# Bab 34
+わたしが やった とおりに、やって ください。;Silakan lakukan persis seperti yang telah saya contohkan.
+見た とおりに、話して ください。;Tolong ceritakanlah sesuai persis dengan apa yang kamu lihat.
+線の とおりに、紙を 切って ください。;Silakan gunting kertasnya sesuai dengan (jalur) garis.
+説明書の とおりに、組み立てました。;(Saya) telah merakitnya sesuai dengan buku petunjuk.
+新しいのを 買った あとで、なくした 時計が 見つかりました。;Setelah selesai membeli (jam) yang baru, jam tangan yang hilang kemarin malah ketemu.
+仕事の あとで、飲みに 行きませんか。;Setelah pekerjaan selesai, maukah pergi minum bersama?
+しょうゆを つけて 食べます。;Saya memakannya dengan mencelupkan ke kecap asin.
+しょうゆを つけないで 食べます。;Saya memakannya tanpa mencelupkannya ke kecap asin sama sekali.
+日曜日は どこも 行かないで、うちで ゆっくり 休みます。;Hari Minggu ini saya (memilih) tidak pergi ke mana-mana, melainkan beristirahat santai di rumah.
+
+# Bab 35
+ボタンを 押せば、窓が 開きます。;Jika (Anda) menekan tombol ini, jendela akan terbuka.
+彼が 行けば、わたしも 行きます。;Kalau dia pergi, saya juga (otomatis) ikut pergi.
+あした 都合が よければ、来て ください。;Jika besok Anda ada waktu luang, silakan datang.
+いい 天気なら、向こうに 島が 見えます。;Jika cuaca cerah, di seberang sana akan terlihat pulau.
+温泉に 行きたいんですが、どこが いいですか。;Saya ingin pergi ke pemandian air panas (onsen), kira-kira di mana tempat yang bagus ya?
+……温泉なら、白馬が いいですよ。;……Kalau soal onsen sih, (daerah) Hakuba lah yang bagus.
+本を 借りたいんですが、どう すれば いいですか。;Saya ingin meminjam buku... (Mohon pencerahannya) apa yang sebaiknya harus saya lakukan?
+2、3日 旅行を しようと 思って いるんですが、どこか いい 所は ありませんか。;Rencananya saya ingin berwisata dua atau tiga harian, (barangkali Anda tahu) tidak adakah tempat yang bagus (yang bisa direkomendasikan)?
+
+# Bab 36
+速く 泳げる ように、毎日 練習して います。;Setiap hari saya berlatih agar (kelak) bisa berenang dengan cepat.
+忘れない ように、メモして ください。;Tolong dicatat agar tidak lupa.
+やっと 自転車に 乗れる ように なりました。;Akhirnya saya (sekarang) bisa mengendarai sepeda.
+日本人は 牛肉や 豚肉を 食べる ように なりました。;Orang Jepang (kini mulai terbiasa) memakan daging sapi dan babi.
+毎日 運動して、何でも 食べる ように して います。;Setiap hari saya berolahraga, dan saya berusaha membiasakan diri untuk memakan apa saja.
+歯に 悪いですから、甘い 物を 食べない ように して います。;Karena tidak baik untuk gigi, saya berusaha membiasakan diri untuk tidak makan makanan yang manis.
+もっと 野菜を 食べる ように して ください。;(Mulai sekarang) Tolong usahakan/biasakanlah untuk makan lebih banyak sayur.
+絶対に パスポートを なくさない ように して ください。;Tolong berhati-hatilah (usahakan) agar jangan sampai Anda menghilangkan paspor.
+早く 上手に お茶が たてられる ように なりたいです。;Saya ingin menjadi orang yang bisa membuat teh dengan cepat (早く) dan mahir (上手に).
+
+# Bab 37
+わたしは 先生に 褒められました。;Saya (Subjek Penerima) telah dipuji oleh guru (Pelaku).
+わたしは 母に 買い物を 頼まれました。;Saya diminta tolong/disuruh oleh ibu untuk berbelanja.
+わたしは 犬に 噛まれました。;Saya digigit oleh anjing.
+わたしは 弟に パソコンを 壊されました。;Komputer saya dirusak oleh adik. (Struktur literal: Saya dirusakkan komputernya oleh adik).
+わたしは 犬に 手を 噛まれました。;Tangan saya digigit oleh anjing liar. (Bukan 'Tangan saya は digigit', melainkan 'Saya は digigit tangannya').
+わたしは だれかに 傘を 間違えられました。;Payung saya tidak sengaja terbawa oleh seseorang (yang salah ambil).
+大阪で 展覧会が 開かれました。;Di Osaka telah dibuka / diadakan sebuah pameran.
+電話は 19世紀に 発明されました。;Telepon ditemukan pada abad ke-19.
+この 本は 世界中で 読まれて います。;Buku ini sedang dibaca oleh banyak orang di seluruh dunia.
+ビールは 麦から 造られます。;Bir dibuat dari (bahan baku yang telah diolah) gandum.
+昔 日本の 家は 木で 造られました。;Pada zaman dahulu, rumah tradisional Jepang dibuat dari (material utuh) kayu.
+
+# Bab 38
+テニスを するのは おもしろいです。;(Aktivitas / Hal) bermain tenis itu sangat menyenangkan/menarik.
+わたしは 花を 育てるのが 好きです。;Saya sangat menyukai (Aktivitas / Hal) memelihara bunga.
+東京の 人は 歩くのが 速いです。;Orang (warga) Tokyo itu berjalan (aktivitasnya) sangat cepat.
+牛乳を 買うのを 忘れました。;Ya ampun, saya lupa (untuk) membeli susu.
+車の 窓を 閉めるのを 忘れました。;Saya lupa menutup jendela mobil.
+鈴木さんが 来月 結婚するのを 知って いますか。;Tahukah Anda (fakta) bahwa Sdr. Suzuki akan menikah pada bulan depan?
+木村さんに 赤ちゃんが 生まれたのを 知って いますか。 ……いいえ、知りませんでした。;Tahukah Anda bahwa Sdri. Kimura baru saja melahirkan? ……Tidak, tadinya saya tidak tahu.
+初めて 会ったのは いつですか。 ……3年まえです。;(Momen/Waktu) kita pertama kali bertemu adalah kapan? ……(Yaitu pada) Tiga tahun yang lalu.
+バンコクで 生まれたんですか。 ……いいえ、生まれたのは チェンマイです。;Apakah kamu lahir di Bangkok? ……Bukan, (tempat) kelahiran saya adalah (di) Chiang Mai.
+
+# Bab 39
+ニュースを 聞いて、びっくりしました。;Saya terkejut karena mendengar berita itu.
+家族に 会えなくて、寂しいです。;Saya kesepian karena tidak bisa bertemu dengan keluarga.
+土曜日は 都合が 悪くて、行けません。;Hari Sabtu ini saya tidak bisa pergi karena berhalangan.
+事故が あって、バスが 遅れて しまいました。;Busnya terlambat karena ada kecelakaan.
+地震で ビルが 倒れました。;Gedung-gedung roboh karena (bencana) gempa bumi.
+日本語が わからない ので、英語で 話して いただけませんか。;Karena saya tidak mengerti bahasa Jepang, bisakah Anda berbicara menggunakan bahasa Inggris?
+用事が ある ので、お先に 失礼します。;Karena ada urusan, izinkan saya pamit duluan.
+実は 来る 途中で 事故が あって、バスが 遅れて しまったんです。;Sebenarnya di tengah perjalanan saat mau ke sini ada kecelakaan, sehingga busnya terlambat.
+マラソンの 途中で 気分が 悪く なりました。;Di tengah-tengah (proses) lari maraton, badan saya merasa kurang sehat (drop/mual).
+
+# Bab 40
+JL107便は 何時に 到着する か、調べて ください。;Tolong periksa pukul berapa penerbangan JL107 akan tiba.
+結婚の お祝いは 何が いい か、話して います。;Kami sedang membicarakan barang apa yang cocok untuk kado pernikahan.
+わたしたちが 初めて 会ったのは いつ か、覚えて いますか。;Apakah Anda masih ingat kapan (waktu) kita pertama kali bertemu?
+忘年会に 出席する か どうか、20日までに お返事を ください。;Tolong berikan balasan selambat-lambatnya tanggal 20, mengenai apakah Anda bisa hadir atau tidak di acara pesta akhir tahun.
+その 話は ほんとう か どうか、わかりません。;Saya tidak tahu apakah cerita tersebut benar atau tidak.
+まちがいが ない か どうか、調べて ください。;Tolong periksa kembali apakah ada kesalahan atau tidak.
+もう 一度 考えて みます。;Saya akan mencoba memikirkannya sekali lagi.
+この ズボンを はいて みても いいですか。;Bolehkah saya mencoba memakai celana panjang ini (di ruang pas)?
+北海道へ 行って みたいです。;Saya ingin mencoba pergi ke Hokkaido.
+山の 高さは どうやって 測るか、知って いますか。;Tahukah Anda bagaimana cara mengukur ketinggian gunung?
+新しい 橋の 長さは 3,911メートルです。;Panjang (ukuran panjang) jembatan baru tersebut adalah 3.911 meter.
+ハンスは 学校で どうでしょうか。;(Menanyakan dengan sopan): Kira-kira bagaimana keadaan/kelakuan Hans di sekolah (jika Anda berkenan memberitahu)?
+
+# Bab 41
+わたしは 社長に お土産を いただきました。;Saya (telah) menerima oleh-oleh dari Bapak Direktur.
+部長が 娘に お土産を くださいました。;Bapak Kepala Bagian memberikan oleh-oleh kepada anak perempuan saya.
+わたしは 犬に えさを やりました。;Saya memberikan pakan kepada anjing.
+わたしは 息子に お菓子を やりました（あげました）。;Saya memberikan kue kepada anak laki-laki saya.
+わたしは 部長に 手紙の間違いを 直して いただきました。;Saya dibantu dikoreksikan kesalahan pada surat ini oleh Bapak Kepala Bagian.
+部長の 奥さんが お茶を 教えて くださいました。;Istri Bapak Kepala Bagian (telah berbaik hati) mengajarkan saya (tata cara membuat) teh.
+わたしは 娘の 宿題を 見て やりました。;Saya (berbaik hati) memeriksa PR milik anak perempuan saya.
+コピー機の 使い方を 教えて くださいませんか。;Sudi kiranya, bisakah Anda mengajarkan saya cara menggunakan mesin fotokopi ini?
+田中さんが 結婚祝い に この お皿を くださいました。;Sdr. Tanaka telah memberikan piring ini kepada saya sebagai (kado) perayaan pernikahan.
+北海道の お土産 に 人形を 買いました。;Saya membeli boneka sebagai (tanda) oleh-oleh dari Hokkaido.
+
+# Bab 42
+自分の 店を 持つ ために、貯金して います。;Demi (tujuan) memiliki toko saya sendiri, saya sedang menabung.
+健康の ために、毎朝 走って います。;Demi kesehatan (tubuh), setiap pagi saya berlari.
+家族の ために、うちを 建てます。;Demi keluarga (tercinta), saya akan membangun rumah.
+この はさみは 花を 切る のに 使います。;Gunting ini dipakai untuk memotong bunga.
+この かばんは 大きくて、旅行に 便利です。;Tas ini besar, sehingga sangat praktis (berguna) untuk dibawa berwisata.
+電話番号を 調べる のに 時間が かかりました。;Telah memakan banyak waktu hanya untuk memeriksa nomor telepon itu.
+わたしは ボーナスの 半分は 貯金する つもりです。;Saya bermaksud menabung setidaknya (paling minimal) setengah dari bonus saya.
+えっ、半分も 貯金するんですか。;Eh, sampai sebanyak setengahnya Anda akan tabung?
+チキンラーメンは 1958年に 安藤百福さんに よって 発明されました。;Chicken Ramen (Mie Instan) telah diciptakan oleh Bapak Ando Momofuku pada tahun 1958.
+
+# Bab 43
+今にも 雨が 降り そうです。;(Melihat awan mendung tebal), rasanya sebentar lagi hujan kelihatannya akan turun.
+もうすぐ 桜が 咲き そうです。;(Melihat kuncupnya), sebentar lagi bunga Sakura sepertinya akan segera mekar.
+これから 寒く なり そうです。;Mulai dari sekarang tampaknya hawa akan menjadi dingin.
+この 料理は 辛 そうです。;Masakan ini kelihatannya pedas (padahal saya belum mencicipinya).
+彼女は 頭が よさそうです。;Perempuan itu (dilihat dari wajahnya) tampaknya pintar.
+うれし そうですね。 ……ええ、実はきのう プロポーズされたんです。;Kamu rupanya kelihatan sedang gembira ya? ...... Iya, sebetulnya saya baru dilamar kemarin.
+ちょっと たばこを 買って 来ます。;Saya mau pergi membeli rokok sebentar (lalu saya akan segera kembali ke sini).
+郵便局へ 行って 来ます。;Saya mau pergi ke Kantor Pos sebentar (dan nanti akan kembali lagi).
+ちょっと 出かけて 来ます。;Saya keluar sebentar ya.
+コンビニへ 行くんですか。じゃ、お弁当を 買って 来て くれませんか。;Eh, kamu mau pergi ke minimarket ya? Kalau begitu, bisakah saya minta tolong dibelikan bekal makanan?
+
+# Bab 44
+ゆうべ お酒を 飲みすぎました。;Tadi malam saya terlalu banyak (berlebihan) minum minuman keras.
+この セーターは 大きすぎます。;Sweter ini kebesaran (terlalu besar).
+最近の 車は 操作が 簡単すぎて、運転が おもしろくないです。;Mobil-mobil zaman sekarang pengoperasiannya terlalu mudah, sehingga menyetirnya jadi tidak menarik.
+この パソコンは 使いやすいです。;Komputer (PC) ini sangat mudah digunakan.
+東京は 住みにくいです。;Tokyo itu (kota yang) sulit / tidak nyaman untuk ditinggali.
+雨の 日は 洗濯物が 乾きにくいです。;Pada saat hujan, cucian sangat sulit (butuh waktu lama) untuk mengering.
+この 薬は 砂糖を 入れると、飲みやすく なりますよ。;Obat ini jika ditambahkan gula, akan (berubah menjadi) lebih mudah diminum.
+部屋は シングルに しますか、ツインに しますか。;(Petugas Hotel): Untuk kamarnya Anda mau memutuskan pilih (ranjang) Single, atau (ranjang) Twin?
+会議は あしたに します。;Untuk rapatnya, saya putuskan (diadakan pada) besok saja.
+
+# Bab 45
+会議に 間に合わない 場合は、連絡して ください。;Dalam kasus (jika) Anda tidak akan keburu (tepat waktu) masuk rapat, tolong hubungi kami.
+時間に 遅れた 場合は、会場に 入れません。;Dalam kasus (jika) Anda sudah terlambat datang, Anda tidak akan bisa masuk ke dalam arena.
+領収書が 必要な 場合は、言って ください。;Jika dalam keadaannya Anda membutuhkan kuitansi (Sifat な + 場合は), tolong beritahu kami.
+火事や 地震の 場合は、エレベーターを 使わないで ください。;Dalam kasus terjadinya bencana kebakaran atau gempa bumi (Benda + の + 場合は), janganlah menggunakan lift.
+約束を した のに、彼女は 来ませんでした。;Padahal kami sudah berjanji, (tapi nyatanya) perempuan itu tidak datang.
+きょうは 日曜日 な のに、働かなければ なりません。;Padahal ini hari Minggu libur, (tapi naasnya) saya diharuskan bekerja lembur.
+一生懸命 練習した のに、1等に なれませんでした。;Padahal saya sudah sungguh-sungguh berlatih keras, (namun tak disangka) saya tidak berhasil meraih juara satu.
+
+# Bab 46
+会議は もう 始まりましたか。 ……いいえ、今から 始まる ところです。;Apakah rapatnya sudah dimulai? ...... Belum, ini baru saja akan dimulai.
+故障の 原因が わかりましたか。 ……いいえ、今 調べて いる ところです。;Apakah penyebab kerusakannya sudah diketahui? ...... Belum, saat ini kami sedang memeriksanya.
+渡辺さんは いますか。 ……あ、たった今 帰った ところです。;Apakah Sdri. Watanabe ada? ...... Ah, dia baru saja pulang.
+木村さんは 先月 この 会社に 入った ばかりです。;Sdri. Kimura itu (rasanya) baru saja masuk ke perusahaan ini pada bulan lalu.
+この ビデオは 先週 買った ばかり なのに、調子が おかしいです。;Pemutar video ini padahal (perasaanku) baru saja kubeli minggu lalu, tapi kondisinya sudah aneh (rusak).
+ミラーさんは きょう 来るでしょうか。 ……来る はずですよ。きのう 電話が ありましたから。;Apakah kira-kira Sdr. Miller akan datang hari ini? ...... (Saya yakin) Seharusnya dia pasti datang. Karena kemarin dia sudah menelepon (konfirmasi).
+
+# Bab 47
+天気予報に よると、あしたは 寒くなる そうです。;Menurut ramalan cuaca (sumber informasi), katanya besok udara akan menjadi dingin.
+クララさんは 子どもの とき、フランスに 住んで いた そうです。;Katanya (berdasarkan cerita orang), waktu masa kecil dulu, Sdri. Klara pernah tinggal di Prancis.
+バリは とても きれいだ そうです。;Katanya (dari informasi yang saya dengar), Pulau Bali itu sangatlah indah (きれいだ + そうです).
+人が 集まって いますね。 ……事故の ようですね。パトカーと 救急車が 来て いますよ。;Banyak orang berkerumun ya. ...... (Berdasarkan pengamatan saya) Tampaknya telah terjadi kecelakaan. Tuh mobil patroli dan ambulans sudah datang.
+せきも 出るし、頭も 痛い。どうも かぜを ひいた ようだ。;Saya batuk-batuk, dan kepala juga sakit. Entah kenapa (dari bukti ini) tampaknya saya masuk angin.
+にぎやかな 声が しますね。;Terdengar suara (orang-orang) yang sangat ramai ya.
+
+# Bab 48
+部長は ミラーさんを アメリカへ 出張 させます。;Bapak Kepala Bagian (atasan) menyuruh Sdr. Miller (bawahan) untuk pergi dinas ke Amerika.
+わたしは 娘を 自由に 遊ばせました。;Saya (sebagai orang tua) membiarkan putri saya bermain dengan bebas.
+わたしは 娘【を】 自由に 遊ばせました。;Saya membiarkan anak perempuan saya [を] bermain dengan bebas (karena 'bermain/asobu' tidak butuh objek benda).
+朝は 忙しいですから、娘【に】 朝ごはんの 準備【を】 手伝わせます。;Karena pagi hari sibuk, saya menyuruh anak perempuan saya [に] untuk membantu persiapan [を] sarapan pagi.
+先生は 生徒【に】 自由に 意見【を】 言わせました。;Pak Guru memberikan izin (membiarkan) para siswa [に] untuk mengutarakan pendapat [を] mereka dengan bebas.
+友達の 結婚式が あるので、早く 帰らせて いただけませんか。;Karena teman saya ada acara pernikahan, sudikah kiranya Bapak/Ibu memberikan izin (membiarkan) saya untuk pulang lebih awal?
+
+# Bab 49
+中村さんは 7時に 来られます。;Bapak Nakamura akan hadir (datang) pada pukul 7.
+お酒を やめられたんですか。;(Bertanya ke atasan): Apakah Bapak sudah berhenti minum (Sake)?
+社長は もう お帰りに なりました。;Bapak Direktur sudah pulang.
+ワット先生は 研究室に いらっしゃいます。;Profesor Watt saat ini sedang ada (berada) di ruang penelitian.
+どうぞ 召し上がって ください。;Silakan (hidangannya) dinikmati/dimakan.
+どうぞ お入り ください。;Silakan (Anda) masuk.
+忘れ物に ご注意 ください。;Mohon perhatikan barang bawaan Anda (agar tidak tertinggal).
+部長の 奥様も ご一緒に ゴルフに 行かれます。;Istri dari Bapak Kepala Bagian juga (berkenan) pergi bermain golf bersama-sama (ご一緒に).
+
+# Bab 50
+重そうですね。お持ち しましょうか。;Kelihatannya berat. Biar saya yang membawakannya untuk Anda ya?
+私が 社長に スケジュールを お知らせ します。;Biar saya yang akan menginformasikan jadwal tersebut kepada Bapak Direktur.
+江戸東京博物館へ ご案内 します。;Mari saya pandu (antarkan) Anda melihat-lihat Museum Edo Tokyo.
+社長の 奥様に お目に かかりました。;Saya (mendapat kehormatan) menemui Istri dari Bapak Direktur.
+あしたは だれが 手伝いに 来て くれますか。 ……私が 伺います。;Besok siapa yang akan datang ke sini untuk membantu? ...... Saya yang akan datang (menghadap ke sana).
+私は ミラーと 申します。;Nama saya adalah (saya bernama) Miller.
+アメリカから 参りました。;Saya datang (berasal) dari Amerika.

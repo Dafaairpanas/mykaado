@@ -280,6 +280,46 @@ export async function fetchSelectedDecks(selectedChapterIds: string[]) {
   return [];
 }
 
+/**
+ * Ekspansi item Bunpou menjadi kartu flashcard berbasis kalimat contoh (jp <-> id)
+ */
+export function expandBunpouItemsToExampleCards(bunpouItems: any[]) {
+  const expanded: any[] = [];
+  for (const item of bunpouItems) {
+    const examples = Array.isArray(item.examples) ? item.examples : [];
+    const formulaText = item.formula_template || item.formula || "";
+    const patternHint = `Pola: ${item.title || ""}${formulaText ? ` (${formulaText})` : ""}`;
+    examples.forEach((ex: any, idx: number) => {
+      const jp = (ex?.jp || "").trim();
+      const id = (ex?.id || "").trim();
+      if (!jp || !id) return;
+      expanded.push({
+        id: `${item.id}__ex_${idx}`,
+        kanji: jp,
+        kana: jp,
+        meaning: id,
+        chapter: item.chapter || "",
+        source: item.source || "minna",
+        level: item.level || "",
+        priority: 1,
+        notes: patternHint,
+        data4: patternHint,
+        patternTitle: item.title || "",
+        type: "bunpou_example" as const,
+      });
+    });
+  }
+  return expanded;
+}
+
+/**
+ * Ambil seluruh kalimat contoh Bunpou dari bab-bab terpilih
+ */
+export async function fetchBunpouExampleCards(selectedChapterIds: string[]) {
+  const bunpouItems = await fetchSelectedDecks(selectedChapterIds);
+  return expandBunpouItemsToExampleCards(bunpouItems);
+}
+
 let cachedAllCardsMap: Map<string, any> | null = null;
 
 // Helper to fetch all cards as a map (useful for history lookups)
@@ -305,6 +345,13 @@ export async function fetchAllCardsMap(): Promise<Map<string, any>> {
       const allCustom = await db.custom_cards.toArray();
       for (const c of allCustom) {
         if (c && c.id) map.set(c.id, c);
+      }
+      const allBunpou = await db.bunpou.toArray();
+      for (const b of allBunpou) {
+        if (b && b.id) map.set(b.id, b);
+      }
+      for (const exCard of expandBunpouItemsToExampleCards(allBunpou)) {
+        if (exCard && exCard.id) map.set(exCard.id, exCard);
       }
       if (map.size > 0) {
         cachedAllCardsMap = map;

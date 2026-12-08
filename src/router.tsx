@@ -8,6 +8,7 @@ import FlashcardHistory from './pages/FlashcardHistory';
 import Kanji from './pages/Kanji';
 import Kotoba from './pages/Kotoba';
 import Bunpou from './pages/Bunpou';
+import BunpouFlashcardSetup from './pages/BunpouFlashcardSetup';
 import Renshuu from './pages/Renshuu';
 import RenshuuSim from './pages/RenshuuSim';
 import Settings from './pages/Settings';
@@ -36,6 +37,7 @@ export const router = createBrowserRouter([
       { path: '/kotoba/:source', element: <Kotoba /> },
       { path: '/kotoba/:source/:chapter', element: <Kotoba /> },
       { path: '/bunpou', element: <Bunpou /> },
+      { path: '/bunpou/flashcard', element: <BunpouFlashcardSetup /> },
       { path: '/renshuu', element: <Renshuu /> },
       { path: '/renshuu/:simId', element: <RenshuuSim /> },
       { path: '/settings', element: <Settings /> },

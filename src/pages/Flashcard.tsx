@@ -3,10 +3,11 @@ import { useNavigate } from "react-router-dom";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { FSRSEngine, type ReviewCard } from "@/lib/fsrs-engine";
-import { fetchSelectedDecks, fetchAllCardsMap } from "@/lib/data-loader";
+import { fetchSelectedDecks, fetchBunpouExampleCards, fetchAllCardsMap } from "@/lib/data-loader";
 import { kanaToRomaji } from "@/lib/romaji";
 import { speakJapanese, stopSpeaking, prefetchJapaneseAudio, warmupSpeechEngine } from "@/lib/tts";
 import { db } from "@/lib/db";
+import { syncManager } from "@/lib/sync";
 import { Rating, State } from "ts-fsrs";
 import { ArrowLeft, Mouse, AlertCircle, Check } from "lucide-react";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
@@ -85,7 +86,7 @@ function renderData4(data4: string | undefined | null) {
   );
 }
 
-// We read this from localStorage that was saved in /flashcard/setup
+// We read this from localStorage that was saved in /flashcard/setup or /bunpou/flashcard
 interface FlashcardConfig {
   selectedDecks: string[];
   grades: number[];
@@ -94,6 +95,8 @@ interface FlashcardConfig {
   hideLabel: boolean;
   isBatchEnabled?: boolean;
   batchSize?: number;
+  bunpouContentMode?: "examples" | "patterns";
+  returnPath?: string;
 }
 
 export default function FlashcardPage() {
@@ -131,7 +134,7 @@ export default function FlashcardPage() {
 
     const extractText = (c: any) => {
       if (!c) return "";
-      if ("formula_template" in c) return c.title || "";
+      if ("formula_template" in c || "formula" in c) return c.title || "";
       return ("kana" in c && c.kana) ? c.kana : (c.kanji || "");
     };
 
@@ -317,7 +320,23 @@ export default function FlashcardPage() {
     }
 
     const staticDecksToFetch = parsedConfig.selectedDecks.filter(id => !customDeckMap.has(id));
-    const staticRawData = staticDecksToFetch.length > 0 ? await fetchSelectedDecks(staticDecksToFetch) : [];
+    let staticRawData: any[] = [];
+    if (staticDecksToFetch.length > 0) {
+      if (staticDecksToFetch.some(id => id.startsWith("bp_")) && (await db.bunpou.count()) === 0) {
+        await syncManager.pullBunpou();
+      }
+      if (parsedConfig.bunpouContentMode === "examples") {
+        const bpDecks = staticDecksToFetch.filter(id => id.startsWith("bp_"));
+        const otherDecks = staticDecksToFetch.filter(id => !id.startsWith("bp_"));
+        const [bpExamples, otherCards] = await Promise.all([
+          bpDecks.length > 0 ? fetchBunpouExampleCards(bpDecks) : Promise.resolve([]),
+          otherDecks.length > 0 ? fetchSelectedDecks(otherDecks) : Promise.resolve([]),
+        ]);
+        staticRawData = [...bpExamples, ...otherCards];
+      } else {
+        staticRawData = await fetchSelectedDecks(staticDecksToFetch);
+      }
+    }
     const rawData = [...staticRawData, ...customRawData];
     
     // Filter data by priority and level before passing to FSRS
@@ -739,7 +758,7 @@ export default function FlashcardPage() {
         <div className="flex flex-col sm:flex-row gap-3 w-full">
           <Button
             variant="primary"
-            onClick={() => navigate(isCustom ? "/flashcard/setup?filter=custom" : "/flashcard/setup")}
+            onClick={() => navigate(config?.returnPath || (isCustom ? "/flashcard/setup?filter=custom" : "/flashcard/setup"))}
             className="flex-1 font-bold shadow-[2px_2px_0px_var(--color-shadow-main)]"
           >
             Kembali ke Menu
@@ -822,7 +841,7 @@ export default function FlashcardPage() {
             className="flex-1 py-4 text-base font-bold" 
             onClick={() => {
               const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
-              navigate(isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup");
+              navigate(config?.returnPath || (isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup"));
             }}
           >
             Kembali ke Setup
@@ -834,7 +853,7 @@ export default function FlashcardPage() {
 
   const card = cards[currentIndex].card;
   const isKanjiData = "onyomi" in card;
-  const isBunpou = "formula_template" in card;
+  const isBunpou = "formula_template" in card || "formula" in card;
   const studyMode = config.studyMode;
   const data4 = ("data4" in card ? (card as any).data4 : ("notes" in card ? (card as any).notes : null)) as string | undefined | null;
 
@@ -848,6 +867,8 @@ export default function FlashcardPage() {
 
   if (isBunpou) {
     const bunpouCard = card as any;
+    const formulaText = bunpouCard.formula_template || bunpouCard.formula;
+    const notesText = bunpouCard.ui_notes || bunpouCard.explanation;
     if (studyMode === "Reverse") {
       frontContent = (
         <div className="w-full flex flex-col items-center justify-center text-center px-2 py-3">
@@ -861,13 +882,15 @@ export default function FlashcardPage() {
           <div className="text-2xl sm:text-3xl md:text-5xl jp-text mb-3 font-bold text-[var(--color-accent)] leading-tight">
             {renderKanjiWithFadedKana(bunpouCard.title)}
           </div>
-          <div className="text-base sm:text-lg md:text-xl text-[var(--color-text-main)] mb-5 font-mono bg-[var(--color-bg-nav)] px-4 py-2.5 rounded-xl border-[length:var(--bw-sm)] border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)] whitespace-pre-wrap max-w-2xl break-words">
-            {bunpouCard.formula_template}
-          </div>
+          {formulaText && (
+            <div className="text-base sm:text-lg md:text-xl text-[var(--color-text-main)] mb-5 font-mono bg-[var(--color-bg-nav)] px-4 py-2.5 rounded-xl border-[length:var(--bw-sm)] border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)] whitespace-pre-wrap max-w-2xl break-words">
+              {formulaText}
+            </div>
+          )}
           
-          {bunpouCard.ui_notes && (
+          {notesText && (
              <div className="text-xs sm:text-sm md:text-base text-[var(--color-text-muted)] mb-5 italic border-l-4 border-[var(--color-accent)] pl-3 text-left max-w-2xl whitespace-pre-wrap leading-relaxed">
-               {bunpouCard.ui_notes}
+               {notesText}
              </div>
           )}
 
@@ -893,9 +916,11 @@ export default function FlashcardPage() {
           <div className="text-2xl sm:text-3xl md:text-5xl jp-text mb-5 font-bold leading-tight">
             {renderKanjiWithFadedKana(bunpouCard.title)}
           </div>
-          <div className="text-base sm:text-lg md:text-xl text-[var(--color-text-main)] font-mono bg-[var(--color-bg-nav)] px-4 py-2.5 rounded-xl border-[length:var(--bw-sm)] border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)] whitespace-pre-wrap max-w-2xl break-words">
-            {bunpouCard.formula_template}
-          </div>
+          {formulaText && (
+            <div className="text-base sm:text-lg md:text-xl text-[var(--color-text-main)] font-mono bg-[var(--color-bg-nav)] px-4 py-2.5 rounded-xl border-[length:var(--bw-sm)] border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)] whitespace-pre-wrap max-w-2xl break-words">
+              {formulaText}
+            </div>
+          )}
         </div>
       );
       backContent = (
@@ -904,9 +929,9 @@ export default function FlashcardPage() {
             <div className="text-lg sm:text-xl md:text-2xl font-bold mb-2 leading-snug opacity-90">
               {bunpouCard.meaning}
             </div>
-            {bunpouCard.ui_notes && (
+            {notesText && (
               <div className="text-xs sm:text-sm md:text-base text-[var(--color-text-muted)] italic border-l-4 border-[var(--color-accent)] pl-3 text-left max-w-2xl mx-auto whitespace-pre-wrap leading-relaxed mt-2">
-                {bunpouCard.ui_notes}
+                {notesText}
               </div>
             )}
           </div>
@@ -931,12 +956,13 @@ export default function FlashcardPage() {
     const jpText = (card.kanji && card.kanji.trim()) || ("kana" in card && card.kana ? card.kana.trim() : "");
     const rawSubJp = isKanjiData ? (card as any).onyomi : ("kana" in card ? card.kana : "");
     const subJp = rawSubJp && rawSubJp.trim() !== jpText.trim() ? rawSubJp.trim() : "";
+    const isBunpouExample = (card as any).type === "bunpou_example";
     frontContent = (
       <div className="w-full flex flex-col items-center justify-center text-center">
         <div className={`${getMeaningFontSizeClass(meaningText)} font-bold leading-snug opacity-90 break-words max-w-2xl px-2`}>
           {meaningText}
         </div>
-        {renderData4(data4)}
+        {!isBunpouExample && renderData4(data4)}
       </div>
     );
     backContent = (
@@ -949,6 +975,7 @@ export default function FlashcardPage() {
             {subJp}
           </div>
         )}
+        {isBunpouExample && renderData4(data4)}
       </div>
     );
   } else if (studyMode === "Kanji") {
@@ -1064,7 +1091,7 @@ export default function FlashcardPage() {
           <button 
             onClick={() => {
               const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
-              navigate(isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup");
+              navigate(config?.returnPath || (isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup"));
             }}
             className="flex items-center justify-center p-2 rounded-full bg-[var(--color-bg-nav)] hover:bg-[var(--color-accent)] hover:text-[var(--color-bg-main)] transition-colors border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] shadow-[2px_2px_0px_var(--color-shadow-main)] active:translate-y-[1px] active:translate-x-[1px] active:shadow-[0px_0px_0px_var(--color-shadow-main)] mr-1 md:mr-2"
             title="Kembali"
