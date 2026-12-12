@@ -1,3 +1,4 @@
+import { lazy } from 'react';
 import { createBrowserRouter, Navigate } from 'react-router-dom';
 import { App } from './App';
 
@@ -14,6 +15,7 @@ import RenshuuSim from './pages/RenshuuSim';
 import Settings from './pages/Settings';
 import Ringkasan from './pages/Ringkasan';
 import Progress from './pages/Progress';
+const NihongoFyp = lazy(() => import('./pages/NihongoFyp'));
 import AdminDashboard from './pages/AdminDashboard';
 import AdminLogin from './pages/AdminLogin';
 import AdminRenshuu from './pages/AdminRenshuu';
@@ -43,6 +45,7 @@ export const router = createBrowserRouter([
       { path: '/settings', element: <Settings /> },
       { path: '/ringkasan', element: <Ringkasan /> },
       { path: '/progress', element: <Progress /> },
+      { path: '/fyp', element: <NihongoFyp /> },
       { path: '/anki', element: <Navigate to="/flashcard/setup?filter=custom" replace /> },
       { path: '/anki/:deckId', element: <AnkiDeckDetail /> },
       { path: '/anki/:deckId/study', element: <AnkiStudy /> },

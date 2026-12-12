@@ -9,11 +9,22 @@ import { speakJapanese, stopSpeaking, prefetchJapaneseAudio, warmupSpeechEngine 
 import { db } from "@/lib/db";
 import { syncManager } from "@/lib/sync";
 import { Rating, State } from "ts-fsrs";
-import { ArrowLeft, Mouse, AlertCircle, Check } from "lucide-react";
+import { ArrowLeft, Mouse, AlertCircle, Check, Layers, Sparkles } from "lucide-react";
+import { FlashcardScrollMode, type SessionReviewCard } from "@/components/flashcard/FlashcardScrollMode";
 import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget";
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
 import { loadMouseShortcutConfig, saveMouseShortcutConfig } from "@/lib/mouse-shortcuts";
+
+let sessionUidCounter = 0;
+function makeSessionUid(cardId?: string): string {
+  sessionUidCounter += 1;
+  return `${cardId || "card"}-${sessionUidCounter}-${Math.random().toString(36).slice(2, 6)}`;
+}
+
+function attachSessionUids(list: ReviewCard[]): SessionReviewCard[] {
+  return list.map((item) => ({ ...item, uid: makeSessionUid((item.card as any)?.id) }));
+}
 
 // Fisher-Yates shuffle
 function shuffleArray<T>(arr: T[]): T[] {
@@ -102,10 +113,28 @@ interface FlashcardConfig {
 export default function FlashcardPage() {
   const navigate = useNavigate();
   const [config, setConfig] = useState<FlashcardConfig | null>(null);
-  const [cards, setCards] = useState<ReviewCard[]>([]);
+  const [cards, setCards] = useState<SessionReviewCard[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
+  const [viewMode, setViewMode] = useState<"classic" | "scroll">(() => {
+    try {
+      return localStorage.getItem("mykaado_flashcard_view_mode") === "scroll" ? "scroll" : "classic";
+    } catch {
+      return "classic";
+    }
+  });
+
+  const switchViewMode = useCallback((next: "classic" | "scroll") => {
+    stopSpeaking();
+    setIsFlipped(false);
+    setViewMode(next);
+    try {
+      localStorage.setItem("mykaado_flashcard_view_mode", next);
+    } catch {
+      // Ignore
+    }
+  }, []);
 
   // Transition state to prevent card spoiler when advancing
   const [isTransitioning, setIsTransitioning] = useState(false);
@@ -128,6 +157,7 @@ export default function FlashcardPage() {
 
   // Audio trigger effect + background prefetch next cards for 0ms instant playback
   useEffect(() => {
+    if (viewMode === "scroll") return;
     if (cards.length === 0 || currentIndex >= cards.length || !config) return;
 
     warmupSpeechEngine();
@@ -163,7 +193,7 @@ export default function FlashcardPage() {
     if (upcoming.length > 0 && localStorage.getItem("mykaado_flashcard_muted") !== "true") {
       void prefetchJapaneseAudio(upcoming);
     }
-  }, [currentIndex, isFlipped, cards, config, playAudio]);
+  }, [currentIndex, isFlipped, cards, config, playAudio, viewMode]);
 
   // Listener to stop speech when muted
   useEffect(() => {
@@ -269,7 +299,7 @@ export default function FlashcardPage() {
         ? shuffled.slice(0, parsedConfig.batchSize)
         : shuffled;
 
-      setCards(sessionCustomCards);
+      setCards(attachSessionUids(sessionCustomCards));
       setCurrentIndex(0);
       struggledCardsRef.current = new Map();
       setStruggledCards(new Map());
@@ -422,7 +452,7 @@ export default function FlashcardPage() {
       ? thoroughlyRandomized.slice(0, parsedConfig.batchSize!)
       : thoroughlyRandomized;
 
-    setCards(sessionCards);
+    setCards(attachSessionUids(sessionCards));
     setCurrentIndex(0);
     struggledCardsRef.current = new Map();
     setStruggledCards(new Map());
@@ -435,68 +465,67 @@ export default function FlashcardPage() {
     loadSessionCards();
   }, [loadSessionCards]);
 
-  const handleRate = useCallback(async (rating: Rating) => {
-    if (currentIndex >= cards.length) return;
-    
-    const currentCard = cards[currentIndex];
-    const durationMs = Date.now() - cardStartTime;
-    const key = (currentCard.card as any).id || (currentCard.card as any).title || (currentCard.card as any).kanji || (currentCard.card as any).kana || JSON.stringify(currentCard.card);
-    
+  const rateCardDirect = useCallback(async (targetIndex: number, rating: Rating, durationMs: number) => {
+    if (targetIndex < 0 || targetIndex >= cards.length) return;
+
+    const targetCard = cards[targetIndex];
+    const key = (targetCard.card as any).id || (targetCard.card as any).title || (targetCard.card as any).kanji || (targetCard.card as any).kana || JSON.stringify(targetCard.card);
+
     let newUnmasteredState: boolean | undefined = undefined;
 
     if (rating !== Rating.Easy) {
       newUnmasteredState = true;
-      struggledCardsRef.current.set(key, currentCard);
+      struggledCardsRef.current.set(key, targetCard);
       setStruggledCards(new Map(struggledCardsRef.current));
-    } else {
-      // Jika kartu ini PERNAH dijawab Again/Hard/Good di sesi ini, jangan di-reset unmastered-nya
-      // Hanya jika kartu ini BELUM PERNAH kesulitan di sesi ini, unmastered di-set false
-      if (!struggledCardsRef.current.has(key)) {
-        newUnmasteredState = false;
-      }
+    } else if (!struggledCardsRef.current.has(key)) {
+      newUnmasteredState = false;
     }
-    
+
+    await FSRSEngine.rateCard(targetCard, rating, durationMs, newUnmasteredState);
+
+    const requeueCount = rating === Rating.Again ? 3
+                       : rating === Rating.Hard ? 2
+                       : rating === Rating.Good ? 1
+                       : 0;
+
+    if (requeueCount > 0) {
+      setCards(prev => {
+        const newCards = [...prev];
+        const remaining = newCards.length - (targetIndex + 1);
+
+        for (let i = 0; i < requeueCount; i++) {
+          const minOffset = Math.min(3, remaining + i);
+          const maxOffset = remaining + i;
+          const offset = minOffset + Math.floor(Math.random() * (maxOffset - minOffset + 1));
+          const insertAt = targetIndex + 1 + offset;
+          newCards.splice(insertAt, 0, {
+            ...targetCard,
+            uid: makeSessionUid((targetCard.card as any)?.id),
+          });
+        }
+        return newCards;
+      });
+      setStats(s => ({ learned: s.learned + 1, rev: s.rev + requeueCount }));
+    } else {
+      setStats(s => ({ ...s, learned: s.learned + 1 }));
+    }
+  }, [cards]);
+
+  const handleRate = useCallback(async (rating: Rating) => {
+    if (currentIndex >= cards.length) return;
     if (isRatingRef.current) return;
     isRatingRef.current = true;
 
-    await FSRSEngine.rateCard(currentCard, rating, durationMs, newUnmasteredState);
-    
+    const durationMs = Date.now() - cardStartTime;
+    await rateCardDirect(currentIndex, rating, durationMs);
+
     // Step 1: Smooth micro fade out of current card (110ms)
     setIsTransitioning(true);
-    
+
     setTimeout(() => {
       // Step 2: Instantly reset flip state without spinning while invisible
       setSkipFlipAnimation(true);
       setIsFlipped(false);
-
-      // Determine how many times to re-queue based on rating
-      // Again = 3x, Hard = 2x, Good = 1x, Easy = 0 (done)
-      const requeueCount = rating === Rating.Again ? 3 
-                         : rating === Rating.Hard ? 2 
-                         : rating === Rating.Good ? 1 
-                         : 0;
-
-      if (requeueCount > 0) {
-        setCards(prev => {
-          const newCards = [...prev];
-          const remaining = newCards.length - (currentIndex + 1);
-          
-          for (let i = 0; i < requeueCount; i++) {
-            // Insert at a random position among the remaining cards (not immediately next)
-            // Minimum offset of 3 cards ahead (or fewer if not enough remaining)
-            const minOffset = Math.min(3, remaining + i);
-            const maxOffset = remaining + i;
-            const offset = minOffset + Math.floor(Math.random() * (maxOffset - minOffset + 1));
-            const insertAt = currentIndex + 1 + offset;
-            newCards.splice(insertAt, 0, currentCard);
-          }
-          return newCards;
-        });
-        setStats(s => ({ learned: s.learned + 1, rev: s.rev + requeueCount }));
-      } else {
-        // Easy → card is done, just count as learned
-        setStats(s => ({ ...s, learned: s.learned + 1 }));
-      }
 
       setCurrentIndex(i => i + 1);
       setCardStartTime(Date.now());
@@ -510,7 +539,7 @@ export default function FlashcardPage() {
         }, 30);
       });
     }, 110);
-  }, [currentIndex, cards, cardStartTime]);
+  }, [currentIndex, cards.length, cardStartTime, rateCardDirect]);
 
   // History Shield: Mencegah browser back tak sengaja (misal dari tombol samping mouse / gesture)
   useEffect(() => {
@@ -529,6 +558,7 @@ export default function FlashcardPage() {
 
   // Keyboard events
   useEffect(() => {
+    if (viewMode === "scroll") return;
     const handleKeyDown = (e: KeyboardEvent) => {
       // Cegah navigasi browser back/forward via Alt+Left atau Alt+Right
       if (e.altKey && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
@@ -579,11 +609,11 @@ export default function FlashcardPage() {
     
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isFlipped, handleRate, isShortcutModalOpen, mouseConfig]);
+  }, [isFlipped, handleRate, isShortcutModalOpen, mouseConfig, viewMode]);
 
   // Mouse & Wheel shortcuts listener
   useEffect(() => {
-    if (!mouseConfig.enabled || isShortcutModalOpen) return;
+    if (viewMode === "scroll" || !mouseConfig.enabled || isShortcutModalOpen) return;
 
     const handleMouseDown = (e: MouseEvent) => {
       if (isTransitioning || isRatingRef.current) return;
@@ -724,7 +754,7 @@ export default function FlashcardPage() {
       window.removeEventListener("wheel", handleWheel);
       window.removeEventListener("contextmenu", handleContextMenu);
     };
-  }, [mouseConfig, isFlipped, handleRate, isShortcutModalOpen, isTransitioning]);
+  }, [mouseConfig, isFlipped, handleRate, isShortcutModalOpen, isTransitioning, viewMode]);
 
   if (isLoading || !config) {
     return <div className="flex items-center justify-center h-[60vh] font-bold">Memuat kartu...</div>;
@@ -778,6 +808,42 @@ export default function FlashcardPage() {
     );
   }
 
+  if (viewMode === "scroll") {
+    const struggledList = Array.from(struggledCardsRef.current.values());
+    const handleRelearnFromScroll = () => {
+      const newCards: ReviewCard[] = [];
+      for (const item of struggledList) {
+        newCards.push(item);
+        newCards.push(item);
+      }
+      setCards(attachSessionUids(shuffleArray(newCards)));
+      setCurrentIndex(0);
+      struggledCardsRef.current = new Map();
+      setStruggledCards(new Map());
+      setStats({ learned: 0, rev: 0 });
+      setCardStartTime(Date.now());
+    };
+
+    return (
+      <FlashcardScrollMode
+        cards={cards}
+        currentIndex={Math.min(currentIndex, Math.max(0, cards.length - 1))}
+        setCurrentIndex={setCurrentIndex}
+        config={config}
+        stats={stats}
+        struggledList={struggledList}
+        onRateCard={rateCardDirect}
+        onSwitchToClassic={() => switchViewMode("classic")}
+        onBackToSetup={() => {
+          const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
+          navigate(config?.returnPath || (isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup"));
+        }}
+        onRelearnStruggled={handleRelearnFromScroll}
+        onNextBatch={() => loadSessionCards()}
+      />
+    );
+  }
+
   if (currentIndex >= cards.length) {
     const struggledList = Array.from(struggledCardsRef.current.values());
     
@@ -788,7 +854,7 @@ export default function FlashcardPage() {
         newCards.push(item);
         newCards.push(item);
       }
-      setCards(shuffleArray(newCards));
+      setCards(attachSessionUids(shuffleArray(newCards)));
       setCurrentIndex(0);
       struggledCardsRef.current = new Map();
       setStruggledCards(new Map());
@@ -1104,6 +1170,27 @@ export default function FlashcardPage() {
         </div>
 
         <div className="flex items-center gap-2">
+          {/* Mode Toggle: Klasik vs Scroll TikTok */}
+          <div className="flex items-center bg-[var(--color-bg-nav)] rounded-full border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] p-0.5 shadow-[2px_2px_0px_var(--color-shadow-main)]">
+            <button
+              type="button"
+              onClick={() => switchViewMode("classic")}
+              className="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-[var(--color-text-main)] text-[var(--color-bg-main)] inline-flex items-center gap-1"
+            >
+              <Layers className="w-3 h-3" />
+              <span className="hidden sm:inline">Klasik</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => switchViewMode("scroll")}
+              className="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] inline-flex items-center gap-1 transition-colors cursor-pointer"
+              title="Buka Mode Scroll ala TikTok"
+            >
+              <Sparkles className="w-3 h-3" />
+              <span>Scroll</span>
+            </button>
+          </div>
+
           {/* Tombol Pengaturan Shortcut Mouse di Header (hanya untuk PC/desktop) */}
           <button
             onClick={() => setIsShortcutModalOpen(true)}

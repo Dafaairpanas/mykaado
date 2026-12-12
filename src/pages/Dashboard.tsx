@@ -42,6 +42,11 @@ export default function Dashboard() {
       title: "Ringkasan",
       jpTitle: "まとめ",
       href: "/ringkasan",
+    },
+    {
+      title: "Nihongo FYP",
+      jpTitle: "発見",
+      href: "/fyp",
     }
   ];
 

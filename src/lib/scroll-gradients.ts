@@ -1,0 +1,576 @@
+export interface ScrollGradientTheme {
+  id: string;
+  name: string;
+  swatch: string;
+  secondarySwatch: string;
+  cardBackground: string;
+  outerGlow: string;
+  orbRgba: string;
+  accentTextStyle: string;
+  accentPillBg: string;
+  accentPillBorder: string;
+  revealBoxBg: string;
+  revealBoxBorder: string;
+}
+
+const CURATED_GRADIENTS: ScrollGradientTheme[] = [
+  {
+    id: 'neon-tokyo',
+    name: 'Neon Tokyo',
+    swatch: '#a3e635',
+    secondarySwatch: '#22d3ee',
+    cardBackground: 'linear-gradient(160deg, #090b10 0%, #0f172a 48%, #1e1b4b 100%)',
+    outerGlow: 'rgba(163, 230, 53, 0.16)',
+    orbRgba: 'rgba(163, 230, 53, 0.18)',
+    accentTextStyle: '#bef264',
+    accentPillBg: 'rgba(163, 230, 53, 0.16)',
+    accentPillBorder: 'rgba(163, 230, 53, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(163, 230, 53, 0.30)',
+  },
+  {
+    id: 'kyoto-matcha',
+    name: 'Kyoto Matcha',
+    swatch: '#6ee7b7',
+    secondarySwatch: '#a3e635',
+    cardBackground: 'linear-gradient(160deg, #06110c 0%, #0b1c15 50%, #064e3b 100%)',
+    outerGlow: 'rgba(110, 231, 183, 0.16)',
+    orbRgba: 'rgba(52, 211, 153, 0.20)',
+    accentTextStyle: '#6ee7b7',
+    accentPillBg: 'rgba(52, 211, 153, 0.16)',
+    accentPillBorder: 'rgba(110, 231, 183, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(110, 231, 183, 0.28)',
+  },
+  {
+    id: 'sakura-midnight',
+    name: 'Sakura Midnight',
+    swatch: '#f9a8d4',
+    secondarySwatch: '#c084fc',
+    cardBackground: 'linear-gradient(160deg, #130815 0%, #1d0e22 48%, #4c0519 100%)',
+    outerGlow: 'rgba(249, 168, 212, 0.17)',
+    orbRgba: 'rgba(244, 114, 182, 0.20)',
+    accentTextStyle: '#f9a8d4',
+    accentPillBg: 'rgba(244, 114, 182, 0.16)',
+    accentPillBorder: 'rgba(249, 168, 212, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(249, 168, 212, 0.30)',
+  },
+  {
+    id: 'shibuya-sunset',
+    name: 'Shibuya Sunset',
+    swatch: '#fbbf24',
+    secondarySwatch: '#fb7185',
+    cardBackground: 'linear-gradient(160deg, #140b09 0%, #241215 50%, #451a03 100%)',
+    outerGlow: 'rgba(251, 191, 36, 0.16)',
+    orbRgba: 'rgba(245, 158, 11, 0.20)',
+    accentTextStyle: '#fcd34d',
+    accentPillBg: 'rgba(245, 158, 11, 0.16)',
+    accentPillBorder: 'rgba(251, 191, 36, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(251, 191, 36, 0.30)',
+  },
+  {
+    id: 'shinjuku-rain',
+    name: 'Shinjuku Rain',
+    swatch: '#38bdf8',
+    secondarySwatch: '#818cf8',
+    cardBackground: 'linear-gradient(165deg, #070b14 0%, #0c192c 52%, #164e63 100%)',
+    outerGlow: 'rgba(56, 189, 248, 0.16)',
+    orbRgba: 'rgba(56, 189, 248, 0.20)',
+    accentTextStyle: '#7dd3fc',
+    accentPillBg: 'rgba(56, 189, 248, 0.16)',
+    accentPillBorder: 'rgba(125, 211, 252, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(56, 189, 248, 0.30)',
+  },
+  {
+    id: 'yozora-violet',
+    name: 'Yozora Violet',
+    swatch: '#c4b5fd',
+    secondarySwatch: '#f472b6',
+    cardBackground: 'linear-gradient(160deg, #0b0716 0%, #1b1035 50%, #3b0764 100%)',
+    outerGlow: 'rgba(196, 181, 253, 0.16)',
+    orbRgba: 'rgba(167, 139, 250, 0.22)',
+    accentTextStyle: '#ddd6fe',
+    accentPillBg: 'rgba(167, 139, 250, 0.18)',
+    accentPillBorder: 'rgba(196, 181, 253, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(196, 181, 253, 0.30)',
+  },
+  {
+    id: 'crimson-dojo',
+    name: 'Crimson Dojo',
+    swatch: '#fda4af',
+    secondarySwatch: '#f97316',
+    cardBackground: 'linear-gradient(160deg, #120709 0%, #260b12 52%, #4c0519 100%)',
+    outerGlow: 'rgba(244, 63, 94, 0.16)',
+    orbRgba: 'rgba(244, 63, 94, 0.20)',
+    accentTextStyle: '#fda4af',
+    accentPillBg: 'rgba(244, 63, 94, 0.18)',
+    accentPillBorder: 'rgba(253, 164, 175, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(251, 113, 133, 0.30)',
+  },
+  {
+    id: 'aurora-mint',
+    name: 'Aurora Mint',
+    swatch: '#5eead4',
+    secondarySwatch: '#38bdf8',
+    cardBackground: 'linear-gradient(155deg, #061114 0%, #0a2229 48%, #134e4a 100%)',
+    outerGlow: 'rgba(94, 234, 212, 0.16)',
+    orbRgba: 'rgba(45, 212, 191, 0.20)',
+    accentTextStyle: '#99f6e4',
+    accentPillBg: 'rgba(45, 212, 191, 0.16)',
+    accentPillBorder: 'rgba(94, 234, 212, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(94, 234, 212, 0.28)',
+  },
+  {
+    id: 'fuji-dusk',
+    name: 'Fuji Dusk',
+    swatch: '#93c5fd',
+    secondarySwatch: '#f9a8d4',
+    cardBackground: 'linear-gradient(165deg, #0a0c1b 0%, #1e1b4b 52%, #500724 100%)',
+    outerGlow: 'rgba(147, 197, 253, 0.16)',
+    orbRgba: 'rgba(99, 102, 241, 0.22)',
+    accentTextStyle: '#bfdbfe',
+    accentPillBg: 'rgba(99, 102, 241, 0.20)',
+    accentPillBorder: 'rgba(147, 197, 253, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(147, 197, 253, 0.30)',
+  },
+  {
+    id: 'osaka-lantern',
+    name: 'Osaka Lantern',
+    swatch: '#fdba74',
+    secondarySwatch: '#f43f5e',
+    cardBackground: 'linear-gradient(160deg, #160906 0%, #2d1208 48%, #7c2d12 100%)',
+    outerGlow: 'rgba(251, 146, 60, 0.17)',
+    orbRgba: 'rgba(249, 115, 22, 0.22)',
+    accentTextStyle: '#fed7aa',
+    accentPillBg: 'rgba(249, 115, 22, 0.18)',
+    accentPillBorder: 'rgba(253, 186, 116, 0.40)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(251, 146, 60, 0.30)',
+  },
+  {
+    id: 'bioluminescent',
+    name: 'Bioluminescent',
+    swatch: '#22d3ee',
+    secondarySwatch: '#a3e635',
+    cardBackground: 'linear-gradient(160deg, #040d14 0%, #082032 50%, #0f172a 100%)',
+    outerGlow: 'rgba(34, 211, 238, 0.17)',
+    orbRgba: 'rgba(6, 182, 212, 0.22)',
+    accentTextStyle: '#67e8f9',
+    accentPillBg: 'rgba(6, 182, 212, 0.18)',
+    accentPillBorder: 'rgba(34, 211, 238, 0.40)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(34, 211, 238, 0.30)',
+  },
+  {
+    id: 'cyber-grape',
+    name: 'Cyber Grape',
+    swatch: '#e879f9',
+    secondarySwatch: '#38bdf8',
+    cardBackground: 'linear-gradient(160deg, #110617 0%, #270e36 48%, #1e1b4b 100%)',
+    outerGlow: 'rgba(232, 121, 249, 0.16)',
+    orbRgba: 'rgba(217, 70, 239, 0.20)',
+    accentTextStyle: '#f0abfc',
+    accentPillBg: 'rgba(217, 70, 239, 0.18)',
+    accentPillBorder: 'rgba(232, 121, 249, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(232, 121, 249, 0.30)',
+  },
+  {
+    id: 'ghibli-forest',
+    name: 'Ghibli Forest',
+    swatch: '#86efac',
+    secondarySwatch: '#fde047',
+    cardBackground: 'linear-gradient(160deg, #071008 0%, #132515 52%, #14532d 100%)',
+    outerGlow: 'rgba(134, 239, 172, 0.16)',
+    orbRgba: 'rgba(34, 197, 94, 0.20)',
+    accentTextStyle: '#bbf7d0',
+    accentPillBg: 'rgba(34, 197, 94, 0.18)',
+    accentPillBorder: 'rgba(134, 239, 172, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(134, 239, 172, 0.28)',
+  },
+  {
+    id: 'hokkaido-frost',
+    name: 'Hokkaido Frost',
+    swatch: '#bae6fd',
+    secondarySwatch: '#a5f3fc',
+    cardBackground: 'linear-gradient(165deg, #070d14 0%, #122133 50%, #1e3a5f 100%)',
+    outerGlow: 'rgba(186, 230, 253, 0.16)',
+    orbRgba: 'rgba(14, 165, 233, 0.18)',
+    accentTextStyle: '#e0f2fe',
+    accentPillBg: 'rgba(56, 189, 248, 0.16)',
+    accentPillBorder: 'rgba(186, 230, 253, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(186, 230, 253, 0.28)',
+  },
+  {
+    id: 'golden-kinkaku',
+    name: 'Golden Kinkaku',
+    swatch: '#fde047',
+    secondarySwatch: '#fb923c',
+    cardBackground: 'linear-gradient(160deg, #120f05 0%, #241c09 50%, #422006 100%)',
+    outerGlow: 'rgba(253, 224, 71, 0.15)',
+    orbRgba: 'rgba(234, 179, 8, 0.20)',
+    accentTextStyle: '#fef08a',
+    accentPillBg: 'rgba(234, 179, 8, 0.18)',
+    accentPillBorder: 'rgba(253, 224, 71, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(253, 224, 71, 0.28)',
+  },
+  {
+    id: 'akihabara-pulse',
+    name: 'Akihabara Pulse',
+    swatch: '#f472b6',
+    secondarySwatch: '#22d3ee',
+    cardBackground: 'linear-gradient(155deg, #090915 0%, #1f1137 48%, #0e7490 100%)',
+    outerGlow: 'rgba(244, 114, 182, 0.16)',
+    orbRgba: 'rgba(236, 72, 153, 0.20)',
+    accentTextStyle: '#fbcfe8',
+    accentPillBg: 'rgba(236, 72, 153, 0.18)',
+    accentPillBorder: 'rgba(244, 114, 182, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(244, 114, 182, 0.30)',
+  },
+  {
+    id: 'bamboo-zen',
+    name: 'Bamboo Zen',
+    swatch: '#bef264',
+    secondarySwatch: '#34d399',
+    cardBackground: 'linear-gradient(160deg, #0a1007 0%, #17230f 52%, #365314 100%)',
+    outerGlow: 'rgba(190, 242, 100, 0.15)',
+    orbRgba: 'rgba(132, 204, 22, 0.20)',
+    accentTextStyle: '#d9f99d',
+    accentPillBg: 'rgba(132, 204, 22, 0.18)',
+    accentPillBorder: 'rgba(190, 242, 100, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(190, 242, 100, 0.28)',
+  },
+  {
+    id: 'koi-pond',
+    name: 'Koi Pond',
+    swatch: '#fb7185',
+    secondarySwatch: '#38bdf8',
+    cardBackground: 'linear-gradient(160deg, #060d14 0%, #122031 48%, #4c1d3d 100%)',
+    outerGlow: 'rgba(251, 113, 133, 0.16)',
+    orbRgba: 'rgba(244, 63, 94, 0.18)',
+    accentTextStyle: '#fecdd3',
+    accentPillBg: 'rgba(244, 63, 94, 0.18)',
+    accentPillBorder: 'rgba(251, 113, 133, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(251, 113, 133, 0.28)',
+  },
+  {
+    id: 'electric-indigo',
+    name: 'Electric Indigo',
+    swatch: '#818cf8',
+    secondarySwatch: '#2dd4bf',
+    cardBackground: 'linear-gradient(160deg, #070817 0%, #171a42 50%, #312e81 100%)',
+    outerGlow: 'rgba(129, 140, 248, 0.17)',
+    orbRgba: 'rgba(99, 102, 241, 0.22)',
+    accentTextStyle: '#c7d2fe',
+    accentPillBg: 'rgba(99, 102, 241, 0.20)',
+    accentPillBorder: 'rgba(129, 140, 248, 0.40)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(129, 140, 248, 0.30)',
+  },
+  {
+    id: 'peach-ramune',
+    name: 'Peach Ramune',
+    swatch: '#fda4af',
+    secondarySwatch: '#fde047',
+    cardBackground: 'linear-gradient(160deg, #16090e 0%, #2f121e 50%, #701a37 100%)',
+    outerGlow: 'rgba(253, 164, 175, 0.16)',
+    orbRgba: 'rgba(251, 113, 133, 0.20)',
+    accentTextStyle: '#ffe4e6',
+    accentPillBg: 'rgba(251, 113, 133, 0.18)',
+    accentPillBorder: 'rgba(253, 164, 175, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(253, 164, 175, 0.28)',
+  },
+  {
+    id: 'jade-mist',
+    name: 'Jade Mist',
+    swatch: '#34d399',
+    secondarySwatch: '#60a5fa',
+    cardBackground: 'linear-gradient(165deg, #061010 0%, #0c2420 48%, #0f172a 100%)',
+    outerGlow: 'rgba(52, 211, 153, 0.16)',
+    orbRgba: 'rgba(16, 185, 129, 0.20)',
+    accentTextStyle: '#a7f3d0',
+    accentPillBg: 'rgba(16, 185, 129, 0.18)',
+    accentPillBorder: 'rgba(52, 211, 153, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(52, 211, 153, 0.28)',
+  },
+  {
+    id: 'solar-flare',
+    name: 'Solar Flare',
+    swatch: '#fb923c',
+    secondarySwatch: '#facc15',
+    cardBackground: 'linear-gradient(160deg, #140805 0%, #2c1008 48%, #7f1d1d 100%)',
+    outerGlow: 'rgba(251, 146, 60, 0.17)',
+    orbRgba: 'rgba(234, 88, 12, 0.22)',
+    accentTextStyle: '#fed7aa',
+    accentPillBg: 'rgba(234, 88, 12, 0.20)',
+    accentPillBorder: 'rgba(251, 146, 60, 0.40)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(251, 146, 60, 0.30)',
+  },
+  {
+    id: 'midnight-plum',
+    name: 'Midnight Plum',
+    swatch: '#d8b4fe',
+    secondarySwatch: '#fda4af',
+    cardBackground: 'linear-gradient(160deg, #0e0613 0%, #220c2e 50%, #4a044e 100%)',
+    outerGlow: 'rgba(216, 180, 254, 0.16)',
+    orbRgba: 'rgba(192, 132, 252, 0.20)',
+    accentTextStyle: '#f3e8ff',
+    accentPillBg: 'rgba(192, 132, 252, 0.18)',
+    accentPillBorder: 'rgba(216, 180, 254, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(216, 180, 254, 0.30)',
+  },
+  {
+    id: 'pacific-abyss',
+    name: 'Pacific Abyss',
+    swatch: '#60a5fa',
+    secondarySwatch: '#22d3ee',
+    cardBackground: 'linear-gradient(165deg, #050a14 0%, #0b1c38 50%, #172554 100%)',
+    outerGlow: 'rgba(96, 165, 250, 0.17)',
+    orbRgba: 'rgba(59, 130, 246, 0.22)',
+    accentTextStyle: '#bfdbfe',
+    accentPillBg: 'rgba(59, 130, 246, 0.18)',
+    accentPillBorder: 'rgba(96, 165, 250, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(96, 165, 250, 0.30)',
+  },
+  {
+    id: 'yuzu-spark',
+    name: 'Yuzu Spark',
+    swatch: '#facc15',
+    secondarySwatch: '#a3e635',
+    cardBackground: 'linear-gradient(160deg, #0e1106 0%, #1d220a 50%, #3f3b09 100%)',
+    outerGlow: 'rgba(250, 204, 21, 0.15)',
+    orbRgba: 'rgba(234, 179, 8, 0.20)',
+    accentTextStyle: '#fef08a',
+    accentPillBg: 'rgba(234, 179, 8, 0.18)',
+    accentPillBorder: 'rgba(250, 204, 21, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(250, 204, 21, 0.28)',
+  },
+  {
+    id: 'hanabi-night',
+    name: 'Hanabi Night',
+    swatch: '#f87171',
+    secondarySwatch: '#fbbf24',
+    cardBackground: 'linear-gradient(160deg, #0b0814 0%, #23112b 48%, #450a0a 100%)',
+    outerGlow: 'rgba(248, 113, 113, 0.16)',
+    orbRgba: 'rgba(239, 68, 68, 0.20)',
+    accentTextStyle: '#fecaca',
+    accentPillBg: 'rgba(239, 68, 68, 0.18)',
+    accentPillBorder: 'rgba(248, 113, 113, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(248, 113, 113, 0.28)',
+  },
+  {
+    id: 'lagoon-drift',
+    name: 'Lagoon Drift',
+    swatch: '#2dd4bf',
+    secondarySwatch: '#a7f3d0',
+    cardBackground: 'linear-gradient(160deg, #041012 0%, #09262b 52%, #115e59 100%)',
+    outerGlow: 'rgba(45, 212, 191, 0.16)',
+    orbRgba: 'rgba(20, 184, 166, 0.20)',
+    accentTextStyle: '#99f6e4',
+    accentPillBg: 'rgba(20, 184, 166, 0.18)',
+    accentPillBorder: 'rgba(45, 212, 191, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(45, 212, 191, 0.28)',
+  },
+  {
+    id: 'synth-wave',
+    name: 'Synth Wave',
+    swatch: '#f43f5e',
+    secondarySwatch: '#a855f7',
+    cardBackground: 'linear-gradient(155deg, #0b0614 0%, #290b38 48%, #172554 100%)',
+    outerGlow: 'rgba(244, 63, 94, 0.16)',
+    orbRgba: 'rgba(168, 85, 247, 0.22)',
+    accentTextStyle: '#fda4af',
+    accentPillBg: 'rgba(244, 63, 94, 0.18)',
+    accentPillBorder: 'rgba(244, 63, 94, 0.40)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(244, 63, 94, 0.30)',
+  },
+  {
+    id: 'espresso-gold',
+    name: 'Espresso Gold',
+    swatch: '#fcd34d',
+    secondarySwatch: '#d97706',
+    cardBackground: 'linear-gradient(160deg, #100c09 0%, #1f1712 52%, #3b2618 100%)',
+    outerGlow: 'rgba(252, 211, 77, 0.14)',
+    orbRgba: 'rgba(217, 119, 6, 0.20)',
+    accentTextStyle: '#fde68a',
+    accentPillBg: 'rgba(217, 119, 6, 0.18)',
+    accentPillBorder: 'rgba(252, 211, 77, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(252, 211, 77, 0.28)',
+  },
+  {
+    id: 'obsidian-cyan',
+    name: 'Obsidian Cyan',
+    swatch: '#06b6d4',
+    secondarySwatch: '#67e8f9',
+    cardBackground: 'linear-gradient(165deg, #07090d 0%, #0d1b24 52%, #083344 100%)',
+    outerGlow: 'rgba(6, 182, 212, 0.17)',
+    orbRgba: 'rgba(6, 182, 212, 0.22)',
+    accentTextStyle: '#67e8f9',
+    accentPillBg: 'rgba(6, 182, 212, 0.18)',
+    accentPillBorder: 'rgba(34, 211, 238, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(34, 211, 238, 0.30)',
+  },
+  {
+    id: 'lavender-haze',
+    name: 'Lavender Haze',
+    swatch: '#a78bfa',
+    secondarySwatch: '#60a5fa',
+    cardBackground: 'linear-gradient(160deg, #090812 0%, #191433 50%, #2e1065 100%)',
+    outerGlow: 'rgba(167, 139, 250, 0.16)',
+    orbRgba: 'rgba(139, 92, 246, 0.22)',
+    accentTextStyle: '#ddd6fe',
+    accentPillBg: 'rgba(139, 92, 246, 0.18)',
+    accentPillBorder: 'rgba(167, 139, 250, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(167, 139, 250, 0.28)',
+  },
+  {
+    id: 'emerald-nebula',
+    name: 'Emerald Nebula',
+    swatch: '#4ade80',
+    secondarySwatch: '#2dd4bf',
+    cardBackground: 'linear-gradient(155deg, #050d09 0%, #0b2419 50%, #115e59 100%)',
+    outerGlow: 'rgba(74, 222, 128, 0.16)',
+    orbRgba: 'rgba(34, 197, 94, 0.20)',
+    accentTextStyle: '#86efac',
+    accentPillBg: 'rgba(34, 197, 94, 0.18)',
+    accentPillBorder: 'rgba(74, 222, 128, 0.38)',
+    revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+    revealBoxBorder: 'rgba(74, 222, 128, 0.28)',
+  },
+];
+
+// 22 color families spanning the full 360° spectrum
+const HUE_FAMILIES: { label: string; hue: number; sat: number }[] = [
+  { label: 'Ruby', hue: 355, sat: 78 },
+  { label: 'Crimson', hue: 8, sat: 82 },
+  { label: 'Coral', hue: 20, sat: 84 },
+  { label: 'Tangerine', hue: 32, sat: 86 },
+  { label: 'Amber', hue: 44, sat: 85 },
+  { label: 'Yuzu', hue: 56, sat: 82 },
+  { label: 'Chartreuse', hue: 76, sat: 76 },
+  { label: 'Lime', hue: 94, sat: 74 },
+  { label: 'Matcha', hue: 120, sat: 62 },
+  { label: 'Emerald', hue: 145, sat: 72 },
+  { label: 'Mint', hue: 165, sat: 75 },
+  { label: 'Teal', hue: 180, sat: 78 },
+  { label: 'Cyan', hue: 194, sat: 84 },
+  { label: 'Sky', hue: 208, sat: 84 },
+  { label: 'Cobalt', hue: 224, sat: 80 },
+  { label: 'Indigo', hue: 242, sat: 74 },
+  { label: 'Violet', hue: 262, sat: 76 },
+  { label: 'Amethyst', hue: 280, sat: 74 },
+  { label: 'Orchid', hue: 298, sat: 72 },
+  { label: 'Magenta', hue: 316, sat: 78 },
+  { label: 'Sakura', hue: 334, sat: 76 },
+  { label: 'Slate', hue: 215, sat: 28 },
+];
+
+// 10 distinct dark-mode gradient harmony styles (22 * 10 = 220 generated + 32 curated = 252 total)
+const HARMONY_RECIPES: {
+  prefix: string;
+  angle: number;
+  midShift: number;
+  endShift: number;
+  satBoost: number;
+  lightTop: number;
+  lightMid: number;
+  lightEnd: number;
+}[] = [
+  { prefix: 'Akatsuki', angle: 155, midShift: 18, endShift: 36, satBoost: 4, lightTop: 4, lightMid: 9, lightEnd: 17 },
+  { prefix: 'Yoru', angle: 165, midShift: -24, endShift: 140, satBoost: 0, lightTop: 4, lightMid: 8, lightEnd: 15 },
+  { prefix: 'Suisei', angle: 145, midShift: 35, endShift: -42, satBoost: 8, lightTop: 5, lightMid: 10, lightEnd: 18 },
+  { prefix: 'Kuro', angle: 175, midShift: 8, endShift: 16, satBoost: -8, lightTop: 3, lightMid: 7, lightEnd: 13 },
+  { prefix: 'Hikari', angle: 135, midShift: -16, endShift: 68, satBoost: 6, lightTop: 5, lightMid: 11, lightEnd: 19 },
+  { prefix: 'Kaze', angle: 160, midShift: 28, endShift: 115, satBoost: 2, lightTop: 4, lightMid: 9, lightEnd: 16 },
+  { prefix: 'Tsuki', angle: 170, midShift: -35, endShift: -65, satBoost: -4, lightTop: 4, lightMid: 8, lightEnd: 15 },
+  { prefix: 'Mori', angle: 150, midShift: 14, endShift: 205, satBoost: 0, lightTop: 4, lightMid: 9, lightEnd: 16 },
+  { prefix: 'Sora', angle: 140, midShift: -20, endShift: 48, satBoost: 5, lightTop: 5, lightMid: 10, lightEnd: 18 },
+  { prefix: 'Umi', angle: 168, midShift: 42, endShift: 85, satBoost: 3, lightTop: 4, lightMid: 9, lightEnd: 17 },
+];
+
+function wrapHue(h: number): number {
+  return ((h % 360) + 360) % 360;
+}
+
+function clamp(v: number, min: number, max: number): number {
+  return Math.max(min, Math.min(max, v));
+}
+
+function buildHarmonicGradients(): ScrollGradientTheme[] {
+  const list: ScrollGradientTheme[] = [];
+  for (const fam of HUE_FAMILIES) {
+    for (const rec of HARMONY_RECIPES) {
+      const h1 = wrapHue(fam.hue);
+      const h2 = wrapHue(fam.hue + rec.midShift);
+      const h3 = wrapHue(fam.hue + rec.endShift);
+      const baseSat = clamp(fam.sat + rec.satBoost, 22, 92);
+      const accentHue = wrapHue(fam.hue + (rec.endShift > 90 ? 12 : 0));
+      const accentSat = clamp(baseSat + 10, 48, 95);
+
+      const id = `${rec.prefix.toLowerCase()}-${fam.label.toLowerCase()}`;
+      const name = `${rec.prefix} ${fam.label}`;
+
+      list.push({
+        id,
+        name,
+        swatch: `hsl(${accentHue}, ${accentSat}%, 68%)`,
+        secondarySwatch: `hsl(${h3}, ${clamp(baseSat + 6, 45, 92)}%, 65%)`,
+        cardBackground: `linear-gradient(${rec.angle}deg, hsl(${h1}, ${clamp(baseSat - 8, 18, 72)}%, ${rec.lightTop}%) 0%, hsl(${h2}, ${clamp(baseSat, 22, 78)}%, ${rec.lightMid}%) 50%, hsl(${h3}, ${clamp(baseSat + 6, 26, 84)}%, ${rec.lightEnd}%) 100%)`,
+        outerGlow: `hsla(${accentHue}, ${accentSat}%, 60%, 0.16)`,
+        orbRgba: `hsla(${h2}, ${accentSat}%, 58%, 0.21)`,
+        accentTextStyle: `hsl(${accentHue}, ${accentSat}%, 78%)`,
+        accentPillBg: `hsla(${accentHue}, ${accentSat}%, 60%, 0.17)`,
+        accentPillBorder: `hsla(${accentHue}, ${accentSat}%, 72%, 0.38)`,
+        revealBoxBg: 'rgba(255, 255, 255, 0.06)',
+        revealBoxBorder: `hsla(${accentHue}, ${accentSat}%, 70%, 0.30)`,
+      });
+    }
+  }
+  return list;
+}
+
+export const SCROLL_GRADIENT_DB: ScrollGradientTheme[] = [
+  ...CURATED_GRADIENTS,
+  ...buildHarmonicGradients(),
+];
+
+export function getGradientById(id: string | null | undefined): ScrollGradientTheme {
+  return SCROLL_GRADIENT_DB.find((g) => g.id === id) || SCROLL_GRADIENT_DB[0];
+}
+
+export function pickRandomGradient(excludeId?: string): ScrollGradientTheme {
+  const pool = excludeId
+    ? SCROLL_GRADIENT_DB.filter((g) => g.id !== excludeId)
+    : SCROLL_GRADIENT_DB;
+  const source = pool.length > 0 ? pool : SCROLL_GRADIENT_DB;
+  return source[Math.floor(Math.random() * source.length)];
+}
+
+export function randomShiftInterval(): number {
+  return 3 + Math.floor(Math.random() * 3); // 3, 4, or 5 unique cards
+}

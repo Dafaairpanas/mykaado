@@ -1,13 +1,27 @@
 import { Suspense, useEffect } from 'react';
-import { Outlet } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
 import { Header } from '@/components/layout/header';
 import { syncManager } from '@/lib/sync';
 import { Analytics } from '@vercel/analytics/react';
 
 export function App() {
+  const { pathname } = useLocation();
+  const isFullScreenFyp = pathname === '/fyp';
+
   useEffect(() => {
     syncManager.init().catch(console.error);
   }, []);
+
+  if (isFullScreenFyp) {
+    return (
+      <>
+        <Suspense fallback={<div className="h-[100dvh] w-full bg-[#09090b]" />}>
+          <Outlet />
+        </Suspense>
+        <Analytics />
+      </>
+    );
+  }
 
   return (
     <>
