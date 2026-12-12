@@ -1,6 +1,6 @@
 import { appDb } from "./indexeddb";
 import { db } from "./db";
-import type { KotobaItem } from "@/types";
+import type { BunpouItem, KanjiItem, KotobaItem } from "@/types";
 
 export interface DeckSource {
   id: string;
@@ -171,103 +171,162 @@ export const RENSHUU_SOURCES: DeckSource[] = [
 
 export const SSW_SOURCES: DeckSource[] = [];
 
-// Helper to fetch cards for selected decks
-export async function fetchSelectedDecks(selectedChapterIds: string[]) {
-  // Fast path: Query directly from Dexie IndexedDB (cache dari Supabase) jika sudah populated!
-  try {
-    const kotobaCount = await db.kotoba.count();
-    const kanjiCount = await db.kanji.count();
-    const bunpouCount = await db.bunpou.count();
+interface OfflineMemorySnapshot {
+  kotoba: KotobaItem[];
+  kanji: KanjiItem[];
+  bunpou: BunpouItem[];
+  kotobaByKey: Map<string, KotobaItem[]>; // `${source}::${chapter}`
+  bunpouByKey: Map<string, BunpouItem[]>; // `${source}::${chapter}`
+  kanjiByDeckId: Map<string, KanjiItem[]>;
+}
 
-    if (kotobaCount > 0 || kanjiCount > 0 || bunpouCount > 0) {
+let memorySnapshot: OfflineMemorySnapshot | null = null;
+let snapshotLoadPromise: Promise<OfflineMemorySnapshot | null> | null = null;
+let cachedAllCardsMap: Map<string, any> | null = null;
+let cachedAllKotobaList: UniversalKotobaItem[] | null = null;
+
+/**
+ * Hapus seluruh cache RAM agar bacaan berikutnya otomatis mengambil data terbaru dari Dexie IndexedDB.
+ */
+export function invalidateDataCache(): void {
+  memorySnapshot = null;
+  snapshotLoadPromise = null;
+  cachedAllCardsMap = null;
+  cachedAllKotobaList = null;
+}
+
+function buildSnapshot(kotoba: KotobaItem[], kanji: KanjiItem[], bunpou: BunpouItem[]): OfflineMemorySnapshot {
+  const kotobaByKey = new Map<string, KotobaItem[]>();
+  for (const k of kotoba) {
+    const key = `${k.source || "minna"}::${k.chapter || ""}`;
+    let list = kotobaByKey.get(key);
+    if (!list) {
+      list = [];
+      kotobaByKey.set(key, list);
+    }
+    list.push(k);
+  }
+
+  const bunpouByKey = new Map<string, BunpouItem[]>();
+  for (const b of bunpou) {
+    const key = `${b.source || ""}::${b.chapter || ""}`;
+    let list = bunpouByKey.get(key);
+    if (!list) {
+      list = [];
+      bunpouByKey.set(key, list);
+    }
+    list.push(b);
+  }
+
+  const kanjiBuckets: Record<string, KanjiItem[]> = {
+    kj_n5: [],
+    kj_n4: [],
+    kj_n3: [],
+    kj_n2: [],
+    kj_n1: [],
+    kj_irodori: [],
+    kj_iroa1: [],
+    kj_iroa2_1: [],
+    kj_iroa2_2: [],
+    kj_kanjirodori: [],
+    kj_marugoto: [],
+  };
+
+  for (const kj of kanji) {
+    const id = kj.id || "";
+    if (kj.level === "N5" && !id.includes("irodori")) kanjiBuckets.kj_n5.push(kj);
+    if (kj.level === "N4") kanjiBuckets.kj_n4.push(kj);
+    if (kj.level === "N3" && !id.includes("irodori")) kanjiBuckets.kj_n3.push(kj);
+    if (kj.level === "N2" && !id.includes("irodori")) kanjiBuckets.kj_n2.push(kj);
+    if (kj.level === "N1" && !id.includes("irodori")) kanjiBuckets.kj_n1.push(kj);
+    if (id.startsWith("irodorikanjidasar")) kanjiBuckets.kj_irodori.push(kj);
+    if (id.startsWith("kj-ir-a1")) kanjiBuckets.kj_iroa1.push(kj);
+    if (id.startsWith("kj-ir-a2-1")) kanjiBuckets.kj_iroa2_1.push(kj);
+    if (id.startsWith("kj-ir-a2-2")) kanjiBuckets.kj_iroa2_2.push(kj);
+    if (id.startsWith("ir-a2-1-99")) kanjiBuckets.kj_kanjirodori.push(kj);
+    if (id.startsWith("kj-mg")) kanjiBuckets.kj_marugoto.push(kj);
+  }
+
+  const kanjiByDeckId = new Map<string, KanjiItem[]>(Object.entries(kanjiBuckets));
+  return { kotoba, kanji, bunpou, kotobaByKey, bunpouByKey, kanjiByDeckId };
+}
+
+/**
+ * Muat & indeks semua konten Dexie ke RAM satu kali secara paralel (<20ms) agar semua filter & pencarian instan.
+ */
+export async function warmDataCacheFromDexie(): Promise<OfflineMemorySnapshot | null> {
+  if (memorySnapshot) return memorySnapshot;
+  if (snapshotLoadPromise) return snapshotLoadPromise;
+
+  snapshotLoadPromise = (async () => {
+    try {
+      const [kotoba, kanji, bunpou] = await Promise.all([
+        db.kotoba.toArray(),
+        db.kanji.toArray(),
+        db.bunpou.toArray(),
+      ]);
+      if (kotoba.length === 0 && kanji.length === 0 && bunpou.length === 0) {
+        return null;
+      }
+      memorySnapshot = buildSnapshot(kotoba, kanji, bunpou);
+      return memorySnapshot;
+    } catch (err) {
+      console.warn("[DataLoader] Gagal warm cache dari Dexie:", err);
+      return null;
+    } finally {
+      snapshotLoadPromise = null;
+    }
+  })();
+
+  return snapshotLoadPromise;
+}
+
+// Helper to fetch cards for selected decks (O(1) lookup via RAM snapshot backed by Dexie)
+export async function fetchSelectedDecks(selectedChapterIds: string[]) {
+  if (!selectedChapterIds || selectedChapterIds.length === 0) return [];
+
+  try {
+    const snap = await warmDataCacheFromDexie();
+    if (snap) {
       const results: any[] = [];
-      const unhandledChapterIds: string[] = [];
 
       for (const chId of selectedChapterIds) {
-        // Kotoba checks
         if (chId.startsWith("ir_a1_")) {
-          const ch = "Bab " + chId.replace("ir_a1_", "");
-          const items = await db.kotoba.where("source").equals("irodori_a1").and(k => k.chapter === ch).toArray();
-          results.push(...items);
+          const items = snap.kotobaByKey.get(`irodori_a1::Bab ${chId.replace("ir_a1_", "")}`);
+          if (items) results.push(...items);
         } else if (chId.startsWith("ir_a2_1_")) {
-          const ch = "Bab " + chId.replace("ir_a2_1_", "");
-          const items = await db.kotoba.where("source").equals("irodori_a2_1").and(k => k.chapter === ch).toArray();
-          results.push(...items);
+          const items = snap.kotobaByKey.get(`irodori_a2_1::Bab ${chId.replace("ir_a2_1_", "")}`);
+          if (items) results.push(...items);
         } else if (chId.startsWith("ir_a2_2_")) {
-          const ch = "Bab " + chId.replace("ir_a2_2_", "");
-          const items = await db.kotoba.where("source").equals("irodori_a2_2").and(k => k.chapter === ch).toArray();
-          results.push(...items);
+          const items = snap.kotobaByKey.get(`irodori_a2_2::Bab ${chId.replace("ir_a2_2_", "")}`);
+          if (items) results.push(...items);
         } else if (chId.startsWith("minna_")) {
-          const ch = "Bab " + chId.replace("minna_", "");
-          const items = await db.kotoba.where("source").equals("minna").and(k => k.chapter === ch).toArray();
-          results.push(...items);
+          const items = snap.kotobaByKey.get(`minna::Bab ${chId.replace("minna_", "")}`);
+          if (items) results.push(...items);
         } else if (chId.startsWith("n3_")) {
-          const ch = "Bab " + chId.replace("n3_", "");
-          const items = await db.kotoba.where("source").equals("n3").and(k => k.chapter === ch).toArray();
-          results.push(...items);
-        }
-        // Bunpou checks
-        else if (chId.startsWith("bp_minna_")) {
-          const ch = "Bab " + chId.replace("bp_minna_", "");
-          const items = await db.bunpou.where("source").equals("minna").and(b => b.chapter === ch).toArray();
-          results.push(...items);
+          const items = snap.kotobaByKey.get(`n3::Bab ${chId.replace("n3_", "")}`);
+          if (items) results.push(...items);
+        } else if (chId.startsWith("bp_minna_")) {
+          const items = snap.bunpouByKey.get(`minna::Bab ${chId.replace("bp_minna_", "")}`);
+          if (items) results.push(...items);
         } else if (chId.startsWith("bp_n3_")) {
-          const ch = "Bab " + chId.replace("bp_n3_", "");
-          const items = await db.bunpou.where("source").equals("n3").and(b => b.chapter === ch).toArray();
-          results.push(...items);
+          const items = snap.bunpouByKey.get(`n3::Bab ${chId.replace("bp_n3_", "")}`);
+          if (items) results.push(...items);
         } else if (chId.startsWith("bp_irodori_a1_")) {
-          const ch = "Bab " + chId.replace("bp_irodori_a1_", "");
-          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch && b.level === "A1").toArray();
-          results.push(...items);
+          const items = snap.bunpouByKey.get(`irodori::Bab ${chId.replace("bp_irodori_a1_", "")}`);
+          if (items) results.push(...items.filter(b => b.level === "A1"));
         } else if (chId.startsWith("bp_irodori_a2_1_")) {
-          const ch = "Bab " + chId.replace("bp_irodori_a2_1_", "");
-          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch && b.level.includes("A2.1")).toArray();
-          results.push(...items);
+          const items = snap.bunpouByKey.get(`irodori::Bab ${chId.replace("bp_irodori_a2_1_", "")}`);
+          if (items) results.push(...items.filter(b => (b.level || "").includes("A2.1")));
         } else if (chId.startsWith("bp_irodori_a2_2_")) {
-          const ch = "Bab " + chId.replace("bp_irodori_a2_2_", "");
-          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch && b.level.includes("A2.2")).toArray();
-          results.push(...items);
+          const items = snap.bunpouByKey.get(`irodori::Bab ${chId.replace("bp_irodori_a2_2_", "")}`);
+          if (items) results.push(...items.filter(b => (b.level || "").includes("A2.2")));
         } else if (chId.startsWith("bp_irodori_")) {
-          const ch = "Bab " + chId.replace("bp_irodori_", "");
-          const items = await db.bunpou.where("source").equals("irodori").and(b => b.chapter === ch).toArray();
-          results.push(...items);
-        }
-        // Kanji checks
-        else if (chId === "kj_n5") {
-          const items = await db.kanji.where("level").equals("N5").and(k => !k.id.includes("irodori")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_n4") {
-          const items = await db.kanji.where("level").equals("N4").toArray();
-          results.push(...items);
-        } else if (chId === "kj_n3") {
-          const items = await db.kanji.where("level").equals("N3").and(k => !k.id.includes("irodori")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_n2") {
-          const items = await db.kanji.where("level").equals("N2").and(k => !k.id.includes("irodori")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_n1") {
-          const items = await db.kanji.where("level").equals("N1").and(k => !k.id.includes("irodori")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_irodori") {
-          const items = await db.kanji.filter(k => k.id.startsWith("irodorikanjidasar")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_iroa1") {
-          const items = await db.kanji.filter(k => k.id.startsWith("kj-ir-a1")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_iroa2_1") {
-          const items = await db.kanji.filter(k => k.id.startsWith("kj-ir-a2-1")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_iroa2_2") {
-          const items = await db.kanji.filter(k => k.id.startsWith("kj-ir-a2-2")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_kanjirodori") {
-          const items = await db.kanji.filter(k => k.id.startsWith("ir-a2-1-99")).toArray();
-          results.push(...items);
-        } else if (chId === "kj_marugoto") {
-          const items = await db.kanji.filter(k => k.id.startsWith("kj-mg")).toArray();
-          results.push(...items);
+          const items = snap.bunpouByKey.get(`irodori::Bab ${chId.replace("bp_irodori_", "")}`);
+          if (items) results.push(...items);
         } else {
-          unhandledChapterIds.push(chId);
+          const kjItems = snap.kanjiByDeckId.get(chId);
+          if (kjItems) results.push(...kjItems);
         }
       }
 
@@ -320,8 +379,6 @@ export async function fetchBunpouExampleCards(selectedChapterIds: string[]) {
   return expandBunpouItemsToExampleCards(bunpouItems);
 }
 
-let cachedAllCardsMap: Map<string, any> | null = null;
-
 // Helper to fetch all cards as a map (useful for history lookups)
 export async function fetchAllCardsMap(): Promise<Map<string, any>> {
   if (cachedAllCardsMap && cachedAllCardsMap.size > 0) {
@@ -330,28 +387,27 @@ export async function fetchAllCardsMap(): Promise<Map<string, any>> {
 
   const map = new Map<string, any>();
 
-  // 1. Try reading directly from Dexie DB (db.kotoba, db.kanji, db.custom_cards)
+  // 1. Fast path: read from RAM snapshot / Dexie DB (db.kotoba, db.kanji, db.custom_cards, db.bunpou)
   try {
-    const kotobaCount = await db.kotoba.count();
-    if (kotobaCount > 0) {
-      const allKotoba = await db.kotoba.toArray();
-      for (const k of allKotoba) {
+    const [snap, allCustom] = await Promise.all([
+      warmDataCacheFromDexie(),
+      db.custom_cards.toArray(),
+    ]);
+    if (snap) {
+      for (const k of snap.kotoba) {
         if (k && k.id) map.set(k.id, k);
       }
-      const allKanji = await db.kanji.toArray();
-      for (const kj of allKanji) {
+      for (const kj of snap.kanji) {
         if (kj && kj.id) map.set(kj.id, kj);
       }
-      const allCustom = await db.custom_cards.toArray();
-      for (const c of allCustom) {
-        if (c && c.id) map.set(c.id, c);
-      }
-      const allBunpou = await db.bunpou.toArray();
-      for (const b of allBunpou) {
+      for (const b of snap.bunpou) {
         if (b && b.id) map.set(b.id, b);
       }
-      for (const exCard of expandBunpouItemsToExampleCards(allBunpou)) {
+      for (const exCard of expandBunpouItemsToExampleCards(snap.bunpou)) {
         if (exCard && exCard.id) map.set(exCard.id, exCard);
+      }
+      for (const c of allCustom) {
+        if (c && c.id) map.set(c.id, c);
       }
       if (map.size > 0) {
         cachedAllCardsMap = map;
@@ -411,19 +467,15 @@ export interface UniversalKotobaItem extends KotobaItem {
   chapterLabel: string;
 }
 
-let cachedAllKotobaList: UniversalKotobaItem[] | null = null;
-
 export async function fetchAllKotobaForSearch(): Promise<UniversalKotobaItem[]> {
   if (cachedAllKotobaList && cachedAllKotobaList.length > 0) {
     return cachedAllKotobaList;
   }
 
-  // 1. Try fast path: read directly from Dexie DB (db.kotoba)
   try {
-    const count = await db.kotoba.count();
-    if (count > 0) {
-      const kotobaItems = await db.kotoba.toArray();
-      const enriched: UniversalKotobaItem[] = kotobaItems.map(it => {
+    const snap = await warmDataCacheFromDexie();
+    if (snap && snap.kotoba.length > 0) {
+      const enriched: UniversalKotobaItem[] = snap.kotoba.map(it => {
         const cat = (it.source || "").startsWith("irodori") ? "irodori" : ((it.source as any) || "minna");
         const title = it.source === "minna" ? "Minna no Nihongo" : (it.source || "").startsWith("irodori") ? "Irodori" : "Sou N3";
         return {
@@ -442,9 +494,6 @@ export async function fetchAllKotobaForSearch(): Promise<UniversalKotobaItem[]> 
     }
   } catch (e) {}
 
-  const enriched: UniversalKotobaItem[] = [];
-
-  cachedAllKotobaList = enriched;
-  return enriched;
+  return [];
 }
 

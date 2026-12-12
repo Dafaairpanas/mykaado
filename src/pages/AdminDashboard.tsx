@@ -4,6 +4,7 @@ import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/lib/supabase";
 import { db } from "@/lib/db";
+import { syncManager } from "@/lib/sync";
 import type { KotobaItem, KanjiItem, BunpouItem } from "@/types";
 import {
   Search,
@@ -338,6 +339,7 @@ export default function AdminDashboard() {
 
       // 3. Bump version agar user lain ikut sinkron
       await bumpDataVersion("kotoba");
+      syncManager.notifyLocalMutation(["kotoba"]);
 
       // Update state lokal
       setKotobaList((prev) => {
@@ -404,6 +406,7 @@ export default function AdminDashboard() {
 
       await db.kanji.put(payload);
       await bumpDataVersion("kanji");
+      syncManager.notifyLocalMutation(["kanji"]);
 
       setKanjiList((prev) => {
         const idx = prev.findIndex((k) => k.id === id);
@@ -482,6 +485,7 @@ export default function AdminDashboard() {
 
       await db.bunpou.put(payload);
       await bumpDataVersion("bunpou");
+      syncManager.notifyLocalMutation(["bunpou"]);
 
       setBunpouList((prev) => {
         const idx = prev.findIndex((b) => b.id === id);
@@ -511,18 +515,21 @@ export default function AdminDashboard() {
         if (error) throw error;
         await db.kotoba.delete(id);
         await bumpDataVersion("kotoba");
+        syncManager.notifyLocalMutation(["kotoba"]);
         setKotobaList((prev) => prev.filter((k) => k.id !== id));
       } else if (type === "kanji") {
         const { error } = await supabase.from("kanji").delete().eq("id", id);
         if (error) throw error;
         await db.kanji.delete(id);
         await bumpDataVersion("kanji");
+        syncManager.notifyLocalMutation(["kanji"]);
         setKanjiList((prev) => prev.filter((k) => k.id !== id));
       } else if (type === "bunpou") {
         const { error } = await supabase.from("bunpou").delete().eq("id", id);
         if (error) throw error;
         await db.bunpou.delete(id);
         await bumpDataVersion("bunpou");
+        syncManager.notifyLocalMutation(["bunpou"]);
         setBunpouList((prev) => prev.filter((b) => b.id !== id));
       }
 

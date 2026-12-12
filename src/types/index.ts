@@ -44,6 +44,8 @@ export interface SyncMeta {
   key: string;
   version: number;
   updated_at: number;
+  row_count?: number;
+  signature?: string;
 }
 
 export interface JFTQuestion {

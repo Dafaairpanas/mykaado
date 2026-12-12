@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
+import React, { useState, useEffect, useRef, useCallback, useMemo, memo } from 'react';
 import { Rating } from 'ts-fsrs';
 import {
   ArrowLeft,
@@ -65,6 +65,7 @@ const AUTO_GRADIENT_STORAGE_KEY = 'mykaado_scroll_auto_gradient_v1';
 const DAILY_XP_STORAGE_KEY = 'mykaado_scroll_daily_xp_v1';
 const XP_PER_LEVEL = 200;
 const SPEED_OPTIONS = [1.0, 1.2, 0.8] as const;
+const RENDER_WINDOW_RADIUS = 2; // Mount only 5 active cards around viewport regardless of 990+ deck size
 
 const XP_RANKS = ['見習い', '修行中', '熟練', '達人', '伝説'] as const;
 
@@ -187,8 +188,9 @@ function buildHintText(card: any, mode: string): string | null {
   if (mode === 'Reverse') {
     const target = ('kana' in card && card.kana ? card.kana : card.kanji || '').trim();
     if (!target) return null;
-    const first = Array.from(target)[0] || '';
-    const dots = '•'.repeat(Math.min(4, Math.max(1, Array.from(target).length - 1)));
+    const chars = Array.from(target);
+    const first = chars[0] || '';
+    const dots = '•'.repeat(Math.min(4, Math.max(1, chars.length - 1)));
     return `${first}${dots}`;
   }
   const meaning = (card.meaning || '').trim();
@@ -285,10 +287,12 @@ export function FlashcardScrollMode({
   const feedRef = useRef<HTMLDivElement | null>(null);
   const cardsRef = useRef<SessionReviewCard[]>(cards);
   const cardStartTimeRef = useRef<number>(Date.now());
-  const isInitialMountRef = useRef(true);
+  const lastSettledUidRef = useRef<string>('');
   const lastTapRef = useRef<{ uid: string; time: number } | null>(null);
   const completionSoundPlayedRef = useRef(false);
   const burstIdRef = useRef(0);
+  const rafScrollRef = useRef<number | null>(null);
+  const settleTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Track unique card visits to randomize gradient every 3–5 different cards
   const visitedForThemeRef = useRef<Set<string>>(new Set());
@@ -309,7 +313,12 @@ export function FlashcardScrollMode({
   );
   const [isAutoFlow, setIsAutoFlow] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
-  const [activeUid, setActiveUid] = useState<string>(() => cards[currentIndex]?.uid || cards[0]?.uid || '');
+  const [activeIndex, setActiveIndex] = useState<number>(() =>
+    Math.min(currentIndex, Math.max(0, cards.length - 1))
+  );
+  const [settledIndex, setSettledIndex] = useState<number>(() =>
+    Math.min(currentIndex, Math.max(0, cards.length - 1))
+  );
   const [revealedMap, setRevealedMap] = useState<Record<string, boolean>>({});
   const [hintedMap, setHintedMap] = useState<Record<string, boolean>>({});
   const [ratedMap, setRatedMap] = useState<Record<string, Rating>>({});
@@ -324,6 +333,10 @@ export function FlashcardScrollMode({
 
   const speechRate = SPEED_OPTIONS[speechRateIdx];
 
+  useEffect(() => {
+    cardsRef.current = cards;
+  }, [cards]);
+
   const applyGradient = useCallback((next: ScrollGradientTheme, showToast = false) => {
     setActiveGradient((current) => {
       setPrevGradient(current);
@@ -333,7 +346,7 @@ export function FlashcardScrollMode({
       setThemeToast(next.name);
       setTimeout(() => {
         setThemeToast((cur) => (cur === next.name ? null : cur));
-      }, 1600);
+      }, 1500);
     }
   }, []);
 
@@ -346,10 +359,6 @@ export function FlashcardScrollMode({
     },
     [activeGradient.id, applyGradient]
   );
-
-  useEffect(() => {
-    cardsRef.current = cards;
-  }, [cards]);
 
   const speakWithIndicator = useCallback(
     (text: string) => {
@@ -366,57 +375,64 @@ export function FlashcardScrollMode({
     [isMuted, speechRate]
   );
 
-  // Scroll to initial currentIndex when switching from Classic -> Scroll (or resetting deck)
+  // Scroll cleanly to initial card on mount or deck reset (O(1) pixel scroll, zero DOM querySelector)
   useEffect(() => {
     const container = feedRef.current;
-    const targetCard = cards[currentIndex] || cards[0];
-    if (!container || !targetCard) return;
-
-    const targetEl = container.querySelector(`section[data-scroll-uid="${targetCard.uid}"]`);
-    if (targetEl) {
-      targetEl.scrollIntoView({ behavior: 'auto' });
-      setActiveUid(targetCard.uid);
-    }
+    if (!container) return;
+    const initIdx = Math.min(currentIndex, Math.max(0, cards.length - 1));
+    container.scrollTop = initIdx * container.clientHeight;
+    setActiveIndex(initIdx);
+    setSettledIndex(initIdx);
+    lastSettledUidRef.current = '';
     completionSoundPlayedRef.current = false;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [cards.length === 0 ? 0 : cards[0]?.uid]);
 
-  // Observe visible snap section
+  // Passive O(1) scroll handler + 80ms settle debounce (replaces 990-node IntersectionObserver!)
+  const handleFeedScroll = useCallback(() => {
+    if (rafScrollRef.current !== null) return;
+
+    rafScrollRef.current = requestAnimationFrame(() => {
+      rafScrollRef.current = null;
+      const el = feedRef.current;
+      if (!el || el.clientHeight === 0) return;
+
+      const idx = Math.max(
+        0,
+        Math.min(cardsRef.current.length, Math.round(el.scrollTop / el.clientHeight))
+      );
+
+      setActiveIndex((prev) => (prev === idx ? prev : idx));
+
+      if (settleTimerRef.current) clearTimeout(settleTimerRef.current);
+      settleTimerRef.current = setTimeout(() => {
+        setSettledIndex(idx);
+      }, 85);
+    });
+  }, []);
+
   useEffect(() => {
-    const container = feedRef.current;
-    if (!container) return;
+    return () => {
+      if (rafScrollRef.current !== null) cancelAnimationFrame(rafScrollRef.current);
+      if (settleTimerRef.current) clearTimeout(settleTimerRef.current);
+      stopSpeaking();
+    };
+  }, []);
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting && entry.intersectionRatio >= 0.6) {
-            const uid = (entry.target as HTMLElement).dataset.scrollUid;
-            if (uid) setActiveUid(uid);
-          }
-        }
-      },
-      { root: container, threshold: 0.6 }
-    );
-
-    const sections = container.querySelectorAll('section[data-scroll-uid]');
-    sections.forEach((sec) => observer.observe(sec));
-
-    return () => observer.disconnect();
-  }, [cards]);
-
-  const activeIndex = useMemo(() => {
-    if (activeUid === '__complete__') return cards.length;
-    const idx = cards.findIndex((c) => c.uid === activeUid);
-    return idx >= 0 ? idx : 0;
-  }, [cards, activeUid]);
-
-  // Sync currentIndex back to parent, auto-shift gradient every 3-5 unique cards, handle audio & prefetch
+  // Trigger audio, theme shift, and prefetch ONLY when scroll settles on a card
   useEffect(() => {
+    const list = cardsRef.current;
+    const isComplete = settledIndex >= list.length;
+    const settledUid = isComplete ? '__complete__' : list[settledIndex]?.uid || '';
+    if (!settledUid || settledUid === lastSettledUidRef.current) return;
+
+    const isFirstSettled = lastSettledUidRef.current === '';
+    lastSettledUidRef.current = settledUid;
     cardStartTimeRef.current = Date.now();
     setIsSpeaking(false);
 
-    if (activeUid === '__complete__') {
-      setCurrentIndex(cardsRef.current.length);
+    if (isComplete) {
+      setCurrentIndex(list.length);
       setIsAutoFlow(false);
       if (!isMuted && !completionSoundPlayedRef.current) {
         completionSoundPlayedRef.current = true;
@@ -426,22 +442,18 @@ export function FlashcardScrollMode({
       return;
     }
 
-    const idx = cardsRef.current.findIndex((c) => c.uid === activeUid);
-    if (idx < 0) return;
-    setCurrentIndex(idx);
+    setCurrentIndex(settledIndex);
 
-    if (isInitialMountRef.current) {
-      isInitialMountRef.current = false;
-      visitedForThemeRef.current.add(activeUid);
+    if (isFirstSettled) {
+      visitedForThemeRef.current.add(settledUid);
     } else {
       if (!isMuted) {
         playSwipeTick();
         triggerHaptic(6);
       }
 
-      // Auto-randomize gradient theme every 3–5 distinct cards visited
-      if (!visitedForThemeRef.current.has(activeUid)) {
-        visitedForThemeRef.current.add(activeUid);
+      if (!visitedForThemeRef.current.has(settledUid)) {
+        visitedForThemeRef.current.add(settledUid);
         cardsSinceShiftRef.current += 1;
         if (autoGradient && cardsSinceShiftRef.current >= nextShiftTargetRef.current) {
           rollRandomGradient(true);
@@ -449,7 +461,7 @@ export function FlashcardScrollMode({
       }
     }
 
-    const activeItem = cardsRef.current[idx];
+    const activeItem = list[settledIndex];
     const jpText = extractSpeechText(activeItem?.card);
 
     if (!isMuted && jpText) {
@@ -458,10 +470,9 @@ export function FlashcardScrollMode({
       }
     }
 
-    // Prefetch next 3 cards silently for 0ms audio response
     if (!isMuted) {
-      const upcoming = cardsRef.current
-        .slice(idx + 1, idx + 4)
+      const upcoming = list
+        .slice(settledIndex + 1, settledIndex + 3)
         .map((item) => extractSpeechText(item.card))
         .filter(Boolean);
       if (upcoming.length > 0) {
@@ -469,7 +480,7 @@ export function FlashcardScrollMode({
       }
     }
   }, [
-    activeUid,
+    settledIndex,
     autoGradient,
     config.studyMode,
     isMuted,
@@ -479,19 +490,14 @@ export function FlashcardScrollMode({
     speechRate,
   ]);
 
-  useEffect(() => {
-    return () => stopSpeaking();
-  }, []);
-
   const scrollToIndex = useCallback((targetIdx: number) => {
     const container = feedRef.current;
     if (!container) return;
     const clamped = Math.max(0, Math.min(cardsRef.current.length, targetIdx));
-    const targetUid =
-      clamped === cardsRef.current.length ? '__complete__' : cardsRef.current[clamped]?.uid;
-    if (!targetUid) return;
-    const el = container.querySelector(`section[data-scroll-uid="${targetUid}"]`);
-    el?.scrollIntoView({ behavior: 'smooth' });
+    container.scrollTo({
+      top: clamped * container.clientHeight,
+      behavior: 'smooth',
+    });
   }, []);
 
   const revealCard = useCallback(
@@ -519,9 +525,9 @@ export function FlashcardScrollMode({
     [config.studyMode, isMuted, speakWithIndicator]
   );
 
-  // Hands-Free Auto-Reels loop: reveal after 2.2s -> scroll next after 2.3s
+  // Hands-Free Auto-Reels loop
   useEffect(() => {
-    if (!isAutoFlow || activeUid === '__complete__') return;
+    if (!isAutoFlow || activeIndex >= cards.length) return;
     const item = cardsRef.current[activeIndex];
     if (!item) return;
 
@@ -537,7 +543,7 @@ export function FlashcardScrollMode({
       scrollToIndex(activeIndex + 1);
     }, 2300);
     return () => clearTimeout(nextTimer);
-  }, [isAutoFlow, activeIndex, activeUid, revealedMap, revealCard, scrollToIndex]);
+  }, [isAutoFlow, activeIndex, cards.length, revealedMap, revealCard, scrollToIndex]);
 
   const spawnBurst = useCallback((clientX: number, clientY: number, label: string) => {
     const box = containerBoxRef.current?.getBoundingClientRect();
@@ -548,7 +554,7 @@ export function FlashcardScrollMode({
     setBursts((prev) => [...prev, { id, x, y, label, tilt }]);
     setTimeout(() => {
       setBursts((prev) => prev.filter((b) => b.id !== id));
-    }, 680);
+    }, 640);
   }, []);
 
   const selectLockedGradient = (theme: ScrollGradientTheme) => {
@@ -626,7 +632,7 @@ export function FlashcardScrollMode({
         if (nextCombo >= 5 && nextCombo % 5 === 0) {
           earnedXp += 5;
           setComboBanner(`🔥 ${nextCombo}x Combo! +5 XP`);
-          setTimeout(() => setComboBanner(null), 1600);
+          setTimeout(() => setComboBanner(null), 1500);
           if (!isMuted) playComboMilestone();
           triggerHaptic([12, 30, 18]);
         } else {
@@ -647,7 +653,7 @@ export function FlashcardScrollMode({
         if (nextLevel > prevLevel) {
           const rank = getRankTitle(nextLevel);
           setLevelUpBanner(`🏆 LEVEL UP! Lv.${nextLevel} ${rank}`);
-          setTimeout(() => setLevelUpBanner(null), 2600);
+          setTimeout(() => setLevelUpBanner(null), 2500);
           if (!isMuted) playCompleteFanfare();
           triggerHaptic([18, 40, 24, 40, 28]);
         }
@@ -655,7 +661,7 @@ export function FlashcardScrollMode({
       });
 
       setXpPop({ id: Date.now(), text: `+${earnedXp} XP` });
-      setTimeout(() => setXpPop(null), 900);
+      setTimeout(() => setXpPop(null), 850);
 
       if (tapCoords) {
         spawnBurst(tapCoords.x, tapCoords.y, `⚡ EASY +${earnedXp}`);
@@ -669,37 +675,44 @@ export function FlashcardScrollMode({
       setTimeout(() => {
         setIsRatingBusy(false);
         scrollToIndex(idx + 1);
-      }, 170);
+      }, 140);
     },
     [combo, isMuted, isRatingBusy, onRateCard, ratedMap, scrollToIndex, spawnBurst]
   );
 
-  // Tap vs Double-Tap handler (instant single-tap reveal, double-tap = Easy at tap coords!)
-  const handleCardSurfaceClick = (
-    e: React.MouseEvent<HTMLDivElement>,
-    item: SessionReviewCard,
-    idx: number
-  ) => {
-    if (isAutoFlow) setIsAutoFlow(false);
-    const now = Date.now();
-    const prevTap = lastTapRef.current;
-    const isDoubleTap = prevTap && prevTap.uid === item.uid && now - prevTap.time < 270;
+  const handleCardSurfaceClick = useCallback(
+    (e: React.MouseEvent<HTMLDivElement>, item: SessionReviewCard, idx: number) => {
+      if (isAutoFlow) setIsAutoFlow(false);
+      const now = Date.now();
+      const prevTap = lastTapRef.current;
+      const isDoubleTap = prevTap && prevTap.uid === item.uid && now - prevTap.time < 270;
 
-    if (isDoubleTap) {
-      lastTapRef.current = null;
-      if (ratedMap[item.uid] === undefined) {
-        void handleRate(idx, Rating.Easy, { x: e.clientX, y: e.clientY });
-      } else {
-        scrollToIndex(idx + 1);
+      if (isDoubleTap) {
+        lastTapRef.current = null;
+        if (ratedMap[item.uid] === undefined) {
+          void handleRate(idx, Rating.Easy, { x: e.clientX, y: e.clientY });
+        } else {
+          scrollToIndex(idx + 1);
+        }
+        return;
       }
-      return;
-    }
 
-    lastTapRef.current = { uid: item.uid, time: now };
-    revealCard(item);
-  };
+      lastTapRef.current = { uid: item.uid, time: now };
+      revealCard(item);
+    },
+    [handleRate, isAutoFlow, ratedMap, revealCard, scrollToIndex]
+  );
 
-  // Keyboard shortcuts for desktop comfort
+  const handlePeekHint = useCallback(
+    (uid: string) => {
+      setHintedMap((prev) => ({ ...prev, [uid]: true }));
+      if (!isMuted) playHintTick();
+      triggerHaptic(5);
+    },
+    [isMuted]
+  );
+
+  // Keyboard shortcuts
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
@@ -753,6 +766,10 @@ export function FlashcardScrollMode({
     toggleAutoFlow,
   ]);
 
+  const activeItem = activeIndex < cards.length ? cards[activeIndex] : null;
+  const activeIsRevealed = activeItem ? Boolean(revealedMap[activeItem.uid]) : false;
+  const activeJpSpeech = activeItem ? extractSpeechText(activeItem.card) : '';
+
   const totalRated = Object.keys(ratedMap).length;
   const remainingCount = Math.max(0, cards.length - activeIndex);
   const newRemaining = Math.max(0, remainingCount - stats.rev);
@@ -767,7 +784,7 @@ export function FlashcardScrollMode({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-[#09090b] text-zinc-100 flex justify-center overflow-hidden transition-all duration-700"
+      className="fixed inset-0 z-50 bg-[#09090b] text-zinc-100 flex justify-center overflow-hidden"
       style={{
         backgroundImage: `radial-gradient(circle at 50% 42%, ${activeGradient.outerGlow}, transparent 62%)`,
       }}
@@ -803,20 +820,18 @@ export function FlashcardScrollMode({
           style={{ backgroundImage: activeGradient.cardBackground }}
         />
 
-        {/* Drifting Liquid Caustic Light Blobs behind Glass Layers */}
+        {/* Zero-cost Soft Radial Caustic Orbs (replaces expensive Gaussian blur filters on low-end GPUs) */}
         <div
-          className="absolute -top-12 -left-16 w-72 h-72 rounded-full blur-[95px] opacity-65 pointer-events-none animate-liquid-drift transition-colors duration-700"
-          style={{ backgroundColor: activeGradient.orbRgba }}
-        />
-        <div
-          className="absolute bottom-12 -right-14 w-64 h-64 rounded-full blur-[95px] opacity-25 pointer-events-none animate-liquid-drift-reverse transition-colors duration-700"
-          style={{ backgroundColor: activeGradient.secondarySwatch }}
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            backgroundImage: `radial-gradient(circle at 18% 22%, ${activeGradient.orbRgba} 0%, transparent 52%), radial-gradient(circle at 85% 78%, ${activeGradient.outerGlow} 0%, transparent 50%)`,
+          }}
         />
 
         {/* Top Progress Hairline */}
         <div className="absolute top-0 inset-x-0 h-[3px] bg-white/10 z-40">
           <div
-            className="h-full transition-all duration-500"
+            className="h-full transition-[width] duration-300"
             style={{ width: `${progressPct}%`, backgroundColor: activeGradient.swatch }}
           />
         </div>
@@ -832,14 +847,14 @@ export function FlashcardScrollMode({
               transform: `translate(-50%, -50%) rotate(${b.tilt}deg)`,
             }}
           >
-            <div className="px-4 py-2 rounded-full bg-emerald-400 text-zinc-950 font-extrabold text-sm shadow-2xl border border-white/50 whitespace-nowrap">
+            <div className="px-4 py-2 rounded-full bg-emerald-400 text-zinc-950 font-extrabold text-sm shadow-xl border border-white/50 whitespace-nowrap">
               {b.label}
             </div>
           </div>
         ))}
 
         {/* Floating Top HUD */}
-        <header className="absolute top-0 inset-x-0 z-30 px-3 pt-3 pb-3 flex items-center justify-between gap-2 bg-gradient-to-b from-black/70 via-black/25 to-transparent pointer-events-none">
+        <header className="absolute top-0 inset-x-0 z-30 px-3 pt-3 pb-3 flex items-center justify-between gap-2 bg-gradient-to-b from-black/75 via-black/30 to-transparent pointer-events-none">
           <div className="flex items-center gap-1.5 pointer-events-auto">
             <button
               type="button"
@@ -847,13 +862,12 @@ export function FlashcardScrollMode({
                 stopSpeaking();
                 onBackToSetup();
               }}
-              className="w-9 h-9 rounded-full liquid-glass-droplet border border-white/20 flex items-center justify-center text-white hover:brightness-110 transition-all cursor-pointer"
+              className="w-9 h-9 rounded-full liquid-glass-droplet border border-white/20 flex items-center justify-center text-white active:scale-90 transition-transform cursor-pointer"
               title="Kembali ke Setup"
             >
               <ArrowLeft className="w-4 h-4" />
             </button>
 
-            {/* Classic <-> Scroll View Mode Switcher */}
             <div className="flex items-center liquid-glass-pill border border-white/20 rounded-full p-0.5 text-[11px] font-bold">
               <button
                 type="button"
@@ -868,7 +882,7 @@ export function FlashcardScrollMode({
                 Klasik
               </button>
               <span
-                className="px-2.5 py-1 rounded-full text-zinc-950 inline-flex items-center gap-1 transition-colors duration-500 shadow-[inset_0_1px_0_rgba(255,255,255,0.55)]"
+                className="px-2.5 py-1 rounded-full text-zinc-950 inline-flex items-center gap-1 shadow-[inset_0_1px_0_rgba(255,255,255,0.55)]"
                 style={{ backgroundColor: activeGradient.swatch }}
               >
                 <Sparkles className="w-3 h-3" />
@@ -880,7 +894,7 @@ export function FlashcardScrollMode({
           <div className="flex items-center gap-1.5 pointer-events-auto relative">
             {combo >= 2 && (
               <span
-                className={`px-2.5 py-1 rounded-full border backdrop-blur-xl text-[11px] font-extrabold inline-flex items-center gap-1 animate-scale-in shadow-[inset_0_1px_0_rgba(255,255,255,0.3)] ${comboBadge.styleClass}`}
+                className={`px-2.5 py-1 rounded-full border text-[11px] font-extrabold inline-flex items-center gap-1 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)] ${comboBadge.styleClass}`}
               >
                 <Flame className="w-3.5 h-3.5 fill-current" />
                 {comboBadge.label}
@@ -891,14 +905,13 @@ export function FlashcardScrollMode({
               {Math.min(activeIndex + 1, cards.length)}/{cards.length}
             </span>
 
-            {/* Gradient Theme Picker Button */}
             <button
               type="button"
               onClick={() => setShowVibePicker((v) => !v)}
-              className="w-9 h-9 rounded-full liquid-glass-droplet border border-white/20 flex items-center justify-center text-white hover:brightness-110 cursor-pointer relative"
+              className="w-9 h-9 rounded-full liquid-glass-droplet border border-white/20 flex items-center justify-center text-white active:scale-90 transition-transform cursor-pointer relative"
               title={`Tema Gradient: ${activeGradient.name}`}
             >
-              <Palette className="w-4 h-4 transition-colors duration-500" style={{ color: activeGradient.swatch }} />
+              <Palette className="w-4 h-4" style={{ color: activeGradient.swatch }} />
               {autoGradient && (
                 <span
                   className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full border border-zinc-950"
@@ -910,7 +923,7 @@ export function FlashcardScrollMode({
             <button
               type="button"
               onClick={toggleMute}
-              className="w-9 h-9 rounded-full liquid-glass-droplet border border-white/20 flex items-center justify-center text-white hover:brightness-110 cursor-pointer"
+              className="w-9 h-9 rounded-full liquid-glass-droplet border border-white/20 flex items-center justify-center text-white active:scale-90 transition-transform cursor-pointer"
               title={isMuted ? 'Nyalakan suara' : 'Bisukan suara'}
             >
               {isMuted ? (
@@ -923,13 +936,11 @@ export function FlashcardScrollMode({
             {showVibePicker && (
               <div
                 onClick={(e) => e.stopPropagation()}
-                className="absolute right-0 top-11 w-64 p-3 rounded-3xl liquid-glass-card border border-white/20 bg-zinc-950/70 z-50 space-y-2.5 animate-scale-in"
+                className="absolute right-0 top-11 w-64 p-3 rounded-3xl liquid-glass-card border border-white/20 bg-zinc-950/90 backdrop-blur-md z-50 space-y-2.5 animate-scale-in"
               >
                 <div className="flex items-center justify-between gap-2">
                   <div>
-                    <p className="text-[11px] font-extrabold text-white">
-                      {activeGradient.name}
-                    </p>
+                    <p className="text-[11px] font-extrabold text-white">{activeGradient.name}</p>
                     <p className="text-[10px] text-zinc-400">
                       {SCROLL_GRADIENT_DB.length} gradient tersedia
                     </p>
@@ -945,7 +956,6 @@ export function FlashcardScrollMode({
                   </button>
                 </div>
 
-                {/* Auto Randomize Toggle */}
                 <button
                   type="button"
                   onClick={toggleAutoGradient}
@@ -963,7 +973,6 @@ export function FlashcardScrollMode({
                   </span>
                 </button>
 
-                {/* 252 Gradient Swatches */}
                 <div className="grid grid-cols-6 gap-1.5 max-h-56 overflow-y-auto custom-scrollbar pr-0.5">
                   {SCROLL_GRADIENT_DB.map((g) => {
                     const isSelected = activeGradient.id === g.id;
@@ -973,17 +982,17 @@ export function FlashcardScrollMode({
                         type="button"
                         onClick={() => selectLockedGradient(g)}
                         title={g.name}
-                        className={`h-8 rounded-lg border transition-transform hover:scale-105 cursor-pointer flex items-center justify-center relative ${
-                          isSelected ? 'border-white ring-1 ring-white/60 scale-105' : 'border-white/15'
+                        className={`h-8 rounded-lg border flex items-center justify-center relative cursor-pointer ${
+                          isSelected ? 'border-white ring-1 ring-white/60' : 'border-white/15'
                         }`}
                         style={{ backgroundImage: g.cardBackground }}
                       >
                         <span
-                          className="w-2 h-2 rounded-full shadow"
+                          className="w-2 h-2 rounded-full"
                           style={{ backgroundColor: g.swatch }}
                         />
                         {isSelected && (
-                          <Check className="w-2.5 h-2.5 text-white absolute right-0.5 bottom-0.5 drop-shadow" />
+                          <Check className="w-2.5 h-2.5 text-white absolute right-0.5 bottom-0.5" />
                         )}
                       </button>
                     );
@@ -1013,10 +1022,10 @@ export function FlashcardScrollMode({
             title={`Lv.${xpLevel} ${rankTitle} · ${xpInLevel}/${XP_PER_LEVEL} XP menuju Lv.${xpLevel + 1} (Total hari ini: ${dailyXp} XP)`}
           >
             <div
-              className="absolute inset-y-0 left-0 opacity-30 transition-all duration-500"
+              className="absolute inset-y-0 left-0 opacity-30 transition-[width] duration-300"
               style={{ width: `${xpPct}%`, backgroundColor: activeGradient.swatch }}
             />
-            <Zap className="w-3 h-3 relative z-10 transition-colors duration-500" style={{ color: activeGradient.swatch }} />
+            <Zap className="w-3 h-3 relative z-10" style={{ color: activeGradient.swatch }} />
             <span className="relative z-10">
               Lv.{xpLevel} {rankTitle} · {xpInLevel}/{XP_PER_LEVEL}
             </span>
@@ -1034,7 +1043,7 @@ export function FlashcardScrollMode({
           </div>
         )}
 
-        {/* Floating XP Pop (centered safely away from right rail) */}
+        {/* Floating XP Pop */}
         {xpPop && (
           <div
             key={xpPop.id}
@@ -1051,308 +1060,60 @@ export function FlashcardScrollMode({
           </div>
         )}
 
-        {/* Level Up Celebration Banner when XP hits full 200 */}
+        {/* Level Up Celebration Banner */}
         {levelUpBanner && (
           <div
-            className="absolute top-32 left-1/2 -translate-x-1/2 z-40 px-4 py-2 rounded-full text-zinc-950 text-xs font-extrabold shadow-2xl animate-scale-in pointer-events-none whitespace-nowrap border border-white/40"
+            className="absolute top-32 left-1/2 -translate-x-1/2 z-40 px-4 py-2 rounded-full text-zinc-950 text-xs font-extrabold shadow-xl animate-scale-in pointer-events-none whitespace-nowrap border border-white/40"
             style={{ backgroundColor: activeGradient.swatch }}
           >
             {levelUpBanner}
           </div>
         )}
 
-        {/* Vertical Snap Feed */}
+        {/* Virtualized Vertical Snap Feed (only ±2 cards around viewport mount children!) */}
         <div
           ref={feedRef}
+          onScroll={handleFeedScroll}
           onClick={() => showVibePicker && setShowVibePicker(false)}
           className="relative z-10 h-full w-full overflow-y-scroll snap-y snap-mandatory hide-scrollbar"
+          style={{ WebkitOverflowScrolling: 'touch' }}
         >
           {cards.map((item, idx) => {
-            const card = item.card as any;
-            const isRevealed = Boolean(revealedMap[item.uid]);
-            const isHinted = Boolean(hintedMap[item.uid]);
-            const rated = ratedMap[item.uid];
-            const isActiveCard = item.uid === activeUid;
-            const isBunpou = 'formula_template' in card || 'formula' in card;
-            const isKanjiData = 'onyomi' in card;
-            const data4 = ('data4' in card ? card.data4 : 'notes' in card ? card.notes : null) as
-              | string
-              | null
-              | undefined;
-            const jpSpeech = extractSpeechText(card);
-            const mode = config.studyMode;
-            const hintPreview = buildHintText(card, mode);
-            const wordTypeBadge =
-              card.type && card.type !== 'kotoba' && card.type !== 'custom' && card.type !== 'bunpou_example'
-                ? card.type
-                : null;
+            const inWindow = Math.abs(idx - activeIndex) <= RENDER_WINDOW_RADIUS;
+            if (!inWindow) {
+              return (
+                <section
+                  key={item.uid}
+                  className="h-full w-full snap-start snap-always"
+                  style={{ contain: 'strict' }}
+                />
+              );
+            }
 
             return (
-              <section
+              <MemoScrollSlide
                 key={item.uid}
-                data-scroll-uid={item.uid}
-                className="h-[100dvh] w-full snap-start snap-always relative flex flex-col justify-between select-none overflow-hidden"
-              >
-                {/* Ambient Glowing Orb */}
-                <div
-                  className={`absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full blur-[105px] pointer-events-none transition-all duration-700 ${
-                    isActiveCard ? 'scale-105 opacity-100' : 'scale-90 opacity-60'
-                  }`}
-                  style={{ backgroundColor: activeGradient.orbRgba }}
-                />
-
-                {/* Tappable Card Body */}
-                <div
-                  onClick={(e) => handleCardSurfaceClick(e, item, idx)}
-                  className="flex-1 flex flex-col px-5 pr-20 pt-22 pb-3 cursor-pointer relative z-10 overflow-y-auto hide-scrollbar"
-                >
-                  <div className={`my-auto w-full ${isActiveCard ? 'animate-fade-in-up' : ''}`}>
-                    {/* Card Meta Badges */}
-                    <div className="flex flex-wrap items-center gap-1.5 mb-5">
-                      {!config.hideLabel && card.chapter && (
-                        <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/10 text-zinc-200 border border-white/15">
-                          {card.chapter}
-                        </span>
-                      )}
-                      {!config.hideLabel && card.level && card.level !== '-' && (
-                        <span
-                          className="px-2.5 py-0.5 rounded-full text-[11px] font-bold border transition-colors duration-500"
-                          style={{
-                            backgroundColor: activeGradient.accentPillBg,
-                            borderColor: activeGradient.accentPillBorder,
-                            color: activeGradient.accentTextStyle,
-                          }}
-                        >
-                          {card.level}
-                        </span>
-                      )}
-                      {!config.hideLabel && wordTypeBadge && (
-                        <span className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-white/5 text-zinc-300 border border-white/10">
-                          {wordTypeBadge}
-                        </span>
-                      )}
-                      {isActiveCard && isSpeaking && (
-                        <span
-                          className="px-2 py-0.5 rounded-full bg-white/10 border border-white/15 inline-flex items-center gap-1 text-[10px] font-bold"
-                          style={{ color: activeGradient.swatch }}
-                        >
-                          <span className="w-1 h-2.5 rounded-full bg-current animate-pulse" />
-                          <span className="w-1 h-3.5 rounded-full bg-current animate-pulse [animation-delay:120ms]" />
-                          <span className="w-1 h-2 rounded-full bg-current animate-pulse [animation-delay:240ms]" />
-                        </span>
-                      )}
-                      {rated !== undefined && (
-                        <span
-                          className={`px-2.5 py-0.5 rounded-full text-[10px] font-extrabold border ${getRatingMeta(rated).badgeClass}`}
-                        >
-                          {getRatingMeta(rated).text}
-                        </span>
-                      )}
-                    </div>
-
-                    {/* === CONTENT BY STUDY MODE === */}
-                    {isBunpou ? (
-                      <ScrollBunpouBody
-                        card={card}
-                        mode={mode}
-                        isRevealed={isRevealed}
-                        theme={activeGradient}
-                      />
-                    ) : (
-                      <ScrollVocabBody
-                        card={card}
-                        mode={mode}
-                        isKanjiData={isKanjiData}
-                        data4={data4}
-                        isRevealed={isRevealed}
-                        isHinted={isHinted}
-                        hintPreview={hintPreview}
-                        onPeekHint={() => {
-                          setHintedMap((prev) => ({ ...prev, [item.uid]: true }));
-                          if (!isMuted) playHintTick();
-                          triggerHaptic(5);
-                        }}
-                        onSpeakJapanese={() => {
-                          if (jpSpeech) speakWithIndicator(jpSpeech);
-                        }}
-                        theme={activeGradient}
-                      />
-                    )}
-                  </div>
-                </div>
-
-                {/* Right-Side TikTok Labeled Action Rail */}
-                <div
-                  className="absolute right-2.5 bottom-24 flex flex-col items-center gap-3 z-20"
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  <RailButton
-                    onClick={() => {
-                      if (jpSpeech) speakWithIndicator(jpSpeech);
-                    }}
-                    title="Putar ulang audio (R)"
-                    label="Suara"
-                    active={isActiveCard && isSpeaking}
-                    activeStyle={{ borderColor: activeGradient.swatch, color: activeGradient.swatch }}
-                  >
-                    <Volume2 className="w-5 h-5" />
-                  </RailButton>
-
-                  <RailButton
-                    onClick={() => setSpeechRateIdx((i) => (i + 1) % SPEED_OPTIONS.length)}
-                    title="Ubah kecepatan audio"
-                    label="Tempo"
-                  >
-                    <span className="text-[11px] font-extrabold">{speechRate}x</span>
-                  </RailButton>
-
-                  <RailButton
-                    onClick={() => revealCard(item)}
-                    title="Buka / sembunyikan jawaban (Space)"
-                    label={isRevealed ? 'Tutup' : 'Intip'}
-                    active={isRevealed}
-                    activeStyle={
-                      isRevealed
-                        ? {
-                            backgroundColor: activeGradient.accentPillBg,
-                            borderColor: activeGradient.accentPillBorder,
-                            color: activeGradient.accentTextStyle,
-                          }
-                        : undefined
-                    }
-                  >
-                    {isRevealed ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
-                  </RailButton>
-
-                  <RailButton
-                    onClick={toggleAutoFlow}
-                    title="Mode Reels Otomatis (A)"
-                    label="Auto"
-                    active={isAutoFlow}
-                    activeClass="bg-amber-400/25 border-amber-400 text-amber-300"
-                  >
-                    {isAutoFlow ? (
-                      <Pause className="w-4 h-4 fill-current" />
-                    ) : (
-                      <Play className="w-4 h-4 fill-current" />
-                    )}
-                  </RailButton>
-
-                  <RailButton
-                    onClick={() => void handleRate(idx, Rating.Easy)}
-                    title="Langsung Easy & lanjut (4 / Double-tap)"
-                    label="Easy"
-                    activeClass="bg-emerald-400/20 border-emerald-400/40 text-emerald-300"
-                    active
-                  >
-                    <Zap className="w-5 h-5" />
-                  </RailButton>
-
-                  <RailButton
-                    onClick={() => scrollToIndex(idx + 1)}
-                    title="Kartu berikutnya (↓)"
-                    label="Next"
-                  >
-                    <ChevronDown className="w-5 h-5" />
-                  </RailButton>
-                </div>
-
-                {/* Bottom FSRS Rating Bar */}
-                <div
-                  className="relative z-20 px-3 pb-[calc(0.85rem+env(safe-area-inset-bottom))] pt-2 bg-gradient-to-t from-black/85 via-black/45 to-transparent"
-                  onClick={(e) => e.stopPropagation()}
-                >
-                  {isAutoFlow && (
-                    <div className="mb-2 flex items-center justify-center gap-1.5 text-[10px] font-bold text-amber-300">
-                      <span className="w-1.5 h-1.5 rounded-full bg-amber-300 animate-ping" />
-                      Auto-Reels aktif · Tap layar untuk jeda
-                    </div>
-                  )}
-
-                  {!isRevealed ? (
-                    <div className="space-y-2">
-                      <button
-                        type="button"
-                        onClick={() => revealCard(item, true)}
-                        className="w-full py-3 rounded-2xl liquid-glass-pill border border-white/20 text-xs font-bold tracking-wider uppercase text-zinc-100 flex items-center justify-center gap-2 hover:brightness-110 active:scale-[0.98] transition-all cursor-pointer"
-                      >
-                        <Eye className="w-4 h-4" />
-                        Tap untuk buka arti · Double-tap = Easy
-                      </button>
-                      <div className="flex items-center justify-center gap-1 text-[10px] text-zinc-400/80">
-                        <ChevronDown className="w-3 h-3 animate-bounce" />
-                        <span>Geser ke atas untuk kartu berikutnya</span>
-                      </div>
-                    </div>
-                  ) : (
-                    <div className="grid grid-cols-4 gap-2 animate-fade-in-up">
-                      <button
-                        type="button"
-                        onClick={() => void handleRate(idx, Rating.Again)}
-                        style={{
-                          backgroundImage:
-                            'linear-gradient(155deg, rgba(244,63,94,0.34) 0%, rgba(244,63,94,0.14) 100%)',
-                          boxShadow:
-                            'inset 0 1px 0 rgba(255,255,255,0.34), 0 8px 20px -6px rgba(244,63,94,0.35)',
-                        }}
-                        className="py-2.5 rounded-2xl backdrop-blur-xl border border-rose-300/35 text-rose-100 font-extrabold text-xs hover:brightness-115 active:scale-95 transition-all cursor-pointer"
-                      >
-                        AGAIN
-                        <span className="block text-[10px] font-semibold opacity-80">3x</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => void handleRate(idx, Rating.Hard)}
-                        style={{
-                          backgroundImage:
-                            'linear-gradient(155deg, rgba(245,158,11,0.34) 0%, rgba(245,158,11,0.14) 100%)',
-                          boxShadow:
-                            'inset 0 1px 0 rgba(255,255,255,0.34), 0 8px 20px -6px rgba(245,158,11,0.35)',
-                        }}
-                        className="py-2.5 rounded-2xl backdrop-blur-xl border border-amber-300/35 text-amber-100 font-extrabold text-xs hover:brightness-115 active:scale-95 transition-all cursor-pointer"
-                      >
-                        HARD
-                        <span className="block text-[10px] font-semibold opacity-80">2x</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => void handleRate(idx, Rating.Good)}
-                        style={{
-                          backgroundImage:
-                            'linear-gradient(155deg, rgba(56,189,248,0.34) 0%, rgba(56,189,248,0.14) 100%)',
-                          boxShadow:
-                            'inset 0 1px 0 rgba(255,255,255,0.34), 0 8px 20px -6px rgba(56,189,248,0.35)',
-                        }}
-                        className="py-2.5 rounded-2xl backdrop-blur-xl border border-sky-300/35 text-sky-100 font-extrabold text-xs hover:brightness-115 active:scale-95 transition-all cursor-pointer"
-                      >
-                        GOOD
-                        <span className="block text-[10px] font-semibold opacity-80">1x</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => void handleRate(idx, Rating.Easy)}
-                        style={{
-                          backgroundImage:
-                            'linear-gradient(155deg, rgba(16,185,129,0.40) 0%, rgba(16,185,129,0.16) 100%)',
-                          boxShadow:
-                            'inset 0 1px 0 rgba(255,255,255,0.38), 0 8px 20px -6px rgba(16,185,129,0.40)',
-                        }}
-                        className="py-2.5 rounded-2xl backdrop-blur-xl border border-emerald-300/45 text-emerald-50 font-extrabold text-xs hover:brightness-115 active:scale-95 transition-all cursor-pointer"
-                      >
-                        EASY
-                        <span className="block text-[10px] font-semibold opacity-80">✓</span>
-                      </button>
-                    </div>
-                  )}
-                </div>
-              </section>
+                item={item}
+                idx={idx}
+                isActiveCard={idx === activeIndex}
+                isRevealed={Boolean(revealedMap[item.uid])}
+                isHinted={Boolean(hintedMap[item.uid])}
+                rated={ratedMap[item.uid]}
+                isSpeaking={idx === activeIndex && isSpeaking}
+                studyMode={config.studyMode}
+                hideLabel={config.hideLabel}
+                theme={activeGradient}
+                onCardClick={handleCardSurfaceClick}
+                onPeekHint={handlePeekHint}
+                onSpeak={speakWithIndicator}
+              />
             );
           })}
 
           {/* End-of-Feed Session Complete Snap Card */}
           <section
-            data-scroll-uid="__complete__"
-            className="h-[100dvh] w-full snap-start snap-always relative flex flex-col justify-center items-center px-6 text-center"
+            className="h-full w-full snap-start snap-always relative flex flex-col justify-center items-center px-6 text-center"
+            style={{ contain: 'layout style' }}
           >
             <div className="w-16 h-16 rounded-full liquid-glass-droplet border border-white/25 flex items-center justify-center mb-4">
               <Sparkles className="w-8 h-8" style={{ color: activeGradient.swatch }} />
@@ -1433,10 +1194,298 @@ export function FlashcardScrollMode({
             </div>
           </section>
         </div>
+
+        {/* Single Lifted Right-Side TikTok Action Rail (1 instance on screen, not 990x!) */}
+        {activeItem && (
+          <div className="absolute right-2.5 bottom-24 flex flex-col items-center gap-3 z-20">
+            <RailButton
+              onClick={() => {
+                if (activeJpSpeech) speakWithIndicator(activeJpSpeech);
+              }}
+              title="Putar ulang audio (R)"
+              label="Suara"
+              active={isSpeaking}
+              activeStyle={{ borderColor: activeGradient.swatch, color: activeGradient.swatch }}
+            >
+              <Volume2 className="w-5 h-5" />
+            </RailButton>
+
+            <RailButton
+              onClick={() => setSpeechRateIdx((i) => (i + 1) % SPEED_OPTIONS.length)}
+              title="Ubah kecepatan audio"
+              label="Tempo"
+            >
+              <span className="text-[11px] font-extrabold">{speechRate}x</span>
+            </RailButton>
+
+            <RailButton
+              onClick={() => revealCard(activeItem)}
+              title="Buka / sembunyikan jawaban (Space)"
+              label={activeIsRevealed ? 'Tutup' : 'Intip'}
+              active={activeIsRevealed}
+              activeStyle={
+                activeIsRevealed
+                  ? {
+                      backgroundColor: activeGradient.accentPillBg,
+                      borderColor: activeGradient.accentPillBorder,
+                      color: activeGradient.accentTextStyle,
+                    }
+                  : undefined
+              }
+            >
+              {activeIsRevealed ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
+            </RailButton>
+
+            <RailButton
+              onClick={toggleAutoFlow}
+              title="Mode Reels Otomatis (A)"
+              label="Auto"
+              active={isAutoFlow}
+              activeClass="bg-amber-400/25 border-amber-400 text-amber-300"
+            >
+              {isAutoFlow ? (
+                <Pause className="w-4 h-4 fill-current" />
+              ) : (
+                <Play className="w-4 h-4 fill-current" />
+              )}
+            </RailButton>
+
+            <RailButton
+              onClick={() => void handleRate(activeIndex, Rating.Easy)}
+              title="Langsung Easy & lanjut (4 / Double-tap)"
+              label="Easy"
+              activeClass="bg-emerald-400/20 border-emerald-400/40 text-emerald-300"
+              active
+            >
+              <Zap className="w-5 h-5" />
+            </RailButton>
+
+            <RailButton
+              onClick={() => scrollToIndex(activeIndex + 1)}
+              title="Kartu berikutnya (↓)"
+              label="Next"
+            >
+              <ChevronDown className="w-5 h-5" />
+            </RailButton>
+          </div>
+        )}
+
+        {/* Single Lifted Bottom FSRS Rating Bar (1 instance on screen, not 990x!) */}
+        {activeItem && (
+          <div className="absolute bottom-0 inset-x-0 z-20 px-3 pb-[calc(0.85rem+env(safe-area-inset-bottom))] pt-2 bg-gradient-to-t from-black/85 via-black/45 to-transparent">
+            {isAutoFlow && (
+              <div className="mb-2 flex items-center justify-center gap-1.5 text-[10px] font-bold text-amber-300">
+                <span className="w-1.5 h-1.5 rounded-full bg-amber-300" />
+                Auto-Reels aktif · Tap layar untuk jeda
+              </div>
+            )}
+
+            {!activeIsRevealed ? (
+              <div className="space-y-1.5">
+                <button
+                  type="button"
+                  onClick={() => revealCard(activeItem, true)}
+                  className="w-full py-3 rounded-2xl liquid-glass-pill border border-white/20 text-xs font-bold tracking-wider uppercase text-zinc-100 flex items-center justify-center gap-2 active:scale-[0.98] transition-transform cursor-pointer"
+                >
+                  <Eye className="w-4 h-4" />
+                  Tap untuk buka arti · Double-tap = Easy
+                </button>
+                <div className="flex items-center justify-center gap-1 text-[10px] text-zinc-400/80">
+                  <ChevronDown className="w-3 h-3" />
+                  <span>Geser ke atas untuk kartu berikutnya</span>
+                </div>
+              </div>
+            ) : (
+              <div className="grid grid-cols-4 gap-2">
+                <button
+                  type="button"
+                  onClick={() => void handleRate(activeIndex, Rating.Again)}
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(155deg, rgba(244,63,94,0.34) 0%, rgba(244,63,94,0.14) 100%)',
+                    boxShadow:
+                      'inset 0 1px 0 rgba(255,255,255,0.34), 0 6px 16px -6px rgba(244,63,94,0.35)',
+                  }}
+                  className="py-2.5 rounded-2xl border border-rose-300/35 text-rose-100 font-extrabold text-xs active:scale-95 transition-transform cursor-pointer"
+                >
+                  AGAIN
+                  <span className="block text-[10px] font-semibold opacity-80">3x</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => void handleRate(activeIndex, Rating.Hard)}
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(155deg, rgba(245,158,11,0.34) 0%, rgba(245,158,11,0.14) 100%)',
+                    boxShadow:
+                      'inset 0 1px 0 rgba(255,255,255,0.34), 0 6px 16px -6px rgba(245,158,11,0.35)',
+                  }}
+                  className="py-2.5 rounded-2xl border border-amber-300/35 text-amber-100 font-extrabold text-xs active:scale-95 transition-transform cursor-pointer"
+                >
+                  HARD
+                  <span className="block text-[10px] font-semibold opacity-80">2x</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => void handleRate(activeIndex, Rating.Good)}
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(155deg, rgba(56,189,248,0.34) 0%, rgba(56,189,248,0.14) 100%)',
+                    boxShadow:
+                      'inset 0 1px 0 rgba(255,255,255,0.34), 0 6px 16px -6px rgba(56,189,248,0.35)',
+                  }}
+                  className="py-2.5 rounded-2xl border border-sky-300/35 text-sky-100 font-extrabold text-xs active:scale-95 transition-transform cursor-pointer"
+                >
+                  GOOD
+                  <span className="block text-[10px] font-semibold opacity-80">1x</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => void handleRate(activeIndex, Rating.Easy)}
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(155deg, rgba(16,185,129,0.40) 0%, rgba(16,185,129,0.16) 100%)',
+                    boxShadow:
+                      'inset 0 1px 0 rgba(255,255,255,0.38), 0 6px 16px -6px rgba(16,185,129,0.40)',
+                  }}
+                  className="py-2.5 rounded-2xl border border-emerald-300/45 text-emerald-50 font-extrabold text-xs active:scale-95 transition-transform cursor-pointer"
+                >
+                  EASY
+                  <span className="block text-[10px] font-semibold opacity-80">✓</span>
+                </button>
+              </div>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );
 }
+
+const MemoScrollSlide = memo(function MemoScrollSlide({
+  item,
+  idx,
+  isActiveCard,
+  isRevealed,
+  isHinted,
+  rated,
+  isSpeaking,
+  studyMode,
+  hideLabel,
+  theme,
+  onCardClick,
+  onPeekHint,
+  onSpeak,
+}: {
+  item: SessionReviewCard;
+  idx: number;
+  isActiveCard: boolean;
+  isRevealed: boolean;
+  isHinted: boolean;
+  rated: Rating | undefined;
+  isSpeaking: boolean;
+  studyMode: string;
+  hideLabel: boolean;
+  theme: ScrollGradientTheme;
+  onCardClick: (e: React.MouseEvent<HTMLDivElement>, item: SessionReviewCard, idx: number) => void;
+  onPeekHint: (uid: string) => void;
+  onSpeak: (text: string) => void;
+}) {
+  const card = item.card as any;
+  const isBunpou = 'formula_template' in card || 'formula' in card;
+  const isKanjiData = 'onyomi' in card;
+  const data4 = ('data4' in card ? card.data4 : 'notes' in card ? card.notes : null) as
+    | string
+    | null
+    | undefined;
+  const jpSpeech = extractSpeechText(card);
+  const hintPreview = buildHintText(card, studyMode);
+  const wordTypeBadge =
+    card.type && card.type !== 'kotoba' && card.type !== 'custom' && card.type !== 'bunpou_example'
+      ? card.type
+      : null;
+
+  return (
+    <section
+      className="h-full w-full snap-start snap-always relative flex flex-col select-none overflow-hidden"
+      style={{ contain: 'layout style paint' }}
+    >
+      <div
+        onClick={(e) => onCardClick(e, item, idx)}
+        className="flex-1 flex flex-col px-5 pr-20 pt-22 pb-28 cursor-pointer relative z-10 overflow-y-auto hide-scrollbar"
+      >
+        <div className="my-auto w-full">
+          {/* Card Meta Badges */}
+          <div className="flex flex-wrap items-center gap-1.5 mb-5">
+            {!hideLabel && card.chapter && (
+              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/10 text-zinc-200 border border-white/15">
+                {card.chapter}
+              </span>
+            )}
+            {!hideLabel && card.level && card.level !== '-' && (
+              <span
+                className="px-2.5 py-0.5 rounded-full text-[11px] font-bold border"
+                style={{
+                  backgroundColor: theme.accentPillBg,
+                  borderColor: theme.accentPillBorder,
+                  color: theme.accentTextStyle,
+                }}
+              >
+                {card.level}
+              </span>
+            )}
+            {!hideLabel && wordTypeBadge && (
+              <span className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-white/5 text-zinc-300 border border-white/10">
+                {wordTypeBadge}
+              </span>
+            )}
+            {isActiveCard && isSpeaking && (
+              <span
+                className="px-2 py-0.5 rounded-full bg-white/10 border border-white/15 inline-flex items-center gap-1 text-[10px] font-bold"
+                style={{ color: theme.swatch }}
+              >
+                <span className="w-1 h-2.5 rounded-full bg-current" />
+                <span className="w-1 h-3.5 rounded-full bg-current" />
+                <span className="w-1 h-2 rounded-full bg-current" />
+              </span>
+            )}
+            {rated !== undefined && (
+              <span
+                className={`px-2.5 py-0.5 rounded-full text-[10px] font-extrabold border ${getRatingMeta(rated).badgeClass}`}
+              >
+                {getRatingMeta(rated).text}
+              </span>
+            )}
+          </div>
+
+          {isBunpou ? (
+            <ScrollBunpouBody
+              card={card}
+              mode={studyMode}
+              isRevealed={isRevealed}
+              theme={theme}
+            />
+          ) : (
+            <ScrollVocabBody
+              card={card}
+              mode={studyMode}
+              isKanjiData={isKanjiData}
+              data4={data4}
+              isRevealed={isRevealed}
+              isHinted={isHinted}
+              hintPreview={hintPreview}
+              onPeekHint={() => onPeekHint(item.uid)}
+              onSpeakJapanese={() => {
+                if (jpSpeech) onSpeak(jpSpeech);
+              }}
+              theme={theme}
+            />
+          )}
+        </div>
+      </div>
+    </section>
+  );
+});
 
 function RailButton({
   children,
@@ -1464,10 +1513,8 @@ function RailButton({
     >
       <span
         style={active ? activeStyle : undefined}
-        className={`w-10 h-10 rounded-full liquid-glass-droplet border flex items-center justify-center group-active:scale-90 transition-all ${
-          active && activeClass
-            ? activeClass
-            : 'border-white/20 text-white group-hover:brightness-115'
+        className={`w-10 h-10 rounded-full liquid-glass-droplet border flex items-center justify-center group-active:scale-90 transition-transform ${
+          active && activeClass ? activeClass : 'border-white/20 text-white'
         }`}
       >
         {children}
@@ -1495,9 +1542,8 @@ function LiquidRevealCard({
       onClick={onClick}
       title={title}
       style={{ borderColor: theme.revealBoxBorder }}
-      className={`relative overflow-hidden p-4 rounded-3xl border liquid-glass-card animate-fade-in-up transition-transform active:scale-[0.985] ${className}`}
+      className={`relative overflow-hidden p-4 rounded-3xl border liquid-glass-card animate-fade-in-up active:scale-[0.985] transition-transform ${className}`}
     >
-      {/* Top specular meniscus highlight */}
       <div
         className="pointer-events-none absolute inset-x-4 top-0 h-[1px] opacity-80"
         style={{
@@ -1505,7 +1551,6 @@ function LiquidRevealCard({
             'linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.65) 50%, transparent 100%)',
         }}
       />
-      {/* One-shot diagonal glass sheen sweep */}
       <div
         className="pointer-events-none absolute inset-y-0 w-1/2 animate-glass-sheen"
         style={{
@@ -1630,7 +1675,7 @@ function ScrollVocabBody({
                 e.stopPropagation();
                 onSpeakJapanese();
               }}
-              className="w-20 h-20 rounded-full bg-white/10 border border-white/20 flex items-center justify-center animate-pulse hover:bg-white/15 cursor-pointer"
+              className="w-20 h-20 rounded-full liquid-glass-droplet border border-white/25 flex items-center justify-center cursor-pointer active:scale-95 transition-transform"
             >
               <Volume2 className="w-9 h-9" style={{ color: theme.accentTextStyle }} />
             </button>

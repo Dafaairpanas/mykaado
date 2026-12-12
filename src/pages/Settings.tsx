@@ -2,7 +2,8 @@ import { useState, useEffect } from "react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { db } from "@/lib/db";
-import { Volume2, Check, WifiOff, Globe, Sparkles, Play, ChevronDown, Zap, Trash2, Database } from "lucide-react";
+import { syncManager, type SyncEngineStatus } from "@/lib/sync";
+import { Volume2, Check, WifiOff, Globe, Sparkles, Play, ChevronDown, Zap, Trash2, Database, RefreshCw } from "lucide-react";
 import {
   TTS_CHARACTERS,
   loadTTSConfig,
@@ -52,6 +53,7 @@ export default function SettingsPage() {
   const [showOfflineGuide, setShowOfflineGuide] = useState(false);
   const [cacheStats, setCacheStats] = useState<{ count: number; totalBytes: number }>({ count: 0, totalBytes: 0 });
   const [isCachingSamples, setIsCachingSamples] = useState(false);
+  const [syncStatus, setSyncStatus] = useState<SyncEngineStatus>(() => syncManager.getStatus());
 
   const refreshCacheStats = async () => {
     const stats = await getAudioCacheStats();
@@ -71,6 +73,8 @@ export default function SettingsPage() {
 
     void refreshCacheStats();
     warmupSpeechEngine();
+    void syncManager.refreshLocalCounts();
+    const unsubSync = syncManager.subscribe(setSyncStatus);
 
     // Pre-cache all 6 character samples in background so "Tes Suara" feels 0ms instant
     if (loadTTSConfig().engine === "neural" && navigator.onLine) {
@@ -87,7 +91,10 @@ export default function SettingsPage() {
         .catch(() => {});
     }
 
-    return unsub;
+    return () => {
+      unsub();
+      unsubSync();
+    };
   }, []);
 
   const updateTTS = (patch: Partial<TTSConfig>) => {
@@ -524,6 +531,71 @@ export default function SettingsPage() {
                 </p>
               </div>
             )}
+          </div>
+        </section>
+
+        {/* Offline Content Sync Engine (Dexie + Supabase) */}
+        <section className="pb-8 border-b-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)]">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <h2 className="text-lg font-bold flex items-center gap-2">
+              <Database className="w-5 h-5 text-[var(--color-accent)]" />
+              Database Offline &amp; Sinkronisasi (Dexie)
+            </h2>
+            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[var(--color-bg-nav)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)]">
+              {syncStatus.state === "syncing" || syncStatus.state === "checking"
+                ? "Menyinkronkan..."
+                : syncStatus.state === "offline"
+                ? "Offline"
+                : "Siap Offline"}
+            </span>
+          </div>
+          <p className="text-xs text-[var(--color-text-muted)] mb-4">
+            Seluruh Kotoba, Kanji, dan Bunpou disimpan di IndexedDB lokal agar buka menu &amp; flashcard instan tanpa menunggu jaringan. Perubahan dari Supabase otomatis dicek; jika ada update, tabel lama dibersihkan lalu diganti data baru.
+          </p>
+
+          <div className="grid grid-cols-3 gap-2.5 mb-4">
+            <div className="p-3 rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-card)] text-center">
+              <div className="text-lg font-extrabold">{syncStatus.counts.kotoba.toLocaleString("id-ID")}</div>
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-text-muted)]">Kotoba</div>
+            </div>
+            <div className="p-3 rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-card)] text-center">
+              <div className="text-lg font-extrabold">{syncStatus.counts.kanji.toLocaleString("id-ID")}</div>
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-text-muted)]">Kanji</div>
+            </div>
+            <div className="p-3 rounded-[var(--radius-sm)] border-[length:var(--bw-sm)] border-solid border-[var(--color-border-main)] bg-[var(--color-bg-card)] text-center">
+              <div className="text-lg font-extrabold">{syncStatus.counts.bunpou.toLocaleString("id-ID")}</div>
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[var(--color-text-muted)]">Bunpou</div>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-xs text-[var(--color-text-muted)]">
+              {syncStatus.message || (syncStatus.lastSyncedAt ? `Terakhir sync: ${new Date(syncStatus.lastSyncedAt).toLocaleString("id-ID")}` : "Belum pernah sinkronisasi")}
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                type="button"
+                size="sm"
+                variant="default"
+                disabled={syncStatus.state === "syncing" || syncStatus.state === "checking"}
+                onClick={() => void syncManager.checkRemoteChanges(false)}
+                className="text-xs font-bold"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 mr-1.5 ${syncStatus.state === "checking" ? "animate-spin" : ""}`} />
+                Cek Update
+              </Button>
+              <Button
+                type="button"
+                size="sm"
+                variant="primary"
+                disabled={syncStatus.state === "syncing" || syncStatus.state === "checking"}
+                onClick={() => void syncManager.forceFullResync()}
+                className="text-xs font-bold"
+              >
+                <RefreshCw className={`w-3.5 h-3.5 mr-1.5 ${syncStatus.state === "syncing" ? "animate-spin" : ""}`} />
+                Bersihkan &amp; Tarik Ulang
+              </Button>
+            </div>
           </div>
         </section>
 

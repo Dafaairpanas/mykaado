@@ -1,15 +1,35 @@
-import { Suspense, useEffect } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { Header } from '@/components/layout/header';
-import { syncManager } from '@/lib/sync';
+import { syncManager, type SyncEngineStatus } from '@/lib/sync';
 import { Analytics } from '@vercel/analytics/react';
 
 export function App() {
   const { pathname } = useLocation();
   const isFullScreenFyp = pathname === '/fyp';
+  const [syncNotice, setSyncNotice] = useState<string | null>(null);
 
   useEffect(() => {
     syncManager.init().catch(console.error);
+
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const unsub = syncManager.subscribe((status: SyncEngineStatus) => {
+      if (status.state === 'syncing') {
+        if (timer) clearTimeout(timer);
+        setSyncNotice(status.message || 'Menyinkronkan data offline...');
+      } else if (status.state === 'ready' && status.updatedTables.length > 0) {
+        if (timer) clearTimeout(timer);
+        setSyncNotice(`✅ ${status.message}`);
+        timer = setTimeout(() => setSyncNotice(null), 2800);
+      } else if (status.state === 'ready' || status.state === 'offline' || status.state === 'error') {
+        if (!timer) setSyncNotice(null);
+      }
+    });
+
+    return () => {
+      unsub();
+      if (timer) clearTimeout(timer);
+    };
   }, []);
 
   if (isFullScreenFyp) {
@@ -40,6 +60,11 @@ export function App() {
           </div>
         </footer>
       </main>
+      {syncNotice && (
+        <div className="fixed bottom-4 right-4 z-[60] px-3.5 py-2 rounded-full bg-[var(--color-bg-card)] text-[var(--color-text-main)] text-xs font-bold border-2 border-[var(--color-border-main)] shadow-[3px_3px_0px_var(--color-shadow-main)] animate-fade-in-up pointer-events-none">
+          {syncNotice}
+        </div>
+      )}
       <Analytics />
     </>
   );

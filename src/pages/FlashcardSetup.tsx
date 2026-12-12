@@ -53,6 +53,7 @@ function SetupPageContent() {
   const [selectedDecks, setSelectedDecks] = useState<string[]>([]);
   const [stats, setStats] = useState({ total: 0, learning: 0 });
   const [historyCount, setHistoryCount] = useState<number>(0);
+  const [syncVersionTick, setSyncVersionTick] = useState<number>(0);
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
 
   // Drag to select state
@@ -137,6 +138,29 @@ function SetupPageContent() {
   // Helper: detect if a string contains actual kanji characters
   const hasKanji = (str: string) => /[\u4E00-\u9FAF\u3400-\u4DBF]/.test(str);
 
+  // Listen for background sync updates & load history count once
+  useEffect(() => {
+    const onDataUpdated = () => setSyncVersionTick((t) => t + 1);
+    window.addEventListener("mykaado-data-updated", onDataUpdated);
+
+    db.history
+      .toArray()
+      .then((histories) => {
+        const uniqueHistoryCards = new Set(
+          histories
+            .filter((h) => {
+              const r = Number(h.rating);
+              return r === 1 || r === 2 || r === 3;
+            })
+            .map((h) => h.card_id)
+        );
+        setHistoryCount(uniqueHistoryCards.size);
+      })
+      .catch((e) => console.error("Failed to load history count", e));
+
+    return () => window.removeEventListener("mykaado-data-updated", onDataUpdated);
+  }, []);
+
   // Load stats dynamically when selectedDecks change
   useEffect(() => {
     async function loadStats() {
@@ -146,7 +170,6 @@ function SetupPageContent() {
       }
       
       const allCards = await fetchSelectedDecks(activeSelectedDecks);
-      const total = allCards.length;
 
       // If Kanji mode, only count cards that actually have kanji
       const relevantCards = allCards.filter((c: any) => {
@@ -178,14 +201,7 @@ function SetupPageContent() {
       const relevantTotal = relevantCards.length;
       
       try {
-        const sourceIds = relevantCards.map((c: any) => c.id);
-        const chunkSize = 300;
-        let progressList: any[] = [];
-        for (let i = 0; i < sourceIds.length; i += chunkSize) {
-          const chunk = sourceIds.slice(i, i + chunkSize);
-          const sub = await db.progress.where('card_id').anyOf(chunk).toArray();
-          progressList.push(...sub);
-        }
+        const progressList = await db.progress.toArray();
         const progressMap = new Map(progressList.map(p => [p.card_id, p]));
         
         const now = new Date();
@@ -204,24 +220,9 @@ function SetupPageContent() {
         console.error("Failed to load IndexedDB progress", e);
         setStats({ total: relevantTotal, learning: relevantTotal }); // fallback
       }
-
-      try {
-        const histories = await db.history.toArray();
-        const uniqueHistoryCards = new Set(
-          histories
-            .filter(h => {
-              const r = Number(h.rating);
-              return r === 1 || r === 2 || r === 3;
-            })
-            .map(h => h.card_id)
-        );
-        setHistoryCount(uniqueHistoryCards.size);
-      } catch (e) {
-        console.error("Failed to load history count", e);
-      }
     }
     loadStats();
-  }, [selectedDecks, activeTab, studyMode, selectedGrades, selectedLevels]);
+  }, [selectedDecks, activeTab, studyMode, selectedGrades, selectedLevels, syncVersionTick]);
 
   const selectRange = (start: number, end: number) => {
     if (activeSources.length === 0) return;
