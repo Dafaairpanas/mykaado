@@ -15,6 +15,12 @@ import { MouseShortcutWidget } from "@/components/flashcard/MouseShortcutWidget"
 import { MouseShortcutModal } from "@/components/flashcard/MouseShortcutModal";
 import { MouseShortcutConfig, MouseInputCode } from "@/types/shortcuts";
 import { loadMouseShortcutConfig, saveMouseShortcutConfig } from "@/lib/mouse-shortcuts";
+import {
+  getCardRequeueKey,
+  loadRequeueCache,
+  setFlashcardSessionActive,
+  updateRequeueCacheEntry,
+} from "@/lib/requeue-cache";
 
 let sessionUidCounter = 0;
 function makeSessionUid(cardId?: string): string {
@@ -24,6 +30,101 @@ function makeSessionUid(cardId?: string): string {
 
 function attachSessionUids(list: ReviewCard[]): SessionReviewCard[] {
   return list.map((item) => ({ ...item, uid: makeSessionUid((item.card as any)?.id) }));
+}
+
+async function mergePendingRequeues(
+  baseCards: ReviewCard[],
+  sourceCards: any[],
+  defaultType: "kotoba" | "kanji" | "custom"
+): Promise<{
+  merged: SessionReviewCard[];
+  restoredRevCount: number;
+  restoredStruggled: Map<string, ReviewCard>;
+}> {
+  const requeueCache = loadRequeueCache();
+  const baseWithUids = attachSessionUids(baseCards);
+  const restoredStruggled = new Map<string, ReviewCard>();
+
+  if (Object.keys(requeueCache).length === 0 || sourceCards.length === 0) {
+    return { merged: baseWithUids, restoredRevCount: 0, restoredStruggled };
+  }
+
+  // Find source cards that have pending requeues persisted in cache
+  const pendingSourceMap = new Map<string, any>();
+  for (const card of sourceCards) {
+    const key = getCardRequeueKey(card);
+    if (key && requeueCache[key] > 0 && !pendingSourceMap.has(key)) {
+      pendingSourceMap.set(key, card);
+    }
+  }
+
+  if (pendingSourceMap.size === 0) {
+    return { merged: baseWithUids, restoredRevCount: 0, restoredStruggled };
+  }
+
+  // Load latest progress for pending cards so FSRS state stays accurate after relog
+  const pendingIds = Array.from(pendingSourceMap.values())
+    .map((c) => c.id)
+    .filter(Boolean);
+  const progressMap = new Map<string, any>();
+  if (pendingIds.length > 0) {
+    try {
+      const progressList = await db.progress.where("card_id").anyOf(pendingIds).toArray();
+      for (const p of progressList) progressMap.set(p.card_id, p);
+    } catch {
+      // Fallback to existing/default progress
+    }
+  }
+
+  // Remove existing due copies of pending cards so exact requeue count is preserved (no duplicates)
+  const filteredBase = baseWithUids.filter((item) => {
+    const key = getCardRequeueKey(item.card);
+    return !pendingSourceMap.has(key);
+  });
+
+  const now = new Date();
+  const restoredCopies: SessionReviewCard[] = [];
+  for (const [key, card] of pendingSourceMap.entries()) {
+    const count = requeueCache[key] || 0;
+    const cardType: "kotoba" | "kanji" | "custom" =
+      card?.type === "custom" ? "custom" : defaultType;
+    const progress = progressMap.get(card.id) || {
+      card_id: card.id,
+      type: cardType,
+      state: State.New,
+      due: now,
+      stability: 0,
+      difficulty: 0,
+      elapsed_days: 0,
+      scheduled_days: 0,
+      reps: 0,
+      lapses: 0,
+      last_review: null,
+    };
+    const baseReviewCard: ReviewCard = { card, progress, type: cardType };
+    restoredStruggled.set(key, baseReviewCard);
+
+    for (let i = 0; i < count; i++) {
+      restoredCopies.push({
+        ...baseReviewCard,
+        uid: makeSessionUid(card?.id),
+        isRequeue: true,
+      });
+    }
+  }
+
+  // Spread restored requeue copies across the queue so they aren't all clumped together
+  const merged = [...filteredBase];
+  for (const copy of restoredCopies) {
+    const insertAt = merged.length > 0 ? Math.floor(Math.random() * (merged.length + 1)) : 0;
+    merged.splice(insertAt, 0, copy);
+  }
+
+  return {
+    merged,
+    restoredRevCount: restoredCopies.length,
+    restoredStruggled,
+  };
 }
 
 // Fisher-Yates shuffle
@@ -299,11 +400,17 @@ export default function FlashcardPage() {
         ? shuffled.slice(0, parsedConfig.batchSize)
         : shuffled;
 
-      setCards(attachSessionUids(sessionCustomCards));
+      const { merged, restoredRevCount, restoredStruggled } = await mergePendingRequeues(
+        sessionCustomCards,
+        customData,
+        deckType
+      );
+
+      setCards(merged);
       setCurrentIndex(0);
-      struggledCardsRef.current = new Map();
-      setStruggledCards(new Map());
-      setStats({ learned: 0, rev: 0 });
+      struggledCardsRef.current = restoredStruggled;
+      setStruggledCards(new Map(restoredStruggled));
+      setStats({ learned: 0, rev: restoredRevCount });
       setCardStartTime(Date.now());
       setIsLoading(false);
       return;
@@ -452,11 +559,18 @@ export default function FlashcardPage() {
       ? thoroughlyRandomized.slice(0, parsedConfig.batchSize!)
       : thoroughlyRandomized;
 
-    setCards(attachSessionUids(sessionCards));
+    // Pulihkan kartu sulit yang masih punya sisa ulangan (3x/2x/1x) dari cache agar tidak hilang setelah relog
+    const { merged, restoredRevCount, restoredStruggled } = await mergePendingRequeues(
+      sessionCards,
+      randomizedSource,
+      deckType
+    );
+
+    setCards(merged);
     setCurrentIndex(0);
-    struggledCardsRef.current = new Map();
-    setStruggledCards(new Map());
-    setStats({ learned: 0, rev: 0 });
+    struggledCardsRef.current = restoredStruggled;
+    setStruggledCards(new Map(restoredStruggled));
+    setStats({ learned: 0, rev: restoredRevCount });
     setCardStartTime(Date.now());
     setIsLoading(false);
   }, [navigate]);
@@ -465,11 +579,19 @@ export default function FlashcardPage() {
     loadSessionCards();
   }, [loadSessionCards]);
 
+  // Tandai sesi aktif agar saat icon PWA dibuka kembali, otomatis langsung lanjut ke /flashcard
+  useEffect(() => {
+    if (isLoading || !config) return;
+    const isActive = cards.length > 0 && currentIndex < cards.length;
+    setFlashcardSessionActive(isActive);
+  }, [isLoading, config, cards.length, currentIndex]);
+
   const rateCardDirect = useCallback(async (targetIndex: number, rating: Rating, durationMs: number) => {
     if (targetIndex < 0 || targetIndex >= cards.length) return;
 
     const targetCard = cards[targetIndex];
-    const key = (targetCard.card as any).id || (targetCard.card as any).title || (targetCard.card as any).kanji || (targetCard.card as any).kana || JSON.stringify(targetCard.card);
+    const key = getCardRequeueKey(targetCard.card);
+    const consumed = targetCard.isRequeue ? 1 : 0;
 
     let newUnmasteredState: boolean | undefined = undefined;
 
@@ -488,6 +610,9 @@ export default function FlashcardPage() {
                        : rating === Rating.Good ? 1
                        : 0;
 
+    // Persist sisa jumlah ulangan kartu ini agar tetap utuh walaupun relog/refresh
+    updateRequeueCacheEntry(key, consumed, requeueCount);
+
     if (requeueCount > 0) {
       setCards(prev => {
         const newCards = [...prev];
@@ -501,14 +626,16 @@ export default function FlashcardPage() {
           newCards.splice(insertAt, 0, {
             ...targetCard,
             uid: makeSessionUid((targetCard.card as any)?.id),
+            isRequeue: true,
           });
         }
         return newCards;
       });
-      setStats(s => ({ learned: s.learned + 1, rev: s.rev + requeueCount }));
-    } else {
-      setStats(s => ({ ...s, learned: s.learned + 1 }));
     }
+    setStats(s => ({
+      learned: s.learned + 1,
+      rev: Math.max(0, s.rev - consumed + requeueCount),
+    }));
   }, [cards]);
 
   const handleRate = useCallback(async (rating: Rating) => {
@@ -788,7 +915,10 @@ export default function FlashcardPage() {
         <div className="flex flex-col sm:flex-row gap-3 w-full">
           <Button
             variant="primary"
-            onClick={() => navigate(config?.returnPath || (isCustom ? "/flashcard/setup?filter=custom" : "/flashcard/setup"))}
+            onClick={() => {
+              setFlashcardSessionActive(false);
+              navigate(config?.returnPath || (isCustom ? "/flashcard/setup?filter=custom" : "/flashcard/setup"));
+            }}
             className="flex-1 font-bold shadow-[2px_2px_0px_var(--color-shadow-main)]"
           >
             Kembali ke Menu
@@ -835,6 +965,7 @@ export default function FlashcardPage() {
         onRateCard={rateCardDirect}
         onSwitchToClassic={() => switchViewMode("classic")}
         onBackToSetup={() => {
+          setFlashcardSessionActive(false);
           const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
           navigate(config?.returnPath || (isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup"));
         }}
@@ -906,6 +1037,7 @@ export default function FlashcardPage() {
             variant="default" 
             className="flex-1 py-4 text-base font-bold" 
             onClick={() => {
+              setFlashcardSessionActive(false);
               const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
               navigate(config?.returnPath || (isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup"));
             }}
@@ -1156,6 +1288,7 @@ export default function FlashcardPage() {
         <div className="flex items-center gap-3 sm:gap-4">
           <button 
             onClick={() => {
+              setFlashcardSessionActive(false);
               const isCustomSession = cards.some(c => c.type === "custom" || (c.card as any).type === "custom");
               navigate(config?.returnPath || (isCustomSession ? "/flashcard/setup?filter=custom" : "/flashcard/setup"));
             }}

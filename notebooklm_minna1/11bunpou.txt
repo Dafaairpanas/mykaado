@@ -1,0 +1,115 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 11: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 11) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: Cara Menghitung Kuantitas
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 11
+Level        : N5
+Rumus        : [Benda] を [Hitungan Kuantitas] [Kata Kerja]
+Ringkasan    : Angka Asli Jepang
+Tag Topik    : N5, Kuantitas, Angka
+
+Penjelasan:
+Untuk menghitung jumlah barang secara umum dari angka 1 sampai 10, bahasa Jepang memiliki sistem hitung asli kunyomi: ひとつ (1), ふたつ (2), みっつ (3), よっつ (4), いつつ (5), むっつ (6), ななつ (7), やっつ (8), ここのつ (9), とお (10).
+
+Contoh Kalimat (Reibun):
+  1. JP: りんごを 4つ 買いました。
+     ID: Membeli empat buah apel. (Yottsu)
+  2. JP: みかんを いくつ 買いましたか。
+     ID: Membeli berapa buah jeruk?
+  3. JP: ……8つ 買いました。
+     ID: ……Membeli delapan buah. (Yattsu)
+
+--------------------------------------------------------------------
+POLA 2: Posisi Gramatikal Keterangan Bilangan
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 11
+Level        : N5
+Rumus        : [Kata Benda] + [Partikel] + [Kuantitas] + [Kata Kerja]
+Ringkasan    : Dalam struktur kalimat bahasa Jepang, kuantitas/juml...
+Tag Topik    : N5, Tata Bahasa, Posisi Kata
+
+Penjelasan:
+Dalam struktur kalimat bahasa Jepang, kuantitas/jumlah tidak diletakkan di depan benda seperti di bahasa Indonesia (contoh: Tiga apel). Sebaliknya, jumlah diletakkan PERSIS SETELAH PARTIKEL di belakang kata benda.
+
+Contoh Kalimat (Reibun):
+  1. JP: 切手を 5枚 買いました。
+     ID: Membeli lima lembar prangko.
+  2. JP: 外国人が 5人 います。
+     ID: Ada lima orang asing.
+
+--------------------------------------------------------------------
+POLA 3: Bertanya Kuantitas & Durasi
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 11
+Level        : N5
+Rumus        : なん [Satuan] / どのくらい
+Ringkasan    : なん / どのくらい
+Tag Topik    : N5, Kata Tanya, Durasi
+
+Penjelasan:
+Untuk menanyakan angka dengan satuan spesifik, gunakan 'なん' + Kata Bantu Bilangan (contoh: 何枚, 何人). Khusus untuk menanyakan seberapa lama (durasi jangka panjang), gunakan 'どのくらい' (Dono kurai).
+
+Contoh Kalimat (Reibun):
+  1. JP: 毎晩 何時間 日本語を 勉強しますか。
+     ID: Setiap malam belajar bahasa Jepang BERAPA JAM?
+  2. JP: どのくらい 日本語を 勉強しましたか。
+     ID: BERAPA LAMA belajar bahasa Jepang?
+  3. JP: 大阪から 東京まで どのくらい かかりますか。
+     ID: Dari Osaka sampai Tokyo memerlukan waktu BERAPA LAMA?
+
+--------------------------------------------------------------------
+POLA 4: 〜ぐらい
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 11
+Level        : N5
+Rumus        : [Angka/Durasi] + ぐらい
+Ringkasan    : Kira-kira / Estimasi
+Tag Topik    : N5, Partikel, Estimasi
+
+Penjelasan:
+Jika ditempelkan persis di belakang sebuah Kata Keterangan Bilangan (angka/durasi), partikel 'ぐらい' (gurai) memberikan nuansa perkiraan atau estimasi (Kira-kira / Kurang lebih).
+
+Contoh Kalimat (Reibun):
+  1. JP: 学校に 先生が 30人ぐらい います。
+     ID: Di sekolah ada KIRA-KIRA 30 orang guru.
+  2. JP: 15分ぐらい かかります。
+     ID: Memerlukan waktu KIRA-KIRA 15 menit.
+
+--------------------------------------------------------------------
+POLA 5: A に B回 〜します
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 11
+Level        : N5
+Rumus        : [Jangka Waktu] に [Angka] 回 [Kata Kerja]
+Ringkasan    : Frekuensi
+Tag Topik    : N5, Frekuensi, Waktu
+
+Penjelasan:
+Pola ini digunakan untuk menyatakan frekuensi atau seberapa rutin sebuah aktivitas dilakukan dalam satu periode/jangka waktu tertentu. Partikel 'に' berfungsi membingkai interval waktu tersebut.
+
+Contoh Kalimat (Reibun):
+  1. JP: 1か月に 2回 映画を 見ます。
+     ID: Sebulan dua kali menonton film. (Dalam 1 bulan, 2 kali)
+
+--------------------------------------------------------------------
+POLA 6: 〜だけ
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 11
+Level        : N5
+Rumus        : [Benda / Kuantitas] だけ
+Ringkasan    : Hanya / Saja
+Tag Topik    : N5, Partikel, Batasan
+
+Penjelasan:
+Diletakkan di belakang kata benda atau keterangan bilangan untuk menyatakan batasan final. Artinya 'Hanya (itu) saja' atau 'Tidak ada yang lain selain itu'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 外国人の 社員が 1人だけ います。
+     ID: HANYA ada satu orang pegawai asing.
+  2. JP: 休みは 日曜日だけ です。
+     ID: Hari libur HANYA hari Minggu saja.

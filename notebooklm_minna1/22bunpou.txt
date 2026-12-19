@@ -1,0 +1,67 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 22: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 22) | Level: JLPT N5
+Total Pola Tata Bahasa: 3 pola
+
+--------------------------------------------------------------------
+POLA 1: Anak Kalimat Menerangkan Benda
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 22
+Level        : N5
+Rumus        : [Klausa Bentuk Biasa / Anak Kalimat] + [Kata Benda]
+Ringkasan    : Klausa Relatif
+Tag Topik    : N5, Anak Kalimat, Modifikasi Nomina / Yang
+
+Penjelasan:
+Dalam tata bahasa Indonesia, kita menerangkan benda menggunakan kata sambung 'YANG' yang diseret ke belakang (Rumah YANG besar, Orang YANG pergi). Di bahasa Jepang, logika ini TERBALIK: Seluruh kalimat utuh yang berfungsi menerangkan itu disulap dan dijejalkan DI DEPAN Kata Benda utama layaknya sebuah label stiker (Besar YANG rumah, Pergi YANG orang).
+
+Contoh Kalimat (Reibun):
+  1. JP: 行く 人 / 行かない 人 / 行った 人
+     ID: Orang YANG (akan) pergi / Orang YANG tidak (akan) pergi / Orang YANG (telah) pergi.
+  2. JP: 背が 高くて、髪が 黒い 人
+     ID: Orang YANG badannya tinggi dan berambut hitam.
+  3. JP: これは ミラーさんが 住んで いた うちです。
+     ID: Ini adalah rumah YANG (dulu) DIHUNI Sdr. Miller.
+  4. JP: ミラーさんが 住んで いた うちを 買いました。
+     ID: Membeli rumah YANG (dulu) DIHUNI Sdr. Miller (Pola ini bisa menempati objek kalimat).
+
+--------------------------------------------------------------------
+POLA 2: 〜'が' di dalam Anak Kalimat
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 22
+Level        : N5
+Rumus        : [Subjek Anak Kalimat] が [Kata Kerja Biasa] + [Kata Benda]
+Ringkasan    : Partikel 'が' di dalam Anak Kalimat
+Tag Topik    : N5, Partikel Khusus, Subjek Klausa
+
+Penjelasan:
+Jika di dalam kerumunan klausa penerang (anak kalimat) itu sendiri terdapat sosok Pelaku/Subjek (Misal: Kue YANG 'SAYA' buat), maka sosok subjek kecil itu WAJIB ditandai dengan partikel 'が', BUKAN 'は'.
+
+Contoh Kalimat (Reibun):
+  1. JP: これは ミラーさんが 作った ケーキです。
+     ID: Ini adalah kue YANG DIBUAT (OLEH) SDR. MILLER.
+  2. JP: わたしは カリナさんが かいた 絵が 好きです。
+     ID: Saya (Topik Utama は) suka lukisan YANG DILUKIS (OLEH) SDR. KARINA (Subjek Anak Kalimat が).
+  3. JP: [あなたは] 彼が 生まれた 所を 知って いますか。
+     ID: Apakah [Anda (は)] tahu tempat DIA (が) LAHIR?
+
+--------------------------------------------------------------------
+POLA 3: Kamus + 時間 / 約束 / 用事
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 22
+Level        : N5
+Rumus        : [Kata Kerja Bentuk Kamus] + 時間 / 約束 / 用事
+Ringkasan    : Bentuk Kamus (Jisho-kei) sering disandingkan langsun...
+Tag Topik    : N5, Keterangan Tujuan, Janji / Waktu
+
+Penjelasan:
+Bentuk Kamus (Jisho-kei) sering disandingkan langsung merapat di depan benda-benda abstrak temporal (Waktu / Janji / Urusan) untuk memberikan keterangan/rincian rinci tentang TUJUAN dari hal abstrak tersebut.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 朝ごはんを 食べる 時間が ありません。
+     ID: Saya tidak ada (memiliki) waktu UNTUK MAKAN sarapan.
+  2. JP: わたしは 友達と 映画を 見る 約束が あります。
+     ID: Saya ada janji dengan teman UNTUK MENONTON film.
+  3. JP: きょうは 市役所へ 行く 用事が あります。
+     ID: Hari ini (saya) ada urusan UNTUK PERGI ke balai kota.

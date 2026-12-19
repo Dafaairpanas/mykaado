@@ -1,0 +1,115 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 21: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 21) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: 〜と 思います
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 21
+Level        : N5
+Rumus        : [Kalimat Bentuk Biasa] と 思います
+Ringkasan    : Saya kira... / Saya pikir...
+Tag Topik    : N5, Pendapat, Dugaan Opini
+
+Penjelasan:
+Pola kalimat andalan untuk menyatakan sebuah DUGAAN (perkiraan) atau PENDAPAT (opini pribadi) dari si pembicara. Berarti 'Saya rasa... / Saya kira...'.
+
+Contoh Kalimat (Reibun):
+  1. JP: あした 雨が 降ると 思います。
+     ID: SAYA KIRA besok hujan turun. (Dugaan alam)
+  2. JP: テレーザちゃんは もう 寝たと 思います。
+     ID: SAYA KIRA Teresa sudah tidur. (Dugaan kejadian)
+  3. JP: 日本は 物価が 高いと 思います。
+     ID: SAYA PIKIR Jepang harga barangnya mahal. (Pendapat)
+  4. JP: 新しい 空港に ついて どう 思いますか。
+     ID: MENGENAI bandara baru, BAGAIMANA MENURUT ANDA?
+
+--------------------------------------------------------------------
+POLA 2: 〜と 言いました
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 21
+Level        : N5
+Rumus        : [Bentuk Biasa / Kutipan Langsung] と 言いました
+Ringkasan    : Berkata bahwa... / Mengutip
+Tag Topik    : N5, Kutipan, Pelaporan Pesan
+
+Penjelasan:
+Pola untuk melaporkan atau MENGUTIP sebuah ucapan (Mengatakan bahwa...). Sangat krusial untuk menyampaikan kembali pesan orang ketiga.
+
+Contoh Kalimat (Reibun):
+  1. JP: 寝る まえに、「お休みなさい」と 言います。
+     ID: Sebelum tidur MENGUCAPKAN 「Selamat tidur」. (Kutipan Langsung)
+  2. JP: ミラーさんは 「来週 東京へ 出張します」と 言いました。
+     ID: Sdr. Miller BERKATA 「Minggu depan dinas ke Tokyo」. (Langsung)
+  3. JP: ミラーさんは 東京へ 出張すると 言いました。
+     ID: Sdr. Miller MENGATAKAN BAHWA dia dinas ke Tokyo. (Tidak Langsung - Bentuk Biasa)
+  4. JP: 父に 留学したいと 言いました。
+     ID: Saya BERKATA KEPADA ayah BAHWA ingin belajar di luar negeri.
+
+--------------------------------------------------------------------
+POLA 3: 〜でしょう？
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 21
+Level        : N5
+Rumus        : [Bentuk Biasa] でしょう？ (Dengan nada bicara NAIK/?)
+Ringkasan    : Bukan? / Kan?
+Tag Topik    : N5, Konfirmasi, Pancingan Persetujuan
+
+Penjelasan:
+Disematkan pada akhir kalimat tanya, pola ini digunakan untuk MEMINTA KONFIRMASI (memancing persetujuan) dari lawan bicara atas sebuah fakta yang pembicara sudah sangat yakin kebenarannya.
+
+Contoh Kalimat (Reibun):
+  1. JP: あした パーティーに 行く でしょう？
+     ID: Besok pergi ke pesta, BUKAN/KAN?
+  2. JP: 北海道は 寒かった でしょう？
+     ID: Hokkaido dingin (waktu itu), BUKAN/KAN?
+
+--------------------------------------------------------------------
+POLA 4: Tempat で [Acara] が あります
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 21
+Level        : N5
+Rumus        : [Tempat Acara] で [Nama Acara] が あります
+Ringkasan    : Diadakan
+Tag Topik    : N5, Event/Acara, Partikel Tempat
+
+Penjelasan:
+Pola klasik 'があります' biasanya diartikan 'Ada/Terdapat benda mati'. TAPI, bila subjek kalimatnya adalah sebuah 'ACARA/EVENT' (seperti: pesta, konser, rapat, pertandingan olahraga), maka maknanya berubah total menjadi 'DIADAKAN / TERJADI'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 東京で 日本と ブラジルの サッカーの 試合が あります。
+     ID: DI Tokyo DIADAKAN pertandingan sepak bola antara Jepang dan Brasil.
+
+--------------------------------------------------------------------
+POLA 5: 〜でも
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 21
+Level        : N5
+Rumus        : [Kata Benda] でも [Aksi Ajakan/Tawaran]
+Ringkasan    : Atau semacamnya / Usulan Ringan
+Tag Topik    : N5, Ajakan Halus, Usulan Ringan
+
+Penjelasan:
+Saat hendak mengajak atau mengusulkan sesuatu, menyelipkan partikel 'でも' (Demo) di belakang benda akan membuat ajakan tersebut terdengar sangat santai dan tidak kaku memaksa (Contoh sebuah pilihan ringan).
+
+Contoh Kalimat (Reibun):
+  1. JP: ちょっと ビールでも 飲みませんか。
+     ID: Bagaimana kalau minum bir ATAU SEMACAMNYA (sebentar)?
+
+--------------------------------------------------------------------
+POLA 6: 〜ないと...
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 21
+Level        : N5
+Rumus        : [Kata Kerja Bentuk ない] と
+Ringkasan    : Bentuk Singkat 'Harus'
+Tag Topik    : N5, Keharusan Lisan, Gumam Kasual
+
+Penjelasan:
+Ini adalah bentuk 'singkatan kasual lisan' yang paling ekstrim dan sering diucapkan dari pola kewajiban '〜ないと いけません' (Tidak boleh tidak / Harus).
+
+Contoh Kalimat (Reibun):
+  1. JP: もう 帰らないと……。
+     ID: Aduh, (aku) sudah HARUS pulang nih...

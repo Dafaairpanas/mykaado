@@ -1,0 +1,60 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 25: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 25) | Level: JLPT N5
+Total Kosakata: 41 kata
+- Tier 1 (Wajib): 17 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 24 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (17 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ［いろいろ］お世話になりました | Kana: ［いろいろ］おせわになりました | Romaji: [iroiro] osewani narimashita. | Arti: terima kasih banyak atas segala bantuannya selama ini | Catatan: Diucapkan saat berpisah atau pindah tugas kepada orang yang banyak membantu
+2. [Tier 1 - Wajib] こと | Kana: こと | Romaji: koto | Arti: hal / perkara / urusan | Catatan: Hal abstrak yang berkaitan dengan topik tertentu (cth: 日本のこと)
+3. [Tier 1 - Wajib] チャンス | Kana: チャンス | Romaji: chansu | Arti: kesempatan / peluang | Catatan: Peluang emas yang datang (chance,  cth: チャンスがある)
+4. [Tier 1 - Wajib] どうぞお元気で | Kana: どうぞおげんきで | Romaji: douzo ogenkide. | Arti: semoga sehat selalu | Catatan: Salam perpisahan tulus saat hendak berpisah dalam kurun waktu lama
+5. [Tier 1 - Wajib] ベトナム | Kana: ベトナム | Romaji: betonamu | Arti: Vietnam | Catatan: Negara di kawasan Asia Tenggara
+6. [Tier 1 - Wajib] もし［～たら］ | Kana: もし［～たら］ | Romaji: moshi [~tara] | Arti: seandainya ... / jika ... | Catatan: Kata penegas pengandaian di awal kalimat kondisional (cth: もし1億円あったら)
+7. [Tier 1 - Wajib] もしもし | Kana: もしもし | Romaji: moshimoshi | Arti: halo (di telepon) | Catatan: Kata sapaan pembuka saat mengangkat atau memulai panggilan telepon
+8. [Tier 1 - Wajib] 意味 | Kana: いみ | Romaji: imi | Arti: arti / makna / maksud | Catatan: Kandungan arti kata atau maksud dari suatu tindakan
+9. [Tier 1 - Wajib] 億 | Kana: おく | Romaji: oku | Arti: ratus juta | Catatan: Satuan nominal 100.000.000 (cth: 1億 = 100 juta, 10億 = 1 miliar)
+10. [Tier 1 - Wajib] 暇 | Kana: ひま | Romaji: hima | Arti: waktu luang / senggang | Catatan: Kondisi bebas tanpa kesibukan tugas (暇な時 = saat ada waktu luang)
+11. [Tier 1 - Wajib] 頑張ります | Kana: がんばります | Romaji: ganbarimasu | Arti: berusaha keras / bersemangat | Catatan: Berupaya semaksimal mungkin pantang menyerah (頑張って = semangat ya!)
+12. [Tier 1 - Wajib] 考えます | Kana: かんがえます | Romaji: kangaemasu | Arti: berpikir / menimbang-nimbang | Catatan: Memikirkan solusi masalah, rencana masa depan, atau menimbang keputusan
+13. [Tier 1 - Wajib] ［年を］取ります | Kana: ［としを］とります | Romaji: torimasu [toshiwo~] | Arti: bertambah usia / menua | Catatan: Usia yang kian bertambah tua seiring waktu berjalan (年を取る)
+14. [Tier 1 - Wajib] 足ります | Kana: たります | Romaji: tarimasu | Arti: cukup / mencukupi | Catatan: Jumlah uang, waktu, atau barang sudah memenuhi kebutuhan (intransitif: お金が足りる)
+15. [Tier 1 - Wajib] 着きます | Kana: つきます | Romaji: tsukimasu | Arti: tiba / sampai | Catatan: Tiba di stasiun atau tempat tujuan akhir (tempat tiba ditandai に: 駅に着く)
+16. [Tier 1 - Wajib] 転勤 | Kana: てんきん | Romaji: tenkin | Arti: mutasi kerja / pindah kantor cabang | Catatan: Pindah tugas dinas ke kantor cabang kota lain (転勤する = pindah dinas)
+17. [Tier 1 - Wajib] 田舎 | Kana: いなか | Romaji: inaka | Arti: desa / kampung halaman | Catatan: Kawasan pedesaan asri jauh dari hiruk-pikuk kota besar
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (24 Kata)
+--------------------------------------------------------------------
+18. [Tier 2 - Opsional/Referensi] 再婚します | Kana: さいこんします | Romaji: (saikonshimasu) | Arti: menikah lagi | Catatan: Menikah kembali untuk kedua kalinya atau seterusnya
+19. [Tier 2 - Opsional/Referensi] 離婚します | Kana: りこんします | Romaji: (rikonshimasu) | Arti: bercerai | Catatan: Mengakhiri ikatan pernikahan secara hukum
+20. [Tier 2 - Opsional/Referensi] 学校に入ります | Kana: がっこうにはいります | Romaji: gakkouni hairimasu | Arti: masuk sekolah | Catatan: Mulai masuk menempuh pendidikan di jenjang sekolah
+21. [Tier 2 - Opsional/Referensi] 学校を出ます | Kana: がっこうをでます | Romaji: gakkouwo demasu | Arti: lulus / tamat sekolah | Catatan: Menyelesaikan masa studi sekolah atau lulus wisuda
+22. [Tier 2 - Opsional/Referensi] 結婚します | Kana: けっこんします | Romaji: kekkonshimasu | Arti: menikah | Catatan: Membina bahtera rumah tangga resmi suami-istri
+23. [Tier 2 - Opsional/Referensi] 高等学校 | Kana: こうとうがっこう | Romaji: koutougakkou | Arti: SMA | Catatan: Nama resmi jenjang pendidikan sekolah menengah atas 3 tahun (disingkat 高校)
+24. [Tier 2 - Opsional/Referensi] 仕事を辞めます | Kana: しごとをやめます | Romaji: shigotowo yamemasu | Arti: berhenti bekerja / resign | Catatan: Mengundurkan diri dari pekerjaan kantor tempat mencari nafkah
+25. [Tier 2 - Opsional/Referensi] 子ども | Kana: こども | Romaji: kodomo | Arti: anak-anak | Catatan: Anak kecil usia sekolah dasar (sekitar 6–12 tahun)
+26. [Tier 2 - Opsional/Referensi] 子どもが生まれます | Kana: こどもがうまれます | Romaji: kodomoga umaremasu | Arti: anak lahir | Catatan: Kelahiran buah hati anak bayi ke dunia (intransitif: perbaikan makna)
+27. [Tier 2 - Opsional/Referensi] 死にます | Kana: しにます | Romaji: shinimasu | Arti: meninggal dunia / mati | Catatan: Berakhirnya nyawa kehidupan (ragam sopan: 亡くなります / なくなります)
+28. [Tier 2 - Opsional/Referensi] 就職します | Kana: しゅうしょくします | Romaji: shuushokushimasu | Arti: mulai bekerja / mendapat kerja tetap | Catatan: Diterima dan resmi mulai berkarir bekerja di suatu perusahaan
+29. [Tier 2 - Opsional/Referensi] 小学校 | Kana: しょうがっこう | Romaji: shougakkou | Arti: SD | Catatan: Sekolah dasar jenjang 6 tahun wajib belajar
+30. [Tier 2 - Opsional/Referensi] 生まれます | Kana: うまれます | Romaji: umaremasu | Arti: lahir | Catatan: Proses awal kelahiran manusia ke muka bumi
+31. [Tier 2 - Opsional/Referensi] 青年 | Kana: せいねん | Romaji: seinen | Arti: pemuda / remaja dewasa | Catatan: Fase usia muda beranjak dewasa (sekitar usia 18–29 tahun)
+32. [Tier 2 - Opsional/Referensi] 赤ちゃん | Kana: あかちゃん | Romaji: akachan | Arti: bayi | Catatan: Bayi mungil yang baru lahir (usia 0–1 tahun)
+33. [Tier 2 - Opsional/Referensi] 専門学校 | Kana: せんもんがっこう | Romaji: senmongakkou | Arti: sekolah kejuruan / akademi profesi | Catatan: Lembaga pendidikan tinggi vokasi keahlian praktis (durasi 2 tahun)
+34. [Tier 2 - Opsional/Referensi] 大学 | Kana: だいがく | Romaji: daigaku | Arti: universitas (S1) | Catatan: Perguruan tinggi jenjang sarjana strata 1 (durasi 4 tahun)
+35. [Tier 2 - Opsional/Referensi] 大学院 | Kana: だいがくいん | Romaji: daigakuin | Arti: pascasarjana (S2/S3) | Catatan: Perguruan tinggi jenjang magister dan doktoral
+36. [Tier 2 - Opsional/Referensi] 短期大学［短大］ | Kana: たんきだいがく［たんだい］ | Romaji: tandai | Arti: akademi diploma (D3) | Catatan: Perguruan tinggi diploma berdurasi kuliah singkat 2 tahun
+37. [Tier 2 - Opsional/Referensi] 中学校 | Kana: ちゅうがっこう | Romaji: chuugakkou | Arti: SMP | Catatan: Sekolah menengah pertama 3 tahun
+38. [Tier 2 - Opsional/Referensi] 中年 | Kana: ちゅうねん | Romaji: chuunen | Arti: paruh baya | Catatan: Fase usia setengah baya matang (sekitar usia 40–50 tahun)
+39. [Tier 2 - Opsional/Referensi] 保育園 | Kana: ほいくえん | Romaji: hoikuen | Arti: tempat penitipan anak (daycare) | Catatan: Fasilitas penitipan dan pengasuhan balita bagi orang tua yang bekerja
+40. [Tier 2 - Opsional/Referensi] 幼稚園 | Kana: ようちえん | Romaji: youchien | Arti: taman kanak-kanak (TK) | Catatan: Lembaga pendidikan prasekolah anak usia dini (usia 3–5 tahun)
+41. [Tier 2 - Opsional/Referensi] 老人 | Kana: ろうじん | Romaji: roujin | Arti: lansia / orang tua | Catatan: Orang lanjut usia kakek-nenek (sekitar usia 65–70 tahun ke atas)

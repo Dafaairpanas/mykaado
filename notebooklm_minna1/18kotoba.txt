@@ -1,0 +1,73 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 18: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 18) | Level: JLPT N5
+Total Kosakata: 50 kata
+- Tier 1 (Wajib): 27 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 13 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 10 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (27 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～メートル | Kana: ～メートル | Romaji: -meetoru | Arti: ... meter | Catatan: Satuan ukuran panjang jarak meter (cth: 100メートル)
+2. [Tier 1 - Wajib] インターネット | Kana: インターネット | Romaji: intaanetto | Arti: internet | Catatan: Jaringan informasi daring global (sering disingkat ネット)
+3. [Tier 1 - Wajib] お祈り | Kana: おいのり | Romaji: oinori | Arti: doa / permohonan | Catatan: Doa ibadah keagamaan (お祈りをする = berdoa)
+4. [Tier 1 - Wajib] ぜひ | Kana: ぜひ | Romaji: zehi | Arti: pasti / sangat ingin | Catatan: Menyatakan keinginan kuat atau ajakan tulus (cth: ぜひ来てください)
+5. [Tier 1 - Wajib] それはおもしろいですね | Kana: それはおもしろいですね | Romaji: soreha omoshiroidesune. | Arti: wah, kedengarannya menarik sekali ya | Catatan: Ungkapan antusias menanggapi cerita hobi atau rencana lawan bicara
+6. [Tier 1 - Wajib] できます | Kana: できます | Romaji: dekimasu | Arti: bisa / mampu / selesai | Catatan: Memiliki kemampuan keahlian (ditandai が: ピアノができる), atau rampung
+7. [Tier 1 - Wajib] なかなか | Kana: なかなか | Romaji: nakanaka | Arti: tidak mudah / cukup sulit | Catatan: Diikuti bentuk negatif menyatakan hal sulit terwujud (cth: なかなか見つからない)
+8. [Tier 1 - Wajib] ピアノ | Kana: ピアノ | Romaji: piano | Arti: piano | Catatan: Alat musik akustik tuts papan nada (ピアノを弾く = main piano)
+9. [Tier 1 - Wajib] へえ | Kana: へえ | Romaji: hee | Arti: wah! / masa sih? | Catatan: Seruan takjub atau terkejut saat mendengar fakta baru menarik
+10. [Tier 1 - Wajib] ほんとうですか | Kana: ほんとうですか | Romaji: hontoudesuka. | Arti: apakah betul? / benarkah? | Catatan: Meminta konfirmasi kepastian atas berita yang mengejutkan
+11. [Tier 1 - Wajib] 運転します | Kana: うんてんします | Romaji: untenshimasu | Arti: mengemudi / menyetir | Catatan: Mengendarai mobil atau mengoperasikan mesin kendaraan (車を運転する)
+12. [Tier 1 - Wajib] 歌います | Kana: うたいます | Romaji: utaimasu | Arti: menyanyi | Catatan: Melantunkan syair lagu dengan nada suara (歌を歌う)
+13. [Tier 1 - Wajib] 課長 | Kana: かちょう | Romaji: kachou | Arti: kepala seksi / manajer seksi | Catatan: Jabatan struktural manajer tingkat seksi di perusahaan Jepang
+14. [Tier 1 - Wajib] 換えます | Kana: かえます | Romaji: kaemasu | Arti: menukar / mengonversi | Catatan: Menukar uang valuta asing (お金を換える), atau menukar barang
+15. [Tier 1 - Wajib] 現金 | Kana: げんきん | Romaji: genkin | Arti: uang tunai / cash | Catatan: Uang koin dan kertas riil (bukan kartu kredit/debit)
+16. [Tier 1 - Wajib] 捨てます | Kana: すてます | Romaji: sutemasu | Arti: membuang | Catatan: Membuang sampah ke tempat sampah (ゴミを捨てる)
+17. [Tier 1 - Wajib] 社長 | Kana: しゃちょう | Romaji: shachou | Arti: direktur utama / presiden direktur | Catatan: Pimpinan tertinggi perusahaan korporasi Jepang
+18. [Tier 1 - Wajib] 趣味 | Kana: しゅみ | Romaji: shumi | Arti: hobi / kegemaran | Catatan: Aktivitas kesenangan yang dilakukan di waktu luang
+19. [Tier 1 - Wajib] 集めます | Kana: あつめます | Romaji: atsumemasu | Arti: mengumpulkan / mengoleksi | Catatan: Mengoleksi perangko, koin, atau mengumpulkan dokumen (transitif)
+20. [Tier 1 - Wajib] 洗います | Kana: あらいます | Romaji: araimasu | Arti: mencuci / membasuh | Catatan: Membersihkan pakaian, piring, atau tangan dengan air dan sabun
+21. [Tier 1 - Wajib] 弾きます | Kana: ひきます | Romaji: hikimasu | Arti: memetik / memainkan (alat musik dawai/tuts) | Catatan: Memainkan instrumen berpelatuk tuts atau senar dawai (gitar, piano, biola)
+22. [Tier 1 - Wajib] 動物 | Kana: どうぶつ | Romaji: doubutsu | Arti: hewan / binatang | Catatan: Makhluk hidup bernyawa fauna
+23. [Tier 1 - Wajib] 特に | Kana: とくに | Romaji: tokuni | Arti: terutama / khususnya | Catatan: Menonjolkan satu hal secara spesifik dibanding yang lain
+24. [Tier 1 - Wajib] 日記 | Kana: にっき | Romaji: nikki | Arti: buku harian / jurnal harian | Catatan: Catatan riwayat harian pribadi (日記をつける/書く)
+25. [Tier 1 - Wajib] 馬 | Kana: うま | Romaji: uma | Arti: kuda | Catatan: Hewan mamalia berkaki empat untuk tunggangan (馬に乗る = menunggang kuda)
+26. [Tier 1 - Wajib] 部長 | Kana: ぶちょう | Romaji: buchou | Arti: kepala bagian / general manager | Catatan: Jabatan pimpinan tingkat departemen di atas kachou
+27. [Tier 1 - Wajib] 予約します | Kana: よやくします | Romaji: yoyakushimasu | Arti: memesan / reservasi | Catatan: Memesan tiket pesawat, kamar hotel, atau meja restoran sebelumnya
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (13 Kata)
+--------------------------------------------------------------------
+28. [Tier 2 - Opsional/Referensi] 蹴る | Kana: ける | Romaji: keru | Arti: menendang | Catatan: Mengayunkan kaki menyepak bola (ボールを蹴る)
+29. [Tier 2 - Opsional/Referensi] 叩く | Kana: たたく | Romaji: tataku | Arti: memukul / mengetuk / menepuk | Catatan: Mengetuk pintu (ドアを叩く), atau menepuk pundak
+30. [Tier 2 - Opsional/Referensi] 引く | Kana: ひく | Romaji: hiku | Arti: menarik | Catatan: Menarik tali, menarik laci meja, atau menarik garis pintu
+31. [Tier 2 - Opsional/Referensi] 泳ぐ | Kana: およぐ | Romaji: oyogu | Arti: berenang | Catatan: Meluncur menggerakkan anggota tubuh di air
+32. [Tier 2 - Opsional/Referensi] 押す | Kana: おす | Romaji: osu | Arti: mendorong / menekan | Catatan: Mendorong gerobak pintu dorong, atau menekan tombol cap stempel
+33. [Tier 2 - Opsional/Referensi] 持ち上げる | Kana: もちあげる | Romaji: mochiageru | Arti: mengangkat ke atas | Catatan: Mengangkat beban barang berat dari lantai ke atas
+34. [Tier 2 - Opsional/Referensi] 振る | Kana: ふる | Romaji: furu | Arti: melambaikan / mengocok | Catatan: Melambaikan tangan (手を振る), mengocok botol minuman, atau mencampakkan pacar
+35. [Tier 2 - Opsional/Referensi] 走る | Kana: はしる | Romaji: hashiru | Arti: berlari | Catatan: Melangkahkan kaki dengan kecepatan kencang (lawan dari 歩く)
+36. [Tier 2 - Opsional/Referensi] 跳ぶ | Kana: とぶ | Romaji: tobu | Arti: melompat / meloncat | Catatan: Melompat ke atas menggunakan kekuatan kaki (cth: 縄跳び = lompat tali)
+37. [Tier 2 - Opsional/Referensi] 転ぶ | Kana: ころぶ | Romaji: korobu | Arti: terjatuh / terpeleset | Catatan: Hilang keseimbangan hingga tersungkur di tanah
+38. [Tier 2 - Opsional/Referensi] 登る | Kana: のぼる | Romaji: noboru | Arti: mendaki / memanjat | Catatan: Mendaki bukit atau gunung tinggi (山に登る)
+39. [Tier 2 - Opsional/Referensi] 投げる | Kana: なげる | Romaji: nageru | Arti: melempar | Catatan: Melemparkan bola ke arah sasaran (ボールを投げる)
+40. [Tier 2 - Opsional/Referensi] 飛ぶ | Kana: とぶ | Romaji: tobu | Arti: terbang di udara | Catatan: Melayang terbang di angkasa (burung atau pesawat terbang di langit)
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (10 Kata)
+--------------------------------------------------------------------
+41. [Tier 3 - Opsional/Ekstra] 這う | Kana: はう | Romaji: hau | Arti: merangkak / merayap | Catatan: Bergerak melata dengan tangan dan lutut di lantai (bayi merangkak)
+42. [Tier 3 - Opsional/Ekstra] 潜る | Kana: もぐる | Romaji: moguru | Arti: menyelam | Catatan: Menenggelamkan tubuh menyelam ke dalam air laut (海に潜る)
+43. [Tier 3 - Opsional/Ekstra] 逆立ちする | Kana: さかだちする | Romaji: sakadachisuru | Arti: berdiri dengan tangan (handstand) | Catatan: Menegakkan tubuh terbalik bertumpu pada kedua telapak tangan
+44. [Tier 3 - Opsional/Ekstra] 曲げる | Kana: まげる | Romaji: mageru | Arti: membengkokkan / menekuk | Catatan: Menekuk lutut/punggung, atau membengkokkan kawat besi (transitif)
+45. [Tier 3 - Opsional/Ekstra] 伸ばす | Kana: のばす | Romaji: nobasu | Arti: meluruskan / merentangkan | Catatan: Merentangkan tangan/kaki saat senam pemanasan, atau menumbuhkan rambut
+46. [Tier 3 - Opsional/Ekstra] 振り向く | Kana: ふりむく | Romaji: furimuku | Arti: menoleh ke belakang | Catatan: Memutar kepala memandang ke arah belakang
+47. [Tier 3 - Opsional/Ekstra] 飛び込む | Kana: とびこむ | Romaji: tobikomu | Arti: menceburkan diri / melompat masuk | Catatan: Melompat masuk terjun ke dalam air kolam renang atau sungai
+48. [Tier 3 - Opsional/Ekstra] ビートルズ | Kana: ビートルズ | Romaji: biitoruzu | Arti: The Beatles | Catatan: Grup band musik rock legendaris asal Inggris
+49. [Tier 3 - Opsional/Ekstra] 故郷 | Kana: ふるさと | Romaji: furusato | Arti: kampung halaman | Catatan: Tanah kelahiran asal seseorang yang dirindukan (judul lagu legendaris Jepang)
+50. [Tier 3 - Opsional/Ekstra] 秋葉原 | Kana: あきはばら | Romaji: akihabara | Arti: Akihabara | Catatan: Kawasan pusat niaga elektronik, anime, dan pop culture otaku terbesar di Tokyo

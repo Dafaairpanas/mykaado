@@ -1,0 +1,83 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 16: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 16) | Level: JLPT N5
+Total Kosakata: 64 kata
+- Tier 1 (Wajib): 51 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 0 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 13 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (51 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ［いいえ、］まだまだです | Kana: ［いいえ、］まだまだです | Romaji: [iie,] madamadadesu. | Arti: belum apa-apa / masih belum mahir | Catatan: Ungkapan rendah hati saat dipuji kemampuan bahasa Jepang/keterampilannya
+2. [Tier 1 - Wajib] ［お］寺 | Kana: ［お］てら | Romaji: [o]tera | Arti: kuil Buddha / vihara | Catatan: Tempat ibadah agama Buddha di Jepang
+3. [Tier 1 - Wajib] ～番 | Kana: ～ばん | Romaji: -ban | Arti: nomor ... | Catatan: Menyatakan urutan nomor antrean, bus, atau peron
+4. [Tier 1 - Wajib] お腹 | Kana: おなか | Romaji: onaka | Arti: perut | Catatan: Bagian tubuh perut (sopan: お腹,  anak: ぽんぽん)
+5. [Tier 1 - Wajib] お引き出しですか | Kana: おひきだしですか | Romaji: ohikidashidesuka. | Arti: mau tarik tunai uang ya? | Catatan: Pertanyaan ramah staf bank saat nasabah berdiri di depan mesin ATM
+6. [Tier 1 - Wajib] キャッシュカード | Kana: キャッシュカード | Romaji: kyasshukaado | Arti: kartu ATM | Catatan: Kartu debit penarikan uang tunai di mesin bank (cash card)
+7. [Tier 1 - Wajib] サービス | Kana: サービス | Romaji: saabisu | Arti: pelayanan / servis gratis | Catatan: Layanan staf kepada pelanggan, atau bonus cuma-cuma dari toko
+8. [Tier 1 - Wajib] シャワー | Kana: シャワー | Romaji: shawaa | Arti: pancuran air mandi / shower | Catatan: Pancuran air mandi (シャワーを浴びる = mandi shower)
+9. [Tier 1 - Wajib] ジョギング | Kana: ジョギング | Romaji: jogingu | Arti: joging / lari santai | Catatan: Olahraga lari pelan menjaga kebugaran tubuh (ジョギングをする)
+10. [Tier 1 - Wajib] すごいですね | Kana: すごいですね | Romaji: sugoidesune. | Arti: hebat sekali ya | Catatan: Ungkapan memuji pencapaian atau kehebatan lawan bicara
+11. [Tier 1 - Wajib] どうやって | Kana: どうやって | Romaji: douyatte | Arti: dengan cara bagaimana? | Catatan: Menanyakan rute perjalanan transportasi atau prosedur melakukan sesuatu
+12. [Tier 1 - Wajib] どの～ | Kana: どの～ | Romaji: dono ~ | Arti: ... yang mana (di antara 3+)? | Catatan: Menanyakan pilihan barang dari 3 opsi atau lebih (diikuti kata benda)
+13. [Tier 1 - Wajib] どれ | Kana: どれ | Romaji: dore | Arti: yang mana (di antara 3+)? | Catatan: Kata tanya benda memilih 1 di antara banyak opsi (berdiri sendiri)
+14. [Tier 1 - Wajib] ボタン | Kana: ボタン | Romaji: botan | Arti: tombol / kancing baju | Catatan: Tombol mesin elektronik, atau kancing baju (cth: ボタンを押す)
+15. [Tier 1 - Wajib] まず | Kana: まず | Romaji: mazu | Arti: pertama-tama / terlebih dahulu | Catatan: Menyatakan langkah awal dalam suatu tahapan prosedur
+16. [Tier 1 - Wajib] 暗い | Kana: くらい | Romaji: kurai | Arti: gelap / muram | Catatan: Kurang cahaya lampu/malam,  bisa juga kepribadian yang tertutup murung
+17. [Tier 1 - Wajib] 暗証番号 | Kana: あんしょうばんごう | Romaji: anshoubangou | Arti: nomor PIN rahasia | Catatan: Nomor identifikasi pribadi 4 digit kartu ATM
+18. [Tier 1 - Wajib] 飲みます | Kana: のみます | Romaji: nomimasu | Arti: minum (alkohol) | Catatan: Menelan minuman,  sering khusus merujuk minum sake/bir bersama rekan
+19. [Tier 1 - Wajib] 押します | Kana: おします | Romaji: oshimasu | Arti: menekan / mendorong | Catatan: Menekan tombol tombol lift/saklar, atau mendorong pintu
+20. [Tier 1 - Wajib] 下ろします | Kana: おろします | Romaji: oroshimasu [okanewo~] | Arti: menarik uang tunai | Catatan: Mengambil uang simpanan dari mesin ATM atau rekening bank (お金を下ろす)
+21. [Tier 1 - Wajib] 確認 | Kana: かくにん | Romaji: kakunin | Arti: konfirmasi / pengecekan | Catatan: Memeriksa kepastian data atau fakta (確認する = mengonfirmasi)
+22. [Tier 1 - Wajib] 顔 | Kana: かお | Romaji: kao | Arti: wajah / muka | Catatan: Bagian depan kepala manusia (wajah)
+23. [Tier 1 - Wajib] 金額 | Kana: きんがく | Romaji: kingaku | Arti: nominal jumlah uang | Catatan: Besaran nominal uang yang ditransaksikan di ATM
+24. [Tier 1 - Wajib] 見学します | Kana: けんがくします | Romaji: kengakushimasu | Arti: kunjungan studi / studi tur | Catatan: Mengamati proses kerja pabrik atau tempat bersejarah untuk belajar
+25. [Tier 1 - Wajib] 口 | Kana: くち | Romaji: kuchi | Arti: mulut | Catatan: Bagian wajah untuk berbicara dan mengunyah makanan
+26. [Tier 1 - Wajib] 降ります | Kana: おります | Romaji: orimasu [denshawo~] | Arti: turun (dari kendaraan) | Catatan: Melangkah keluar turun dari kereta, bus, atau taksi (kendaraan ditandai を)
+27. [Tier 1 - Wajib] 始めます | Kana: はじめます | Romaji: hajimemasu | Arti: memulai | Catatan: Mengawali aktivitas kerja, pelajaran, atau rapat (transitif)
+28. [Tier 1 - Wajib] 歯 | Kana: は | Romaji: ha | Arti: gigi | Catatan: Gigi di dalam mulut untuk mengunyah makanan (歯を磨く = sikat gigi)
+29. [Tier 1 - Wajib] 次に | Kana: つぎに | Romaji: tsugini | Arti: selanjutnya / berikutnya | Catatan: Langkah urutan kronologis setelah langkah pertama selesai
+30. [Tier 1 - Wajib] 耳 | Kana: みみ | Romaji: mimi | Arti: telinga | Catatan: Indra pendengaran di sisi kepala manusia
+31. [Tier 1 - Wajib] 若い | Kana: わかい | Romaji: wakai | Arti: muda (usia) | Catatan: Usia yang masih belia berenergi,  lawan kata dari 年寄り
+32. [Tier 1 - Wajib] 出します | Kana: だします | Romaji: dashimasu | Arti: mengeluarkan / menyerahkan / mengirim | Catatan: Mengeluarkan dompet, menyerahkan tugas PR, atau mengirim surat pos
+33. [Tier 1 - Wajib] 出ます | Kana: でます | Romaji: demasu [daigakuwo~] | Arti: lulus / keluar | Catatan: Lulus dari universitas (大学を出る), atau keluar dari ruangan
+34. [Tier 1 - Wajib] 乗ります | Kana: のります | Romaji: norimasu [denshani~] | Arti: naik (kendaraan) | Catatan: Menaiki sarana transportasi kereta/bus/sepeda (kendaraan ditandai に)
+35. [Tier 1 - Wajib] 乗り換えます | Kana: のりかえます | Romaji: norikaemasu | Arti: transit / berganti kendaraan | Catatan: Pindah jalur rel kereta api atau berganti bus di halte peron
+36. [Tier 1 - Wajib] 神社 | Kana: じんじゃ | Romaji: jinja | Arti: kuil Shinto | Catatan: Tempat ibadah agama Shinto dengan ciri khas gerbang torii
+37. [Tier 1 - Wajib] 足 | Kana: あし | Romaji: ashi | Arti: kaki | Catatan: Bagian tubuh bawah penopang tubuh untuk melangkah
+38. [Tier 1 - Wajib] 体 | Kana: からだ | Romaji: karada | Arti: tubuh / badan | Catatan: Raga jasmani fisik manusia (体に気をつけて = jaga kesehatan tubuh)
+39. [Tier 1 - Wajib] 短い | Kana: みじかい | Romaji: mijikai | Arti: pendek (panjang/waktu) | Catatan: Ukuran panjang benda atau durasi waktu yang pendek,  lawan dari 長い
+40. [Tier 1 - Wajib] 長い | Kana: ながい | Romaji: nagai | Arti: panjang (panjang/waktu) | Catatan: Ukuran fisik atau durasi waktu yang panjang,  lawan dari 短い
+41. [Tier 1 - Wajib] 電話します | Kana: でんわします | Romaji: denwashimasu | Arti: menelepon | Catatan: Menghubungi seseorang lewat sambungan panggilan telepon
+42. [Tier 1 - Wajib] 頭 | Kana: あたま | Romaji: atama | Arti: kepala | Catatan: Bagian tubuh paling atas tempat otak berada (頭がいい = pintar)
+43. [Tier 1 - Wajib] 入ります | Kana: はいります | Romaji: hairimasu [daigakuni~] | Arti: masuk / mendaftar | Catatan: Masuk kuliah ke perguruan tinggi (大学に入る), atau masuk ruangan
+44. [Tier 1 - Wajib] 入れます | Kana: いれます | Romaji: iremasu | Arti: memasukkan | Catatan: Menaruh barang ke dalam wadah atau kartu ke mesin ATM (transitif)
+45. [Tier 1 - Wajib] 背 | Kana: せ | Romaji: se | Arti: tinggi badan | Catatan: Tinggi postur tubuh manusia (perbaikan: 背が高い = tinggi badan semampai, bukan punggung)
+46. [Tier 1 - Wajib] 髪 | Kana: かみ | Romaji: kami | Arti: rambut | Catatan: Rambut kepala manusia (rambut panjang = 髪が長い)
+47. [Tier 1 - Wajib] 鼻 | Kana: はな | Romaji: hana | Arti: hidung | Catatan: Indra penciuman di tengah wajah
+48. [Tier 1 - Wajib] 明るい | Kana: あかるい | Romaji: akarui | Arti: terang / ceria | Catatan: Cahaya ruangan benderang,  atau kepribadian orang yang ramah ceria
+49. [Tier 1 - Wajib] 目 | Kana: め | Romaji: me | Arti: mata | Catatan: Indra penglihatan manusia
+50. [Tier 1 - Wajib] 浴びます | Kana: あびます | Romaji: abimasu [shawaawo~] | Arti: menyiram / mengguyur | Catatan: Mandi di bawah kucuran air pancuran (シャワーを浴びる)
+51. [Tier 1 - Wajib] 緑 | Kana: みどり | Romaji: midori | Arti: kehijauan / tumbuhan hijau | Catatan: Warna hijau daun alami, atau pepohonan asri di taman kota
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (13 Kata)
+--------------------------------------------------------------------
+52. [Tier 3 - Opsional/Ekstra] JR | Kana: ジェイアール | Romaji: jieiaaru | Arti: JR (Japan Railways) | Catatan: Jaringan perusahaan grup operator kereta api terbesar di Jepang
+53. [Tier 3 - Opsional/Ekstra] お引き出し | Kana: おひきだし | Romaji: ohikidashi | Arti: penarikan uang tunai | Catatan: Menu opsi penarikan uang saldo di layar mesin ATM
+54. [Tier 3 - Opsional/Ekstra] お振り込み | Kana: おふりこみ | Romaji: ofurikomi | Arti: transfer uang (ke rekening lain) | Catatan: Mengirim uang dana ke rekening orang/pihak lain di bank
+55. [Tier 3 - Opsional/Ekstra] お振り替え | Kana: おふりかえ | Romaji: ofurikae | Arti: pemindahbukuan | Catatan: Transfer dana antar-rekening milik nasabah yang sama
+56. [Tier 3 - Opsional/Ekstra] お預け入れ | Kana: おあずけいれ | Romaji: oazukeire | Arti: setor tunai | Catatan: Menu opsi menyetor uang tunai masuk ke rekening tabungan bank
+57. [Tier 3 - Opsional/Ekstra] バンドン | Kana: バンドン | Romaji: bandon | Arti: Bandung | Catatan: Kota besar di Jawa Barat, Indonesia
+58. [Tier 3 - Opsional/Ekstra] フランケン | Kana: フランケン | Romaji: furanken | Arti: Franken | Catatan: Wilayah historis di negara Jerman
+59. [Tier 3 - Opsional/Ekstra] ベラクルス | Kana: ベラクルス | Romaji: berakurusu | Arti: Veracruz | Catatan: Kota pelabuhan bersejarah di Meksiko
+60. [Tier 3 - Opsional/Ekstra] 残高照会 | Kana: ざんだかしょうかい | Romaji: zandakashoukai | Arti: cek saldo rekening | Catatan: Menu melihat sisa saldo simpanan tabungan di mesin ATM
+61. [Tier 3 - Opsional/Ekstra] 雪祭り | Kana: ゆきまつり | Romaji: yukimatsuri | Arti: Festival Salju Sapporo | Catatan: Festival musim dingin terkenal di Sapporo Hokkaido dengan patung es raksasa
+62. [Tier 3 - Opsional/Ekstra] 大学前 | Kana: だいがくまえ | Romaji: daigakumae | Arti: halte fiksi
+63. [Tier 3 - Opsional/Ekstra] 通帳記入 | Kana: つうちょうきにゅう | Romaji: tsuuchoukinyuu | Arti: cetak buku tabungan | Catatan: Mencetak histori catatan mutasi transaksi pada buku rekening bank
+64. [Tier 3 - Opsional/Ekstra] 梅田 | Kana: うめだ | Romaji: umeda | Arti: Umeda | Catatan: Pusat distrik perbelanjaan dan transportasi stasiun megah di Osaka

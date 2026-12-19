@@ -1,0 +1,87 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 19: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 19) | Level: JLPT N5
+Total Pola Tata Bahasa: 4 pola
+
+--------------------------------------------------------------------
+POLA 1: た
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 19
+Level        : N5
+Rumus        : [Konjugasi identik dengan Bentuk て]
+Ringkasan    : Bentuk Lampau Kasual / Ta-Kei
+Tag Topik    : N5, Konjugasi, Lampau Kasual
+
+Penjelasan:
+Bentuk 'た' (Ta) adalah versi kasual (informal/biasa) dari bentuk lampau '-ました' (Mashita). Berfungsi untuk menyatakan suatu aksi/kejadian yang murni telah rampung terjadi di masa lalu.
+
+Contoh Kalimat (Reibun):
+  1. JP: 書きます -> 書いて -> 書いた
+     ID: Telah menulis (Gol 1)
+  2. JP: 急ぎます -> 急いで -> 急いだ
+     ID: Telah bergegas (Gol 1)
+  3. JP: 食べます -> 食べて -> 食べた
+     ID: Telah makan (Gol 2)
+  4. JP: 来ます -> 来て -> 来た
+     ID: Telah datang (Gol 3)
+
+--------------------------------------------------------------------
+POLA 2: 〜た ことが あります
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 19
+Level        : N5
+Rumus        : [Kata Kerja Bentuk た] ことが あります
+Ringkasan    : Pernah / Pengalaman
+Tag Topik    : N5, Pengalaman, Pernah
+
+Penjelasan:
+Pola kalimat elegan yang digunakan khusus untuk mendeklarasikan sebuah PENGALAMAN MASA LALU: bahwa seseorang 'Pernah' (memiliki track record) melakukan suatu tindakan, sekecil apapun probabilitasnya.
+
+Contoh Kalimat (Reibun):
+  1. JP: 馬に 乗った ことが あります。
+     ID: (Saya) PERNAH berkuda.
+  2. JP: 北海道へ 行った ことが ありますか。
+     ID: APAKAH (Anda) PERNAH pergi ke Hokkaido?
+  3. JP: ……はい、1度 あります。
+     ID: ……Ya, pernah satu kali.
+  4. JP: ……いいえ、1度も ありません。
+     ID: ……Tidak, BELUM PERNAH (sama sekali).
+
+--------------------------------------------------------------------
+POLA 3: 〜たり、〜たり します
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 19
+Level        : N5
+Rumus        : [Bentuk た] り、[Bentuk た] り、します / しました
+Ringkasan    : Melakukan X, Y, dsb
+Tag Topik    : N5, Aktivitas Acak, Penyebutan Contoh
+
+Penjelasan:
+Berbeda dengan 'て' yang wajib berurutan, pola '〜たり' dipakai untuk mencontohkan DUA ATAU LEBIH AKSI SECARA ACAK, yang sengaja diambil untuk mewakili sekumpulan aktivitas besar Anda tanpa memedulikan kronologi waktu.
+
+Contoh Kalimat (Reibun):
+  1. JP: 日曜日は テニスを したり、映画を 見たり します。
+     ID: Pada hari Minggu (rutinitas harian), (saya sering kali melakukan X lalu Y) BERMAIN TENIS, dan MENONTON FILM.
+  2. JP: 日曜日は テニスを したり、映画を 見たり しました。
+     ID: Pada hari Minggu (YANG LALU), (waktu itu saya sibuk) BERMAIN TENIS, dan MENONTON FILM.
+
+--------------------------------------------------------------------
+POLA 4: 〜に なります / 〜く なります
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 19
+Level        : N5
+Rumus        : [Benda / Sifat-na] に なります // [Sifat-i (buang い)] く なります
+Ringkasan    : Menjadi / Perubahan
+Tag Topik    : N5, Perubahan Kondisi, Transisi
+
+Penjelasan:
+Pola ini mengekspresikan 'Perubahan Kondisi' atau 'Transisi Fase' pada suatu objek, yang padanannya dalam bahasa Indonesia adalah kata 'Menjadi...'. Paling sering digunakan untuk menceritakan cuaca, umur, atau progres penyembuhan.
+
+Contoh Kalimat (Reibun):
+  1. JP: 寒く なります。
+     ID: MENJADI (semakin) dingin.
+  2. JP: 元気に なります。
+     ID: MENJADI (kembali) sehat.
+  3. JP: 25歳に なります。
+     ID: MENJADI (berusia) 25 tahun.

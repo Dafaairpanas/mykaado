@@ -1,0 +1,87 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 23: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 23) | Level: JLPT N5
+Total Pola Tata Bahasa: 4 pola
+
+--------------------------------------------------------------------
+POLA 1: 〜とき
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 23
+Level        : N5
+Rumus        : [Bentuk Biasa / Kata Benda] とき、[Kalimat Pokok/Utama]
+Ringkasan    : Ketika... / Saat... / Waktu...
+Tag Topik    : N5, Waktu, Konjungsi Temporal
+
+Penjelasan:
+Pola sakti yang berfungsi sebagai konjungsi temporal: menancapkan 'MOMEN / WAKTU' kapan sebuah keadaan, aksi, atau fenomena dari kalimat pokok di belakangnya terjadi.
+
+Contoh Kalimat (Reibun):
+  1. JP: 図書館で 本を 借りる とき、カードが 要ります。
+     ID: KETIKA (hendak) meminjam buku di perpustakaan, diperlukan kartu. (K.Kerja)
+  2. JP: 使い方が わからない とき、わたしに 聞いて ください。
+     ID: JIKA/SAAT tidak tahu cara pemakaiannya, tanyalah pada saya. (Bentuk Nai)
+  3. JP: 暇な とき、うちへ 遊びに 来ませんか。
+     ID: PADA WAKTU (status) luang, maukah main ke rumah? (Sifat-na)
+  4. JP: 妻が 病気の とき、会社を 休みます。
+     ID: JIKA/SAAT istri (statusnya) sakit, saya libur kerja. (Kata Benda)
+  5. JP: 子どもの とき、よく 川で 泳ぎました。
+     ID: WAKTU (masih menjadi) anak-anak, (aku) sering berenang di sungai. (Kata Benda)
+
+--------------------------------------------------------------------
+POLA 2: Beda Tipis: [Kamus] とき vs [Bentuk た] とき
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 23
+Level        : N5
+Rumus        : A) [Bentuk Kamus (Akan/Proses)] とき / B) [Bentuk た (Telah Selesai)] とき
+Ringkasan    : Dilema krusial Tenses
+Tag Topik    : N5, Tenses, Urutan Logis Kejadian
+
+Penjelasan:
+Dilema krusial Tenses. Jika Anda memakai Kata Kerja di barisan depan 'とき', pemilihan antara wujud 'Bentuk Kamus (Akan)' atau 'Bentuk Ta (Telah)' memengaruhi KRONOLOGI ALUR WAKTU eksekusi kalimat pokok secara drastis.
+
+Contoh Kalimat (Reibun):
+  1. JP: パリへ 行く とき、かばんを 買いました。
+     ID: WAKTU MAU PERGI (sebelum sampai) ke Paris, saya membeli tas.
+  2. JP: パリへ 行った とき、かばんを 買いました。
+     ID: WAKTU (SETELAH) PERGI/TIBA ke Paris, saya membeli tas.
+
+--------------------------------------------------------------------
+POLA 3: 〜と
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 23
+Level        : N5
+Rumus        : [Kata Kerja Bentuk Kamus] と、[Akibat Pasti]
+Ringkasan    : Kalau / Jika -> Hukum Pasti
+Tag Topik    : N5, Kondisional (Jika), Sebab Akibat Mutlak
+
+Penjelasan:
+Partikel 'と' yang dikaitkan pasak di belakang Kata Kerja (Bentuk Kamus) menyatakan hubungan SEBAB-AKIBAT ALAMIAH ATAU MEKANIS. Maknanya: "Jika X dipicu, maka Y PASTI tak terelakkan akan terjadi".
+
+Contoh Kalimat (Reibun):
+  1. JP: この ボタンを 押すと、お釣りが 出ます。
+     ID: KALAU menekan tombol ini, (pasti mekanis) uang kembalian keluar.
+  2. JP: これを開すと、音が 大きく なります。
+     ID: KALAU memutar ini, suara (pasti) membesar.
+  3. JP: 右へ 曲がると、郵便局が あります。
+     ID: KALAU (Anda) belok kanan, (jalanannya pasti berujung) ada kantor pos.
+
+--------------------------------------------------------------------
+POLA 4: Tempat を [Bergerak Melewati / Melintas]
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 23
+Level        : N5
+Rumus        : [Area / Medan Lintasan] を [Kata Kerja Pergerakan]
+Ringkasan    : Partikel 'を' bukan cuma memakan korban objek pasif p...
+Tag Topik    : N5, Partikel Penanda Area, Medan Pergerakan
+
+Penjelasan:
+Partikel 'を' bukan cuma memakan korban objek pasif penderita, tapi juga 'Medan'. Jika dipasangkan dengan kata kerja pergerakan melintas (Berjalan santai / Menyeberang / Berbelok), 'を' menyoroti MEDAN ATAU AREA FISIK yang sedang dilindas/dilalui.
+
+Contoh Kalimat (Reibun):
+  1. JP: 公園を 散歩します。
+     ID: Berjalan-jalan (santai melintasi areal) taman.
+  2. JP: 道を 渡ります。
+     ID: Menyeberangi jalan.
+  3. JP: 交差点を 右へ 曲がります。
+     ID: Di perempatan (menjadikannya tumpuan poros) berbelok ke kanan.

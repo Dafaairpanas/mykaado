@@ -1,0 +1,87 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 03: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 03) | Level: JLPT N5
+Total Kosakata: 68 kata
+- Tier 1 (Wajib): 49 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 19 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (49 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～をください | Kana: ～をください | Romaji: ~wokudasai | Arti: tolong berikan ～ | Catatan: Dipakai saat memesan barang di toko atau restoran (cth: これをください)
+2. [Tier 1 - Wajib] ～円 | Kana: ～えん | Romaji: ~en | Arti: ... yen | Catatan: Satuan mata uang resmi negara Jepang
+3. [Tier 1 - Wajib] ～階 | Kana: ～かい / ～がい | Romaji: ~kai | Arti: lantai ... | Catatan: Satuan hitung tingkat gedung (lantai 3 = さんがい)
+4. [Tier 1 - Wajib] あそこ | Kana: あそこ | Romaji: asoko | Arti: di sana (jauh) | Catatan: Kata tunjuk tempat jauh dari pembicara dan lawan bicara
+5. [Tier 1 - Wajib] あちら | Kana: あちら | Romaji: achira | Arti: sebelah sana / arah sana | Catatan: Bentuk sopan dari あそこ,  bisa juga penunjuk arah atau orang
+6. [Tier 1 - Wajib] いくら | Kana: いくら | Romaji: ikura | Arti: berapa harganya? | Catatan: Menanyakan nominal harga barang atau tarif jasa
+7. [Tier 1 - Wajib] イタリア | Kana: イタリア | Romaji: itaria | Arti: Italia | Catatan: Negara di kawasan Eropa Selatan
+8. [Tier 1 - Wajib] いらっしゃいませ | Kana: いらっしゃいませ | Romaji: irasshaimase | Arti: selamat datang | Catatan: Salam sambutan pelayan toko atau restoran kepada pelanggan
+9. [Tier 1 - Wajib] エスカレーター | Kana: エスカレーター | Romaji: esukareetaa | Arti: eskalator | Catatan: Tangga berjalan mekanik otomatis naik-turun
+10. [Tier 1 - Wajib] エレベーター | Kana: エレベーター | Romaji: erebeetaa | Arti: lift / elevator | Catatan: Kotak angkut vertikal antarlantai gedung
+11. [Tier 1 - Wajib] お国 | Kana: おくに | Romaji: okuni | Arti: negara asal Anda (sopan) | Catatan: Bentuk sopan untuk menanyakan kewarganegaraan atau daerah asal lawan bicara
+12. [Tier 1 - Wajib] お手洗い | Kana: おてあらい | Romaji: otearai | Arti: kamar kecil / toilet | Catatan: Ragam sopan dan halus dari トイレ
+13. [Tier 1 - Wajib] ここ | Kana: ここ | Romaji: koko | Arti: di sini | Catatan: Kata tunjuk tempat yang berada dekat dengan pembicara
+14. [Tier 1 - Wajib] こちら | Kana: こちら | Romaji: kochira | Arti: sebelah sini / pihak kami | Catatan: Bentuk sopan dari ここ,  juga dipakai merujuk orang atau arah
+15. [Tier 1 - Wajib] じゃ | Kana: じゃ | Romaji: ja | Arti: kalau begitu... | Catatan: Singkatan lisan santai dari では saat menyimpulkan pilihan belanja
+16. [Tier 1 - Wajib] ジャカルタ | Kana: ジャカルタ | Romaji: jakaruta | Arti: Jakarta | Catatan: Ibu kota negara Indonesia
+17. [Tier 1 - Wajib] スイス | Kana: スイス | Romaji: suisu | Arti: Swiss | Catatan: Negara di kawasan Eropa Tengah (Switzerland)
+18. [Tier 1 - Wajib] すみません | Kana: すみません | Romaji: sumimasen | Arti: permisi / maaf / terima kasih | Catatan: Sapaan untuk memanggil orang, minta maaf, atau ungkapan terima kasih
+19. [Tier 1 - Wajib] そこ | Kana: そこ | Romaji: soko | Arti: di situ | Catatan: Kata tunjuk tempat yang berada dekat dengan lawan bicara
+20. [Tier 1 - Wajib] そちら | Kana: そちら | Romaji: sochira | Arti: sebelah situ / pihak Anda | Catatan: Bentuk sopan dari そこ,  juga dipakai merujuk lawan bicara atau arah
+21. [Tier 1 - Wajib] トイレ | Kana: トイレ | Romaji: toire | Arti: toilet / WC | Catatan: Ragam umum sehari-hari dari お手洗い
+22. [Tier 1 - Wajib] どうも | Kana: どうも | Romaji: doumo | Arti: terima kasih / halo | Catatan: Kata sapaan santai serbaguna (terima kasih, salam, atau maaf)
+23. [Tier 1 - Wajib] どこ | Kana: どこ | Romaji: doko | Arti: di mana? | Catatan: Kata tanya posisi atau tempat secara umum
+24. [Tier 1 - Wajib] どちら | Kana: どちら | Romaji: dochira | Arti: di mana / sebelah mana? | Catatan: Bentuk sopan dari どこ,  juga digunakan untuk memilih 1 dari 2 pilihan
+25. [Tier 1 - Wajib] ネクタイ | Kana: ネクタイ | Romaji: nekutai | Arti: dasi | Catatan: Aksesoris pakaian leher kemeja (necktie)
+26. [Tier 1 - Wajib] バンコク | Kana: バンコク | Romaji: bankoku | Arti: Bangkok | Catatan: Ibu kota negara Thailand
+27. [Tier 1 - Wajib] フランス | Kana: フランス | Romaji: furansu | Arti: Prancis | Catatan: Negara di kawasan Eropa Barat
+28. [Tier 1 - Wajib] ベルリン | Kana: ベルリン | Romaji: berurin | Arti: Berlin | Catatan: Ibu kota negara Jerman
+29. [Tier 1 - Wajib] ロビー | Kana: ロビー | Romaji: robii | Arti: lobi / ruang tunggu | Catatan: Ruang tunggu hotel, kantor, atau gedung umum
+30. [Tier 1 - Wajib] ワイン | Kana: ワイン | Romaji: wain | Arti: minuman anggur / wine | Catatan: Minuman beralkohol dari hasil fermentasi buah anggur
+31. [Tier 1 - Wajib] 何階 | Kana: なんがい | Romaji: nangai | Arti: lantai berapa? | Catatan: Menanyakan posisi lantai dalam gedung bertingkat (dibaca nangai)
+32. [Tier 1 - Wajib] 家 | Kana: うち | Romaji: uchi | Arti: rumah / tempat tinggal | Catatan: Merujuk ke kediaman pribadi atau keluarga sendiri
+33. [Tier 1 - Wajib] 会議室 | Kana: かいぎしつ | Romaji: kaigishitsu | Arti: ruang rapat | Catatan: Ruangan khusus untuk pertemuan atau konferensi
+34. [Tier 1 - Wajib] 会社 | Kana: かいしゃ | Romaji: kaisha | Arti: perusahaan / kantor | Catatan: Lembaga badan usaha tempat bekerja
+35. [Tier 1 - Wajib] 階段 | Kana: かいだん | Romaji: kaidan | Arti: tangga | Catatan: Undak-undakan tangga manual (bukan eskalator berjalan)
+36. [Tier 1 - Wajib] 教室 | Kana: きょうしつ | Romaji: kyoushitsu | Arti: ruang kelas | Catatan: Ruangan tempat kegiatan belajar mengajar berlangsung
+37. [Tier 1 - Wajib] 靴 | Kana: くつ | Romaji: kutsu | Arti: sepatu / alas kaki | Catatan: Alas kaki penutup tapak dan punggung kaki
+38. [Tier 1 - Wajib] 見せてください | Kana: みせてください | Romaji: misetekudasai | Arti: tolong perlihatkan | Catatan: Permintaan sopan ingin melihat barang sebelum membeli (cth: これを~)
+39. [Tier 1 - Wajib] 事務所 | Kana: じむしょ | Romaji: jimusho | Arti: kantor / ruang tata usaha | Catatan: Ruang administrasi kerja staf kantor atau lembaga sekolah
+40. [Tier 1 - Wajib] 自動販売機 | Kana: じどうはんばいき | Romaji: jidouhanbaiki | Arti: mesin jual otomatis | Catatan: Mesin penjual minuman/makanan ringan otomatis (vending machine)
+41. [Tier 1 - Wajib] 受付 | Kana: うけつけ | Romaji: uketsuke | Arti: meja informasi / resepsionis | Catatan: Area meja pendaftaran tamu di lobi gedung atau kantor
+42. [Tier 1 - Wajib] 食堂 | Kana: しょくどう | Romaji: shokudou | Arti: kantin / ruang makan | Catatan: Tempat makan bersama di kantor/sekolah (atau rumah makan umum sederhana)
+43. [Tier 1 - Wajib] 千 | Kana: せん | Romaji: sen | Arti: seribu | Catatan: Nominal angka 1.000 (cth: 3.000 = さんぜん)
+44. [Tier 1 - Wajib] 地下 | Kana: ちか | Romaji: chika | Arti: bawah tanah / basement | Catatan: Area lantai di bawah permukaan tanah (disingkat B1, B2)
+45. [Tier 1 - Wajib] 電話 | Kana: でんわ | Romaji: denwa | Arti: telepon | Catatan: Perangkat telepon atau panggilan komunikasi suara
+46. [Tier 1 - Wajib] 売り場 | Kana: うりば | Romaji: uriba | Arti: bagian penjualan / konter toko | Catatan: Area penjualan jenis barang tertentu di department store
+47. [Tier 1 - Wajib] 百 | Kana: ひゃく | Romaji: hyaku | Arti: seratus | Catatan: Nominal angka 100 (cth: 300 = さんびゃく, 600 = ろっぴゃく)
+48. [Tier 1 - Wajib] 部屋 | Kana: へや | Romaji: heya | Arti: kamar / ruangan | Catatan: Ruangan tempat tinggal di rumah atau asrama
+49. [Tier 1 - Wajib] 万 | Kana: まん | Romaji: man | Arti: sepuluh ribu | Catatan: Satuan nominal 10.000 (cth: 1万 = 10.000, 10万 = 100.000)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (19 Kata)
+--------------------------------------------------------------------
+50. [Tier 2 - Opsional/Referensi] アクセサリー | Kana: アクセサリー | Romaji: akusesarii | Arti: aksesoris / perhiasan | Catatan: Perhiasan pelengkap busana (kalung, cincin, gelang, bros)
+51. [Tier 2 - Opsional/Referensi] おもちゃ | Kana: おもちゃ | Romaji: omocha | Arti: mainan | Catatan: Alat bermain untuk anak-anak (kanji: 玩具)
+52. [Tier 2 - Opsional/Referensi] スポーツ用品 | Kana: スポーツようひん | Romaji: supootsuyouhin | Arti: alat-alat olahraga | Catatan: Perlengkapan dan kostum untuk aktivitas olahraga
+53. [Tier 2 - Opsional/Referensi] レストラン | Kana: レストラン | Romaji: resutoran | Arti: restoran | Catatan: Rumah makan modern bergaya barat
+54. [Tier 2 - Opsional/Referensi] 屋上 | Kana: おくじょう | Romaji: okujou | Arti: atap gedung / rooftop | Catatan: Area lantai paling atas gedung yang terbuka
+55. [Tier 2 - Opsional/Referensi] 化粧品 | Kana: けしょうひん | Romaji: keshouhin | Arti: kosmetik | Catatan: Produk perawatan dan tata rias kecantikan
+56. [Tier 2 - Opsional/Referensi] 家具 | Kana: かぐ | Romaji: kagu | Arti: furnitur / mebel | Catatan: Perabotan rumah tangga (meja, lemari pakaian, sofa)
+57. [Tier 2 - Opsional/Referensi] 眼鏡 | Kana: めがね | Romaji: megane | Arti: kacamata | Catatan: Alat bantu penglihatan mata (sering ditulis メガネ)
+58. [Tier 2 - Opsional/Referensi] 催し物会場 | Kana: もよおしものかいじょう | Romaji: moyooshimonokaijou | Arti: area pameran / aula acara | Catatan: Area acara atau pameran promosi khusus di mall/pusat belanja
+59. [Tier 2 - Opsional/Referensi] 子供の服 | Kana: こどものふく | Romaji: kodomonofuku | Arti: pakaian anak | Catatan: Busana khusus untuk anak-anak (sering disingkat 子供服)
+60. [Tier 2 - Opsional/Referensi] 食器 | Kana: しょっき | Romaji: shokki | Arti: peralatan makan | Catatan: Wadah piring, mangkuk, gelas, sendok, dan garpu
+61. [Tier 2 - Opsional/Referensi] 食品 | Kana: しょくひん | Romaji: shokuhin | Arti: bahan makanan / produk pangan | Catatan: Komoditas produk konsumsi pangan di supermarket
+62. [Tier 2 - Opsional/Referensi] 紳士服 | Kana: しんしふく | Romaji: shinshifuku | Arti: pakaian pria | Catatan: Busana formal atau pakaian khusus untuk pria dewasa
+63. [Tier 2 - Opsional/Referensi] 駐車場 | Kana: ちゅうしゃじょう | Romaji: chuushajou | Arti: tempat parkir | Catatan: Lahan area memarkir mobil atau sepeda motor
+64. [Tier 2 - Opsional/Referensi] 電化製品 | Kana: でんかせいひん | Romaji: denkaseihin | Arti: alat elektronik rumah tangga | Catatan: Peralatan listrik rumah (kulkas, mesin cuci, televisi, AC)
+65. [Tier 2 - Opsional/Referensi] 婦人服 | Kana: ふじんふく | Romaji: fujinfuku | Arti: pakaian wanita | Catatan: Busana formal atau pakaian khusus wanita dewasa
+66. [Tier 2 - Opsional/Referensi] 文房具 | Kana: ぶんぼうぐ | Romaji: bunbougu | Arti: alat tulis kantor | Catatan: Peralatan tulis dan perlengkapan administrasi kertas kantor
+67. [Tier 2 - Opsional/Referensi] 遊園地 | Kana: ゆうえんち | Romaji: yuuenchi | Arti: taman hiburan / taman rekreasi | Catatan: Taman wisata keluarga dengan aneka wahana bermain
+68. [Tier 2 - Opsional/Referensi] 旅行用品 | Kana: りょこうようひん | Romaji: ryokouyouhin | Arti: perlengkapan bepergian | Catatan: Koper dan aneka perlengkapan barang saat liburan/traveling

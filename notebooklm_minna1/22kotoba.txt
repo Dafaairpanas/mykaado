@@ -1,0 +1,80 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 22: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 22) | Level: JLPT N5
+Total Kosakata: 57 kata
+- Tier 1 (Wajib): 30 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 22 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 5 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (30 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ［お］弁当 | Kana: ［お］べんとう | Romaji: [o]bentou | Arti: bekal makanan (bento) | Catatan: Kotak bekal nasi dan aneka lauk pauk siap santap khas Jepang
+2. [Tier 1 - Wajib] 掛けます | Kana: かけます [めがねを〜] | Romaji: kakemasu [meganewo~] | Arti: memakai [kaca mata]
+3. [Tier 1 - Wajib] えーと | Kana: えーと | Romaji: eeto | Arti: hmm... / sebentar ya... | Catatan: Ungkapan jeda saat sedang berpikir mengingat sesuatu
+4. [Tier 1 - Wajib] おめでとう［ございます］ | Kana: おめでとう［ございます］ | Romaji: omedetou [gozaimasu]. | Arti: selamat ya! | Catatan: Ucapan selamat atas hari ulang tahun, pernikahan, atau kelulusan
+5. [Tier 1 - Wajib] お探しですか | Kana: おさがしですか | Romaji: osagashidesuka. | Arti: sedang mencari apa? | Catatan: Pertanyaan ramah pelayan toko menawarkan bantuan kepada calon pembeli
+6. [Tier 1 - Wajib] かぶります | Kana: かぶります | Romaji: kaburimasu | Arti: memakai (topi)
+7. [Tier 1 - Wajib] ケーキ | Kana: ケーキ | Romaji: keeki | Arti: kue bolu / cake | Catatan: Kudapan manis tart ulang tahun atau kue barat
+8. [Tier 1 - Wajib] コート | Kana: コート | Romaji: kooto | Arti: mantel / jas luaran tebal | Catatan: Pakaian luaran panjang penghangat tubuh musim dingin (overcoat)
+9. [Tier 1 - Wajib] こちら | Kana: こちら | Romaji: kochira | Arti: orang ini / pihak ini | Catatan: Bentuk sopan mengenalkan seseorang (atau menunjuk arah/benda dekat)
+10. [Tier 1 - Wajib] します | Kana: します [ネクタイを〜] | Romaji: shimasu [nekutaiwo~] | Arti: memakai [dasi]
+11. [Tier 1 - Wajib] スーツ | Kana: スーツ | Romaji: suutsu | Arti: setelan jas formal | Catatan: Pakaian resmi setelan jas dan celana panjang pria/wanita
+12. [Tier 1 - Wajib] セーター | Kana: セーター | Romaji: seetaa | Arti: baju hangat rajut / sweater | Catatan: Pakaian rajutan wol penghangat tubuh di musim dingin
+13. [Tier 1 - Wajib] ダイニングキッチン | Kana: ダイニングキッチン | Romaji: dainingukitchin | Arti: dapur menyatu ruang makan | Catatan: Denah apartemen dapur merangkap ruang makan meja (disingkat DK)
+14. [Tier 1 - Wajib] では | Kana: では | Romaji: deha | Arti: kalau begitu... | Catatan: Ragam formal saat mengawali kesimpulan atau pamit beranjak (santai: じゃ)
+15. [Tier 1 - Wajib] はきます | Kana: はきます | Romaji: hakimasu | Arti: memakai (sepatu, celana)
+16. [Tier 1 - Wajib] パリ | Kana: パリ | Romaji: pari | Arti: Paris | Catatan: Ibu kota negara Prancis
+17. [Tier 1 - Wajib] ユーモア | Kana: ユーモア | Romaji: yuumoa | Arti: rasa humor | Catatan: Kemampuan bercanda jenaka menghibur orang lain (humor)
+18. [Tier 1 - Wajib] よく | Kana: よく | Romaji: yoku | Arti: sering / kerap kali | Catatan: Frekuensi kebiasaan yang sering dilakukan (cth: よく映画を見ます)
+19. [Tier 1 - Wajib] ロボット | Kana: ロボット | Romaji: robotto | Arti: robot | Catatan: Mesin mekanik otomatis cerdas buatan manusia
+20. [Tier 1 - Wajib] 私たち | Kana: わたしたち | Romaji: watashitachi | Arti: kami / kita | Catatan: Kata ganti orang pertama jamak
+21. [Tier 1 - Wajib] 押し入れ | Kana: おしいれ | Romaji: oshiire | Arti: lemari dinding geser Jepang | Catatan: Lemari dinding khas kamar tatami berpintu geser untuk menyimpan kasur futon
+22. [Tier 1 - Wajib] 家賃 | Kana: やちん | Romaji: yachin | Arti: uang sewa rumah / kontrakan | Catatan: Biaya sewa bulanan tempat tinggal atau apartemen
+23. [Tier 1 - Wajib] 眼鏡 | Kana: めがね | Romaji: megane | Arti: kacamata | Catatan: Alat bantu penglihatan lensa di depan mata
+24. [Tier 1 - Wajib] 生まれます | Kana: うまれます | Romaji: umaremasu | Arti: lahir ke dunia | Catatan: Bayi lahir dari rahim ibu (intransitif: cth: 日本で生まれた)
+25. [Tier 1 - Wajib] 着ます | Kana: きます | Romaji: kimasu | Arti: memakai (kemeja)
+26. [Tier 1 - Wajib] 都合 | Kana: つごう | Romaji: tsugou | Arti: kesempatan / kondisi jadwal | Catatan: Kecocokan jadwal waktu pribadi (都合がいい = ada waktu luang,  都合が悪い = sibuk/berhalangan)
+27. [Tier 1 - Wajib] 布団 | Kana: ふとん | Romaji: futon | Arti: kasur lantai dan selimut kapas Jepang | Catatan: Alas tidur kasur kapas tradisional Jepang yang digelar di atas tatami
+28. [Tier 1 - Wajib] 帽子 | Kana: ぼうし | Romaji: boushi | Arti: topi | Catatan: Penutup pelindung kepala dari panas terik
+29. [Tier 1 - Wajib] 万里の長城 | Kana: ばんりのちょうじょう | Romaji: banrinochoujou | Arti: Tembok Raksasa Tiongkok | Catatan: Benteng tembok pertahanan kuno terpanjang di dunia di Tiongkok
+30. [Tier 1 - Wajib] 和室 | Kana: わしつ | Romaji: washitsu | Arti: kamar bergaya tradisional Jepang | Catatan: Ruangan berlantaikan tikar tatami dan berpintu geser kertas fusuma
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (22 Kata)
+--------------------------------------------------------------------
+31. [Tier 2 - Opsional/Referensi] オーバーコート | Kana: オーバーコート | Romaji: (oobaa)kooto | Arti: mantel tebal luar | Catatan: Mantel musim dingin panjang penghalau angin dan salju
+32. [Tier 2 - Opsional/Referensi] 靴下 | Kana: くつした | Romaji: kutsushita | Arti: kaos kaki | Catatan: Kain rajut pelindung kaki di dalam sepatu
+33. [Tier 2 - Opsional/Referensi] ジーンズ | Kana: ジーンズ | Romaji: jiinzu | Arti: celana jin / denim | Catatan: Celana panjang kasual berbahan kain denim biru
+34. [Tier 2 - Opsional/Referensi] スーツ | Kana: スーツ | Romaji: suutsu | Arti: pakaian setelan
+35. [Tier 2 - Opsional/Referensi] スカート | Kana: スカート | Romaji: sukaato | Arti: rok bawahan | Catatan: Pakaian bawahan wanita melingkari pinggang ke bawah
+36. [Tier 2 - Opsional/Referensi] ストッキング | Kana: ストッキング | Romaji: sutokkingu | Arti: stoking | Catatan: Kaus kaki tipis nilon panjang merapatkan kaki wanita
+37. [Tier 2 - Opsional/Referensi] ズボン / パンツ | Kana: ズボン / パンツ | Romaji: zubon/pantsu | Arti: celana panjang | Catatan: Pakaian penutup kaki dari pinggang hingga mata kaki
+38. [Tier 2 - Opsional/Referensi] セーター | Kana: セーター | Romaji: seetaa | Arti: sweater, baju hangat
+39. [Tier 2 - Opsional/Referensi] 草履 | Kana: ぞうり | Romaji: zouri | Arti: sandal tradisional zori | Catatan: Alas kaki jepit tradisional Jepang berpasangan dengan kimono
+40. [Tier 2 - Opsional/Referensi] 足袋 | Kana: たび | Romaji: tabi | Arti: kaus kaki tradisional tabi | Catatan: Kaus kaki putih berbelah jempol untuk mengenakan sandal zori/geta
+41. [Tier 2 - Opsional/Referensi] ネクタイ | Kana: ネクタイ | Romaji: nekutai | Arti: dasi kemeja | Catatan: Aksesoris kain pengikat kerah kemeja pria
+42. [Tier 2 - Opsional/Referensi] ブーツ | Kana: ブーツ | Romaji: buutsu | Arti: sepatu bot | Catatan: Sepatu tinggi berpelindung hingga betis kaki
+43. [Tier 2 - Opsional/Referensi] ベルト | Kana: ベルト | Romaji: beruto | Arti: ikat pinggang / sabuk | Catatan: Tali kulit pengencang pinggang celana
+44. [Tier 2 - Opsional/Referensi] レインコート | Kana: レインコート | Romaji: reinkooto | Arti: jas hujan | Catatan: Mantel tahan air pelindung tubuh dari guyuran hujan
+45. [Tier 2 - Opsional/Referensi] ワイシャツ | Kana: ワイシャツ | Romaji: waishatsu | Arti: kemeja putih / kemeja kerja | Catatan: Kemeja lengan panjang berkerah pakaian resmi kantor (white shirt)
+46. [Tier 2 - Opsional/Referensi] ワンピース | Kana: ワンピース | Romaji: wanpiisu | Arti: gaun terusan (one-piece) | Catatan: Gaun baju wanita satu potong terusan dari atas hingga rok
+47. [Tier 2 - Opsional/Referensi] 運動靴 | Kana: うんどうぐつ | Romaji: undougutsu | Arti: sepatu olahraga / kets | Catatan: Sepatu bertapak karet lentur untuk aktivitas lari atau senam
+48. [Tier 2 - Opsional/Referensi] 下着 | Kana: したぎ | Romaji: shitagi | Arti: pakaian dalam | Catatan: Pakaian dalam penutup tubuh intim di balik busana luar
+49. [Tier 2 - Opsional/Referensi] 手袋 | Kana: てぶくろ | Romaji: tebukuro | Arti: sarung tangan | Catatan: Sarung pelindung tangan dari hawa dingin musim salju
+50. [Tier 2 - Opsional/Referensi] 上着 | Kana: うわぎ | Romaji: uwagi | Arti: jas / jaket atasan | Catatan: Pakaian luaran penutup tubuh bagian atas
+51. [Tier 2 - Opsional/Referensi] 帯 | Kana: おび | Romaji: obi | Arti: sabuk obi | Catatan: Kain sabuk lebar panjang pengikat pakaian kimono tradisional Jepang
+52. [Tier 2 - Opsional/Referensi] 着物 | Kana: きもの | Romaji: kimono | Arti: kimono | Catatan: Busana tradisional jubah sutra khas kebudayaan Jepang
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (5 Kata)
+--------------------------------------------------------------------
+53. [Tier 3 - Opsional/Ekstra] パンティー | Kana: パンティー | Romaji: (panteii) | Arti: celana dalam wanita | Catatan: Pakaian dalam wanita penutup bagian pinggul (perbaikan baris kosong)
+54. [Tier 3 - Opsional/Ekstra] ハイヒール | Kana: ハイヒール | Romaji: haihiiru | Arti: sepatu hak tinggi | Catatan: Sepatu wanita bertumit tinggi runcing (high heels)
+55. [Tier 3 - Opsional/Ekstra] ブラウス | Kana: ブラウス | Romaji: burausu | Arti: blus wanita | Catatan: Kemeja baju atasan longgar feminin untuk wanita
+56. [Tier 3 - Opsional/Ekstra] マフラー | Kana: マフラー | Romaji: mafuraa | Arti: syal leher | Catatan: Kain rajut wol penghangat leher di musim dingin (muffler)
+57. [Tier 3 - Opsional/Ekstra] みんなの アンケート | Kana: みんなの アンケート | Romaji: minnano ankeeto | Arti: angket fiksi

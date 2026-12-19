@@ -1,0 +1,60 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 02: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 02) | Level: JLPT N5
+Total Kosakata: 45 kata
+- Tier 1 (Wajib): 45 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 0 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (45 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ［どうも］ありがとうございます | Kana: ［どうも］ありがとうございます | Romaji: [ doumo ]arigatougozaimasu | Arti: terima kasih ［banyak］ | Catatan: Ungkapan rasa terima kasih sopan (tambah どうも agar lebih intens/dalam)
+2. [Tier 1 - Wajib] ～語 | Kana: ～ご | Romaji: ~go | Arti: bahasa ～ | Catatan: Dilekatkan di belakang nama negara (cth: 日本語)
+3. [Tier 1 - Wajib] あ | Kana: あ | Romaji: a | Arti: oh / wah | Catatan: Seruan spontan saat menyadari atau teringat sesuatu
+4. [Tier 1 - Wajib] あの～ | Kana: あの～ | Romaji: ano~ | Arti: ... itu (jauh) | Catatan: Diikuti kata benda, letaknya jauh dari pembicara dan lawan bicara
+5. [Tier 1 - Wajib] あのう | Kana: あのう | Romaji: anou | Arti: anu / permisi... | Catatan: Ungkapan ragu-ragu saat hendak menyapa atau meminta sesuatu
+6. [Tier 1 - Wajib] あれ | Kana: あれ | Romaji: are | Arti: itu (jauh) | Catatan: Kata tunjuk benda yang jauh dari pembicara dan lawan bicara
+7. [Tier 1 - Wajib] えっ | Kana: えっ | Romaji: etsu | Arti: eh? | Catatan: Seruan kaget saat mendengar sesuatu di luar dugaan
+8. [Tier 1 - Wajib] お土産 | Kana: おみやげ | Romaji: omiyage | Arti: oleh-oleh / buah tangan | Catatan: Bingkisan khas dari bepergian atau kunjungan
+9. [Tier 1 - Wajib] カード | Kana: カード | Romaji: kaado | Arti: kartu | Catatan: Kartu kredit, kartu identitas, atau kartu nama
+10. [Tier 1 - Wajib] カメラ | Kana: カメラ | Romaji: kamera | Arti: kamera | Catatan: Alat potret foto atau perekam video
+11. [Tier 1 - Wajib] コーヒー | Kana: コーヒー | Romaji: koohii | Arti: kopi | Catatan: Minuman kopi (cth: ホットコーヒー = kopi panas)
+12. [Tier 1 - Wajib] こちらこそよろしく［お願いします］ | Kana: こちらこそよろしく［おねがいします］ | Romaji: kochirakosoyoroshikuonegaishimasu | Arti: sama-sama senang berkenalan | Catatan: Balasan sopan saat lawan bicara mengucapkan どうぞよろしく
+13. [Tier 1 - Wajib] この～ | Kana: この～ | Romaji: kono~ | Arti: ... ini | Catatan: Diikuti kata benda, letaknya dekat dengan pembicara
+14. [Tier 1 - Wajib] これ | Kana: これ | Romaji: kore | Arti: ini | Catatan: Kata tunjuk benda yang berada dekat dengan pembicara
+15. [Tier 1 - Wajib] これからお世話になります | Kana: これからおせわになります | Romaji: korekaraosewaninarimasu | Arti: mohon bimbingan/bantuannya mulai sekarang | Catatan: Salam perkenalan saat baru pindah rumah atau mulai bekerja
+16. [Tier 1 - Wajib] コンピューター | Kana: コンピューター | Romaji: konpyuutaa | Arti: komputer / PC | Catatan: Perangkat komputer (sering disingkat パソコン)
+17. [Tier 1 - Wajib] シャープペンシル | Kana: シャープペンシル | Romaji: shaapupenshiru | Arti: pensil mekanik | Catatan: Pensil isi ulang (sering disingkat シャーペン)
+18. [Tier 1 - Wajib] そう | Kana: そう | Romaji: sou | Arti: begitu | Catatan: Menyatakan kesepakatan atau pembenaran pernyataan
+19. [Tier 1 - Wajib] そうですか | Kana: そうですか | Romaji: soudesuka | Arti: oh begitu ya / benarkah? | Catatan: Intonasi turun = paham/mengerti,  intonasi naik = meragukan/bertanya
+20. [Tier 1 - Wajib] その～ | Kana: その～ | Romaji: sono~ | Arti: ... itu (dekat lawan bicara) | Catatan: Diikuti kata benda, letaknya dekat dengan lawan bicara
+21. [Tier 1 - Wajib] それ | Kana: それ | Romaji: sore | Arti: itu (dekat lawan bicara) | Catatan: Kata tunjuk benda yang berada dekat dengan lawan bicara
+22. [Tier 1 - Wajib] チョコレート | Kana: チョコレート | Romaji: chokoreeto | Arti: cokelat | Catatan: Kudapan manis dari olahan biji kakao
+23. [Tier 1 - Wajib] テレビ | Kana: テレビ | Romaji: terebi | Arti: televisi | Catatan: Perangkat televisi atau siaran TV
+24. [Tier 1 - Wajib] どうぞ | Kana: どうぞ | Romaji: douzo | Arti: silakan | Catatan: Kata santun untuk menawarkan barang atau mempersilakan
+25. [Tier 1 - Wajib] ノート | Kana: ノート | Romaji: nooto | Arti: buku catatan / buku tulis | Catatan: Buku tulis catatan (beda dgn ノートパソコン / laptop)
+26. [Tier 1 - Wajib] ボールペン | Kana: ボールペン | Romaji: boorupen | Arti: pulpen / bolpoin | Catatan: Pena bertinta bola (ballpoint pen)
+27. [Tier 1 - Wajib] ラジオ | Kana: ラジオ | Romaji: rajio | Arti: radio | Catatan: Perangkat penerima siaran audio radio
+28. [Tier 1 - Wajib] 椅子 | Kana: いす | Romaji: isu | Arti: kursi | Catatan: Tempat duduk berkaki (sering juga ditulis hiragana: いす)
+29. [Tier 1 - Wajib] 違います | Kana: ちがいます | Romaji: chigaimasu | Arti: bukan / salah / berbeda | Catatan: Menyatakan sanggahan atau ketidakcocokan fakta
+30. [Tier 1 - Wajib] 英語 | Kana: えいご | Romaji: eigo | Arti: bahasa Inggris | Catatan: Bahasa nasional Inggris / bahasa internasional
+31. [Tier 1 - Wajib] 鉛筆 | Kana: えんぴつ | Romaji: enpitsu | Arti: pensil | Catatan: Alat tulis berbahan grafit karbon kayu
+32. [Tier 1 - Wajib] 何 | Kana: なん / なに | Romaji: nan | Arti: apa | Catatan: Dibaca なん sebelum d/t/n atau satuan hitung,  dibaca なに sebelum partikel o/ga
+33. [Tier 1 - Wajib] 鞄 | Kana: かばん | Romaji: kaban | Arti: tas | Catatan: Tempat membawa barang (sering ditulis hiragana atau katakana)
+34. [Tier 1 - Wajib] 机 | Kana: つくえ | Romaji: tsukue | Arti: meja / meja tulis | Catatan: Meja belajar atau meja kantor untuk bekerja
+35. [Tier 1 - Wajib] 鍵 | Kana: かぎ | Romaji: kagi | Arti: kunci | Catatan: Kunci pintu, kunci gembok, atau kunci kendaraan
+36. [Tier 1 - Wajib] 雑誌 | Kana: ざっし | Romaji: zasshi | Arti: majalah | Catatan: Penerbitan berkala berisi artikel dan foto
+37. [Tier 1 - Wajib] 傘 | Kana: かさ | Romaji: kasa | Arti: payung | Catatan: Pelindung dari guyuran hujan atau terik matahari
+38. [Tier 1 - Wajib] 時計 | Kana: とけい | Romaji: tokei | Arti: jam / arloji | Catatan: Penunjuk waktu (jam dinding, jam meja, atau jam tangan)
+39. [Tier 1 - Wajib] 辞書 | Kana: じしょ | Romaji: jisho | Arti: kamus | Catatan: Buku referensi makna kata (sinonim ragam lama: 字引 / じびき)
+40. [Tier 1 - Wajib] 車 | Kana: くるま | Romaji: kuruma | Arti: mobil / kendaraan | Catatan: Mobil roda empat (bisa juga kendaraan beroda umum)
+41. [Tier 1 - Wajib] 手帳 | Kana: てちょう | Romaji: techou | Arti: buku agenda / buku saku | Catatan: Buku catatan kecil pribadi untuk jadwal harian
+42. [Tier 1 - Wajib] 新聞 | Kana: しんぶん | Romaji: shinbun | Arti: koran / surat kabar | Catatan: Terbitan berita cetak harian (dibaca shinbun)
+43. [Tier 1 - Wajib] 日本語 | Kana: にほんご | Romaji: nihongo | Arti: bahasa Jepang | Catatan: Bahasa resmi yang dituturkan di Jepang
+44. [Tier 1 - Wajib] 本 | Kana: ほん | Romaji: hon | Arti: buku | Catatan: Buku bacaan atau jilidan naskah bertulis
+45. [Tier 1 - Wajib] 名刺 | Kana: めいし | Romaji: meishi | Arti: kartu nama | Catatan: Kartu identitas bisnis saat bertukar sapa formal di Jepang

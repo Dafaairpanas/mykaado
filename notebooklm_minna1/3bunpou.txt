@@ -1,0 +1,99 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 03: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 03) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: Tempat & Arah
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 03
+Level        : N5
+Rumus        : ここ / そこ / あそこ は [Tempat] です
+Ringkasan    : ここ / こちら dll.
+Tag Topik    : N5, Kata Tunjuk, Tempat
+
+Penjelasan:
+'ここ' (di sini), 'そこ' (di situ), dan 'あそこ' (di sana) digunakan untuk menunjuk sebuah titik tempat. Sedangkan 'こちら' (sebelah sini), 'そちら' (sebelah situ), dan 'あちら' (sebelah sana) pada dasarnya digunakan untuk menunjuk arah (kiri/kanan/dsb).
+
+Contoh Kalimat (Reibun):
+  1. JP: お手洗いは あそこです。
+     ID: Kamar kecil di sana.
+  2. JP: エレベーターは どちらですか。
+     ID: Lift di sebelah mana?
+  3. JP: ……あちらです。
+     ID: ……Di sebelah sana.
+
+--------------------------------------------------------------------
+POLA 2: A は Tempat です
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 03
+Level        : N5
+Rumus        : [Benda/Orang] は [Tempat] です
+Ringkasan    : Lokasi Keberadaan
+Tag Topik    : N5, Keberadaan, Lokasi
+
+Penjelasan:
+Pola kalimat ini secara khusus digunakan untuk menginformasikan lokasi keberadaan suatu benda, sebuah fasilitas (ruangan), atau seseorang pada saat itu.
+
+Contoh Kalimat (Reibun):
+  1. JP: 電話は 2階です。
+     ID: Telepon (berada) di lantai dua.
+  2. JP: 山田さんは 事務所です。
+     ID: Sdr. Yamada (berada) di kantor.
+
+--------------------------------------------------------------------
+POLA 3: どこ / どちら
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 03
+Level        : N5
+Rumus        : [Subjek] は どこ/どちら ですか
+Ringkasan    : Tanya Tempat
+Tag Topik    : N5, Kata Tanya, Tempat
+
+Penjelasan:
+'どこ' (Doko) adalah kata tanya standar untuk menanyakan tempat ("Di mana?"). Sedangkan 'どちら' (Dochira) adalah kata tanya untuk menanyakan arah ("Di sebelah mana?"). Sama halnya dengan kata tunjuk, 'どちら' terdengar jauh lebih sopan jika digunakan untuk bertanya tempat.
+
+Contoh Kalimat (Reibun):
+  1. JP: お手洗いは どこですか。
+     ID: Di mana kamar kecil?
+  2. JP: 学校は どこですか。
+     ID: Sekolah di mana?
+  3. JP: 会社は どちらですか。
+     ID: Perusahaan mana? (Berasal dari perusahaan apa?)
+
+--------------------------------------------------------------------
+POLA 4: どこの B
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 03
+Level        : N5
+Rumus        : [Negara/Perusahaan] の [Produk]
+Ringkasan    : Menanyakan Buatan / Asal Produk
+Tag Topik    : N5, Partikel, Asal Produk
+
+Penjelasan:
+Melengkapi fungsi partikel 'の', jika Kata Benda pertama (A) adalah nama negara atau perusahaan pembuat, dan Kata Benda kedua (B) adalah produk, maka itu berarti "produk B buatan/keluaran dari A".
+
+Contoh Kalimat (Reibun):
+  1. JP: これは どこの コンピューターですか。
+     ID: Ini komputer buatan mana?
+  2. JP: ……日本の コンピューターです。
+     ID: ……Komputer buatan Jepang.
+  3. JP: ……パワー電気の コンピューターです。
+     ID: ……Komputer (buatan) Power Elektronik.
+
+--------------------------------------------------------------------
+POLA 5: Awalan お
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 03
+Level        : N5
+Rumus        : お + [Kata tentang lawan bicara]
+Ringkasan    : Menghormati Lawan Bicara
+Tag Topik    : N5, Kesopanan, Honorifik
+
+Penjelasan:
+Sama dengan Bab 2, awalan 'お' (O) dibubuhkan di depan suatu kata. Bedanya, di sini penggunaannya dikhususkan pada hal-hal yang berkaitan dengan pribadi atau asal usul lawan bicara (ataupun orang ketiga yang dihormati).
+
+Contoh Kalimat (Reibun):
+  1. JP: お国は どちらですか。
+     ID: (Anda) berasal dari mana? / Negaranya (di) mana?

@@ -1,0 +1,114 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 06: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 06) | Level: JLPT N5
+Total Kosakata: 91 kata
+- Tier 1 (Wajib): 51 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 32 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 8 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (51 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] いいですね | Kana: いいですね | Romaji: iidesune | Arti: bagus ya / ide bagus | Catatan: Ungkapan menyetujui ajakan atau ide lawan bicara
+2. [Tier 1 - Wajib] いっしょに | Kana: いっしょに | Romaji: isshoni | Arti: bersama-sama | Catatan: Melakukan suatu kegiatan bersama orang lain (cth: 一緒に行きませんか)
+3. [Tier 1 - Wajib] いつも | Kana: いつも | Romaji: itsumo | Arti: selalu | Catatan: Frekuensi kegiatan yang selalu dilakukan rutin (100%)
+4. [Tier 1 - Wajib] ええ | Kana: ええ | Romaji: ee | Arti: ya / betul | Catatan: Jawaban afirmatif yang lebih santai dan akrab daripada はい
+5. [Tier 1 - Wajib] お酒 | Kana: おさけ | Romaji: osake | Arti: minuman keras / sake | Catatan: Minuman beralkohol (terutama minuman sake beras khas Jepang)
+6. [Tier 1 - Wajib] お茶 | Kana: おちゃ | Romaji: ocha | Arti: teh hijau / jamuan teh | Catatan: Teh hijau Jepang (sencha/matcha),  secara luas juga bermakna minum teh
+7. [Tier 1 - Wajib] ご飯 | Kana: ごはん | Romaji: gohan | Arti: nasi / makanan | Catatan: Bulir beras yang sudah ditanak matang,  juga berarti jam makan (朝ご飯, dll.)
+8. [Tier 1 - Wajib] サッカー | Kana: サッカー | Romaji: sakkaa | Arti: sepak bola | Catatan: Olahraga sepak bola (football / soccer)
+9. [Tier 1 - Wajib] します | Kana: します | Romaji: shimasu | Arti: melakukan / berbuat | Catatan: Kata kerja serbaguna mengerjakan aktivitas (cth: スポーツをする)
+10. [Tier 1 - Wajib] じゃ、また | Kana: じゃ、また | Romaji: ja,mata | Arti: sampai jumpa lagi | Catatan: Salam perpisahan santai kepada teman (sampai nanti / daah)
+11. [Tier 1 - Wajib] ジュース | Kana: ジュース | Romaji: juusu | Arti: jus / sari buah | Catatan: Minuman sari buah manis atau sari sayuran segar
+12. [Tier 1 - Wajib] それから | Kana: それから | Romaji: sorekara | Arti: setelah itu / lalu | Catatan: Kata sambung melanjutkan kegiatan atau menambah daftar barang
+13. [Tier 1 - Wajib] たばこ | Kana: たばこ | Romaji: tabako | Arti: rokok / tembakau | Catatan: Rokok olahan tembakau (cth: たばこを吸います = merokok)
+14. [Tier 1 - Wajib] ちょっと | Kana: ちょっと | Romaji: chotto | Arti: sebentar / sedikit | Catatan: Menyatakan kuantitas sedikit/waktu singkat, atau menolak ajakan secara halus
+15. [Tier 1 - Wajib] テニス | Kana: テニス | Romaji: tenisu | Arti: tenis | Catatan: Olahraga tenis lapangan beraket
+16. [Tier 1 - Wajib] パン | Kana: パン | Romaji: pan | Arti: roti | Catatan: Makanan pokok olahan tepung terigu panggang (berasal dari bhs Portugis pão)
+17. [Tier 1 - Wajib] ビール | Kana: ビール | Romaji: biiru | Arti: bir | Catatan: Minuman beralkohol fermentasi gandum dan hop
+18. [Tier 1 - Wajib] ビデオ | Kana: ビデオ | Romaji: bideo | Arti: rekaman video / kaset video | Catatan: Perangkat rekaman visual film atau kaset rekaman
+19. [Tier 1 - Wajib] メキシコ | Kana: メキシコ | Romaji: mekishiko | Arti: Meksiko | Catatan: Negara di Amerika Utara bagian selatan
+20. [Tier 1 - Wajib] レポート | Kana: レポート | Romaji: repooto | Arti: laporan / makalah tugas | Catatan: Karya tulis laporan tugas kampus atau riset kantor (report)
+21. [Tier 1 - Wajib] 飲みます | Kana: のみます | Romaji: nomimasu | Arti: minum | Catatan: Menelan minuman cair (cth: 水を飲む, 薬を飲む = minum obat)
+22. [Tier 1 - Wajib] 何 | Kana: なに | Romaji: nani | Arti: apa | Catatan: Kata tanya menanyakan benda (sebelum partikel o: 何を食べますか)
+23. [Tier 1 - Wajib] 果物 | Kana: くだもの | Romaji: kudamono | Arti: buah-buahan | Catatan: Buah segar hasil tanaman (apel, pisang, jeruk, dll.)
+24. [Tier 1 - Wajib] 花見 | Kana: はなみ | Romaji: hanami | Arti: hanami (melihat sakura) | Catatan: Tradisi berkumpul piknik menikmati bunga sakura mekar di musim semi
+25. [Tier 1 - Wajib] 会います | Kana: あいます | Romaji: aimasu | Arti: bertemu / berjumpa | Catatan: Bertemu dengan seseorang (orang yang ditemui menggunakan partikel に: 友達に会う)
+26. [Tier 1 - Wajib] 吸います | Kana: すいます | Romaji: suimasu | Arti: menghisap / merokok | Catatan: Menghisap udara/napas atau merokok tembakau (たばこを吸う)
+27. [Tier 1 - Wajib] 牛乳 | Kana: ぎゅうにゅう | Romaji: gyuunyuu | Arti: susu sapi murni | Catatan: Minuman susu segar perah dari sapi (sinonim: ミルク)
+28. [Tier 1 - Wajib] 魚 | Kana: さかな | Romaji: sakana | Arti: ikan | Catatan: Hewan perairan bersirip (bisa ikan laut maupun air tawar)
+29. [Tier 1 - Wajib] 見ます | Kana: みます | Romaji: mimasu | Arti: melihat / menonton | Catatan: Memandang dengan mata (nonton TV, melihat pemandangan)
+30. [Tier 1 - Wajib] 紅茶 | Kana: こうちゃ | Romaji: koucha | Arti: teh hitam / black tea | Catatan: Teh olahan fermentasi kemerahan gaya barat
+31. [Tier 1 - Wajib] 撮ります | Kana: とります | Romaji: torimasu | Arti: mengambil (foto) / memotret | Catatan: Khusus untuk mengambil gambar atau foto (写真をとる)
+32. [Tier 1 - Wajib] 時々 | Kana: ときどき | Romaji: tokidoki | Arti: kadang-kadang | Catatan: Frekuensi aktivitas sewaktu-waktu (sekitar 30-50%)
+33. [Tier 1 - Wajib] 写真 | Kana: しゃしん | Romaji: shashin | Arti: foto / potret | Catatan: Gambar hasil jepretan kamera fotografi
+34. [Tier 1 - Wajib] 取ります | Kana: とります | Romaji: torimasu | Arti: mengambil (umum) | Catatan: Mengambil barang dengan tangan secara umum
+35. [Tier 1 - Wajib] 手紙 | Kana: てがみ | Romaji: tegami | Arti: surat | Catatan: Kertas tulisan pesan yang dikirimkan kepada seseorang
+36. [Tier 1 - Wajib] 宿題 | Kana: しゅくだい | Romaji: shukudai | Arti: pekerjaan rumah (PR) | Catatan: Tugas sekolah yang dikerjakan murid di rumah
+37. [Tier 1 - Wajib] 書きます | Kana: かきます | Romaji: kakimasu | Arti: menulis / menggambar | Catatan: Menulis huruf naskah (atau melukis/menggambar denah)
+38. [Tier 1 - Wajib] 食べます | Kana: たべます | Romaji: tabemasu | Arti: makan | Catatan: Memasukkan makanan ke dalam mulut dan mengunyahnya
+39. [Tier 1 - Wajib] 水 | Kana: みず | Romaji: mizu | Arti: air dingin / air mineral | Catatan: Air putih biasa atau air dingin (kalau air panas = お湯 / oyu)
+40. [Tier 1 - Wajib] 昼ご飯 | Kana: ひるごはん | Romaji: hirugohan | Arti: makan siang | Catatan: Makanan yang disantap pada siang hari (ragam sopan: 昼食 / ちゅうしょく)
+41. [Tier 1 - Wajib] 朝ご飯 | Kana: あさごはん | Romaji: asagohan | Arti: makan pagi / sarapan | Catatan: Makanan santap awal di pagi hari (ragam sopan: 朝食 / ちょうしょく)
+42. [Tier 1 - Wajib] 庭 | Kana: にわ | Romaji: niwa | Arti: halaman / pekarangan rumah | Catatan: Area lahan luar sekitar rumah tinggal
+43. [Tier 1 - Wajib] 店 | Kana: みせ | Romaji: mise | Arti: toko / kedai | Catatan: Tempat berniaga menjual barang atau jasa (sopan: お店)
+44. [Tier 1 - Wajib] 読みます | Kana: よみます | Romaji: yomimasu | Arti: membaca | Catatan: Mengeja dan memahami tulisan buku atau teks bacaan
+45. [Tier 1 - Wajib] 肉 | Kana: にく | Romaji: niku | Arti: daging | Catatan: Bahan pangan hewani (sapi, ayam, babi, dll.)
+46. [Tier 1 - Wajib] 買います | Kana: かいます | Romaji: kaimasu | Arti: membeli | Catatan: Mendapatkan barang dengan membayar sejumlah uang
+47. [Tier 1 - Wajib] 晩ご飯 | Kana: ばんごはん | Romaji: bangohan | Arti: makan malam | Catatan: Santapan makan malam (ragam sopan: 夕食 / ゆうしょく)
+48. [Tier 1 - Wajib] 分かりました | Kana: わかりました | Romaji: wakarimashita | Arti: mengerti / baik / saya paham | Catatan: Ungkapan menyanggupi instruksi atau memahami informasi
+49. [Tier 1 - Wajib] 聞きます | Kana: ききます | Romaji: kikimasu | Arti: mendengar / bertanya | Catatan: Mendengarkan suara/musik,  juga bermakna bertanya (先生に聞く)
+50. [Tier 1 - Wajib] 野菜 | Kana: やさい | Romaji: yasai | Arti: sayur-sayuran | Catatan: Bahan pangan nabati segar (tomat, sawi, wortel, dll.)
+51. [Tier 1 - Wajib] 卵 | Kana: たまご | Romaji: tamago | Arti: telur | Catatan: Telur ayam atau unggas (sering juga ditulis kanji 玉子)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (32 Kata)
+--------------------------------------------------------------------
+52. [Tier 2 - Opsional/Referensi] いか | Kana: いか | Romaji: ika | Arti: cumi-cumi | Catatan: Hewan laut bertentakel kenyal (kanji: 烏賊)
+53. [Tier 2 - Opsional/Referensi] いちご | Kana: いちご | Romaji: ichigo | Arti: stroberi | Catatan: Buah beri merah berbintik manis-asam (kanji: 苺)
+54. [Tier 2 - Opsional/Referensi] えび | Kana: えび | Romaji: ebi | Arti: udang | Catatan: Hewan krustasea air berkulit keras (kanji: 蝦 / 海老)
+55. [Tier 2 - Opsional/Referensi] かき | Kana: かき | Romaji: kaki | Arti: buah kesemek | Catatan: Buah khas musim gugur Jepang berwarna oranye (kanji: 柿)
+56. [Tier 2 - Opsional/Referensi] かに | Kana: かに | Romaji: kani | Arti: kepiting | Catatan: Hewan bercapit keras bercangkang (kanji: 蟹)
+57. [Tier 2 - Opsional/Referensi] キャベツ | Kana: キャベツ | Romaji: kyabetsu | Arti: kol / kubis | Catatan: Sayuran daun bulat renyah untuk salad (cabbage)
+58. [Tier 2 - Opsional/Referensi] 牛肉 | Kana: ぎゅうにく | Romaji: gyuuniku | Arti: daging sapi | Catatan: Daging hewan ternak sapi konsumsi
+59. [Tier 2 - Opsional/Referensi] きゅうり | Kana: きゅうり | Romaji: kyuuri | Arti: timun / mentimun | Catatan: Sayuran buah lonjong hijau berair segar (kanji: 胡瓜)
+60. [Tier 2 - Opsional/Referensi] 米 | Kana: こめ | Romaji: kome | Arti: beras | Catatan: Bulir beras mentah (setelah dimasak jadi ご飯)
+61. [Tier 2 - Opsional/Referensi] じゃがいも | Kana: じゃがいも | Romaji: jagaimo | Arti: kentang | Catatan: Umbi kentang konsumsi olahan (kanji: 馬鈴薯)
+62. [Tier 2 - Opsional/Referensi] すいか | Kana: すいか | Romaji: suika | Arti: semangka | Catatan: Buah semangka berair merah khas musim panas (kanji: 西瓜)
+63. [Tier 2 - Opsional/Referensi] ソーセージ | Kana: ソーセージ | Romaji: sooseeji | Arti: sosis | Catatan: Olahan daging cincang selongsong (sausage)
+64. [Tier 2 - Opsional/Referensi] だいこん | Kana: だいこん | Romaji: daikon | Arti: lobak putih | Catatan: Lobak putih panjang khas Jepang untuk sup atau parutan (kanji: 大根)
+65. [Tier 2 - Opsional/Referensi] たこ | Kana: たこ | Romaji: tako | Arti: gurita | Catatan: Hewan laut berkepala bulat dan bertentakel delapan (kanji: 蛸)
+66. [Tier 2 - Opsional/Referensi] たまねぎ | Kana: たまねぎ | Romaji: tamanegi | Arti: bawang bombay | Catatan: Bawang bulat berlapis untuk masakan tumis (kanji: 玉ねぎ)
+67. [Tier 2 - Opsional/Referensi] トマト | Kana: トマト | Romaji: tomato | Arti: tomat | Catatan: Buah sayur merah segar berair (tomato)
+68. [Tier 2 - Opsional/Referensi] 鶏肉 | Kana: とりにく | Romaji: toriniku | Arti: daging ayam | Catatan: Daging unggas ayam konsumsi (sering juga ditulis 鳥肉)
+69. [Tier 2 - Opsional/Referensi] なし | Kana: なし | Romaji: nashi | Arti: buah pir | Catatan: Buah pir manis berair khas Asia/Jepang (kanji: 梨)
+70. [Tier 2 - Opsional/Referensi] なす | Kana: なす | Romaji: nasu | Arti: terong | Catatan: Sayuran terong berkulit ungu mengkilap (kanji: 茄子)
+71. [Tier 2 - Opsional/Referensi] にんじん | Kana: にんじん | Romaji: ninjin | Arti: wortel | Catatan: Sayuran umbi oranye kaya vitamin A (kanji: 人参)
+72. [Tier 2 - Opsional/Referensi] ねぎ | Kana: ねぎ | Romaji: negi | Arti: daun bawang | Catatan: Daun bawang aromatik untuk sup (kanji: 葱)
+73. [Tier 2 - Opsional/Referensi] 白菜 | Kana: はくさい | Romaji: hakusai | Arti: sawi putih | Catatan: Sayuran sawi putih berdaun besar untuk hotpot nabe
+74. [Tier 2 - Opsional/Referensi] バナナ | Kana: バナナ | Romaji: banana | Arti: pisang | Catatan: Buah pisang manis berkulit kuning (banana)
+75. [Tier 2 - Opsional/Referensi] ハム | Kana: ハム | Romaji: hamu | Arti: ham | Catatan: Olahan daging babi iris siap santap
+76. [Tier 2 - Opsional/Referensi] 豚肉 | Kana: ぶたにく | Romaji: butaniku | Arti: daging babi | Catatan: Daging hewan babi konsumsi
+77. [Tier 2 - Opsional/Referensi] ぶどう | Kana: ぶどう | Romaji: budou | Arti: buah anggur | Catatan: Buah anggur bergerombol manis (kanji: 葡萄)
+78. [Tier 2 - Opsional/Referensi] ほうれんそう | Kana: ほうれんそう | Romaji: hourensou | Arti: bayam jepang | Catatan: Sayuran hijau berdaun lunak bergizi (kanji: ほうれん草)
+79. [Tier 2 - Opsional/Referensi] まめ | Kana: まめ | Romaji: mame | Arti: kacang-kacangan / kedelai | Catatan: Biji kacang (edamame, kedelai, kacang merah,  kanji: 豆)
+80. [Tier 2 - Opsional/Referensi] みかん | Kana: みかん | Romaji: mikan | Arti: jeruk keprok / mikan | Catatan: Jeruk manis mudah dikupas khas musim dingin Jepang (kanji: 蜜柑)
+81. [Tier 2 - Opsional/Referensi] もも | Kana: もも | Romaji: momo | Arti: buah persik / peach | Catatan: Buah persik berdaging manis harum kemerahan (kanji: 桃)
+82. [Tier 2 - Opsional/Referensi] りんご | Kana: りんご | Romaji: ringo | Arti: buah apel | Catatan: Buah apel renyah merah khas Aomori Jepang (kanji: 林檎)
+83. [Tier 2 - Opsional/Referensi] レタス | Kana: レタス | Romaji: retasu | Arti: selada / letas | Catatan: Sayuran selada daun hijau untuk lalapan salad (lettuce)
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (8 Kata)
+--------------------------------------------------------------------
+84. [Tier 3 - Opsional/Ekstra] あじ | Kana: あじ | Romaji: aji | Arti: ikan selar / horse mackerel | Catatan: Ikan selar laut berasa gurih sering digoreng tepung (kanji: 鰺)
+85. [Tier 3 - Opsional/Ekstra] いわし | Kana: いわし | Romaji: iwashi | Arti: ikan sarden | Catatan: Ikan sarden kecil laut kaya omega-3 (kanji: 鰯)
+86. [Tier 3 - Opsional/Ekstra] さけ | Kana: さけ | Romaji: sake | Arti: ikan salmon / salem | Catatan: Ikan berdaging merah muda gurih (kanji: 鮭, beda pengucapan dgn sake)
+87. [Tier 3 - Opsional/Ekstra] さば | Kana: さば | Romaji: saba | Arti: ikan kembung / makarel | Catatan: Ikan makarel berminyak gurih sering dipanggang shioyaki (kanji: 鯖)
+88. [Tier 3 - Opsional/Ekstra] さんま | Kana: さんま | Romaji: sanma | Arti: ikan sanma (saury pasifik) | Catatan: Ikan musim gugur khas Jepang berbadan ramping dipanggang utuh (kanji: 秋刀魚)
+89. [Tier 3 - Opsional/Ekstra] たい | Kana: たい | Romaji: tai | Arti: ikan kakap merah / sea bream | Catatan: Ikan berharga mahal lambang kemakmuran dan perayaan (kanji: 鯛)
+90. [Tier 3 - Opsional/Ekstra] たら | Kana: たら | Romaji: tara | Arti: ikan kod | Catatan: Ikan kod laut dingin berdaging putih lembut (kanji: 鱈,  perbaikan: bukan ikan gabus)
+91. [Tier 3 - Opsional/Ekstra] まぐろ | Kana: まぐろ | Romaji: maguro | Arti: ikan tuna | Catatan: Ikan tuna laut dalam untuk sashimi dan sushi (kanji: 鮪)

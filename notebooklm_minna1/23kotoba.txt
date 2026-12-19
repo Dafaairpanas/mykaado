@@ -1,0 +1,69 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 23: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 23) | Level: JLPT N5
+Total Kosakata: 46 kata
+- Tier 1 (Wajib): 23 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 7 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 16 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (23 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ［お］湯 | Kana: ［お］ゆ | Romaji: [o]yu | Arti: air panas | Catatan: Air matang yang bersuhu panas mendidih (lawan dari 水 / air dingin)
+2. [Tier 1 - Wajib] ～目 | Kana: ～め | Romaji: -me | Arti: ke-... (urutan) | Catatan: Menyatakan urutan keberapa (cth: 2つ目 = yang kedua, 1番目 = nomor satu)
+3. [Tier 1 - Wajib] サイズ | Kana: サイズ | Romaji: saizu | Arti: ukuran pakaian / size | Catatan: Dimensi besaran ukuran busana atau sepatu (S, M, L)
+4. [Tier 1 - Wajib] 引きます | Kana: ひきます | Romaji: hikimasu | Arti: menarik | Catatan: Menarik pintu sorong, menarik tali, atau mengurangkan angka (lawan dari 押します)
+5. [Tier 1 - Wajib] 音 | Kana: おと | Romaji: oto | Arti: bunyi / suara benda | Catatan: Suara gemuruh, musik, deru mesin, atau bunyi ketukan (bukan suara manusia / 声)
+6. [Tier 1 - Wajib] 何回も | Kana: なんかいも | Romaji: nankaimo | Arti: berkali-kali / berulang kali | Catatan: Frekuensi yang sering diulang berkali-kali
+7. [Tier 1 - Wajib] 回します | Kana: まわします | Romaji: mawashimasu | Arti: memutar | Catatan: Memutar kenop saklar keran atau setir kemudi
+8. [Tier 1 - Wajib] 角 | Kana: かど | Romaji: kado | Arti: sudut jalan / pojokan | Catatan: Sudut belokan tikungan jalan atau pojok ruangan
+9. [Tier 1 - Wajib] 橋 | Kana: はし | Romaji: hashi | Arti: jembatan | Catatan: Struktur penghubung daratan yang melintasi sungai atau jurang (橋を渡る = menyeberang jembatan)
+10. [Tier 1 - Wajib] 曲がります | Kana: まがります | Romaji: magarimasu [migihe~] | Arti: berbelok / membelok | Catatan: Membelokkan arah haluan jalan (arah ditandai へ: 右へ曲がる = belok kanan)
+11. [Tier 1 - Wajib] 建物 | Kana: たてもの | Romaji: tatemono | Arti: gedung / bangunan | Catatan: Struktur fisik arsitektur bangunan buatan manusia
+12. [Tier 1 - Wajib] 故障 | Kana: こしょう | Romaji: koshou | Arti: kerusakan mesin / mogok | Catatan: Kondisi malafungsi pada mesin atau alat elektronik (故障する = rusak)
+13. [Tier 1 - Wajib] 交差点 | Kana: こうさてん | Romaji: kousaten | Arti: perempatan jalan / persimpangan | Catatan: Titik temu simpang empat jalan raya berlampu lalu lintas
+14. [Tier 1 - Wajib] 寂しい | Kana: さびしい | Romaji: sabishii | Arti: merasa kesepian / sunyi | Catatan: Perasaan hati sedih rindu karena merasa sendirian tanpa kawan (sinonim: さみしい)
+15. [Tier 1 - Wajib] 出ます | Kana: でます | Romaji: demasu [otsuriga~] | Arti: keluar | Catatan: Keluarnya uang kembalian dari mesin otomatis (お釣りが出る)
+16. [Tier 1 - Wajib] 触ります | Kana: さわります | Romaji: sawarimasu [doani~] | Arti: menyentuh / memegang | Catatan: Menyentuhkan tangan pada benda (benda yang disentuh ditandai に: ドアに触る)
+17. [Tier 1 - Wajib] 信号 | Kana: しんごう | Romaji: shingou | Arti: lampu lalu lintas | Catatan: Lampu pengatur arus jalan raya (merah = 赤, kuning = 黄, hijau/biru = 青)
+18. [Tier 1 - Wajib] 駐車場 | Kana: ちゅうしゃじょう | Romaji: chuushajou | Arti: tempat parkir | Catatan: Area petak lahan untuk memarkir kendaraan mobil/motor
+19. [Tier 1 - Wajib] 渡ります | Kana: わたります | Romaji: watarimasu [hashiwo~] | Arti: menyeberang | Catatan: Melintasi jembatan, jalan raya, atau sungai (jalan/jembatan ditandai を)
+20. [Tier 1 - Wajib] 道 | Kana: みち | Romaji: michi | Arti: jalan / rute | Catatan: Jalur jalan raya atau jalan setapak pemukiman
+21. [Tier 1 - Wajib] 聞きます | Kana: ききます | Romaji: kikimasu [senseini~] | Arti: bertanya / menanyakan | Catatan: Menanyakan informasi arah jalan atau alamat kepada orang (orang ditandai に)
+22. [Tier 1 - Wajib] 変えます | Kana: かえます | Romaji: kaemasu | Arti: mengubah / mengganti | Catatan: Mengubah setelan pengaturan suhu atau menukar warna (transitif)
+23. [Tier 1 - Wajib] 歩きます | Kana: あるきます | Romaji: arukimasu | Arti: berjalan kaki | Catatan: Melangkahkan kaki berpindah tempat (intransitif: 道を歩く)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (7 Kata)
+--------------------------------------------------------------------
+24. [Tier 2 - Opsional/Referensi] 横断歩道 | Kana: おうだんほどう | Romaji: oudanhodou | Arti: zebra cross / penyeberangan | Catatan: Jalur garis putih di jalan aspal khusus tempat pejalan kaki menyeberang
+25. [Tier 2 - Opsional/Referensi] 角 | Kana: かど | Romaji: kado | Arti: belokan, pengkolan, tikungan
+26. [Tier 2 - Opsional/Referensi] 交差点 | Kana: こうさてん | Romaji: kousaten | Arti: perempatan
+27. [Tier 2 - Opsional/Referensi] 信号 | Kana: しんごう | Romaji: shingou | Arti: lampu lalu lintas
+28. [Tier 2 - Opsional/Referensi] 通り | Kana: とおり | Romaji: toori | Arti: jalan raya / jalan besar | Catatan: Jalan utama pusat pertokoan atau perlintasan kota
+29. [Tier 2 - Opsional/Referensi] 歩道 | Kana: ほどう | Romaji: hodou | Arti: trotoar pejalan kaki | Catatan: Jalur tepi jalan khusus pejalan kaki agar terhindar dari bahaya mobil,  lawan dari 車道
+30. [Tier 2 - Opsional/Referensi] 歩道橋 | Kana: ほどうきょう | Romaji: hodoukyou | Arti: jembatan penyeberangan orang (JPO) | Catatan: Jembatan layang di atas jalan raya agar pejalan kaki aman menyeberang
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (16 Kata)
+--------------------------------------------------------------------
+31. [Tier 3 - Opsional/Ekstra] ガソリンスタンド | Kana: ガソリンスタンド | Romaji: gasorinsutando | Arti: SPBU / pompa bensin | Catatan: Stasiun pengisian bahan bakar kendaraan (gas station)
+32. [Tier 3 - Opsional/Ekstra] 一方通行 | Kana: いっぽうつうこう | Romaji: ippoutsuukou | Arti: jalan satu arah | Catatan: Rambu larangan kendaraan melaju berlawanan arah
+33. [Tier 3 - Opsional/Ekstra] 右折禁止 | Kana: うせつきんし | Romaji: usetsukinshi | Arti: dilarang belok kanan | Catatan: Rambu lalu lintas larangan berbelok ke arah sisi kanan
+34. [Tier 3 - Opsional/Ekstra] 高速道路 | Kana: こうそくどうろ | Romaji: kousokudouro | Arti: jalan tol / jalan bebas hambatan | Catatan: Jalan raya ekspres khusus mobil berkecepatan tinggi antarkota
+35. [Tier 3 - Opsional/Ekstra] 坂 | Kana: さか | Romaji: saka | Arti: tanjakan / turunan / lereng | Catatan: Jalan berkontur miring menanjak atau menurun (坂を登る/下りる)
+36. [Tier 3 - Opsional/Ekstra] 止まれ | Kana: とまれ | Romaji: tomare | Arti: berhenti! | Catatan: Rambu marka jalan perintah berhenti penuh sebelum melanjutkan jalan
+37. [Tier 3 - Opsional/Ekstra] 車道 | Kana: しゃどう | Romaji: shadou | Arti: jalur jalan mobil | Catatan: Bagian badan jalan aspal khusus kendaraan bermotor,  lawan dari 歩道
+38. [Tier 3 - Opsional/Ekstra] 進入禁止 | Kana: しんにゅうきんし | Romaji: shinnyuukinshi | Arti: dilarang masuk | Catatan: Rambu larangan keras kendaraan melintas masuk ke area jalan tersebut
+39. [Tier 3 - Opsional/Ekstra] 駐車禁止 | Kana: ちゅうしゃきんし | Romaji: chuushakinshi | Arti: dilarang parkir | Catatan: Rambu larangan memarkir kendaraan di tepi jalan tersebut
+40. [Tier 3 - Opsional/Ekstra] 踏切 | Kana: ふみきり | Romaji: fumikiri | Arti: perlintasan rel kereta api | Catatan: Pintu palang perlintasan pertemuan jalan raya dengan rel kereta
+41. [Tier 3 - Opsional/Ekstra] 道路・交通 | Kana: どうろ・こうつう | Romaji: douro・koutsuu | Arti: jalan raya & lalu lintas | Catatan: Infrastruktur jalan perhubungan dan arus lalu lintas kendaraan
+42. [Tier 3 - Opsional/Ekstra] 元気茶 | Kana: げんきちゃ | Romaji: genkicha | Arti: teh fiksi
+43. [Tier 3 - Opsional/Ekstra] 図書館前 | Kana: としょかんまえ | Romaji: toshokanmae | Arti: halte bus fiksi
+44. [Tier 3 - Opsional/Ekstra] 聖徳太子 | Kana: しょうとくたいし | Romaji: shoutokutaishi | Arti: Pangeran Shotoku | Catatan: Tokoh negarawan agung awal sejarah Jepang penyebar agama Buddha (574–622)
+45. [Tier 3 - Opsional/Ekstra] 法隆寺 | Kana: ほうりゅうじ | Romaji: houryuuji | Arti: Kuil Horyuji | Catatan: Kuil Buddha di Nara yang memiliki bangunan kayu tertua di dunia peninggalan Pangeran Shotoku
+46. [Tier 3 - Opsional/Ekstra] 本田駅 | Kana: ほんだえき | Romaji: hondaeki | Arti: stasiun fiksi

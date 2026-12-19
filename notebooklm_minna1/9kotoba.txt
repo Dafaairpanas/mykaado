@@ -1,0 +1,92 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 09: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 09) | Level: JLPT N5
+Total Kosakata: 73 kata
+- Tier 1 (Wajib): 50 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 23 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (50 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～から | Kana: ～から | Romaji: ~kara | Arti: karena ～ | Catatan: Menyatakan alasan atau sebab di akhir klausa (cth: 時間がありませんから)
+2. [Tier 1 - Wajib] ［～は］ちょっと… | Kana: ［～は］ちょっと… | Romaji: ~chotto.... | Arti: maaf, sepertinya agak sulit... | Catatan: Menolak ajakan secara halus dan sopan tanpa menyinggung lawan bicara
+3. [Tier 1 - Wajib] あります | Kana: あります | Romaji: arimasu | Arti: ada / memiliki | Catatan: Keberadaan benda mati atau kepemilikan abstrak (cth: 約束があります)
+4. [Tier 1 - Wajib] アルバイト | Kana: アルバイト | Romaji: arubaito | Arti: kerja paruh waktu / kerja sampingan | Catatan: Pekerjaan paruh waktu mahasiswa/pekerja (sering disingkat バイト)
+5. [Tier 1 - Wajib] いいですよ | Kana: いいですよ | Romaji: iidesuyo | Arti: tentu saja boleh / silakan | Catatan: Persetujuan santai memberikan izin atau menerima tawaran
+6. [Tier 1 - Wajib] いっしょにいかがですか | Kana: いっしょにいかがですか | Romaji: isshoniikagadesuka | Arti: bagaimana kalau kita pergi bersama? | Catatan: Mengajak lawan bicara melakukan aktivitas bersama-sama
+7. [Tier 1 - Wajib] かたかな | Kana: かたかな | Romaji: katakana | Arti: huruf Katakana | Catatan: Sistem aksara silabis Jepang untuk kata serapan asing (kanji: 片仮名)
+8. [Tier 1 - Wajib] カラオケ | Kana: カラオケ | Romaji: karaoke | Arti: karaoke | Catatan: Hiburan menyanyi dengan iringan musik rekaman (kara=kosong, oke=orkes)
+9. [Tier 1 - Wajib] クラシック | Kana: クラシック | Romaji: kurashikku | Arti: musik klasik | Catatan: Aliran musik simfoni orkestra klasik bergaya Eropa
+10. [Tier 1 - Wajib] コンサート | Kana: コンサート | Romaji: konsaato | Arti: konser musik | Catatan: Pertunjukan panggung konser musik langsung (live concert)
+11. [Tier 1 - Wajib] ご主人 | Kana: ごしゅじん | Romaji: goshujin | Arti: suami (orang lain) | Catatan: Sebutan sopan untuk suami milik orang lain
+12. [Tier 1 - Wajib] スポーツ | Kana: スポーツ | Romaji: supootsu | Arti: olahraga | Catatan: Aktivitas fisik atletik dan permainan bola (スポーツをする = berolahraga)
+13. [Tier 1 - Wajib] だいたい | Kana: だいたい | Romaji: daitai | Arti: sebagian besar / garis besar | Catatan: Tingkat pemahaman sekitar 70-80% (cth: だいたい分かります)
+14. [Tier 1 - Wajib] たくさん | Kana: たくさん | Romaji: takusan | Arti: banyak | Catatan: Jumlah kuantitas barang atau orang yang berlimpah
+15. [Tier 1 - Wajib] だめですか | Kana: だめですか | Romaji: damedesuka | Arti: tidak bisa ya / tidak boleh ya? | Catatan: Menanyakan konfirmasi saat lawan bicara tampak ragu menolak
+16. [Tier 1 - Wajib] ダンス | Kana: ダンス | Romaji: dansu | Arti: dansa / tari | Catatan: Seni menari gerak tubuh berirama (ダンスをする = menari)
+17. [Tier 1 - Wajib] チケット | Kana: チケット | Romaji: chiketto | Arti: tiket masuk | Catatan: Karcis tanda masuk konser, film bioskop, atau pertunjukan
+18. [Tier 1 - Wajib] どうして | Kana: どうして | Romaji: doushite | Arti: mengapa / kenapa? | Catatan: Menanyakan alasan atau latar belakang terjadinya suatu hal (mengapa: なぜ)
+19. [Tier 1 - Wajib] ひらがな | Kana: ひらがな | Romaji: hiragana | Arti: huruf Hiragana | Catatan: Aksara fonetik silabis dasar bahasa Jepang (kanji: 平仮名)
+20. [Tier 1 - Wajib] また今度お願いします | Kana: またこんどおねがいします | Romaji: matakondoonegaishimasu | Arti: lain kali saja ya | Catatan: Ungkapan sopan menolak ajakan dan berharap diajak di lain kesempatan
+21. [Tier 1 - Wajib] よく | Kana: よく | Romaji: yoku | Arti: dengan baik / sering | Catatan: Tingkat pemahaman mendalam (よく分かる) atau frekuensi sering
+22. [Tier 1 - Wajib] ローマ字 | Kana: ローマじ | Romaji: roomaji | Arti: huruf Latin / Romaji | Catatan: Sistem penulisan huruf alfabet Latin untuk bahasa Jepang
+23. [Tier 1 - Wajib] 飲み物 | Kana: のみもの | Romaji: nomimono | Arti: minuman | Catatan: Segala jenis cairan konsumsi (teh, jus, kopi, air)
+24. [Tier 1 - Wajib] 奥さん | Kana: おくさん | Romaji: okusan | Arti: istri (orang lain) | Catatan: Panggilan sopan untuk istri milik orang lain
+25. [Tier 1 - Wajib] 音楽 | Kana: おんがく | Romaji: ongaku | Arti: musik | Catatan: Karya seni olah nada dan melodi
+26. [Tier 1 - Wajib] 下手［な］ | Kana: へた［な］ | Romaji: heta(na) | Arti: kurang pandai / tidak mahir | Catatan: Kurang terampil melakukan suatu keahlian,  lawan kata dari 上手
+27. [Tier 1 - Wajib] 歌 | Kana: うた | Romaji: uta | Arti: lagu / tembang | Catatan: Gubahan syair musik yang dinyanyikan (歌を歌う = bernyanyi)
+28. [Tier 1 - Wajib] 歌舞伎 | Kana: かぶき | Romaji: kabuki | Arti: Kabuki | Catatan: Seni teater drama tari klasik tradisional khas Jepang dengan riasan wajah mencolok
+29. [Tier 1 - Wajib] 絵 | Kana: え | Romaji: e | Arti: gambar / lukisan | Catatan: Karya seni rupa lukis dua dimensi (絵を描く = melukis gambar)
+30. [Tier 1 - Wajib] 漢字 | Kana: かんじ | Romaji: kanji | Arti: huruf Kanji | Catatan: Aksara ideogram logografik asal Tiongkok yang dipakai dalam bahasa Jepang
+31. [Tier 1 - Wajib] 嫌い［な］ | Kana: きらい［な］ | Romaji: kirai(na) | Arti: tidak suka / benci | Catatan: Menyatakan ketidaksukaan pada objek/makanan (lawan kata dari 好き)
+32. [Tier 1 - Wajib] 好き［な］ | Kana: すき［な］ | Romaji: suki(na) | Arti: suka / gemar | Catatan: Menyukai objek, hobi, atau seseorang (lawan kata dari 嫌い)
+33. [Tier 1 - Wajib] 妻 / 家内 | Kana: つま / かない | Romaji: tsuma/kanai | Arti: istri (sendiri) | Catatan: Menyebut istri kandung sendiri saat berbicara kepada orang lain
+34. [Tier 1 - Wajib] 細かいお金 | Kana: こまかいおかね | Romaji: komakaiokane | Arti: uang receh / uang pecahan kecil | Catatan: Uang koin atau uang kertas pecahan kecil untuk kembalian
+35. [Tier 1 - Wajib] 残念です | Kana: ざんねんです | Romaji: zannendesu | Arti: sayang sekali / sungguh disayangkan | Catatan: Ungkapan kecewa atas hal yang tidak sesuai harapan
+36. [Tier 1 - Wajib] 子供 | Kana: こども | Romaji: kodomo | Arti: anak | Catatan: Anak kandung sendiri atau anak kecil
+37. [Tier 1 - Wajib] 字 | Kana: じ | Romaji: ji | Arti: huruf / aksara / tulisan tangan | Catatan: Karakter tulisan huruf, atau bentuk tulisan tangan seseorang
+38. [Tier 1 - Wajib] 時間 | Kana: じかん | Romaji: jikan | Arti: waktu / jam | Catatan: Durasi waktu luang atau kesempatan (cth: 時間がありません)
+39. [Tier 1 - Wajib] 少し | Kana: すこし | Romaji: sukoshi | Arti: sedikit | Catatan: Jumlah kuantitas atau derajat yang sedikit (lawan kata dari たくさん)
+40. [Tier 1 - Wajib] 上手［な］ | Kana: じょうず［な］ | Romaji: jouzu(na) | Arti: pandai / mahir | Catatan: Terampil dan lihai dalam suatu keahlian (lawan kata dari 下手)
+41. [Tier 1 - Wajib] 全然 | Kana: ぜんぜん | Romaji: zenzen | Arti: sama sekali tidak | Catatan: Diikuti bentuk kalimat negatif (cth: 全然分かりません = sama sekali tidak paham)
+42. [Tier 1 - Wajib] 早く / 速く | Kana: はやく | Romaji: hayaku | Arti: cepat / pagi-pagi | Catatan: 早く = lebih awal/pagi-pagi,  速く = pergerakan laju kecepatan tinggi
+43. [Tier 1 - Wajib] 貸してください | Kana: かしてください | Romaji: kashitekudasai | Arti: tolong pinjamkan | Catatan: Permintaan sopan ingin meminjam barang lawan bicara (cth: ペンを~)
+44. [Tier 1 - Wajib] 夫 / 主人 | Kana: おっと / しゅじん | Romaji: otto/shujin | Arti: suami (sendiri) | Catatan: Menyebut suami kandung sendiri saat berbicara kepada orang lain
+45. [Tier 1 - Wajib] 分かります | Kana: わかります | Romaji: wakarimasu | Arti: mengerti / paham | Catatan: Memahami arti, situasi, atau bahasa (ditandai partikel が: 日本語が分かる)
+46. [Tier 1 - Wajib] 野球 | Kana: やきゅう | Romaji: yakyuu | Arti: bisbol | Catatan: Olahraga permainan bisbol yang sangat populer di Jepang
+47. [Tier 1 - Wajib] 約束 | Kana: やくそく | Romaji: yakusoku | Arti: janji / perjanjian | Catatan: Kesepakatan temu atau komitmen janji (約束がある = ada janji)
+48. [Tier 1 - Wajib] 用事 | Kana: ようじ | Romaji: youji | Arti: urusan / keperluan | Catatan: Hal penting yang harus diselesaikan (用事がある = ada urusan)
+49. [Tier 1 - Wajib] 旅行 | Kana: りょこう | Romaji: ryokou | Arti: liburan / wisata | Catatan: Bepergian jalan-jalan menikmati tempat wisata (旅行する = berwisata)
+50. [Tier 1 - Wajib] 料理 | Kana: りょうり | Romaji: ryouri | Arti: masakan / kuliner | Catatan: Hidangan olahan makanan (料理をする = memasak makanan)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (23 Kata)
+--------------------------------------------------------------------
+51. [Tier 2 - Opsional/Referensi] アクション | Kana: アクション | Romaji: akushon | Arti: film laga / aksi | Catatan: Genre film perkelahian dan aksi menegangkan (action movie)
+52. [Tier 2 - Opsional/Referensi] アニメ | Kana: アニメ | Romaji: anime | Arti: anime / animasi | Catatan: Karya animasi kartun khas produksi Jepang
+53. [Tier 2 - Opsional/Referensi] オペラ | Kana: オペラ | Romaji: opera | Arti: opera | Catatan: Seni pertunjukan teater musik vokal klasik diiringi orkestra
+54. [Tier 2 - Opsional/Referensi] サッカー | Kana: サッカー | Romaji: sakkaa | Arti: sepak bola | Catatan: Olahraga sepak bola permainan tim di lapangan
+55. [Tier 2 - Opsional/Referensi] ジャズ | Kana: ジャズ | Romaji: jazu | Arti: musik jazz | Catatan: Aliran musik berirama sinkopasi improvisasi khas Afrika-Amerika
+56. [Tier 2 - Opsional/Referensi] ソフトボール | Kana: ソフトボール | Romaji: sofutobooru | Arti: softbol | Catatan: Permainan olahraga bola pukul mirip bisbol berbola lebih besar
+57. [Tier 2 - Opsional/Referensi] ドキュメンタリー | Kana: ドキュメンタリー | Romaji: dokyumentarii | Arti: film dokumenter | Catatan: Karya film nonfiksi mendokumentasikan fakta kehidupan nyata
+58. [Tier 2 - Opsional/Referensi] バレーボール | Kana: バレーボール | Romaji: bareebooru | Arti: bola voli | Catatan: Olahraga permainan voli memantulkan bola di atas jaring net
+59. [Tier 2 - Opsional/Referensi] ポップス | Kana: ポップス | Romaji: poppusu | Arti: musik pop | Catatan: Aliran musik populer kontemporer ramah dengar
+60. [Tier 2 - Opsional/Referensi] ホラー | Kana: ホラー | Romaji: horaa | Arti: film horor | Catatan: Genre film kisah seram menyeramkan hantu atau misteri
+61. [Tier 2 - Opsional/Referensi] ミステリー | Kana: ミステリー | Romaji: misuterii | Arti: film misteri / teka-teki | Catatan: Karya cerita pengungkapan rahasia atau kasus teka-teki kriminal
+62. [Tier 2 - Opsional/Referensi] ミュージカル | Kana: ミュージカル | Romaji: myuujikaru | Arti: drama musikal | Catatan: Pertunjukan teater panggung perpaduan dialog, lagu, dan tarian
+63. [Tier 2 - Opsional/Referensi] ラグビー | Kana: ラグビー | Romaji: ragubii | Arti: rugbi | Catatan: Olahraga permainan bola lonjong dengan kontak fisik adu tubuh
+64. [Tier 2 - Opsional/Referensi] ラテン | Kana: ラテン | Romaji: raten | Arti: musik latin | Catatan: Musik berirama enerjik khas Amerika Latin (salsa, samba, dll.)
+65. [Tier 2 - Opsional/Referensi] ロック | Kana: ロック | Romaji: rokku | Arti: musik rock | Catatan: Aliran musik petikan gitar listrik bertempo cepat dan menghentak
+66. [Tier 2 - Opsional/Referensi] 演歌 | Kana: えんか | Romaji: enka | Arti: lagu enka | Catatan: Genre lagu balada tradisional modern khas Jepang penuh cengkok emosional
+67. [Tier 2 - Opsional/Referensi] 喜劇 | Kana: きげき | Romaji: kigeki | Arti: film komedi | Catatan: Karya sandiwara atau film jenaka yang mengundang tawa (lawan dari 悲劇 / tragedi)
+68. [Tier 2 - Opsional/Referensi] 剣道 | Kana: けんどう | Romaji: kendou | Arti: kendo | Catatan: Seni bela diri pedang bambu khas Jepang dengan pakaian zirah pelindung
+69. [Tier 2 - Opsional/Referensi] 水泳 | Kana: すいえい | Romaji: suiei | Arti: olahraga renang | Catatan: Aktivitas berenang di kolam air atau perairan bebas
+70. [Tier 2 - Opsional/Referensi] 戦争 | Kana: せんそう | Romaji: sensou | Arti: film perang / peperangan | Catatan: Genre film pertempuran militer persenjataan antarbangsa
+71. [Tier 2 - Opsional/Referensi] 文芸 | Kana: ぶんげい | Romaji: bungei | Arti: film sastra / karya sastra | Catatan: Karya film yang diadaptasi dari novel sastra bermutu tinggi
+72. [Tier 2 - Opsional/Referensi] 民謡 | Kana: みんよう | Romaji: minyou | Arti: musik rakyat / lagu daerah | Catatan: Nyanyian rakyat tradisional anonim warisan daerah pedesaan
+73. [Tier 2 - Opsional/Referensi] 恋愛 | Kana: れんあい | Romaji: ren'ai | Arti: film percintaan / asmara | Catatan: Genre kisah asmara cinta sepasang kekasih romantis

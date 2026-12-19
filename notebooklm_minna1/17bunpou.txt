@@ -1,0 +1,115 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 17: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 17) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: ない
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 17
+Level        : N5
+Rumus        : [Konjugasi Kata Kerja ke Bentuk ない]
+Ringkasan    : Bentuk Negatif Kamus
+Tag Topik    : N5, Konjugasi, Negatif Kasual
+
+Penjelasan:
+Bentuk 'ない' (Nai) adalah akar atau bentuk dasar dari semua konjugasi kata kerja bermakna negatif (setara persis dengan 'ません' namun lebih kasual/mentah).
+
+Contoh Kalimat (Reibun):
+  1. JP: 書きます -> 書かない
+     ID: Tidak menulis (Gol 1: ki->ka)
+  2. JP: 買います -> 買わない
+     ID: Tidak membeli (Gol 1 Pengecualian: i->wa)
+  3. JP: 食べます -> 食べない
+     ID: Tidak makan (Gol 2)
+  4. JP: 来ます -> こない (Konai)
+     ID: Tidak datang (Gol 3 Spesial)
+
+--------------------------------------------------------------------
+POLA 2: 〜ないで ください
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 17
+Level        : N5
+Rumus        : [Kata Kerja Bentuk ない] で ください
+Ringkasan    : Tolong JANGAN...
+Tag Topik    : N5, Permohonan, Larangan Lembut
+
+Penjelasan:
+Apabila [Bentuk ない] dikawinkan dengan instruksi 'で ください' (de kudasai), maknanya berbalik menjadi sebuah larangan lembut atau permohonan agar si pendengar TIDAK mengeksekusi suatu tindakan.
+
+Contoh Kalimat (Reibun):
+  1. JP: ここで 写真を 撮らないで ください。
+     ID: Tolong JANGAN mengambil foto di sini.
+  2. JP: わたしは 元気ですから、心配しないで ください。
+     ID: Karena saya sehat, tolong JANGAN khawatir.
+
+--------------------------------------------------------------------
+POLA 3: 〜なければ なりません
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 17
+Level        : N5
+Rumus        : [Bentuk ない (tanpa い)] ければ なりません
+Ringkasan    : Harus / Mesti
+Tag Topik    : N5, Kewajiban, Aturan Wajib
+
+Penjelasan:
+Ini adalah tata bahasa terpenting untuk menancapkan kewajiban atau keharusan absolut yang tak bisa ditawar-tawar (Wajib / Harus / Mesti).
+
+Contoh Kalimat (Reibun):
+  1. JP: 薬を 飲まなければ なりません。
+     ID: HARUS (Wajib) minum obat.
+
+--------------------------------------------------------------------
+POLA 4: 〜なくても いいです
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 17
+Level        : N5
+Rumus        : [Bentuk ない (tanpa い)] くても いいです
+Ringkasan    : Tidak perlu / Bebas
+Tag Topik    : N5, Izin, Pembebasan Kewajiban
+
+Penjelasan:
+Merupakan penawar/kebalikan dari pola ke-3. Pola ini menyatakan pembebasan dari kewajiban ('TIDAK PERLU / Boleh tidak dilakukan'). Sering diartikan secara harafiah 'Walaupun tidak X, juga tidak masalah/baik-baik saja'.
+
+Contoh Kalimat (Reibun):
+  1. JP: あした 来なくても いいです。
+     ID: Besok TIDAK PERLU / Boleh tidak datang.
+
+--------------------------------------------------------------------
+POLA 5: Pentopikan Objek
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 17
+Level        : N5
+Rumus        : [Objek] は + [Informasi Lanjutan]
+Ringkasan    : Ganti を Menjadi は
+Tag Topik    : N5, Topik, Penekanan
+
+Penjelasan:
+Secara default, benda yang dikenai pekerjaan disematkan partikel 'を' (wo). TETAPI, bila Anda hendak menaikkan kasta benda tersebut menjadi Fokus Topik utama pembicaraan, seret kata tersebut ke baris paling depan kalimat, dan GANTI partikel 'を'-nya menjadi partikel topik 'は'.
+
+Contoh Kalimat (Reibun):
+  1. JP: ここに 荷物を 置かないで ください。
+     ID: Tolong jangan letakkan barang di sini. (Standar)
+  2. JP: 荷物は ここに 置かないで ください。
+     ID: BARANG, tolong jangan diletakkan di sini. (Objek ditopikkan)
+  3. JP: 昼ごはんは 会社の 食堂で 食べます。
+     ID: MAKAN SIANGNYA, (saya) makan di kantin perusahaan.
+
+--------------------------------------------------------------------
+POLA 6: Waktu / Tenggat までに
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 17
+Level        : N5
+Rumus        : [Titik Waktu] までに [Kata Kerja Target]
+Ringkasan    : Selambat-lambatnya
+Tag Topik    : N5, Waktu, Tenggat Deadline
+
+Penjelasan:
+Bila partikel waktu ditempelkan imbuhan 'に' menjadi 'までに' (made ni), ia menjelma menjadi parameter TENGGAT WAKTU (Deadline). Maknanya adalah: Aksi tersebut wajib diselesaikan minimal SATU KALI kapan saja 'Sebelum / Selambat-lambatnya pada' waktu tersebut.
+
+Contoh Kalimat (Reibun):
+  1. JP: 会議は 5時までに 終わります。
+     ID: Rapat (akan) selesai SEBELUM/SELAMBAT-LAMBATNYA pukul lima.
+  2. JP: 土曜日までに 本を 返さなければ なりません。
+     ID: Harus mengembalikan buku PALING LAMBAT hari Sabtu.

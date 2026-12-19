@@ -1,0 +1,105 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 15: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 15) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: 〜ても いいですか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 15
+Level        : N5
+Rumus        : [Kata Kerja Bentuk て] も いいですか
+Ringkasan    : Bolehkah... / Meminta Izin
+Tag Topik    : N5, Izin, Permohonan
+
+Penjelasan:
+Pola kalimat ini (gabungan 'Bentuk て' + 'も いいですか') secara harafiah berarti 'Meskipun saya (melakukan X), apakah tidak apa-apa?'. Fungsinya adalah untuk meminta izin, permisi, atau persetujuan kepada lawan bicara.
+
+Contoh Kalimat (Reibun):
+  1. JP: 写真を 撮っても いいですか。
+     ID: Apakah BOLEH mengambil foto?
+  2. JP: ……ええ、[撮っても] いいですよ。
+     ID: ……Ya, BOLEH [mengambil foto].
+  3. JP: ……すみません、ちょっと……。
+     ID: ……Maaf, agak (tidak boleh, mohon pengertiannya).
+
+--------------------------------------------------------------------
+POLA 2: 〜ては いけません
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 15
+Level        : N5
+Rumus        : [Kata Kerja Bentuk て] は いけません
+Ringkasan    : Tidak boleh / Dilarang
+Tag Topik    : N5, Larangan, Aturan Keras
+
+Penjelasan:
+Ekspresi ini (gabungan 'Bentuk て' + 'は いけません') menunjukkan LARANGAN YANG KERAS dan tegas, sering kali berkaitan dengan peraturan yang tidak bisa ditawar ('DILARANG... / TIDAK BOLEH...').
+
+Contoh Kalimat (Reibun):
+  1. JP: ここで たばこを 吸っては いけません。禁煙ですから。
+     ID: TIDAK BOLEH/DILARANG merokok di sini. Sebab kawasan bebas asap rokok.
+
+--------------------------------------------------------------------
+POLA 3: 〜て います
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 15
+Level        : N5
+Rumus        : [Kata Kerja Bentuk て] います / いません
+Ringkasan    : Keadaan Status & Rutinitas Profesi
+Tag Topik    : N5, Tenses, Status Tetap
+
+Penjelasan:
+Pola '〜ています' tidak hanya berarti 'sedang berlangsung' (seperti di Bab 14). Pola ini punya DUA FUNGSI MAHA PENTING lainnya, yaitu: (1) Menyatakan sebuah Keadaan Permanen/Status, dan (2) Menyatakan Pekerjaan Rutin/Status Profesi dari waktu ke waktu.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 結婚して います。
+     ID: Saya (statusnya) SUDAH MENIKAH.
+  2. JP: 市役所の 電話番号を 知って いますか。
+     ID: Apakah (statusnya) TAHU nomor telepon balai kota?
+  3. JP: ……いいえ、知りません。
+     ID: ……Tidak, saya TIDAK TAHU (Pengecualian khusus).
+  4. JP: わたしは カメラを 持って います。
+     ID: Saya MEMILIKI (status menyimpan) kamera.
+  5. JP: ミラーさんは IMCで 働いて います。
+     ID: Sdr. Miller (rutinitas harian/profesinya) BEKERJA di IMC.
+  6. JP: IMCは コンピューターソフトを 作って います。
+     ID: IMC (rutinitas usahanya) MEMPRODUKSI perangkat lunak komputer.
+
+--------------------------------------------------------------------
+POLA 4: Tempat に Masuk / Duduk / Naik
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 15
+Level        : N5
+Rumus        : [Tempat / Titik Pendaratan] に [入ります/座ります/乗ります]
+Ringkasan    : Partikel 'に' digunakan bersama dengan kata kerja ger...
+Tag Topik    : N5, Partikel, Titik Pendaratan
+
+Penjelasan:
+Partikel 'に' digunakan bersama dengan kata kerja gerakan tubuh spesifik, seperti: Masuk (入ります), Duduk (座ります), Naik transportasi (乗ります). Fungsinya adalah untuk menyorot 'TITIK MENDARAT' terakhir tempat subjek berada setelah aksinya selesai.
+
+Contoh Kalimat (Reibun):
+  1. JP: ここに 入っては いけません。
+     ID: Tidak boleh masuk KE sini (Titik landing).
+  2. JP: ここに 座っても いいですか。
+     ID: Boleh duduk DI sini (Menempel pada kursi ini)?
+  3. JP: 16番の バスに 乗ります。
+     ID: Naik KE [dalam] bus nomor 16.
+
+--------------------------------------------------------------------
+POLA 5: Tempat に Objek を Meletakkan / Menulis
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 15
+Level        : N5
+Rumus        : [Tempat Permukaan] に [Objek] を [Kata Kerja (止めます / 書きます)]
+Ringkasan    : Memperluas logika dari poin nomor 4, partikel 'に' ju...
+Tag Topik    : N5, Partikel, Titik Akhir Objek
+
+Penjelasan:
+Memperluas logika dari poin nomor 4, partikel 'に' juga dipakai untuk menyoroti titik bertengger/titik lengketnya sebuah OBJEK (Benda) akibat dari kata kerja yang Anda lakukan (misalnya: memarkir mobil di tanah, menulis tinta alamat di atas kertas).
+
+Contoh Kalimat (Reibun):
+  1. JP: ここに 車を 止めて ください。
+     ID: Tolong hentikan/parkirkan mobil DI SINI (Melekat di tanah ini).
+  2. JP: ここに 住所を 書いて ください。
+     ID: Tolong tuliskan alamat DI SINI (Tinta menempel di kotak formulir ini).

@@ -1,0 +1,73 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 01: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 01) | Level: JLPT N5
+Total Kosakata: 54 kata
+- Tier 1 (Wajib): 40 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 14 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (40 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～から来ました | Kana: ～からきました | Romaji: ~karakimashita | Arti: Berasal dari / Datang dari | Catatan: Menyatakan asal negara atau kota
+2. [Tier 1 - Wajib] ～さん | Kana: ～さん | Romaji: ~san | Arti: Tuan / Nyonya / Sdr / Bapak / Ibu | Catatan: Panggilan sopan umum untuk orang lain (bukan diri sendiri)
+3. [Tier 1 - Wajib] ～ちゃん | Kana: ～ちゃん | Romaji: ~chan | Arti: Panggilan akrab (Dek / -chan) | Catatan: Untuk anak kecil, anggota keluarga, atau teman akrab
+4. [Tier 1 - Wajib] ～歳 | Kana: ～さい | Romaji: ~sai | Arti: ... tahun (usia) | Catatan: Satuan hitung umur (contoh: 20歳)
+5. [Tier 1 - Wajib] ～人 | Kana: ～じん | Romaji: ~jin | Arti: Orang (warga negara) | Catatan: Dilekatkan di belakang nama negara (cth: インドネシア人)
+6. [Tier 1 - Wajib] あなた | Kana: あなた | Romaji: anata | Arti: Anda / Kamu | Catatan: Hindari ke atasan/orang belum akrab, panggilan istri ke suami
+7. [Tier 1 - Wajib] あの人 | Kana: あのひと | Romaji: anohito | Arti: Orang itu / Dia | Catatan: Ragam biasa/netral (kasual)
+8. [Tier 1 - Wajib] あの方 | Kana: あのかた | Romaji: anokata | Arti: Beliau / Orang itu | Catatan: Ragam sopan/hormat dari あの人
+9. [Tier 1 - Wajib] アメリカ | Kana: アメリカ | Romaji: amerika | Arti: Amerika Serikat | Catatan: AS / USA
+10. [Tier 1 - Wajib] いいえ | Kana: いいえ | Romaji: iie | Arti: Tidak / Bukan | Catatan: Bisa berarti "sama-sama / tidak apa-apa" saat dipuji/terima kasih
+11. [Tier 1 - Wajib] イギリス | Kana: イギリス | Romaji: igirisu | Arti: Inggris | Catatan: Britania Raya (UK)
+12. [Tier 1 - Wajib] イタリア | Kana: イタリア | Romaji: itaria | Arti: Italia | Catatan: Negara di Eropa Selatan
+13. [Tier 1 - Wajib] インド | Kana: インド | Romaji: indo | Arti: India | Catatan: Negara di Asia Selatan
+14. [Tier 1 - Wajib] インドネシア | Kana: インドネシア | Romaji: indoneshia | Arti: Indonesia | Catatan: Negara di Asia Tenggara (RI)
+15. [Tier 1 - Wajib] おいくつ | Kana: おいくつ | Romaji: oikutsu | Arti: Berapa usianya? | Catatan: Bentuk sopan/halus dari 何歳 (nan-sai)
+16. [Tier 1 - Wajib] お名前は | Kana: おなまえは | Romaji: onamaeha | Arti: Siapa nama Anda? | Catatan: Kependekan sopan dari [お名前は何ですか]
+17. [Tier 1 - Wajib] タイ | Kana: タイ | Romaji: tai | Arti: Thailand | Catatan: Muang Thai / Negeri Gajah Putih
+18. [Tier 1 - Wajib] だれ | Kana: だれ | Romaji: dare | Arti: Siapa | Catatan: Ragam biasa/netral (kanji: 誰)
+19. [Tier 1 - Wajib] ドイツ | Kana: ドイツ | Romaji: doitsu | Arti: Jerman | Catatan: Deutschland
+20. [Tier 1 - Wajib] どうぞよろしくお願いします | Kana: どうぞよろしくおねがいします | Romaji: douzoyoroshikuonegaishimasu | Arti: Senang berkenalan / Mohon bantuannya | Catatan: Diucapkan di akhir perkenalan atau saat minta bantuan
+21. [Tier 1 - Wajib] どなた | Kana: どなた | Romaji: donata | Arti: Siapa (sopan) | Catatan: Bentuk sopan/halus dari だれ (dare)
+22. [Tier 1 - Wajib] はい | Kana: はい | Romaji: hai | Arti: Ya / Betul | Catatan: Juga dipakai untuk menyahut saat nama dipanggil
+23. [Tier 1 - Wajib] はじめまして | Kana: はじめまして | Romaji: hajimemashite | Arti: Senang bertemu dengan Anda | Catatan: Ucapan salam pembuka saat pertama kali berkenalan
+24. [Tier 1 - Wajib] ブラジル | Kana: ブラジル | Romaji: burajiru | Arti: Brasil | Catatan: Negara di Amerika Selatan
+25. [Tier 1 - Wajib] 医者 | Kana: いしゃ | Romaji: isha | Arti: Dokter | Catatan: Biasa dipanggil sopan: お医者さん
+26. [Tier 1 - Wajib] 何歳 | Kana: なんさい | Romaji: nansai | Arti: Berapa usianya? / Berapa umurmu? | Catatan: Ragam biasa/netral saat menanyakan umur
+27. [Tier 1 - Wajib] 会社員 | Kana: かいしゃいん | Romaji: kaishain | Arti: Karyawan swasta / Pegawai kantor | Catatan: Menyebut profesi umum diri sendiri (bukan nama PT)
+28. [Tier 1 - Wajib] 学生 | Kana: がくせい | Romaji: gakusei | Arti: Mahasiswa / Pelajar | Catatan: Umumnya merujuk ke mahasiswa perguruan tinggi
+29. [Tier 1 - Wajib] 韓国 | Kana: かんこく | Romaji: kankoku | Arti: Korea Selatan | Catatan: Korsel / Daehan Minguk
+30. [Tier 1 - Wajib] 教師 | Kana: きょうし | Romaji: kyoushi | Arti: Guru / Pengajar | Catatan: Dipakai saat menyebut profesi diri sendiri kepada orang lain
+31. [Tier 1 - Wajib] 銀行員 | Kana: ぎんこういん | Romaji: ginkouin | Arti: Pegawai bank | Catatan: Gabungan 銀行 (bank) + 員 (pegawai)
+32. [Tier 1 - Wajib] 研究者 | Kana: けんきゅうしゃ | Romaji: kenkyuusha | Arti: Peneliti | Catatan: Orang yang melakukan riset/penelitian
+33. [Tier 1 - Wajib] 私 | Kana: わたし | Romaji: watashi | Arti: Saya / Aku | Catatan: Kata ganti orang pertama standar dan sopan
+34. [Tier 1 - Wajib] 失礼ですが | Kana: しつれいですが | Romaji: shitsureidesuga | Arti: Permisi / Maaf sebelumnya | Catatan: Diucapkan sebelum menanyakan hal pribadi (nama/umur)
+35. [Tier 1 - Wajib] 社員 | Kana: しゃいん | Romaji: shain | Arti: Karyawan / Staf | Catatan: Dipakai bersama nama perusahaan (contoh: IMCの社員)
+36. [Tier 1 - Wajib] 先生 | Kana: せんせい | Romaji: sensei | Arti: Guru / Dosen / Dokter | Catatan: Panggilan/sapaan hormat untuk orang lain (bukan diri sendiri)
+37. [Tier 1 - Wajib] 大学 | Kana: だいがく | Romaji: daigaku | Arti: Universitas / Perguruan tinggi | Catatan: Kampus
+38. [Tier 1 - Wajib] 中国 | Kana: ちゅうごく | Romaji: chuugoku | Arti: Tiongkok / Cina | Catatan: Bisa juga merujuk ke wilayah Chugoku di Jepang barat
+39. [Tier 1 - Wajib] 日本 | Kana: にほん | Romaji: nihon | Arti: Jepang | Catatan: Juga dilafalkan "Nippon"
+40. [Tier 1 - Wajib] 病院 | Kana: びょういん | Romaji: byouin | Arti: Rumah sakit | Catatan: Hati-hati bedakan dengan 美容院 (びよういん = salon)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (14 Kata)
+--------------------------------------------------------------------
+41. [Tier 2 - Opsional/Referensi] イラン | Kana: イラン | Romaji: iran | Arti: Iran | Catatan: Negara di Timur Tengah
+42. [Tier 2 - Opsional/Referensi] エジプト | Kana: エジプト | Romaji: ejiputo | Arti: Mesir | Catatan: Egypt
+43. [Tier 2 - Opsional/Referensi] オーストラリア | Kana: オーストラリア | Romaji: oosutoraria | Arti: Australia | Catatan: Negara benua di selatan Indonesia
+44. [Tier 2 - Opsional/Referensi] カナダ | Kana: カナダ | Romaji: kanada | Arti: Kanada | Catatan: Negara di Amerika Utara
+45. [Tier 2 - Opsional/Referensi] サウジアラビア | Kana: サウジアラビア | Romaji: saujiarabia | Arti: Arab Saudi | Catatan: KSA / Kerajaan Arab Saudi
+46. [Tier 2 - Opsional/Referensi] シンガポール | Kana: シンガポール | Romaji: shingapooru | Arti: Singapura | Catatan: Negara di Asia Tenggara
+47. [Tier 2 - Opsional/Referensi] スペイン | Kana: スペイン | Romaji: supein | Arti: Spanyol | Catatan: Negara di Eropa
+48. [Tier 2 - Opsional/Referensi] フィリピン | Kana: フィリピン | Romaji: firipin | Arti: Filipina | Catatan: Negara di Asia Tenggara
+49. [Tier 2 - Opsional/Referensi] フランス | Kana: フランス | Romaji: furansu | Arti: Prancis | Catatan: Negara di Eropa Barat
+50. [Tier 2 - Opsional/Referensi] ベトナム | Kana: ベトナム | Romaji: betonamu | Arti: Vietnam | Catatan: Negara di Asia Tenggara
+51. [Tier 2 - Opsional/Referensi] ペルシア | Kana: ペルシア | Romaji: perushia | Arti: Persia | Catatan: Wilayah historis / sebutan lama Iran
+52. [Tier 2 - Opsional/Referensi] マレーシア | Kana: マレーシア | Romaji: mareeshia | Arti: Malaysia | Catatan: Negara di Asia Tenggara
+53. [Tier 2 - Opsional/Referensi] メキシコ | Kana: メキシコ | Romaji: mekishiko | Arti: Meksiko | Catatan: Negara di Amerika Utara
+54. [Tier 2 - Opsional/Referensi] ロシア | Kana: ロシア | Romaji: roshia | Arti: Rusia | Catatan: Negara lintas benua Eropa-Asia

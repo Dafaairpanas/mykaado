@@ -1,0 +1,109 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 07: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 07) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: Alat/Sarana/Bahasa で
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 07
+Level        : N5
+Rumus        : [Alat/Media/Bahasa] で [Kata Kerja]
+Ringkasan    : Alat Bantu Aksi
+Tag Topik    : N5, Partikel, Alat
+
+Penjelasan:
+Melanjutkan materi tentang partikel 'で', selain sebagai penunjuk kendaraan, 'で' juga digunakan luas untuk menunjukkan alat, perkakas, media, atau bahkan bahasa yang digunakan ("dengan / menggunakan") untuk melakukan suatu pekerjaan.
+
+Contoh Kalimat (Reibun):
+  1. JP: はしで 食べます。
+     ID: Makan dengan (menggunakan) sumpit.
+  2. JP: 日本語で レポートを 書きます。
+     ID: Menulis laporan dalam (menggunakan) bahasa Jepang.
+
+--------------------------------------------------------------------
+POLA 2: A は B語で 何ですか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 07
+Level        : N5
+Rumus        : [Kata Asli] は [Bahasa Target] で 何ですか
+Ringkasan    : Menanyakan Terjemahan
+Tag Topik    : N5, Kata Tanya, Bahasa
+
+Penjelasan:
+Ini adalah struktur kalimat jitu yang bisa Anda pakai jika Anda tidak tahu bagaimana mengucapkan atau menerjemahkan sebuah kata asing ke dalam bahasa target (atau sebaliknya).
+
+Contoh Kalimat (Reibun):
+  1. JP: 「ありがとう」は 英語で 何ですか。
+     ID: Apa bahasa Inggris dari 'Arigatou'?
+  2. JP: ……「Thank you」です。
+     ID: ……'Thank you'.
+  3. JP: 「Thank you」は 日本語で 何ですか。
+     ID: Apa bahasa Jepang dari 'Thank you'?
+  4. JP: ……「ありがとう」です。
+     ID: ……'Arigatou'.
+
+--------------------------------------------------------------------
+POLA 3: Orang に A を あげます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 07
+Level        : N5
+Rumus        : [Penerima] に [Benda] を [あげます/かします/おしえます]
+Ringkasan    : Memberikan Benda
+Tag Topik    : N5, Pemberian, Partikel
+
+Penjelasan:
+Partikel 'に' digunakan untuk menunjukkan 'target/penerima' dari suatu tindakan perlakuan. Pola ini dipasangkan dengan kata kerja aksi yang sifatnya memberi keluar dari diri Anda, seperti memberi (あげます), meminjamkan (かします), dan mengajarkan (おしえます).
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 木村さんに 花を あげました。
+     ID: Saya memberikan bunga kepada (target) Sdr. Kimura.
+  2. JP: 李さんに 本を 貸しました。
+     ID: Saya meminjamkan buku kepada (target) Sdr. Lee.
+  3. JP: 山田さんに 英語を 教えます。
+     ID: Saya mengajarkan bahasa Inggris kepada (target) Sdr. Yamada.
+
+--------------------------------------------------------------------
+POLA 4: Orang に/から A を もらいます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 07
+Level        : N5
+Rumus        : [Pemberi] に (atau から) [Benda] を [もらいます/かります/ならいます]
+Ringkasan    : Menerima Benda
+Tag Topik    : N5, Penerimaan, Partikel
+
+Penjelasan:
+Kebalikan dari pola sebelumnya, jika Anda menggunakan kata kerja penerimaan masuk (mendapatkan/もらいます, meminjam/かります, diajarkan/ならいます), maka partikel 'に' berfungsi sebagai sumber: DARI SIAPA benda/ilmu tersebut berasal.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 山田さんに 花を もらいました。
+     ID: Saya mendapatkan bunga dari Sdr. Yamada.
+  2. JP: カリナさんに CDを 借りました。
+     ID: Saya meminjam CD dari Karina.
+  3. JP: ワンさんに 中国語を 習います。
+     ID: Saya belajar bahasa Tionghoa dari Sdr. Wang.
+  4. JP: 山田さんから 花を もらいました。
+     ID: Saya mendapatkan bunga dari Sdr. Yamada.
+  5. JP: 銀行から お金を 借りました。
+     ID: Saya meminjam uang dari (sumber) bank.
+
+--------------------------------------------------------------------
+POLA 5: もう Kata Kerja ました
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 07
+Level        : N5
+Rumus        : もう [Kata Kerja] ました
+Ringkasan    : Sudah Selesai
+Tag Topik    : N5, Waktu, Penyelesaian
+
+Penjelasan:
+Kata keterangan 'もう' (mou) berarti "sudah". Jika digabungkan dengan kata kerja bentuk lampau ('ました'), ini berarti sebuah perbuatan telah 100% selesai diselesaikan hingga ke titik saat ini (sepadan dengan Perfect Tense).
+
+Contoh Kalimat (Reibun):
+  1. JP: もう 荷物を 送りましたか。
+     ID: Apakah barang sudah (selesai) dikirim?
+  2. JP: ……はい、もう 送りました。
+     ID: ……Ya, sudah dikirim.
+  3. JP: ……いいえ、まだです。
+     ID: ……Belum (masih ditunda).

@@ -1,0 +1,157 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 16: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 16) | Level: JLPT N5
+Total Pola Tata Bahasa: 8 pola
+
+--------------------------------------------------------------------
+POLA 1: 〜て、〜て、〜ます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : [Aksi 1 (Bentuk て)]、[Aksi 2 (Bentuk て)]、[Aksi Akhir]
+Ringkasan    : Menyambung Aksi Berurutan
+Tag Topik    : N5, Menyambung, Urutan Aksi
+
+Penjelasan:
+Fungsi paling lazim dari bentuk 'て' (Te) adalah untuk menyambungkan kalimat. Jika diterapkan pada Kata Kerja, ia menyatakan serangkaian kejadian berurutan (SAYA melakukan A, lalu melakukan B, lalu melakukan C).
+
+Contoh Kalimat (Reibun):
+  1. JP: 朝 ジョギングを して、シャワーを 浴びて、会社へ 行きます。
+     ID: Pagi hari joging (dulu), mandi (lalu), kemudian pergi ke perusahaan (di masa depan/rutinitas).
+  2. JP: 神戸へ 行って、映画を 見て、お茶を 飲みました。
+     ID: Pergi ke Kobe, menonton film, kemudian minum teh (Menceritakan masa lampau).
+
+--------------------------------------------------------------------
+POLA 2: Menyambung Kata Sifat い
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : [Sifat-i (tanpa い)] くて、[Sifat/Kalimat Berikutnya]
+Ringkasan    : 〜くて
+Tag Topik    : N5, Menyambung, Kata Sifat-i
+
+Penjelasan:
+Pola untuk merangkai dua atau lebih Kata Sifat-i secara sejajar dan selaras (misal: Benda X itu Besar DAN Murah).
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんは 若くて、元気です。
+     ID: Sdr. Miller muda (wakai -> wakakute) DAN sehat.
+  2. JP: きのうは 天気が よくて、暑かったです。
+     ID: Kemarin cuaca baik (ii -> yokute) DAN panas.
+
+--------------------------------------------------------------------
+POLA 3: Menyambung Kata Sifat な & Kata Benda
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : [Sifat-na / Benda] で、[Sifat/Kalimat Berikutnya]
+Ringkasan    : 〜で
+Tag Topik    : N5, Menyambung, Sifat-na / Nominal
+
+Penjelasan:
+Pola untuk merangkai dua Kata Sifat-na atau dua identitas Kata Benda secara sejajar dan selaras (misal: Dia pendiam DAN rapi / Dia guru DAN orang Jepang).
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんは ハンサムで、親切です。
+     ID: Sdr. Miller ganteng DAN baik hati (Sifat-na).
+  2. JP: 奈良は 静かで、きれいな 町です。
+     ID: Nara adalah kota yang tenang DAN indah.
+  3. JP: カリナさんは インドネシア人で、富士大学の 留学生です。
+     ID: Sdr. Karina adalah orang Indonesia, DAN pelajar asing dari Universitas Fuji (Kata Benda).
+
+--------------------------------------------------------------------
+POLA 4: 〜て から
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : [Aksi 1 (Bentuk て)] から、[Aksi 2]
+Ringkasan    : Setelah X selesai, barulah...
+Tag Topik    : N5, Prasyarat, Urutan Waktu
+
+Penjelasan:
+Berbeda dengan fungsi 'て' di nomor 1 yang sekadar merangkai aksi, pola [Bentuk て] + [から] (te kara) menegaskan adanya PRASYARAT: bahwa aksi fase pertama harus BENAR-BENAR RAMPUNG DULU, baru boleh melangkah ke aksi kedua.
+
+Contoh Kalimat (Reibun):
+  1. JP: お金を 入れてから、ボタンを 押して ください。
+     ID: Tekanlah tombol (hanya) SETELAH (benar-benar) memasukkan uang.
+  2. JP: もう 昼ごはんを 食べましたか。
+     ID: Sudah makan siang?
+  3. JP: ……この 仕事が 終わってから、食べます。
+     ID: ……SETELAH SELESAI pekerjaan ini, (baru) saya mau makan.
+
+--------------------------------------------------------------------
+POLA 5: A は B が 〜です
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : [Subjek Utama] は [Properti Spesifik] が [Sifat]
+Ringkasan    : Fokus Properti Khusus
+Tag Topik    : N5, Deskripsi, Penyorotan Properti
+
+Penjelasan:
+Pola pamungkas untuk membedah atau mendeskripsikan ciri khas mendetail suatu entitas. Subjek besarnya diletakkan sebagai Topik (は), lalu 'anggota tubuh' / 'properti spesifik'-nya disorot tajam menggunakan partikel (が).
+
+Contoh Kalimat (Reibun):
+  1. JP: 大阪は 食べ物が おいしいです。
+     ID: Osaka, MAKANANNYA enak.
+  2. JP: マリアさんは 髪が 長いです。
+     ID: Sdr. Maria, RAMBUTNYA panjang.
+
+--------------------------------------------------------------------
+POLA 6: Tempat を [Keluar / Meninggalkan / Turun]
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : [Titik Tolak/Keluar] を [出ます / 降ります]
+Ringkasan    : Di luar fungsinya sebagai penunjuk objek penderita, ...
+Tag Topik    : N5, Partikel, Titik Berangkat
+
+Penjelasan:
+Di luar fungsinya sebagai penunjuk objek penderita, partikel 'を' memiliki keistimewaan luar biasa bila dipasangkan dengan kata kerja pelepasan/pergerakan keluar seperti '出ます' (Keluar) atau '降ります' (Turun). Ia berfungsi menyorot TITIK KEBERANGKATAN atau area yang Anda tinggalkan.
+
+Contoh Kalimat (Reibun):
+  1. JP: 7時に うちを 出ます。
+     ID: Pada pukul tujuh keluar/berangkat DARI (meninggalkan area) rumah.
+  2. JP: 梅田で 電車を 降りました。
+     ID: Turun DARI (meninggalkan kabin) kereta listrik di Umeda.
+
+--------------------------------------------------------------------
+POLA 7: どうやって
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : どうやって [Aksi Target]
+Ringkasan    : Bagaimana Caranya / Rutenya
+Tag Topik    : N5, Kata Tanya, Metode / Rute
+
+Penjelasan:
+Frasa tanya 'どうやって' (Douyatte) digunakan eksklusif untuk menanyakan detail langkah, instruksi prosedur, rute transportasi panjang, atau CARA EKSEKUSI dalam menyelesaikan/membuat sesuatu.
+
+Contoh Kalimat (Reibun):
+  1. JP: 大学まで どうやって 行きますか。
+     ID: BAGAIMANA CARA/RUTE PERJALANAN-nya pergi ke universitas?
+  2. JP: ……京都駅から 16番の バスに 乗って、大学前で 降ります。
+     ID: ……Dari stasiun Kyoto, naik bus 16, lalu turun di Universitas.
+
+--------------------------------------------------------------------
+POLA 8: どれ / どの [Benda]
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 16
+Level        : N5
+Rumus        : [Topik] は どれ ですか / どの [Benda] ですか
+Ringkasan    : Yang mana?
+Tag Topik    : N5, Kata Tanya, Pemilihan Spesifik
+
+Penjelasan:
+Kata tanya untuk memaksa lawan bicara memilih atau menunjuk SATU di antara TIGA ATAU LEBIH pilihan barang konkrit di depannya.
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんの 傘は どれですか。
+     ID: Payung Sdr. Miller YANG MANA?
+  2. JP: ……あの 青い 傘です。
+     ID: ……Payung biru yang itu.
+  3. JP: サントスさんは どの 人ですか。
+     ID: Sdr. Santos ORANG YANG MANA? (Bukan どれ人)
+  4. JP: ……あの 背が 高くて、髪が 黒い 人です。
+     ID: ……Orang yang badannya tinggi dan berambut hitam (Pola penyorotan).

@@ -1,0 +1,47 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 24: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 24) | Level: JLPT N5
+Total Kosakata: 28 kata
+- Tier 1 (Wajib): 19 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 0 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 9 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (19 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] 工場 | Kana: こうじょう | Romaji: koujou | Arti: pabrik / manufaktur | Catatan: Tempat kegiatan industri memproduksi barang (perbaikan kanji: 工場)
+2. [Tier 1 - Wajib] ［お］菓子 | Kana: ［お］かし | Romaji: [o]kashi | Arti: kue / camilan / makanan ringan | Catatan: Kudapan manis biskuit, permen, atau kue kering tradisional Jepang
+3. [Tier 1 - Wajib] おじいさん / おじいちゃん | Kana: おじいさん / おじいちゃん | Romaji: ojiisan/ojiichan | Arti: kakek / pria tua | Catatan: Sebutan ramah kakek sendiri atau pria lansia
+4. [Tier 1 - Wajib] おばあさん / おばあちゃん | Kana: おばあさん / おばあちゃん | Romaji: obaasan/obaachan | Arti: nenek / wanita tua | Catatan: Sebutan ramah nenek sendiri atau wanita lansia
+5. [Tier 1 - Wajib] くれます | Kana: くれます | Romaji: kuremasu | Arti: memberi (kepada saya) | Catatan: Orang lain memberikan barang/bantuan kepada saya atau keluarga saya (cth: 母が私にくれた)
+6. [Tier 1 - Wajib] ホームステイ | Kana: ホームステイ | Romaji: hoomusutei | Arti: homestay | Catatan: Tinggal menumpang di rumah keluarga lokal di luar negeri untuk belajar budaya
+7. [Tier 1 - Wajib] 他に | Kana: ほかに | Romaji: hokani | Arti: selain itu / yang lain | Catatan: Menanyakan atau menyebutkan hal lain di luar yang sudah ada (cth: 他に何がありますか)
+8. [Tier 1 - Wajib] 案内します | Kana: あんないします | Romaji: annaishimasu | Arti: memandu / mengantar keliling | Catatan: Memandu tamu berkeliling menunjukkan jalan atau objek wisata (案内する)
+9. [Tier 1 - Wajib] 引っ越し | Kana: ひっこし | Romaji: hikkoshi | Arti: pindah rumah | Catatan: Memindahkan barang perabotan ke tempat tinggal baru (引っ越しをする = pindah rumah)
+10. [Tier 1 - Wajib] 自分で | Kana: じぶんで | Romaji: jibunde | Arti: sendiri / secara mandiri | Catatan: Melakukan sesuatu tanpa bantuan orang lain (cth: 自分で作りました)
+11. [Tier 1 - Wajib] 準備 | Kana: じゅんび | Romaji: junbi | Arti: persiapan / persiapan awal | Catatan: Menyiapkan segala keperluan sebelum acara/perjalanan dimulai (準備する)
+12. [Tier 1 - Wajib] 紹介します | Kana: しょうかいします | Romaji: shoukaishimasu | Arti: memperkenalkan | Catatan: Mengenalkan teman baru atau mempresentasikan suatu produk (紹介する)
+13. [Tier 1 - Wajib] 説明します | Kana: せつめいします | Romaji: setsumeishimasu | Arti: menjelaskan / menerangkan | Catatan: Menerangkan cara penggunaan, aturan, atau alasan secara runtut (説明する)
+14. [Tier 1 - Wajib] 全部 | Kana: ぜんぶ | Romaji: zenbu | Arti: semuanya / seluruhnya | Catatan: Total kuantitas secara utuh tanpa ada yang tersisa
+15. [Tier 1 - Wajib] 送ります | Kana: おくります | Romaji: okurimasu [hitowo~] | Arti: mengantar (orang) | Catatan: Menemani dan mengantarkan seseorang sampai ke stasiun atau rumah (人を送る)
+16. [Tier 1 - Wajib] 直します | Kana: なおします | Romaji: naoshimasu | Arti: memperbaiki / mengoreksi | Catatan: Memperbaiki barang rusak, atau membetulkan kesalahan kalimat/tugas
+17. [Tier 1 - Wajib] 母の日 | Kana: ははのひ | Romaji: hahanohi | Arti: Hari Ibu | Catatan: Hari ungkapan terima kasih kepada ibu pada hari Minggu kedua di bulan Mei
+18. [Tier 1 - Wajib] 連れて行きます | Kana: つれていきます | Romaji: tsurete ikimasu | Arti: mengajak pergi | Catatan: Mengajak orang atau hewan pergi menuju tempat lain
+19. [Tier 1 - Wajib] 連れて来ます | Kana: つれてきます | Romaji: tsurete kimasu | Arti: mengajak datang | Catatan: Membawa dan mengajak orang atau hewan datang ke tempat pembicara
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (9 Kata)
+--------------------------------------------------------------------
+20. [Tier 3 - Opsional/Ekstra] お見舞い | Kana: おみまい | Romaji: omimai | Arti: hadiah jenguk orang sakit | Catatan: Bingkisan buah atau bunga saat menjenguk kawan yang dirawat sakit
+21. [Tier 3 - Opsional/Ekstra] お香典 | Kana: おこうでん | Romaji: okouden | Arti: uang duka cita / uang lelayu | Catatan: Uang santunan duka cita yang diserahkan dalam amplop khusus koden saat melayat jenazah
+22. [Tier 3 - Opsional/Ekstra] お歳暮 | Kana: おせいぼ | Romaji: oseibo | Arti: bingkisan akhir tahun | Catatan: Tradisi mengirim hadiah tanda terima kasih kepada relasi/atasan di bulan Desember
+23. [Tier 3 - Opsional/Ekstra] お中元 | Kana: おちゅうげん | Romaji: ochuugen | Arti: bingkisan tengah tahun | Catatan: Tradisi mengirim hadiah tanda terima kasih kepada relasi/atasan di bulan Juli/Agustus
+24. [Tier 3 - Opsional/Ekstra] お年玉 | Kana: おとしだま | Romaji: otoshidama | Arti: angpao Tahun Baru | Catatan: Amplop uang saku yang diberikan orang dewasa kepada anak-anak pada Tahun Baru
+25. [Tier 3 - Opsional/Ekstra] 結婚祝い | Kana: けっこんいわい | Romaji: kekkon'iwai | Arti: kado pernikahan | Catatan: Hadiah uang ucapan selamat berbahagia atas pernikahan mempelai pengantin
+26. [Tier 3 - Opsional/Ekstra] 出産祝い | Kana: しゅっさんいわい | Romaji: shussan'iwai | Arti: kado kelahiran bayi | Catatan: Hadiah perlengkapan bayi atau uang ucapan selamat atas kelahiran anak
+27. [Tier 3 - Opsional/Ekstra] 卒業祝い | Kana: そつぎょういわい | Romaji: sotsugyouiwai | Arti: hadiah kelulusan sekolah | Catatan: Hadiah ucapan selamat atas tamatnya sekolah atau wisuda sarjana
+28. [Tier 3 - Opsional/Ekstra] 入学祝い | Kana: にゅうがくいわい | Romaji: nyuugakuiwai | Arti: hadiah masuk sekolah | Catatan: Hadiah perlengkapan belajar ucapan selamat saat anak baru masuk SD/SMP/SMA

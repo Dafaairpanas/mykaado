@@ -1,0 +1,133 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 08: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 08) | Level: JLPT N5
+Total Pola Tata Bahasa: 7 pola
+
+--------------------------------------------------------------------
+POLA 1: A は B です
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 08
+Level        : N5
+Rumus        : [Subjek] は [Kata Sifat-na / Kata Sifat-i] です
+Ringkasan    : Kata Sifat Predikatif
+Tag Topik    : N5, Kata Sifat, Predikat
+
+Penjelasan:
+Sama seperti Kata Benda, Kata Sifat juga dapat berfungsi sebagai predikat untuk menunjukkan kondisi atau sifat dari subjek. Bahasa Jepang mengenal dua kelompok kata sifat: Sifat-na (な) dan Sifat-i (い).
+
+Contoh Kalimat (Reibun):
+  1. JP: ワット先生は 親切です。
+     ID: Bapak Watt baik hati.
+  2. JP: 富士山は 高いです。
+     ID: Gunung Fuji tinggi.
+
+--------------------------------------------------------------------
+POLA 2: Negatif Kata Sifat
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 08
+Level        : N5
+Rumus        : [Sifat-na] じゃ ありません / [Sifat-i (tanpa い)] くないです
+Ringkasan    : じゃありません / くないです
+Tag Topik    : N5, Kata Sifat, Negatif
+
+Penjelasan:
+Aturan pengubahan menjadi bentuk negatif (Tidak...) sangat berbeda antara Kata Sifat-na dan Sifat-i.
+
+Contoh Kalimat (Reibun):
+  1. JP: あそこは 静かじゃ ありません。
+     ID: Di sana tidak sunyi/sepi. (Sifat-na)
+  2. JP: この本は おもしろくないです。
+     ID: Buku ini tidak menarik. (Sifat-i)
+
+--------------------------------------------------------------------
+POLA 3: Kata Sifat Sebagai Penerang
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 08
+Level        : N5
+Rumus        : [Sifat-na] な [Benda] / [Sifat-i] [Benda]
+Ringkasan    : Modifier
+Tag Topik    : N5, Kata Sifat, Penerang
+
+Penjelasan:
+Jika Kata Sifat diletakkan persis di depan Kata Benda, ia berfungsi sebagai penerang (seperti "gunung YANG tinggi", "guru YANG baik hati").
+
+Contoh Kalimat (Reibun):
+  1. JP: ワット先生は 親切な 先生です。
+     ID: Bapak Watt adalah guru yang baik hati.
+  2. JP: 富士山は 高い 山です。
+     ID: Gunung Fuji adalah gunung yang tinggi.
+
+--------------------------------------------------------------------
+POLA 4: 〜が、〜
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 08
+Level        : N5
+Rumus        : [Kalimat 1] が、[Kalimat 2]
+Ringkasan    : Tetapi
+Tag Topik    : N5, Partikel, Kata Hubung
+
+Penjelasan:
+Partikel 'が' yang diselipkan di tengah-tengah dua kalimat berfungsi sebagai kata hubung yang berarti "Tetapi". Digunakan untuk menyambungkan dua pernyataan yang berlawanan atau paradoksikal.
+
+Contoh Kalimat (Reibun):
+  1. JP: 日本の 食べ物は おいしいですが、高いです。
+     ID: Makanan Jepang enak, TETAPI mahal.
+
+--------------------------------------------------------------------
+POLA 5: とても
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 08
+Level        : N5
+Rumus        : とても [Sifat Positif] / あまり [Sifat Negatif]
+Ringkasan    : Sangat) dan あまり (Tidak Begitu
+Tag Topik    : N5, Kata Keterangan, Tingkat
+
+Penjelasan:
+Keduanya adalah kata keterangan pengukur tingkat (derajat) yang diletakkan di depan Kata Sifat. 'とても' (Totemo) berarti "Sangat" (untuk kalimat bernada positif), sedangkan 'あまり' (Amari) berarti "Tidak begitu" (untuk kalimat bernada negatif).
+
+Contoh Kalimat (Reibun):
+  1. JP: ペキンは とても 寒いです。
+     ID: Beijing SANGAT dingin.
+  2. JP: これは とても 有名な 映画です。
+     ID: Ini film yang SANGAT terkenal.
+  3. JP: シャンハイは あまり 寒くないです。
+     ID: Shanghai TIDAK BEGITU dingin.
+  4. JP: さくら大学は あまり 有名な 大学じゃ ありません。
+     ID: Universitas Sakura adalah universitas yang TIDAK BEGITU terkenal.
+
+--------------------------------------------------------------------
+POLA 6: 〜はどうですか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 08
+Level        : N5
+Rumus        : [Topik] は どうですか
+Ringkasan    : Bagaimana?
+Tag Topik    : N5, Kata Tanya, Pendapat
+
+Penjelasan:
+Pola kalimat tanya ini digunakan untuk meminta pendapat, pandangan, atau kesan lawan bicara terhadap suatu benda, tempat, atau situasi yang pernah mereka alami.
+
+Contoh Kalimat (Reibun):
+  1. JP: 日本の 生活は どうですか。
+     ID: Bagaimana kehidupan di Jepang (menurutmu)?
+  2. JP: ……楽しいです。
+     ID: ……Menyenangkan.
+
+--------------------------------------------------------------------
+POLA 7: どんな [Benda] ですか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 08
+Level        : N5
+Rumus        : どんな [Kata Benda] ですか
+Ringkasan    : Yang Bagaimana?
+Tag Topik    : N5, Kata Tanya, Keadaan
+
+Penjelasan:
+'どんな' (Donna) adalah kata tanya spesifik yang berarti "(Yang) Bagaimana?". Digunakan untuk memancing pendengar mendeskripsikan sifat atau keadaan dari suatu benda.
+
+Contoh Kalimat (Reibun):
+  1. JP: 奈良は どんな 町ですか。
+     ID: Nara itu kota (yang) BAGAIMANA?
+  2. JP: ……古い 町です。
+     ID: ……(Nara adalah) Kota yang tua/kuno.

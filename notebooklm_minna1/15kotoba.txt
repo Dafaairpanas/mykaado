@@ -1,0 +1,77 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 15: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 15) | Level: JLPT N5
+Total Kosakata: 54 kata
+- Tier 1 (Wajib): 23 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 12 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 19 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (23 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] いらっしゃいます | Kana: いらっしゃいます | Romaji: irasshaimasu | Arti: ada / berada (hormat) | Catatan: Bentuk sangat hormat (sonkeigo) dari います untuk orang lain
+2. [Tier 1 - Wajib] カタログ | Kana: カタログ | Romaji: katarogu | Arti: katalog | Catatan: Buku panduan daftar produk dagang bergambar
+3. [Tier 1 - Wajib] すみません | Kana: すみません | Romaji: sumimasen | Arti: permisi / maaf | Catatan: Sapaan meminta maaf atau menginterupsi orang lain secara santun
+4. [Tier 1 - Wajib] ソフト | Kana: ソフト | Romaji: sofuto | Arti: perangkat lunak / software | Catatan: Program aplikasi komputer (kependekan ソフトウェア)
+5. [Tier 1 - Wajib] 皆さん | Kana: みなさん | Romaji: minasan | Arti: semuanya / bapak-ibu sekalian | Catatan: Sapaan ramah kepada segenap hadirin atau teman-teman
+6. [Tier 1 - Wajib] 経済 | Kana: けいざい | Romaji: keizai | Arti: bidang ekonomi | Catatan: Ilmu perekonomian dan aktivitas pasar keuangan
+7. [Tier 1 - Wajib] 研究します | Kana: けんきゅうします | Romaji: kenkyuushimasu | Arti: meneliti / riset | Catatan: Melakukan riset ilmiah akademis atau pengujian laboratorium
+8. [Tier 1 - Wajib] 高校 | Kana: こうこう | Romaji: koukou | Arti: SMA (Sekolah Menengah Atas) | Catatan: Jenjang sekolah menengah atas 3 tahun (高等高校)
+9. [Tier 1 - Wajib] 作ります | Kana: つくります | Romaji: tsukurimasu | Arti: membuat / memasak | Catatan: Membuat barang kerajinan, masakan, atau karya (transitif)
+10. [Tier 1 - Wajib] 市役所 | Kana: しやくしょ | Romaji: shiyakusho | Arti: kantor balai kota | Catatan: Kantor dinas pemerintah kota
+11. [Tier 1 - Wajib] 思い出します | Kana: おもいだします | Romaji: omoidashimasu | Arti: mengingat kembali / teringat | Catatan: Memori ingatan masa lalu yang terlintas kembali di kepala
+12. [Tier 1 - Wajib] 資料 | Kana: しりょう | Romaji: shiryou | Arti: data / bahan dokumen | Catatan: Kumpulan data dokumen materi referensi rapat atau riset
+13. [Tier 1 - Wajib] 歯医者 | Kana: はいしゃ | Romaji: haisha | Arti: dokter gigi / klinik gigi | Catatan: Dokter spesialis perawatan gigi (sinonim: 歯科医)
+14. [Tier 1 - Wajib] 時刻表 | Kana: じこくひょう | Romaji: jikokuhyou | Arti: jadwal keberangkatan | Catatan: Tabel waktu jadwal tiba dan berangkat kereta atau bus
+15. [Tier 1 - Wajib] 住みます | Kana: すみます | Romaji: sumimasu | Arti: tinggal / menetap | Catatan: Menetap tinggal di suatu tempat (tempat ditandai に: 大阪に住んでいます)
+16. [Tier 1 - Wajib] 製品 | Kana: せいひん | Romaji: seihin | Arti: produk / barang buatan | Catatan: Komoditas barang hasil produksi pabrik manufaktur
+17. [Tier 1 - Wajib] 造ります | Kana: つくります | Romaji: tsukurimasu | Arti: membangun / memproduksi besar | Catatan: Membuat kapal besar, gedung, atau meracik minuman sake
+18. [Tier 1 - Wajib] 知ります | Kana: しります | Romaji: shirimasu | Arti: tahu / kenal | Catatan: Mengetahui info (kondisi tahu: 知っています,  kondisi tidak tahu: 知りません)
+19. [Tier 1 - Wajib] 置きます | Kana: おきます | Romaji: okimasu | Arti: meletakkan / menaruh | Catatan: Menaruh barang di atas meja atau tempat tertentu (tempat ditandai に)
+20. [Tier 1 - Wajib] 電子辞書 | Kana: でんしじしょ | Romaji: denshijisho | Arti: kamus elektronik | Catatan: Perangkat saku digital khusus referensi kamus bahasa
+21. [Tier 1 - Wajib] 独身 | Kana: どくしん | Romaji: dokushin | Arti: lajang / belum menikah | Catatan: Status seseorang yang belum berkeluarga (single)
+22. [Tier 1 - Wajib] 売ります | Kana: うります | Romaji: urimasu | Arti: menjual | Catatan: Menyerahkan barang untuk ditukar dengan uang,  lawan dari 買います
+23. [Tier 1 - Wajib] 服 | Kana: ふく | Romaji: fuku | Arti: pakaian / baju | Catatan: Busana penutup tubuh (sopan: お洋服)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (12 Kata)
+--------------------------------------------------------------------
+24. [Tier 2 - Opsional/Referensi] エンジニア | Kana: エンジニア | Romaji: enjinia | Arti: insinyur / teknisi | Catatan: Ahli rekayasa teknik mesin, elektro, atau IT (engineer)
+25. [Tier 2 - Opsional/Referensi] 医者 | Kana: いしゃ | Romaji: isha | Arti: dokter | Catatan: Tenaga medis penyembuh orang sakit (sopan: お医者さん)
+26. [Tier 2 - Opsional/Referensi] 運転手 | Kana: うんてんしゅ | Romaji: untenshu | Arti: pengemudi / sopir | Catatan: Orang yang mengemudikan kendaraan mobil, bus, atau taksi
+27. [Tier 2 - Opsional/Referensi] 駅員 | Kana: えきいん | Romaji: ekiin | Arti: pegawai stasiun | Catatan: Karyawan staf pelayanan operasional stasiun kereta api
+28. [Tier 2 - Opsional/Referensi] 会社員 | Kana: かいしゃいん | Romaji: kaishain | Arti: karyawan swasta | Catatan: Pegawai staf yang bekerja di perusahaan komersial
+29. [Tier 2 - Opsional/Referensi] 教師 | Kana: きょうし | Romaji: kyoushi | Arti: guru / pengajar | Catatan: Menyebut profesi pendidik diri sendiri (kalau menyapa orang lain: 先生)
+30. [Tier 2 - Opsional/Referensi] 銀行員 | Kana: ぎんこういん | Romaji: ginkouin | Arti: pegawai bank | Catatan: Karyawan yang bertugas di kantor perbankan
+31. [Tier 2 - Opsional/Referensi] 警察官 | Kana: けいさつかん | Romaji: keisatsukan | Arti: polisi / aparat kepolisian | Catatan: Petugas penegak hukum dan ketertiban masyarakat
+32. [Tier 2 - Opsional/Referensi] 研究者 | Kana: けんきゅうしゃ | Romaji: kenkyuusha | Arti: peneliti | Catatan: Ilmuwan riset sains atau humaniora
+33. [Tier 2 - Opsional/Referensi] 公務員 | Kana: こうむいん | Romaji: koumuin | Arti: pegawai negeri sipil (PNS) | Catatan: Pegawai dinas aparatur sipil negara di pemerintahan
+34. [Tier 2 - Opsional/Referensi] 店員 | Kana: てんいん | Romaji: ten'in | Arti: pelayan toko / kasir | Catatan: Staf karyawan yang melayani pembeli di toko/restoran
+35. [Tier 2 - Opsional/Referensi] 郵便局員 | Kana: ゆうびんきょくいん | Romaji: yuubinkyokuin | Arti: pegawai kantor pos | Catatan: Staf yang bertugas menangani surat dan paket di kantor pos
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (19 Kata)
+--------------------------------------------------------------------
+36. [Tier 3 - Opsional/Ekstra] ジャーナリスト | Kana: ジャーナリスト | Romaji: jaanarisuto | Arti: jurnalis / wartawan | Catatan: Pencari dan peliput berita investigasi media massa
+37. [Tier 3 - Opsional/Ekstra] スポーツ選手 | Kana: スポーツせんしゅ | Romaji: supootsusenshu | Arti: atlet olahraga | Catatan: Pemain olahragawan profesional di bidang atletik atau bola
+38. [Tier 3 - Opsional/Ekstra] デザイナー | Kana: デザイナー | Romaji: dezainaa | Arti: desainer / perancang | Catatan: Perancang busana pakaian, produk industri, atau grafis
+39. [Tier 3 - Opsional/Ekstra] みんなの インタビュー | Kana: みんなの インタビュー | Romaji: minnano intabyuu | Arti: acara televisi fiksi
+40. [Tier 3 - Opsional/Ekstra] 音楽家 | Kana: おんがくか | Romaji: ongakuka | Arti: musisi | Catatan: Komposer nada atau pemain alat musik profesional
+41. [Tier 3 - Opsional/Ekstra] 歌手 | Kana: かしゅ | Romaji: kashu | Arti: penyanyi | Catatan: Vokalis yang membawakan nyanyian lagu secara profesional
+42. [Tier 3 - Opsional/Ekstra] 画家 | Kana: がか | Romaji: gaka | Arti: pelukis | Catatan: Seniman ahli pembuat karya seni lukisan
+43. [Tier 3 - Opsional/Ekstra] 外交官 | Kana: がいこうかん | Romaji: gaikoukan | Arti: diplomat | Catatan: Pejabat perwakilan hubungan diplomatik luar negeri negara
+44. [Tier 3 - Opsional/Ekstra] 看護師 | Kana: かんごし | Romaji: kangoshi | Arti: perawat / suster | Catatan: Tenaga medis perawat pasien di rumah sakit
+45. [Tier 3 - Opsional/Ekstra] 建築家 | Kana: けんちくか | Romaji: kenchikuka | Arti: arsitek | Catatan: Ahli perancang struktur desain bangunan gedung
+46. [Tier 3 - Opsional/Ekstra] 作家 | Kana: さっか | Romaji: sakka | Arti: pengarang / penulis novel | Catatan: Penulis karya sastra buku novel atau naskah
+47. [Tier 3 - Opsional/Ekstra] 職業 | Kana: しょくぎょう | Romaji: shokugyou | Arti: profesi / pekerjaan | Catatan: Mata pencaharian hidup seseorang
+48. [Tier 3 - Opsional/Ekstra] 政治家 | Kana: せいじか | Romaji: seijika | Arti: politikus | Catatan: Tokoh wakil rakyat atau pejabat pemerintahan partai politik
+49. [Tier 3 - Opsional/Ekstra] 調理師 | Kana: ちょうりし | Romaji: chourishi | Arti: koki / juru masak berlisensi | Catatan: Juru masak profesional yang mengantongi sertifikat resmi
+50. [Tier 3 - Opsional/Ekstra] 俳優 | Kana: はいゆう | Romaji: haiyuu | Arti: aktor / aktris peran | Catatan: Pemeran seni peran drama panggung teater atau film layar lebar
+51. [Tier 3 - Opsional/Ekstra] 美容師 | Kana: びようし | Romaji: biyoushi | Arti: penata rambut / ahli kecantikan | Catatan: Penata rambut profesional (hairstylist) di salon kecantikan
+52. [Tier 3 - Opsional/Ekstra] 弁護士 | Kana: べんごし | Romaji: bengoshi | Arti: pengacara / advokat | Catatan: Ahli hukum pembela klien di pengadilan peradilan
+53. [Tier 3 - Opsional/Ekstra] 理容師 | Kana: りようし | Romaji: riyoushi | Arti: tukang cukur rambut (barber) | Catatan: Ahli pangkas rambut pria profesional di pangkas rambut barbershop
+54. [Tier 3 - Opsional/Ekstra] 日本橋 | Kana: にっぽんばし | Romaji: nipponbashi | Arti: Nipponbashi | Catatan: Pusat perbelanjaan barang elektronik dan pop culture terkenal di Osaka

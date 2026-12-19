@@ -1,0 +1,94 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 05: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 05) | Level: JLPT N5
+Total Kosakata: 75 kata
+- Tier 1 (Wajib): 58 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 0 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 17 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (58 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～月 | Kana: ～がつ | Romaji: ~gatsu | Arti: bulan ... | Catatan: Nama bulan dalam kalender (cth: 1月 = Januari, 4月 = しがつ)
+2. [Tier 1 - Wajib] ～日 | Kana: ～にち | Romaji: ~nichi | Arti: tanggal ... / ... hari | Catatan: Penunjuk tanggal kalender atau durasi jumlah hari
+3. [Tier 1 - Wajib] ～年 | Kana: ～ねん | Romaji: ~nen | Arti: tahun ... | Catatan: Penunjuk angka tahun Masehi (cth: 2026年)
+4. [Tier 1 - Wajib] ～番線 | Kana: ～ばんせん | Romaji: ~bansen | Arti: jalur nomor ... / peron ... | Catatan: Nomor jalur rel/peron kereta api di stasiun
+5. [Tier 1 - Wajib] いつ | Kana: いつ | Romaji: itsu | Arti: kapan? | Catatan: Kata tanya waktu tanpa partikel に
+6. [Tier 1 - Wajib] スーパー | Kana: スーパー | Romaji: suupaa | Arti: supermarket / pasar swalayan | Catatan: Toko swalayan bahan makanan (kependekan スーパーマーケット)
+7. [Tier 1 - Wajib] そうですね | Kana: そうですね | Romaji: soudesune | Arti: iya ya / betul juga | Catatan: Menyetujui pendapat lawan bicara, atau jeda berpikir sejenak
+8. [Tier 1 - Wajib] タクシー | Kana: タクシー | Romaji: takushii | Arti: taksi | Catatan: Mobil angkutan umum berargo (taxi)
+9. [Tier 1 - Wajib] どういたしまして | Kana: どういたしまして | Romaji: douitashimashite | Arti: sama-sama / terima kasih kembali | Catatan: Balasan santun atas ucapan terima kasih
+10. [Tier 1 - Wajib] バス | Kana: バス | Romaji: basu | Arti: bus | Catatan: Kendaraan umum angkutan jalan raya
+11. [Tier 1 - Wajib] 一人で | Kana: ひとりで | Romaji: hitoride | Arti: sendirian | Catatan: Melakukan aktivitas tanpa ditemani orang lain
+12. [Tier 1 - Wajib] 一日 | Kana: ついたち | Romaji: tsuitachi | Arti: tanggal 1 | Catatan: Tanggal pertama awal bulan (kalau durasi 1 hari = いちにち)
+13. [Tier 1 - Wajib] 駅 | Kana: えき | Romaji: eki | Arti: stasiun | Catatan: Stasiun perhentian kereta api
+14. [Tier 1 - Wajib] 何月 | Kana: なんがつ | Romaji: nangatsu | Arti: bulan apa? | Catatan: Menanyakan urutan bulan dalam kalender
+15. [Tier 1 - Wajib] 何日 | Kana: なんにち | Romaji: nannichi | Arti: tanggal berapa / berapa hari? | Catatan: Menanyakan tanggal kalender atau total durasi hari
+16. [Tier 1 - Wajib] 何年 | Kana: なんねん | Romaji: nannen | Arti: tahun berapa? | Catatan: Menanyakan angka tahun
+17. [Tier 1 - Wajib] 家族 | Kana: かぞく | Romaji: kazoku | Arti: keluarga | Catatan: Anggota keluarga sendiri (keluarga orang lain: ご家族)
+18. [Tier 1 - Wajib] 学校 | Kana: がっこう | Romaji: gakkou | Arti: sekolah | Catatan: Lembaga institusi pendidikan
+19. [Tier 1 - Wajib] 帰ります | Kana: かえります | Romaji: kaerimasu | Arti: pulang / kembali | Catatan: Kembali ke tempat asal (rumah, daerah, atau negara asal)
+20. [Tier 1 - Wajib] 急行 | Kana: きゅうこう | Romaji: kyuukou | Arti: kereta ekspres | Catatan: Kereta cepat yang hanya berhenti di stasiun-stasiun besar tertentu
+21. [Tier 1 - Wajib] 去年 | Kana: きょねん | Romaji: kyonen | Arti: tahun lalu | Catatan: Tahun sebelum tahun ini (ragam formal: さくねん)
+22. [Tier 1 - Wajib] 九日 | Kana: ここのか | Romaji: kokonoka | Arti: tanggal 9 / 9 hari | Catatan: Penanggalan khusus tanggal sembilan atau durasi sembilan hari
+23. [Tier 1 - Wajib] 五日 | Kana: いつか | Romaji: itsuka | Arti: tanggal 5 / 5 hari | Catatan: Penanggalan khusus tanggal lima atau durasi lima hari
+24. [Tier 1 - Wajib] 行きます | Kana: いきます | Romaji: ikimasu | Arti: pergi | Catatan: Bergerak menuju ke tempat tujuan
+25. [Tier 1 - Wajib] 今月 | Kana: こんげつ | Romaji: kongetsu | Arti: bulan ini | Catatan: Bulan yang sedang berjalan saat ini
+26. [Tier 1 - Wajib] 今週 | Kana: こんしゅう | Romaji: konshuu | Arti: minggu ini | Catatan: Pekan yang sedang berjalan saat ini
+27. [Tier 1 - Wajib] 今年 | Kana: ことし | Romaji: kotoshi | Arti: tahun ini | Catatan: Tahun yang sedang berjalan saat ini (ragam formal: こんねん)
+28. [Tier 1 - Wajib] 三日 | Kana: みっか | Romaji: mikka | Arti: tanggal 3 / 3 hari | Catatan: Penanggalan khusus tanggal tiga atau durasi tiga hari
+29. [Tier 1 - Wajib] 四日 | Kana: よっか | Romaji: yokka | Arti: tanggal 4 / 4 hari | Catatan: Penanggalan khusus tanggal empat atau durasi empat hari
+30. [Tier 1 - Wajib] 次の | Kana: つぎの | Romaji: tsugino | Arti: berikutnya / selanjutnya | Catatan: Menunjuk giliran atau urutan setelah ini
+31. [Tier 1 - Wajib] 自転車 | Kana: じてんしゃ | Romaji: jitensha | Arti: sepeda | Catatan: Kendaraan kayuh roda dua (sehari-hari disingkat チャリ)
+32. [Tier 1 - Wajib] 七日 | Kana: なのか | Romaji: nanoka | Arti: tanggal 7 / 7 hari | Catatan: Penanggalan khusus tanggal tujuh atau durasi tujuh hari
+33. [Tier 1 - Wajib] 十四日 | Kana: じゅうよっか | Romaji: juuyokka | Arti: tanggal 14 / 14 hari | Catatan: Penanggalan khusus tanggal empat belas atau durasi 14 hari
+34. [Tier 1 - Wajib] 十日 | Kana: とおか | Romaji: tooka | Arti: tanggal 10 / 10 hari | Catatan: Penanggalan khusus tanggal sepuluh atau durasi sepuluh hari
+35. [Tier 1 - Wajib] 新幹線 | Kana: しんかんせん | Romaji: shinkansen | Arti: kereta cepat Shinkansen | Catatan: Kereta peluru berkecepatan tinggi khas Jepang
+36. [Tier 1 - Wajib] 人 | Kana: ひと | Romaji: hito | Arti: orang / manusia | Catatan: Individu manusia (digabung negara cth: 日本人 = orang Jepang)
+37. [Tier 1 - Wajib] 先月 | Kana: せんげつ | Romaji: sengetsu | Arti: bulan lalu | Catatan: Satu bulan sebelum bulan ini
+38. [Tier 1 - Wajib] 先週 | Kana: せんしゅう | Romaji: senshuu | Arti: minggu lalu | Catatan: Satu pekan sebelum pekan ini
+39. [Tier 1 - Wajib] 船 | Kana: ふね | Romaji: fune | Arti: kapal laut / perahu | Catatan: Transportasi laut atau perairan
+40. [Tier 1 - Wajib] 誕生日 | Kana: たんじょうび | Romaji: tanjoubi | Arti: hari ulang tahun | Catatan: Hari kelahiran seseorang (sopan: お誕生日)
+41. [Tier 1 - Wajib] 地下鉄 | Kana: ちかてつ | Romaji: chikatetsu | Arti: kereta bawah tanah / MRT | Catatan: Jaringan kereta api di terowongan bawah tanah (subway)
+42. [Tier 1 - Wajib] 電車 | Kana: でんしゃ | Romaji: densha | Arti: kereta listrik / KRL | Catatan: Kereta api penumpang bertenaga listrik
+43. [Tier 1 - Wajib] 特急 | Kana: とっきゅう | Romaji: tokkyuu | Arti: kereta limited express | Catatan: Kereta ekspres khusus dengan biaya tambahan dan laju sangat cepat
+44. [Tier 1 - Wajib] 二十四日 | Kana: にじゅうよっか | Romaji: nijuuyokka | Arti: tanggal 24 / 24 hari | Catatan: Penanggalan khusus tanggal dua puluh empat atau durasi 24 hari
+45. [Tier 1 - Wajib] 二十日 | Kana: はつか | Romaji: hatsuka | Arti: tanggal 20 / 20 hari | Catatan: Penanggalan khusus tanggal dua puluh atau durasi dua puluh hari
+46. [Tier 1 - Wajib] 二日 | Kana: ふつか | Romaji: futsuka | Arti: tanggal 2 / 2 hari | Catatan: Penanggalan khusus tanggal dua atau durasi dua hari
+47. [Tier 1 - Wajib] 八日 | Kana: ようか | Romaji: youka | Arti: tanggal 8 / 8 hari | Catatan: Penanggalan khusus tanggal delapan atau durasi delapan hari
+48. [Tier 1 - Wajib] 彼 | Kana: かれ | Romaji: kare | Arti: dia (laki-laki) / pacar pria | Catatan: Kata ganti pria, atau kekasih laki-laki (彼氏 / かれし)
+49. [Tier 1 - Wajib] 彼女 | Kana: かのじょ | Romaji: kanojo | Arti: dia (perempuan) / pacar wanita | Catatan: Kata ganti wanita, atau kekasih wanita
+50. [Tier 1 - Wajib] 飛行機 | Kana: ひこうき | Romaji: hikouki | Arti: pesawat terbang | Catatan: Transportasi moda penerbangan udara
+51. [Tier 1 - Wajib] 普通 | Kana: ふつう | Romaji: futsuu | Arti: biasa / kereta lokal | Catatan: Umum/standar,  konteks kereta: kereta lokal berhenti di tiap stasiun
+52. [Tier 1 - Wajib] 歩いて | Kana: あるいて | Romaji: aruite | Arti: dengan jalan kaki | Catatan: Pergi tanpa kendaraan melainkan melangkah kaki
+53. [Tier 1 - Wajib] 友達 | Kana: ともだち | Romaji: tomodachi | Arti: teman / kawan | Catatan: Sahabat atau kawan sebaya
+54. [Tier 1 - Wajib] 来ます | Kana: きます | Romaji: kimasu | Arti: datang | Catatan: Bergerak mendekat ke tempat pembicara berada
+55. [Tier 1 - Wajib] 来月 | Kana: らいげつ | Romaji: raigetsu | Arti: bulan depan | Catatan: Satu bulan setelah bulan ini
+56. [Tier 1 - Wajib] 来週 | Kana: らいしゅう | Romaji: raishuu | Arti: minggu depan | Catatan: Satu pekan setelah pekan ini
+57. [Tier 1 - Wajib] 来年 | Kana: らいねん | Romaji: rainen | Arti: tahun depan | Catatan: Satu tahun setelah tahun ini
+58. [Tier 1 - Wajib] 六日 | Kana: むいか | Romaji: muika | Arti: tanggal 6 / 6 hari | Catatan: Penanggalan khusus tanggal enam atau durasi enam hari
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (17 Kata)
+--------------------------------------------------------------------
+59. [Tier 3 - Opsional/Ekstra] こどもの日 | Kana: こどものひ | Romaji: kodomonohi | Arti: Hari Anak | Catatan: Hari libur nasional Jepang untuk merayakan anak (5 Mei)
+60. [Tier 3 - Opsional/Ekstra] みどりの日 | Kana: みどりのひ | Romaji: midorinohi | Arti: Hari Kehijauan / Hari Lingkungan | Catatan: Hari libur nasional Jepang menghargai alam dan tumbuhan (4 Mei)
+61. [Tier 3 - Opsional/Ekstra] 海の日 | Kana: うみのひ | Romaji: uminohi | Arti: Hari Bahari / Hari Laut | Catatan: Hari libur nasional Jepang bersyukur atas berkah laut (Senin ketiga Juli)
+62. [Tier 3 - Opsional/Ekstra] 勤労感謝の日 | Kana: きんろうかんしゃのひ | Romaji: kinroukanshanohi | Arti: Hari Bersyukur Tenaga Kerja | Catatan: Hari libur nasional Jepang menghargai kaum pekerja (23 November)
+63. [Tier 3 - Opsional/Ekstra] 敬老の日 | Kana: けいろうのひ | Romaji: keirounohi | Arti: Hari Penghormatan Lansia | Catatan: Hari libur nasional Jepang menghormati lansia (Senin ketiga September)
+64. [Tier 3 - Opsional/Ekstra] 建国記念の日 | Kana: けんこくきねんのひ | Romaji: kenkokukinennohi | Arti: Hari Pembentukan Negara | Catatan: Hari libur nasional peringatan berdirinya negara Jepang (11 Februari)
+65. [Tier 3 - Opsional/Ekstra] 憲法記念日 | Kana: けんぽうきねんび | Romaji: kenpoukinenbi | Arti: Hari Peringatan Konstitusi | Catatan: Hari libur peringatan UUD Konstitusi Jepang (3 Mei)
+66. [Tier 3 - Opsional/Ekstra] 元日 | Kana: がんじつ | Romaji: ganjitsu | Arti: Hari Tahun Baru | Catatan: Tanggal 1 Januari sebagai awal hari dalam tahun baru
+67. [Tier 3 - Opsional/Ekstra] 山の日 | Kana: やまのひ | Romaji: yamanohi | Arti: Hari Gunung | Catatan: Hari libur nasional Jepang menghargai keindahan gunung (11 Agustus)
+68. [Tier 3 - Opsional/Ekstra] 秋分の日 | Kana: しゅうぶんのひ | Romaji: shuubunnohi | Arti: Hari Ekuinoks Musim Gugur | Catatan: Hari libur nasional saat durasi siang dan malam sama (sekitar 23 September)
+69. [Tier 3 - Opsional/Ekstra] 祝祭日 | Kana: しゅくさいじつ | Romaji: shukusaijitsu | Arti: hari libur nasional | Catatan: Hari libur resmi perayaan kenegaraan di Jepang
+70. [Tier 3 - Opsional/Ekstra] 春分の日 | Kana: しゅんぶんのひ | Romaji: shunbunnohi | Arti: Hari Ekuinoks Musim Semi | Catatan: Hari libur nasional menyambut pergantian musim semi (sekitar 20 Maret)
+71. [Tier 3 - Opsional/Ekstra] 昭和の日 | Kana: しょうわのひ | Romaji: shouwanohi | Arti: Hari Showa | Catatan: Hari libur nasional mengenang era Kaisar Showa (29 April)
+72. [Tier 3 - Opsional/Ekstra] 成人の日 | Kana: せいじんのひ | Romaji: seijinnohi | Arti: Hari Kedewasaan | Catatan: Upacara perayaan usia 20 tahun menjadi dewasa (Senin kedua Januari)
+73. [Tier 3 - Opsional/Ekstra] 体育の日 | Kana: たいいくのひ | Romaji: taiikunohi | Arti: Hari Olahraga | Catatan: Hari libur nasional mempromosikan olahraga (sekarang disebut スポーツの日)
+74. [Tier 3 - Opsional/Ekstra] 天皇誕生日 | Kana: てんのうたんじょうび | Romaji: tennoutanjoubi | Arti: Hari Ulang Tahun Kaisar | Catatan: Hari libur nasional perayaan hari kelahiran kaisar yang bertakhta
+75. [Tier 3 - Opsional/Ekstra] 文化の日 | Kana: ぶんかのひ | Romaji: bunkanohi | Arti: Hari Kebudayaan | Catatan: Hari libur nasional memajukan seni dan ilmu pengetahuan (3 November)

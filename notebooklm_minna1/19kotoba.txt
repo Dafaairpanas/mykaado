@@ -1,0 +1,65 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 19: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 19) | Level: JLPT N5
+Total Kosakata: 42 kata
+- Tier 1 (Wajib): 25 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 8 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 9 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (25 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] おかげさまで | Kana: おかげさまで | Romaji: okagesamade | Arti: berkat doa dan bantuan Anda | Catatan: Ucapan syukur dan terima kasih atas kebaikan/perhatian lawan bicara
+2. [Tier 1 - Wajib] ［お］茶 | Kana: ［お］ちゃ | Romaji: ocha | Arti: upacara minum teh / teh hijau | Catatan: Upacara tradisi menyeduh dan menyajikan teh matcha (茶道 / さどう)
+3. [Tier 1 - Wajib] ゴルフ | Kana: ゴルフ | Romaji: gorufu | Arti: olahraga golf | Catatan: Permainan memukul bola ke dalam lubang dengan stik golf (ゴルフをする)
+4. [Tier 1 - Wajib] ダイエット | Kana: ダイエット | Romaji: daietto | Arti: diet penurunan berat badan | Catatan: Mengatur pola makan untuk menurunkan berat badan (ダイエットをする)
+5. [Tier 1 - Wajib] だんだん | Kana: だんだん | Romaji: dandan | Arti: berangsur-angsur / makin lama makin ... | Catatan: Perubahan kondisi bertahap seiring berjalannya waktu (cth: だんだん暖かくなる)
+6. [Tier 1 - Wajib] でも | Kana: でも | Romaji: demo | Arti: tetapi / namun | Catatan: Kata sambung santai menyatakan pertentangan di awal kalimat
+7. [Tier 1 - Wajib] なります | Kana: なります | Romaji: narimasu | Arti: menjadi / berubah | Catatan: Perubahan keadaan sifat atau profesi (cth: 医者になる, 寒くなる)
+8. [Tier 1 - Wajib] もうすぐ | Kana: もうすぐ | Romaji: mousugu | Arti: sebentar lagi / tidak lama lagi | Catatan: Waktu yang akan segera tiba dalam waktu dekat (cth: もうすぐ春ですね)
+9. [Tier 1 - Wajib] 一度 | Kana: いちど | Romaji: ichido | Arti: satu kali / pernah sekali | Catatan: Frekuensi satu kali pengalaman (cth: 一度行ったことがあります)
+10. [Tier 1 - Wajib] 一度も | Kana: いちども | Romaji: ichidomo | Arti: sekali pun tidak pernah | Catatan: Diikuti bentuk kalimat negatif pengalaman (cth: 一度もありません)
+11. [Tier 1 - Wajib] 乾杯 | Kana: かんぱい | Romaji: kanpai | Arti: bersulang! / cheers | Catatan: Mengangkat gelas bersama sebelum mulai minum di jamuan makan pesta (perbaikan kolom 1 kosong)
+12. [Tier 1 - Wajib] 強い | Kana: つよい | Romaji: tsuyoi | Arti: kuat / tangguh | Catatan: Kekuatan fisik tenaga perkasa, atau minuman alkohol berkadar tinggi,  lawan dari 弱い
+13. [Tier 1 - Wajib] 弱い | Kana: よわい | Romaji: yowai | Arti: lemah | Catatan: Kekuatan fisik lemah, atau tidak tahan minuman keras,  lawan dari 強い
+14. [Tier 1 - Wajib] 上ります | Kana: のぼります | Romaji: noborimasu | Arti: naik (tangga/lift) | Catatan: Melangkah naik tangga, memanjat pohon, atau lift naik ke atas
+15. [Tier 1 - Wajib] 洗濯します | Kana: せんたくします | Romaji: sentakushimasu | Arti: mencuci pakaian | Catatan: Mencuci pakaian kotor dengan mesin cuci atau tangan (洗濯をする)
+16. [Tier 1 - Wajib] 掃除します | Kana: そうじします | Romaji: soujishimasu | Arti: membersihkan / menyapu kamar | Catatan: Membersihkan ruangan dari debu dan kotoran (掃除をする)
+17. [Tier 1 - Wajib] 相撲 | Kana: すもう | Romaji: sumou | Arti: gulat sumo | Catatan: Olahraga gulat tradisional khas Jepang di atas arena ring dohyo
+18. [Tier 1 - Wajib] 体にいい | Kana: からだにいい | Romaji: karadani ii | Arti: bagus untuk kesehatan tubuh | Catatan: Makanan bernutrisi atau olahraga yang menyehatkan raga
+19. [Tier 1 - Wajib] 調子 | Kana: ちょうし | Romaji: choushi | Arti: kondisi / irama ritme | Catatan: Keadaan kesehatan fisik tubuh atau performa mesin (cth: 体の調子がいい)
+20. [Tier 1 - Wajib] 登ります | Kana: のぼります | Romaji: noborimasu | Arti: mendaki (gunung) | Catatan: Mendaki puncak gunung tinggi menanjak (山に登る)
+21. [Tier 1 - Wajib] 日 | Kana: ひ | Romaji: hi | Arti: hari / tanggal / sinar matahari | Catatan: Satu hari penanggalan kalender, atau pancaran sinar matahari
+22. [Tier 1 - Wajib] 泊まります | Kana: とまります | Romaji: tomarimasu [hoteruni~] | Arti: menginap | Catatan: Tidur bermalam di hotel, penginapan ryokan, atau rumah teman (hotel ditandai に)
+23. [Tier 1 - Wajib] 眠い | Kana: ねむい | Romaji: nemui | Arti: mengantuk | Catatan: Rasa kantuk berat ingin memejamkan mata tidur
+24. [Tier 1 - Wajib] 無理［な］ | Kana: むり［な］ | Romaji: muri[na] | Arti: mustahil / memaksakan diri | Catatan: Memaksakan tenaga di luar batas kemampuan (無理をしないで = jangan memforsir diri)
+25. [Tier 1 - Wajib] 練習 | Kana: れんしゅう | Romaji: renshuu | Arti: latihan | Catatan: Mengasah kemampuan berulang-ulang (cth: 日本語を練習する)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (8 Kata)
+--------------------------------------------------------------------
+26. [Tier 2 - Opsional/Referensi] カラオケ | Kana: カラオケ | Romaji: karaoke | Arti: karaoke | Catatan: Hiburan menyanyi lagu dengan panduan lirik layar dan musik latar
+27. [Tier 2 - Opsional/Referensi] パチンコ | Kana: パチンコ | Romaji: pachinko | Arti: mesin judi bola peler / pachinko | Catatan: Permainan mesin pinball tegak kelereng besi populer di Jepang
+28. [Tier 2 - Opsional/Referensi] 華道［生け花］ | Kana: かどう［いけばな］ | Romaji: kadou | Arti: seni merangkai bunga | Catatan: Seni tradisional merangkai bunga berfilosofi harmoni alam (ikebana)
+29. [Tier 2 - Opsional/Referensi] 空手 | Kana: からて | Romaji: karate | Arti: karate | Catatan: Seni bela diri tangan kosong tanpa senjata khas Okinawa Jepang
+30. [Tier 2 - Opsional/Referensi] 剣道 | Kana: けんどう | Romaji: kendou | Arti: kendo | Catatan: Seni bela diri pedang anggar bambu berpelindung zirah pelindung muka
+31. [Tier 2 - Opsional/Referensi] 柔道 | Kana: じゅうどう | Romaji: juudou | Arti: judo | Catatan: Seni bela diri bantingan dan kuncian gulat asal Jepang karya Kano Jigoro
+32. [Tier 2 - Opsional/Referensi] 書道 | Kana: しょどう | Romaji: shodou | Arti: seni kaligrafi Jepang | Catatan: Seni melukis huruf kanji memakai kuas fude dan tinta bak hitam (shodou)
+33. [Tier 2 - Opsional/Referensi] 相撲 | Kana: すもう | Romaji: sumou | Arti: Sumo (Gulat Tradisional Jepang)
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (9 Kata)
+--------------------------------------------------------------------
+34. [Tier 3 - Opsional/Ekstra] 囲碁・将棋 | Kana: いご・しょうぎ | Romaji: igo・shougi | Arti: permainan catur Igo dan Shogi | Catatan: Igo = catur batu hitam-putih,  Shogi = catur strategi tradisional Jepang
+35. [Tier 3 - Opsional/Ekstra] 能 | Kana: のう | Romaji: nou | Arti: teater Noh | Catatan: Drama panggung tari musikal klasik kuno bertopeng kayu khas Jepang
+36. [Tier 3 - Opsional/Ekstra] 文楽 | Kana: ぶんらく | Romaji: bunraku | Arti: teater boneka Bunraku | Catatan: Seni teater boneka kayu tradisional Jepang yang digerakkan 3 dalang
+37. [Tier 3 - Opsional/Ekstra] 漫才・落語 | Kana: まんざい・らくご | Romaji: manzai・rakugo | Arti: komedi lawak Jepang | Catatan: Manzai = lawakan duet kocak berdua,  Rakugo = dongeng monolog jenaka solo berkipas
+38. [Tier 3 - Opsional/Ekstra] 歌舞伎 | Kana: かぶき | Romaji: kabuki | Arti: teater Kabuki | Catatan: Seni teater tari drama beriasan mencolok yang dimainkan khusus pria
+39. [Tier 3 - Opsional/Ekstra] 葛飾北斎 | Kana: かつしかほくさい | Romaji: katsushikahokusai | Arti: Katsushika Hokusai | Catatan: Seniman ukiyo-e legendaris Zaman Edo pembuat lukisan Ombak Besar Kanagawa
+40. [Tier 3 - Opsional/Ekstra] 茶道［お茶］ | Kana: さどう［おちゃ］ | Romaji: sadou | Arti: upacara minum teh (sado) | Catatan: Ritual estetika filosofis menyajikan teh hijau matcha khas Jepang
+41. [Tier 3 - Opsional/Ekstra] 東京スカイツリー | Kana: とうきょうスカイツリー | Romaji: toukyousukaitsurii | Arti: Tokyo Skytree | Catatan: Menara pemancar siaran tertinggi di dunia setinggi 634 meter di Tokyo
+42. [Tier 3 - Opsional/Ekstra] 盆踊り | Kana: ぼんおどり | Romaji: bon'odori | Arti: tarian Bon Odori | Catatan: Tarian rakyat massal melingkari panggung yagura saat festival arwah leluhur Obon di musim panas

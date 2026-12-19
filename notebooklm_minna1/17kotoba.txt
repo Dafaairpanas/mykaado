@@ -1,0 +1,101 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 17: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 17) | Level: JLPT N5
+Total Kosakata: 82 kata
+- Tier 1 (Wajib): 35 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 47 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (35 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～までに | Kana: ～までに | Romaji: ~madeni | Arti: paling lambat sebelum ... | Catatan: Menyatakan batas akhir tenggat waktu (deadline,  cth: 金曜日までに)
+2. [Tier 1 - Wajib] 痛いです | Kana: いたいです | Romaji: [~ga] itaidesu. | Arti: sakit / nyeri | Catatan: Menyatakan rasa sakit fisik pada bagian tubuh (cth: 頭が痛いです)
+3. [Tier 1 - Wajib] ［お］風呂 | Kana: ［お］ふろ | Romaji: [o]furo | Arti: bak mandi berendam / kamar mandi | Catatan: Bak mandi air panas tradisional Jepang (お風呂に入る = mandi berendam)
+4. [Tier 1 - Wajib] ［健康］保険証 | Kana: ［けんこう］ほけんしょう | Romaji: [kenkou]hokenshou | Arti: kartu asuransi kesehatan | Catatan: Kartu jaminan asuransi kesehatan wajib saat berobat ke klinik/rumah sakit
+5. [Tier 1 - Wajib] ２、３～ | Kana: に、さん～ | Romaji: 2,3~ | Arti: dua atau tiga ... | Catatan: Menyatakan perkiraan jumlah hitungan sedikit (cth: 2, 3杯 = 2-3 cangkir)
+6. [Tier 1 - Wajib] ２、３日 | Kana: に、さんにち | Romaji: 2,3nichi | Arti: dua atau tiga hari | Catatan: Rentang waktu singkat 2 sampai 3 hari
+7. [Tier 1 - Wajib] お大事に | Kana: おだいじに | Romaji: odaijini. | Arti: semoga lekas sembuh | Catatan: Ucapan simpati kepada orang yang sedang sakit atau seusai berobat dari dokter
+8. [Tier 1 - Wajib] 風邪 | Kana: かぜ | Romaji: kaze | Arti: flu / masuk angin / selesma | Catatan: Gangguan infeksi saluran pernapasan pilek dan demam (風邪をひく = terkena flu)
+9. [Tier 1 - Wajib] それから | Kana: それから | Romaji: sorekara | Arti: dan juga / setelah itu | Catatan: Kata sambung menambah gejala atau urutan kegiatan
+10. [Tier 1 - Wajib] ですから | Kana: ですから | Romaji: desukara | Arti: oleh karena itu / jadi | Catatan: Menyatakan kesimpulan sebab-akibat logis dari kalimat sebelumnya
+11. [Tier 1 - Wajib] どうしましたか | Kana: どうしましたか | Romaji: dou shimashitaka. | Arti: ada keluhan apa? / ada apa? | Catatan: Pertanyaan dokter menanyakan gejala sakit pasien di ruang periksa
+12. [Tier 1 - Wajib] なくします | Kana: なくします | Romaji: nakushimasu | Arti: menghilangkan / kehilangan | Catatan: Kehilangan barang berharga karena keteledoran (transitif)
+13. [Tier 1 - Wajib] 喉 | Kana: のど | Romaji: nodo | Arti: tenggorokan / kerongkongan | Catatan: Saluran leher dalam pernapasan dan menelan makanan (kanji: 喉)
+14. [Tier 1 - Wajib] 飲みます | Kana: のみます | Romaji: nomimasu [kusuriwo~] | Arti: meminum (obat) | Catatan: Menelan obat tablet atau cairan sirup (薬を飲む)
+15. [Tier 1 - Wajib] 下着 | Kana: したぎ | Romaji: shitagi | Arti: pakaian dalam | Catatan: Pakaian dalam penutup tubuh di balik baju luar,  lawan dari 上着
+16. [Tier 1 - Wajib] 覚えます | Kana: おぼえます | Romaji: oboemasu | Arti: mengingat / menghafal | Catatan: Menyimpan ilmu atau materi ke dalam ingatan pikiran,  lawan dari 忘れます
+17. [Tier 1 - Wajib] 危ない | Kana: あぶない | Romaji: abunai | Arti: berbahaya | Catatan: Situasi atau tindakan yang berisiko mencelakai tubuh
+18. [Tier 1 - Wajib] 禁煙 | Kana: きんえん | Romaji: kin'en | Arti: dilarang merokok | Catatan: Area bebas asap rokok atau berhenti merokok
+19. [Tier 1 - Wajib] 残業します | Kana: ざんぎょうします | Romaji: zangyoushimasu | Arti: kerja lembur | Catatan: Bekerja melebihi jam kerja normal kantor demi menyelesaikan tugas
+20. [Tier 1 - Wajib] 持って行きます | Kana: もっていきます | Romaji: motte ikimasu | Arti: membawa pergi | Catatan: Membawa barang menjauh dari posisi pembicara menuju tempat lain
+21. [Tier 1 - Wajib] 持って来ます | Kana: もってきます | Romaji: motte kimasu | Arti: membawa ke sini | Catatan: Membawa barang mendekat menuju ke arah pembicara
+22. [Tier 1 - Wajib] 出かけます | Kana: でかけます | Romaji: dekakemasu | Arti: keluar bepergian | Catatan: Berangkat keluar rumah untuk urusan atau jalan-jalan
+23. [Tier 1 - Wajib] 出張します | Kana: しゅっちょうします | Romaji: shutchoushimasu | Arti: dinas luar kota | Catatan: Perjalanan dinas urusan pekerjaan kantor ke luar daerah/negeri
+24. [Tier 1 - Wajib] 上着 | Kana: うわぎ | Romaji: uwagi | Arti: baju atasan / jaket | Catatan: Pakaian luar penutup tubuh bagian atas (mantel, jas, jaket),  lawan dari 下着
+25. [Tier 1 - Wajib] 心配します | Kana: しんぱいします | Romaji: shinpaishimasu | Arti: khawatir / cemas | Catatan: Merasa gelisah memikirkan keselamatan atau kondisi orang lain
+26. [Tier 1 - Wajib] 大丈夫［な］ | Kana: だいじょうぶ［な］ | Romaji: daijoubu[na] | Arti: tidak apa-apa / aman | Catatan: Kondisi baik-baik saja tanpa ada kendala atau masalah
+27. [Tier 1 - Wajib] 大切［な］ | Kana: たいせつ［な］ | Romaji: taisetsu[na] | Arti: penting / berharga | Catatan: Sangat bernilai dan wajib dijaga dengan hati-hati
+28. [Tier 1 - Wajib] 脱ぎます | Kana: ぬぎます | Romaji: nugimasu | Arti: melepas (pakaian/sepatu) | Catatan: Mencopot baju, jaket, atau sepatu dari tubuh,  lawan dari 着ます/履きます
+29. [Tier 1 - Wajib] 入ります | Kana: はいります | Romaji: hairimasu [ofuroni~] | Arti: masuk / berendam | Catatan: Masuk ke dalam bak mandi air panas (お風呂に入る)
+30. [Tier 1 - Wajib] 熱 | Kana: ねつ | Romaji: netsu | Arti: demam / panas tubuh | Catatan: Suhu tubuh meninggi di atas normal karena sakit (熱がある = demam)
+31. [Tier 1 - Wajib] 病気 | Kana: びょうき | Romaji: byouki | Arti: penyakit / sakit | Catatan: Kondisi kesehatan tubuh yang sedang terganggu infeksi atau cedera
+32. [Tier 1 - Wajib] 払います | Kana: はらいます | Romaji: haraimasu | Arti: membayar | Catatan: Menyerahkan uang pembayaran belanjaan, tagihan, atau ongkos
+33. [Tier 1 - Wajib] 返します | Kana: かえします | Romaji: kaeshimasu | Arti: mengembalikan | Catatan: Menyerahkan kembali barang atau uang pinjaman kepada pemilik aslinya
+34. [Tier 1 - Wajib] 忘れます | Kana: わすれます | Romaji: wasuremasu | Arti: lupa / melupakan | Catatan: Hilang dari ingatan pikiran, atau ketinggalan barang (transitif)
+35. [Tier 1 - Wajib] 薬 | Kana: くすり | Romaji: kusuri | Arti: obat | Catatan: Bahan kimia atau herbal untuk menyembuhkan penyakit (薬を飲む = minum obat)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (47 Kata)
+--------------------------------------------------------------------
+36. [Tier 2 - Opsional/Referensi] あご | Kana: あご | Romaji: ago | Arti: dagu | Catatan: Bagian terbawah dari struktur wajah manusia (kanji: 顎)
+37. [Tier 2 - Opsional/Referensi] 足 | Kana: あし | Romaji: ashi | Arti: kaki | Catatan: Bagian tubuh bawah untuk berdiri dan melangkah
+38. [Tier 2 - Opsional/Referensi] 頭 | Kana: あたま | Romaji: atama | Arti: kepala | Catatan: Bagian tubuh paling atas tempat rambut dan otak
+39. [Tier 2 - Opsional/Referensi] インフルエンザ | Kana: インフルエンザ | Romaji: infuruenza | Arti: virus influenza | Catatan: Penyakit flu menular akut musiman bersuhu demam tinggi
+40. [Tier 2 - Opsional/Referensi] 腕 | Kana: うで | Romaji: ude | Arti: lengan tangan | Catatan: Bagian anggota gerak tangan dari pundak hingga pergelangan (kanji: 腕)
+41. [Tier 2 - Opsional/Referensi] お腹 | Kana: おなか | Romaji: onaka | Arti: perut | Catatan: Bagian tubuh perut (sopan: お腹)
+42. [Tier 2 - Opsional/Referensi] お腹が痛い | Kana: おなかがいたい | Romaji: onakaga itai | Arti: sakit perut | Catatan: Rasa mulas, melilit, atau nyeri pada lambung/perut
+43. [Tier 2 - Opsional/Referensi] 顔 | Kana: かお | Romaji: kao | Arti: wajah / muka | Catatan: Tampilan depan kepala manusia
+44. [Tier 2 - Opsional/Referensi] 肩 | Kana: かた | Romaji: kata | Arti: bahu / pundak | Catatan: Pangkal lengan atas tempat memikul beban (kanji: 肩)
+45. [Tier 2 - Opsional/Referensi] 髪 | Kana: かみ | Romaji: kami | Arti: rambut | Catatan: Helaian rambut di kepala manusia
+46. [Tier 2 - Opsional/Referensi] かゆい | Kana: かゆい | Romaji: kayui | Arti: gatal | Catatan: Sensasi menggelitik pada kulit yang memicu keinginan menggaruk (kanji: 痒い)
+47. [Tier 2 - Opsional/Referensi] ぎっくり腰 | Kana: ぎっくりごし | Romaji: gikkurigoshi | Arti: sakit pinggang akut (encok) | Catatan: Cedera nyeri pinggang akut mendadak akibat salah angkat beban berat
+48. [Tier 2 - Opsional/Referensi] 口 | Kana: くち | Romaji: kuchi | Arti: mulut | Catatan: Rongga organ bibir tempat makan dan berbicara
+49. [Tier 2 - Opsional/Referensi] 首 | Kana: くび | Romaji: kubi | Arti: leher | Catatan: Bagian tubuh penghubung kepala dengan badan (kanji: 首)
+50. [Tier 2 - Opsional/Referensi] けがをします | Kana: けがをします | Romaji: kegawo shimasu | Arti: mengalami luka / cedera | Catatan: Mengalami luka fisik pada tubuh akibat jatuh atau kecelakaan (kanji: 怪我)
+51. [Tier 2 - Opsional/Referensi] 腰 | Kana: こし | Romaji: koshi | Arti: pinggang | Catatan: Bagian punggung bawah di atas pinggul penopang tubuh (kanji: 腰)
+52. [Tier 2 - Opsional/Referensi] お尻 | Kana: おしり | Romaji: shiri | Arti: pantat / bokong | Catatan: Bagian tubuh bawah tempat duduk (sopan: お尻, kanji: 尻)
+53. [Tier 2 - Opsional/Referensi] せきが出ます | Kana: せきがでます | Romaji: sekiga demasu | Arti: batuk | Catatan: Gejala batuk mengeluarkan lendir/udara dari tenggorokan (kanji: 咳)
+54. [Tier 2 - Opsional/Referensi] 背中 | Kana: せなか | Romaji: senaka | Arti: punggung | Catatan: Bagian belakang tubuh manusia dari tengkuk hingga pinggang
+55. [Tier 2 - Opsional/Referensi] 爪 | Kana: つめ | Romaji: tsume | Arti: kuku | Catatan: Lapisan keras pelindung ujung jari tangan dan kaki (kanji: 爪)
+56. [Tier 2 - Opsional/Referensi] 手 | Kana: て | Romaji: te | Arti: tangan | Catatan: Anggota gerak telapak dan jari untuk menggenggam
+57. [Tier 2 - Opsional/Referensi] ねんざ | Kana: ねんざ | Romaji: nenza | Arti: keseleo / terkilir | Catatan: Cedera peregangan sendi pergelangan kaki atau tangan (kanji: 捻挫)
+58. [Tier 2 - Opsional/Referensi] 喉 | Kana: のど | Romaji: nodo | Arti: tenggorokan | Catatan: Saluran leher dalam pernapasan dan menelan
+59. [Tier 2 - Opsional/Referensi] 鼻 | Kana: はな | Romaji: hana | Arti: hidung | Catatan: Indra penciuman aroma dan saluran napas
+60. [Tier 2 - Opsional/Referensi] 膝 | Kana: ひざ | Romaji: hiza | Arti: lutut | Catatan: Persendian tengah kaki penumpu gerakan tekuk (kanji: 膝)
+61. [Tier 2 - Opsional/Referensi] 骨 | Kana: ほね | Romaji: hone | Arti: tulang | Catatan: Struktur rangka keras penyangga tubuh manusia (kanji: 骨)
+62. [Tier 2 - Opsional/Referensi] 耳 | Kana: みみ | Romaji: mimi | Arti: telinga | Catatan: Indra pendengaran di sisi samping kepala
+63. [Tier 2 - Opsional/Referensi] 胸 | Kana: むね | Romaji: mune | Arti: dada | Catatan: Bagian tubuh depan tempat jantung dan paru-paru (kanji: 胸)
+64. [Tier 2 - Opsional/Referensi] 目 | Kana: め | Romaji: me | Arti: mata | Catatan: Indra penglihatan manusia
+65. [Tier 2 - Opsional/Referensi] めまいがします | Kana: めまいがします | Romaji: memaiga shimasu | Arti: merasa pusing berputar / kliyengan | Catatan: Sensasi vertigo limbung kehilangan keseimbangan tubuh (kanji: 眩暈)
+66. [Tier 2 - Opsional/Referensi] やけどをします | Kana: やけどをします | Romaji: yakedowo shimasu | Arti: mengalami luka bakar | Catatan: Kulit cedera melepuh akibat terkena panas api, minyak, atau air mendidih (kanji: 火傷)
+67. [Tier 2 - Opsional/Referensi] 指 | Kana: ゆび | Romaji: yubi | Arti: jari | Catatan: Jari-jemari pada tangan atau kaki (kanji: 指)
+68. [Tier 2 - Opsional/Referensi] 下痢をします | Kana: げりをします | Romaji: geriwo shimasu | Arti: mengalami diare / buang air besar | Catatan: Kondisi feses cair akibat infeksi pencernaan perut (kanji: 下痢)
+69. [Tier 2 - Opsional/Referensi] 寒気がします | Kana: さむけがします | Romaji: samukega shimasu | Arti: menggigil kedinginan | Catatan: Tubuh menggigil meriang sebelum suhu demam naik (kanji: 寒気)
+70. [Tier 2 - Opsional/Referensi] 血が出ます | Kana: ちがでます | Romaji: chiga demasu | Arti: berdarah | Catatan: Darah mengalir keluar dari luka kulit (kanji: 血)
+71. [Tier 2 - Opsional/Referensi] 肩がこります | Kana: かたがこります | Romaji: kataga korimasu | Arti: bahu pegal / kaku | Catatan: Otot pundak tegang dan kaku akibat kelelahan atau posisi kerja lama
+72. [Tier 2 - Opsional/Referensi] 骨折 | Kana: こっせつ | Romaji: kossetsu | Arti: patah tulang | Catatan: Kondisi retak atau patah pada struktur tulang akibat benturan keras
+73. [Tier 2 - Opsional/Referensi] 歯が痛い | Kana: はがいたい | Romaji: haga itai | Arti: sakit gigi | Catatan: Rasa ngilu atau nyeri berdenyut pada gigi berlubang
+74. [Tier 2 - Opsional/Referensi] 食欲がありません | Kana: しょくよくがありません | Romaji: shokuyokuga arimasen | Arti: tidak nafsu makan | Catatan: Kehilangan selera hasrat untuk makan hidangan
+75. [Tier 2 - Opsional/Referensi] 体がだるい | Kana: からだがだるい | Romaji: karadaga darui | Arti: badan terasa lesu / lemas | Catatan: Kondisi fisik tubuh loyo tidak bertenaga akibat kelelahan atau sakit
+76. [Tier 2 - Opsional/Referensi] 吐き気がします | Kana: はきけがします | Romaji: hakikega shimasu | Arti: merasa mual / ingin muntah | Catatan: Sensasi perut bergejolak hendak memuntahkan isi lambung
+77. [Tier 2 - Opsional/Referensi] 頭が痛い | Kana: あたまがいたい | Romaji: atamaga itai | Arti: sakit kepala / pusing | Catatan: Rasa nyeri berdenyut pada bagian kepala (pusing)
+78. [Tier 2 - Opsional/Referensi] 二日酔い | Kana: ふつかよい | Romaji: futsukayoi | Arti: mabuk sisa alkohol (hangover) | Catatan: Rasa pening mual di pagi hari setelah semalaman mabuk minuman keras
+79. [Tier 2 - Opsional/Referensi] 熱があります | Kana: ねつがあります | Romaji: netsuga arimasu | Arti: mengalami demam | Catatan: Suhu badan naik di atas batas normal akibat infeksi
+80. [Tier 2 - Opsional/Referensi] 鼻水が出ます | Kana: はなみずがでます | Romaji: hanamizuga demasu | Arti: hidung meler / beringus | Catatan: Lendir cair mengalir keluar dari rongga hidung karena pilek
+81. [Tier 2 - Opsional/Referensi] 便秘をします | Kana: べんぴをします | Romaji: benpiwo shimasu | Arti: sembelit / susah buang air besar | Catatan: Gangguan susah buang air besar akibat kekurangan serat/cairan (kanji: 便秘)
+82. [Tier 2 - Opsional/Referensi] 盲腸 | Kana: もうちょう | Romaji: mouchou | Arti: usus buntu / apendisitis | Catatan: Radang infeksi usus buntu di perut kanan bawah yang memerlukan operasi

@@ -1,0 +1,109 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 21: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 21) | Level: JLPT N5
+Total Kosakata: 86 kata
+- Tier 1 (Wajib): 40 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 36 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 10 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (40 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～でも飲みませんか | Kana: ～でものみませんか | Romaji: ~demo nomimasenka. | Arti: bagaimana kalau kita minum ～ atau yang lain? | Catatan: Menawarkan contoh minuman secara santai tanpa membatasi pilihan
+2. [Tier 1 - Wajib] ～について | Kana: ～について | Romaji: ~ni tsuite | Arti: tentang ... / mengenai ... | Catatan: Topik pembahasan wacana (cth: 日本の文化についてどう思いますか)
+3. [Tier 1 - Wajib] あります [おまつりが〜] | Kana: あります [おまつりが〜] | Romaji: arimasu [omatsuriga~] | Arti: ada, diadakan [pesta perayaan]
+4. [Tier 1 - Wajib] 辭めます | Kana: やめます [かいしゃを〜] | Romaji: yamemasu [kaishawo~] | Arti: berhenti [kerja]
+5. [Tier 1 - Wajib] アニメ | Kana: アニメ | Romaji: anime | Arti: animasi / anime | Catatan: Karya film kartun serial animasi khas Jepang
+6. [Tier 1 - Wajib] うそ | Kana: うそ | Romaji: uso | Arti: bohong / dusta | Catatan: Informasi yang tidak benar (うそをつく = berbohong, うそ！ = masa sih?!)
+7. [Tier 1 - Wajib] きっと | Kana: きっと | Romaji: kitto | Arti: pasti / yakin | Catatan: Perkiraan dugaan dengan keyakinan tinggi (cth: 明日はきっと雨だ)
+8. [Tier 1 - Wajib] すごい | Kana: すごい | Romaji: sugoi | Arti: hebat / luar biasa | Catatan: Kagum atas pencapaian atau hal dahsyat yang mencengangkan
+9. [Tier 1 - Wajib] そんなに | Kana: そんなに | Romaji: sonnani | Arti: tidak begitu ... / tidak sampai sebegitunya | Catatan: Diikuti bentuk kalimat negatif (cth: そんなに高くない)
+10. [Tier 1 - Wajib] たぶん | Kana: たぶん | Romaji: tabun | Arti: mungkin / barangkali | Catatan: Dugaan kemungkinan sekitar 50-70% (sering berpasangan dgn ～でしょう)
+11. [Tier 1 - Wajib] デザイン | Kana: デザイン | Romaji: dezain | Arti: desain / rancangan | Catatan: Model estetika rancangan busana atau produk industri
+12. [Tier 1 - Wajib] ニュース | Kana: ニュース | Romaji: nyuusu | Arti: warta berita | Catatan: Siaran laporan informasi peristiwa terkini di TV/koran
+13. [Tier 1 - Wajib] ほんとう | Kana: ほんとう | Romaji: hontou | Arti: kebenaran / fakta nyata | Catatan: Hal yang sungguh-sungguh terjadi (ほんとうですか = benarkah?)
+14. [Tier 1 - Wajib] ほんとうに | Kana: ほんとうに | Romaji: hontouni | Arti: sungguh-sungguh / benar-benar | Catatan: Penegas kesungguhan ucapan (ほんとうにありがとうございます)
+15. [Tier 1 - Wajib] マンガ | Kana: マンガ | Romaji: manga | Arti: manga / komik jepang | Catatan: Buku cerita bergambar komik khas Jepang
+16. [Tier 1 - Wajib] 無駄［な］ | Kana: むだ［な］ | Romaji: muda[na] | Arti: sia-sia / percuma / mubazir | Catatan: Tindakan yang membuang-buang waktu, uang, atau tenaga tanpa hasil (kanji: 無駄)
+17. [Tier 1 - Wajib] もう 帰らないと……。 | Kana: もう かえらないと……。 | Romaji: mou kaeranaito……. | Arti: Saya harus pulang...
+18. [Tier 1 - Wajib] もちろん | Kana: もちろん | Romaji: mochiron | Arti: tentu saja | Catatan: Jawaban persetujuan tanpa keraguan sedikit pun
+19. [Tier 1 - Wajib] 意見 | Kana: いけん | Romaji: iken | Arti: pendapat / opini | Catatan: Pandangan pikiran pribadi dalam musyawarah
+20. [Tier 1 - Wajib] 気をつけます | Kana: きをつけます | Romaji: kiwo tsukemasu | Arti: berhati-hati / waspada | Catatan: Menjaga keselamatan diri dari bahaya (車に気をつける)
+21. [Tier 1 - Wajib] 久しぶりですね | Kana: ひさしぶりですね | Romaji: hisashiburidesune. | Arti: sudah lama tidak berjumpa ya! | Catatan: Sapaan akrab gembira saat bertemu kembali setelah sekian lama berpisah
+22. [Tier 1 - Wajib] 月 | Kana: つき | Romaji: tsuki | Arti: bulan (angkasa) | Catatan: Benda langit satelit bumi di malam hari (bukan kalender)
+23. [Tier 1 - Wajib] 言います | Kana: いいます | Romaji: iimasu | Arti: berkata / mengatakan | Catatan: Mengucapkan tuturan kalimat (cth: ～と言いました)
+24. [Tier 1 - Wajib] 交通 | Kana: こうつう | Romaji: koutsuu | Arti: lalu lintas / transportasi | Catatan: Arus sarana kendaraan transportasi darat (交通が便利 = transportasi praktis)
+25. [Tier 1 - Wajib] 最近 | Kana: さいきん | Romaji: saikin | Arti: akhir-akhir ini / belakangan ini | Catatan: Kurun waktu beberapa hari/minggu belakangan ini
+26. [Tier 1 - Wajib] 思います | Kana: おもいます | Romaji: omoimasu | Arti: berpikir / berpendapat | Catatan: Menyatakan opini subjektif pikiran (cth: ～と思います)
+27. [Tier 1 - Wajib] 試合 | Kana: しあい | Romaji: shiai | Arti: pertandingan / laga olahraga | Catatan: Laga kompetisi olahraga (サッカーの試合)
+28. [Tier 1 - Wajib] 自動車 | Kana: じどうしゃ | Romaji: jidousha | Arti: mobil / kendaraan bermotor | Catatan: Kendaraan roda empat bermesin (ragam formal dari 車)
+29. [Tier 1 - Wajib] 勝ちます | Kana: かちます | Romaji: kachimasu | Arti: menang | Catatan: Memenangkan pertandingan atau pertempuran,  lawan dari 負けます
+30. [Tier 1 - Wajib] 地球 | Kana: ちきゅう | Romaji: chikyuu | Arti: planet bumi | Catatan: Planet bumi tempat tinggal seluruh umat manusia
+31. [Tier 1 - Wajib] 天才 | Kana: てんさい | Romaji: tensai | Arti: jenius / berbakat alami | Catatan: Orang yang memiliki kecerdasan luar biasa sejak lahir
+32. [Tier 1 - Wajib] 動きます | Kana: うごきます | Romaji: ugokimasu | Arti: bergerak / berjalan | Catatan: Mesin jam beroperasi berputar, atau benda berpindah gerak (intransitif)
+33. [Tier 1 - Wajib] 不便［な］ | Kana: ふべん［な］ | Romaji: fuben[na] | Arti: tidak praktis / menyulitkan | Catatan: Kondisi transportasi atau fasilitas yang merepotkan,  lawan dari 便利
+34. [Tier 1 - Wajib] 負けます | Kana: まけます | Romaji: makemasu | Arti: kalah | Catatan: Mengalami kekalahan dalam pertandingan/persaingan,  lawan dari 勝ちます
+35. [Tier 1 - Wajib] 物価 | Kana: ぶっか | Romaji: bukka | Arti: harga barang / biaya hidup | Catatan: Tingkat inflasi harga barang-barang kebutuhan pokok di pasaran (物価が高い)
+36. [Tier 1 - Wajib] 放送 | Kana: ほうそう | Romaji: housou | Arti: siaran radio/televisi / pengumuman pengeras suara | Catatan: Menyiarkan program acara ke publik (放送する)
+37. [Tier 1 - Wajib] 夢 | Kana: ゆめ | Romaji: yume | Arti: mimpi / cita-cita | Catatan: Mimpi saat tidur malam, atau impian cita-cita masa depan (夢がある)
+38. [Tier 1 - Wajib] 役に立ちます | Kana: やくにたちます | Romaji: yakuni tachimasu | Arti: berguna / bermanfaat | Catatan: Memberikan faedah praktis membantu kehidupan (cth: 辞書は役に立つ)
+39. [Tier 1 - Wajib] 留学します | Kana: りゅうがくします | Romaji: ryuugakushimasu | Arti: studi di luar negeri | Catatan: Menempuh pendidikan sekolah/kuliah di negeri orang
+40. [Tier 1 - Wajib] 話 | Kana: はなし | Romaji: hanashi | Arti: cerita / obrolan / pembicaraan | Catatan: Kisah obrolan atau topik pembicaraan (話をする = mengobrol)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (36 Kata)
+--------------------------------------------------------------------
+41. [Tier 2 - Opsional/Referensi] ヨーネン | Kana: ヨーネン | Romaji: yoonen | Arti: perusahaan fiksi
+42. [Tier 2 - Opsional/Referensi] 院長 | Kana: いんちょう | Romaji: inchou | Arti: direktur rumah sakit | Catatan: Pimpinan tertinggi kepala institusi rumah sakit
+43. [Tier 2 - Opsional/Referensi] 駅 | Kana: えき | Romaji: eki | Arti: stasiun kereta api | Catatan: Gedung perhentian moda kereta
+44. [Tier 2 - Opsional/Referensi] 駅長 | Kana: えきちょう | Romaji: ekichou | Arti: kepala stasiun | Catatan: Pimpinan manajer operasional stasiun kereta api
+45. [Tier 2 - Opsional/Referensi] 園長 | Kana: えんちょう | Romaji: enchou | Arti: kepala taman kanak-kanak | Catatan: Pimpinan kepala sekolah TK
+46. [Tier 2 - Opsional/Referensi] 課長 | Kana: かちょう | Romaji: kachou | Arti: kepala seksi / manajer seksi | Catatan: Jabatan manajer tingkat unit kerja seksi di kantor
+47. [Tier 2 - Opsional/Referensi] 会社 | Kana: かいしゃ | Romaji: kaisha | Arti: perusahaan | Catatan: Lembaga badan usaha komersial
+48. [Tier 2 - Opsional/Referensi] 会長 | Kana: かいちょう | Romaji: kaichou | Arti: ketua dewan komisaris | Catatan: Ketua dewan pembina/penasihat tertinggi organisasi/perusahaan
+49. [Tier 2 - Opsional/Referensi] 学長 | Kana: がくちょう | Romaji: gakuchou | Arti: rektor universitas | Catatan: Pimpinan puncuk pimpinan perguruan tinggi universitas
+50. [Tier 2 - Opsional/Referensi] 看護師長 | Kana: かんごしちょう | Romaji: kangoshichou | Arti: kepala perawat | Catatan: Kepala koordinator tenaga medis perawat rumah sakit
+51. [Tier 2 - Opsional/Referensi] 銀行 | Kana: ぎんこう | Romaji: ginkou | Arti: bank | Catatan: Lembaga perbankan tempat lalu lintas keuangan
+52. [Tier 2 - Opsional/Referensi] 警察 | Kana: けいさつ | Romaji: keisatsu | Arti: kepolisian | Catatan: Lembaga penegak hukum aparat polisi
+53. [Tier 2 - Opsional/Referensi] 校長 | Kana: こうちょう | Romaji: kouchou | Arti: kepala sekolah | Catatan: Pimpinan tertinggi sekolah dasar hingga menengah
+54. [Tier 2 - Opsional/Referensi] 高等学校 | Kana: こうとうがっこう | Romaji: koutougakkou | Arti: SMA | Catatan: Nama resmi jenjang pendidikan sekolah menengah atas (disingkat 高校)
+55. [Tier 2 - Opsional/Referensi] 国 | Kana: くに | Romaji: kuni | Arti: negara / tanah air | Catatan: Wilayah kedaulatan bangsa atau kampung halaman asal
+56. [Tier 2 - Opsional/Referensi] 市 | Kana: し | Romaji: shi | Arti: kota otonom | Catatan: Pembagian wilayah administratif perkotaan di Jepang
+57. [Tier 2 - Opsional/Referensi] 市長 | Kana: しちょう | Romaji: shichou | Arti: wali kota | Catatan: Kepala pemerintahan daerah tingkat kota
+58. [Tier 2 - Opsional/Referensi] 支店長 | Kana: してんちょう | Romaji: shitenchou | Arti: kepala kantor cabang | Catatan: Pimpinan manajer kantor cabang bank atau perusahaan
+59. [Tier 2 - Opsional/Referensi] 社長 | Kana: しゃちょう | Romaji: shachou | Arti: direktur utama / pimpinan perusahaan | Catatan: Presiden direktur pucuk eksekutif perusahaan
+60. [Tier 2 - Opsional/Referensi] 首相（内閣総理大臣） | Kana: しゅしょう（ないかくそうりだいじん） | Romaji: shushou(naikakusouridaijin) | Arti: Perdana Menteri | Catatan: Kepala pemerintahan kabinet eksekutif negara Jepang
+61. [Tier 2 - Opsional/Referensi] 重役 | Kana: じゅうやく | Romaji: juuyaku | Arti: dewan direksi | Catatan: Pejabat eksekutif tinggi jajaran direktur perusahaan
+62. [Tier 2 - Opsional/Referensi] 署長 | Kana: しょちょう | Romaji: shochou | Arti: kepala kantor polisi/dinas | Catatan: Pimpinan tertinggi kantor kepolisian atau pemadam kebakaran
+63. [Tier 2 - Opsional/Referensi] 小学校 | Kana: しょうがっこう | Romaji: shougakkou | Arti: SD | Catatan: Sekolah dasar jenjang 6 tahun
+64. [Tier 2 - Opsional/Referensi] 村 | Kana: むら | Romaji: mura | Arti: desa / perkampungan | Catatan: Wilayah pemukiman pedesaan kecil di Jepang
+65. [Tier 2 - Opsional/Referensi] 村長 | Kana: そんちょう | Romaji: sonchou | Arti: kepala desa | Catatan: Pimpinan pemerintahan daerah tingkat desa
+66. [Tier 2 - Opsional/Referensi] 大学 | Kana: だいがく | Romaji: daigaku | Arti: universitas | Catatan: Perguruan tinggi jenjang sarjana
+67. [Tier 2 - Opsional/Referensi] 知事 | Kana: ちじ | Romaji: chiji | Arti: gubernur | Catatan: Kepala pemerintahan daerah tingkat prefektur provinsi di Jepang
+68. [Tier 2 - Opsional/Referensi] 中学校 | Kana: ちゅうがっこう | Romaji: chuugakkou | Arti: SMP | Catatan: Sekolah menengah pertama 3 tahun
+69. [Tier 2 - Opsional/Referensi] 町 | Kana: まち | Romaji: machi | Arti: kota kecil / distrik | Catatan: Wilayah pemukiman kota kecil (tingkat di bawah 市)
+70. [Tier 2 - Opsional/Referensi] 町長 | Kana: ちょうちょう | Romaji: chouchou | Arti: kepala distrik / camat | Catatan: Pimpinan pemerintahan kota kecil/kawasan chou
+71. [Tier 2 - Opsional/Referensi] 都道府県 | Kana: とどうふけん | Romaji: todoufuken | Arti: provinsi / prefektur (Jepang) | Catatan: Sistem 47 wilayah administratif provinsi Jepang (To, Dou, Fu, Ken)
+72. [Tier 2 - Opsional/Referensi] 頭取 | Kana: とうどり | Romaji: toudori | Arti: presiden direktur bank | Catatan: Sebutan khusus untuk direktur utama bank komersial Jepang
+73. [Tier 2 - Opsional/Referensi] 病院 | Kana: びょういん | Romaji: byouin | Arti: rumah sakit | Catatan: Fasilitas kesehatan pengobatan medis
+74. [Tier 2 - Opsional/Referensi] 部長 | Kana: ぶちょう | Romaji: buchou | Arti: kepala departemen / general manager | Catatan: Pimpinan manajer tingkat divisi departemen di atas kachou
+75. [Tier 2 - Opsional/Referensi] 部長 | Kana: ぶちょう | Romaji: buchou | Arti: Kepala Bagian
+76. [Tier 2 - Opsional/Referensi] 幼稚園 | Kana: ようちえん | Romaji: youchien | Arti: taman kanak-kanak (TK) | Catatan: Pendidikan usia dini prasekolah anak
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (10 Kata)
+--------------------------------------------------------------------
+77. [Tier 3 - Opsional/Ekstra] アインシュタイン | Kana: アインシュタイン | Romaji: ainshutain | Arti: Albert Einstein | Catatan: Fisikawan jenius perumus teori relativitas (1879–1955)
+78. [Tier 3 - Opsional/Ekstra] ガガーリン | Kana: ガガーリン | Romaji: gagaarin | Arti: Yuri Gagarin | Catatan: Kousmonot Uni Soviet manusia pertama yang terbang ke luar angkasa (1934–1968)
+79. [Tier 3 - Opsional/Ekstra] かぐや姫 | Kana: かぐやひめ | Romaji: kaguyahime | Arti: Putri Kaguya | Catatan: Tokoh putri cantik jelita dari bulan dalam dongeng tertua Jepang Taketori Monogatari
+80. [Tier 3 - Opsional/Ekstra] ガリレオ | Kana: ガリレオ | Romaji: garireo | Arti: Galileo Galilei | Catatan: Astronom Italia bapak sains modern pendukung teori heliosentris (1564–1642)
+81. [Tier 3 - Opsional/Ekstra] カンガルー | Kana: カンガルー | Romaji: kangaruu | Arti: hewan kangguru | Catatan: Mamalia berkantung khas Australia yang melompat dengan kaki belakang
+82. [Tier 3 - Opsional/Ekstra] キャプテン・クック | Kana: キャプテン・クック | Romaji: kyaputen・kukku | Arti: Kapten James Cook | Catatan: Penjelajah dan navigator ulung asal Inggris pembuat peta Samudra Pasifik (1728–1779)
+83. [Tier 3 - Opsional/Ekstra] キング牧師 | Kana: キングぼくし | Romaji: kingubokushi | Arti: Pendeta Martin Luther King Jr. | Catatan: Pemimpin gerakan hak-hak sipil kesetaraan ras di AS peraih Nobel (1929–1968)
+84. [Tier 3 - Opsional/Ekstra] フランクリン | Kana: フランクリン | Romaji: furankurin | Arti: Benjamin Franklin | Catatan: Bapak pendiri AS, ilmuwan penemu penangkal petir (1706–1790)
+85. [Tier 3 - Opsional/Ekstra] 吉野山 | Kana: よしのやま | Romaji: yoshinoyama | Arti: Gunung Yoshino | Catatan: Gunung di Nara yang termasyhur dengan panorama ribuan pohon bunga sakura mekar
+86. [Tier 3 - Opsional/Ekstra] 天神祭 | Kana: てんじんまつり | Romaji: tenjinmatsuri | Arti: Festival Tenjin | Catatan: Salah satu dari 3 festival musim panas terbesar di Jepang yang diadakan di Osaka

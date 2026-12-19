@@ -1,0 +1,84 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 13: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 13) | Level: JLPT N5
+Total Kosakata: 65 kata
+- Tier 1 (Wajib): 31 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 34 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (31 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～ごろ | Kana: ～ごろ | Romaji: ~goro | Arti: sekitar pukul ... / kira-kira ... | Catatan: Menyatakan perkiraan titik waktu tertentu (cth: 3時ごろ)
+2. [Tier 1 - Wajib] ～でございます | Kana: ～でございます | Romaji: ~de gozaimasu. | Arti: adalah ～ | Catatan: Bentuk sangat sopan dan halus (teineigo) dari です
+3. [Tier 1 - Wajib] ［お］正月 | Kana: ［お］しょうがつ | Romaji: [o]shougatsu | Arti: Tahun Baru | Catatan: Perayaan tahun baru di Jepang (awal bulan Januari)
+4. [Tier 1 - Wajib] ［少々］お待ちください | Kana: ［しょうしょう］おまちください | Romaji: [shoushou] omachikudasai. | Arti: mohon tunggu ［sebentar］ | Catatan: Permintaan sopan pelayan/staf meminta pelanggan menunggu sejenak
+5. [Tier 1 - Wajib] お腹が空きます | Kana: おなかがすきます | Romaji: onakaga sukimasu | Arti: merasa lapar | Catatan: Kondisi lapar (sering dalam bentuk lampau: お腹が空きました = saya lapar)
+6. [Tier 1 - Wajib] ご注文は？ | Kana: ごちゅうもんは？ | Romaji: gochuumonha？ | Arti: mau pesan apa? | Catatan: Pertanyaan pelayan restoran menanyakan pesanan hidangan tamu
+7. [Tier 1 - Wajib] スキー | Kana: スキー | Romaji: sukii | Arti: olahraga ski salju | Catatan: Meluncur di atas salju memakai papan ski (スキーをする = bermain ski)
+8. [Tier 1 - Wajib] そうしましょう | Kana: そうしましょう | Romaji: sou shimashou. | Arti: baik, ayo kita lakukan | Catatan: Menyetujui ajakan lawan bicara untuk melakukan kegiatan bersama
+9. [Tier 1 - Wajib] どこか | Kana: どこか | Romaji: dokoka | Arti: suatu tempat | Catatan: Kata ganti tempat tak tentu (cth: どこかへ行きましたか = pergi ke suatu tempat?)
+10. [Tier 1 - Wajib] 喉が渇きます | Kana: のどがかわきます | Romaji: nodoga kawakimasu | Arti: merasa haus | Catatan: Kondisi dahaga (sering dalam bentuk lampau: 喉が渇きました = saya haus)
+11. [Tier 1 - Wajib] プール | Kana: プール | Romaji: puuru | Arti: kolam renang | Catatan: Kolam buatan untuk berenang (swimming pool)
+12. [Tier 1 - Wajib] 泳ぎます | Kana: およぎます | Romaji: oyogimasu | Arti: berenang | Catatan: Aktivitas menggerakkan badan melintasi air
+13. [Tier 1 - Wajib] 何か | Kana: なにか | Romaji: nani ka | Arti: sesuatu | Catatan: Kata ganti benda tak tentu (cth: 何か食べたいです = ingin makan sesuatu)
+14. [Tier 1 - Wajib] 牛丼 | Kana: ぎゅうどん | Romaji: gyuudon | Arti: gyudon | Catatan: Semangkuk nasi bertabur irisan tipis daging sapi gurih manis
+15. [Tier 1 - Wajib] 狭い | Kana: せまい | Romaji: semai | Arti: sempit | Catatan: Kondisi ruangan atau jalan yang tidak leluasa,  lawan dari 広い
+16. [Tier 1 - Wajib] 迎えます | Kana: むかえます | Romaji: mukaemasu | Arti: menjemput / menyambut | Catatan: Menjemput kedatangan seseorang di stasiun/bandara
+17. [Tier 1 - Wajib] 結婚します | Kana: けっこんします | Romaji: kekkonshimasu | Arti: menikah | Catatan: Mengikat janji pernikahan resmi suami-istri
+18. [Tier 1 - Wajib] 広い | Kana: ひろい | Romaji: hiroi | Arti: luas | Catatan: Ukuran ruangan, tanah, atau jalan yang lapang,  lawan dari 狭い
+19. [Tier 1 - Wajib] 散歩します | Kana: さんぽします | Romaji: sanposhimasu [kouenwo~] | Arti: jalan-jalan santai | Catatan: Berjalan-jalan santai menikmati udara (tempat ditandai を: 公園を散歩する)
+20. [Tier 1 - Wajib] 週末 | Kana: しゅうまつ | Romaji: shuumatsu | Arti: akhir pekan / weekend | Catatan: Hari Sabtu dan Minggu di akhir sepekan
+21. [Tier 1 - Wajib] 食事します | Kana: しょくじします | Romaji: shokujishimasu | Arti: makan / bersantap | Catatan: Melakukan aktivitas makan hidangan (lebih formal dari ご飯を食べる)
+22. [Tier 1 - Wajib] 川 | Kana: かわ | Romaji: kawa | Arti: sungai | Catatan: Aliran air tawar alami yang mengalir menuju laut
+23. [Tier 1 - Wajib] 大変［な］ | Kana: たいへん［な］ | Romaji: taihen[na] | Arti: berat / susah / repot | Catatan: Situasi sulit yang menguras banyak tenaga dan pikiran
+24. [Tier 1 - Wajib] 釣り | Kana: つり | Romaji: tsuri | Arti: memancing ikan | Catatan: Hobi menangkap ikan dengan joran dan kail (釣りをする = memancing)
+25. [Tier 1 - Wajib] 定食 | Kana: ていしょく | Romaji: teishoku | Arti: set menu lengkap | Catatan: Paket hidangan makan lengkap (nasi, sup miso, lauk, dan acar)
+26. [Tier 1 - Wajib] 買い物します | Kana: かいものします | Romaji: kaimonoshimasu | Arti: berbelanja | Catatan: Membeli barang-barang kebutuhan di toko atau pasar
+27. [Tier 1 - Wajib] 疲れます | Kana: つかれます | Romaji: tsukaremasu | Arti: lelah / letih | Catatan: Kondisi stamina tubuh terkuras (sering: 疲れました = saya lelah)
+28. [Tier 1 - Wajib] 美術 | Kana: びじゅつ | Romaji: bijutsu | Arti: seni rupa | Catatan: Karya keindahan seni lukis, pahat, dan visual
+29. [Tier 1 - Wajib] 別々に | Kana: べつべつに | Romaji: betsubetsuni | Arti: secara terpisah / masing-masing | Catatan: Membayar tagihan sendiri-sendiri secara terpisah di kasir
+30. [Tier 1 - Wajib] 遊びます | Kana: あそびます | Romaji: asobimasu | Arti: bermain / bersenang-senang | Catatan: Melakukan aktivitas rekreasi santai menghibur diri
+31. [Tier 1 - Wajib] 欲しい | Kana: ほしい | Romaji: hoshii | Arti: ingin / mau (benda) | Catatan: Menyatakan keinginan memiliki suatu barang (benda ditandai が: 車が欲しい)
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (34 Kata)
+--------------------------------------------------------------------
+32. [Tier 2 - Opsional/Referensi] お寺 | Kana: おてら | Romaji: otera | Arti: kuil Buddha / vihara | Catatan: Tempat ibadah agama Buddha di Jepang (berbeda dengan kuil Shinto / 神社)
+33. [Tier 2 - Opsional/Referensi] コンビニ | Kana: コンビニ | Romaji: konbini | Arti: minimarket (24 jam) | Catatan: Toko kelontong modern cepat saji buka sepanjang hari
+34. [Tier 2 - Opsional/Referensi] スーパー | Kana: スーパー | Romaji: suupaa | Arti: supermarket | Catatan: Pasar swalayan lengkap menjual kebutuhan bahan makanan pokok
+35. [Tier 2 - Opsional/Referensi] デパート | Kana: デパート | Romaji: depaato | Arti: department store / toserba | Catatan: Pusat perbelanjaan pakaian dan aneka barang bertingkat
+36. [Tier 2 - Opsional/Referensi] パン屋 | Kana: パンや | Romaji: panya | Arti: toko roti / bakery | Catatan: Toko yang membuat dan menjual aneka roti panggang
+37. [Tier 2 - Opsional/Referensi] モスク | Kana: モスク | Romaji: mosuku | Arti: masjid | Catatan: Tempat ibadah ibadah umat Islam
+38. [Tier 2 - Opsional/Referensi] 映画館 | Kana: えいがかん | Romaji: eigakan | Arti: gedung bioskop | Catatan: Tempat memutar dan menonton film layar lebar
+39. [Tier 2 - Opsional/Referensi] 喫茶店 | Kana: きっさてん | Romaji: kissaten | Arti: kedai kopi / kafe | Catatan: Tempat bersantai menikmati minuman kopi dan kudapan kue
+40. [Tier 2 - Opsional/Referensi] 魚屋 | Kana: さかなや | Romaji: sakanaya | Arti: toko ikan | Catatan: Penjual aneka ikan laut dan hasil laut segar
+41. [Tier 2 - Opsional/Referensi] 教会 | Kana: きょうかい | Romaji: kyoukai | Arti: gereja | Catatan: Tempat peribadahan umat Kristen
+42. [Tier 2 - Opsional/Referensi] 警察署 | Kana: けいさつしょ | Romaji: keisatsusho | Arti: kantor polisi | Catatan: Markas komando kantor kepolisian daerah
+43. [Tier 2 - Opsional/Referensi] 交番 | Kana: こうばん | Romaji: kouban | Arti: pos polisi kecil / koban | Catatan: Pos polisi lingkungan sudut jalan khas Jepang untuk keamanan warga
+44. [Tier 2 - Opsional/Referensi] 公園 | Kana: こうえん | Romaji: kouen | Arti: taman umum | Catatan: Taman hijau terbuka tempat bersantai masyarakat
+45. [Tier 2 - Opsional/Referensi] 高校 | Kana: こうこう | Romaji: koukou | Arti: SMA (Sekolah Menengah Atas) | Catatan: Jenjang sekolah menengah atas 3 tahun (kependekan 高等学校)
+46. [Tier 2 - Opsional/Referensi] 市役所 | Kana: しやくしょ | Romaji: shiyakusho | Arti: kantor balai kota | Catatan: Kantor dinas administrasi pemerintahan kota
+47. [Tier 2 - Opsional/Referensi] 酒屋 | Kana: さかや | Romaji: sakaya | Arti: toko minuman keras | Catatan: Toko penjual sake, bir, dan aneka minuman keras
+48. [Tier 2 - Opsional/Referensi] 小学校 | Kana: しょうがっこう | Romaji: shougakkou | Arti: SD (Sekolah Dasar) | Catatan: Jenjang pendidikan dasar 6 tahun untuk anak-anak
+49. [Tier 2 - Opsional/Referensi] 消防署 | Kana: しょうぼうしょ | Romaji: shoubousho | Arti: kantor pemadam kebakaran | Catatan: Pos dinas pemadam kebakaran dan armada ambulans darurat
+50. [Tier 2 - Opsional/Referensi] 植物園 | Kana: しょくぶつえん | Romaji: shokubutsuen | Arti: kebun raya / taman botani | Catatan: Kawasan pelestarian aneka jenis tanaman dan flora langka
+51. [Tier 2 - Opsional/Referensi] 神社 | Kana: じんじゃ | Romaji: jinja | Arti: kuil Shinto | Catatan: Tempat ibadah agama Shinto dengan ciri khas gerbang torii merah
+52. [Tier 2 - Opsional/Referensi] 図書館 | Kana: としょかん | Romaji: toshokan | Arti: perpustakaan | Catatan: Tempat membaca dan meminjam koleksi buku literatur
+53. [Tier 2 - Opsional/Referensi] 体育館 | Kana: たいいくかん | Romaji: taiikukan | Arti: gedung olahraga (GOR) | Catatan: Gedung olahraga dalam ruangan (gymnasium) untuk basket/voli
+54. [Tier 2 - Opsional/Referensi] 大学 | Kana: だいがく | Romaji: daigaku | Arti: universitas / perguruan tinggi | Catatan: Lembaga pendidikan tinggi jenjang sarjana
+55. [Tier 2 - Opsional/Referensi] 大使館 | Kana: たいしかん | Romaji: taishikan | Arti: kedutaan besar | Catatan: Kantor perwakilan diplomatik resmi suatu negara di luar negeri
+56. [Tier 2 - Opsional/Referensi] 中学校 | Kana: ちゅうがっこう | Romaji: chuugakkou | Arti: SMP (Sekolah Menengah Pertama) | Catatan: Jenjang pendidikan menengah pertama 3 tahun
+57. [Tier 2 - Opsional/Referensi] 駐車場 | Kana: ちゅうしゃじょう | Romaji: chuushajou | Arti: tempat parkir | Catatan: Lahan area memarkir kendaraan mobil atau motor
+58. [Tier 2 - Opsional/Referensi] 動物園 | Kana: どうぶつえん | Romaji: doubutsuen | Arti: kebun binatang | Catatan: Taman konservasi tempat pemeliharaan aneka satwa fauna
+59. [Tier 2 - Opsional/Referensi] 肉屋 | Kana: にくや | Romaji: nikuya | Arti: toko daging | Catatan: Penjual aneka potongan daging sapi, ayam, dan babi segar
+60. [Tier 2 - Opsional/Referensi] 入国管理局 | Kana: にゅうこくかんりきょく | Romaji: nyuukokukanrikyoku | Arti: kantor imigrasi | Catatan: Instansi urusan visa paspor dan izin tinggal warga asing (disingkat 入管)
+61. [Tier 2 - Opsional/Referensi] 博物館 | Kana: はくぶつかん | Romaji: hakubutsukan | Arti: museum | Catatan: Gedung pameran benda bersejarah, fosil, dan peninggalan budaya
+62. [Tier 2 - Opsional/Referensi] 八百屋 | Kana: やおや | Romaji: yaoya | Arti: toko sayur | Catatan: Toko tradisional penjual sayur-mayur dan buah-buahan segar
+63. [Tier 2 - Opsional/Referensi] 美術館 | Kana: びじゅつかん | Romaji: bijutsukan | Arti: museum seni rupa | Catatan: Gedung pameran lukisan dan karya seni rupa bernilai estetis
+64. [Tier 2 - Opsional/Referensi] 遊園地 | Kana: ゆうえんち | Romaji: yuuenchi | Arti: taman hiburan | Catatan: Tempat rekreasi keluarga dengan bianglala, roller coaster, dan komidi putar
+65. [Tier 2 - Opsional/Referensi] 幼稚園 | Kana: ようちえん | Romaji: youchien | Arti: TK (Taman Kanak-kanak) | Catatan: Sekolah pendidikan dini untuk anak balita sebelum masuk SD

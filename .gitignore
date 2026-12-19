@@ -47,3 +47,6 @@ vite.config.js
 vite.config.d.ts
 api/*.js
 api/*.d.ts
+
+# DLL
+.notebooklm_minna1

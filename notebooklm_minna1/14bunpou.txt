@@ -1,0 +1,125 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 14: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 14) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: 〜て
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 14
+Level        : N5
+Rumus        : [Kata Kerja dirubah sesuai Aturan Kelompok]
+Ringkasan    : Bentuk Konjugasi 'Te'
+Tag Topik    : N5, Konjugasi, Bentuk Te
+
+Penjelasan:
+Bentuk 'て' (atau 'で') adalah bentuk konjugasi penyambung, dan merupakan akar untuk membuat berbagai pola tata bahasa lanjutan. Aturan perubahannya sangat ketat bergantung pada Golongan Kata Kerja di atas.
+
+Contoh Kalimat (Reibun):
+  1. JP: 待ちます -> 待って
+     ID: Menunggu (Gol. 1: akhiran ち -> って)
+  2. JP: 呼びます -> 呼んで
+     ID: Memanggil (Gol. 1: akhiran び -> んで)
+  3. JP: 来ます -> 来て
+     ID: Datang (Gol. 3: spesial)
+
+--------------------------------------------------------------------
+POLA 2: 〜て ください
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 14
+Level        : N5
+Rumus        : [Kata Kerja Bentuk て] ください
+Ringkasan    : Tolong... / Perintah Halus
+Tag Topik    : N5, Permintaan, Instruksi Halus
+
+Penjelasan:
+Pola kalimat yang digunakan untuk meminta, memerintah secara halus, atau mempersilakan lawan bicara melakukan sesuatu. Diambil dari penggabungan [Bentuk て] + kata 'ください' (berikan padaku).
+
+Contoh Kalimat (Reibun):
+  1. JP: すみませんが、この 漢字の 読み方を 教えて ください。
+     ID: Permisi, TOLONG AJARKAN cara membaca kanji ini.
+  2. JP: ボールペンで 名前を 書いて ください。
+     ID: TOLONG TULISKAN nama dengan pulpen (Instruksi).
+  3. JP: どうぞ たくさん 食べて ください。
+     ID: SILAKAN MAKAN yang banyak (Ajakan tamu).
+
+--------------------------------------------------------------------
+POLA 3: 〜て います
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 14
+Level        : N5
+Rumus        : [Kata Kerja Bentuk て] います / いません
+Ringkasan    : Sedang Berlangsung
+Tag Topik    : N5, Tenses, Progresif
+
+Penjelasan:
+Jika [Bentuk て] dirangkaikan dengan 'います' (imasu), ia berfungsi menjelaskan sebuah aksi dinamis atau kejadian alam yang SEDANG BERLANGSUNG/PROGRES tepat pada saat detik pembicaraan dilakukan (Present Continuous Tense).
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんは 今 電話を かけて います。
+     ID: Sdr. Miller sekarang SEDANG MENELEPON.
+  2. JP: 今 雨が 降って いますか。
+     ID: Apakah sekarang SEDANG TURUN hujan?
+  3. JP: ……はい、降って います。
+     ID: ……Ya, (sedang) turun hujan.
+  4. JP: ……いいえ、降って いません。
+     ID: ……Tidak, (sedang) tidak turun hujan.
+
+--------------------------------------------------------------------
+POLA 4: 〜ましょうか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 14
+Level        : N5
+Rumus        : [Kata Kerja (tanpa ます)] ましょうか
+Ringkasan    : Bagaimana kalau saya bantu...?
+Tag Topik    : N5, Tawaran Bantuan, Kesopanan
+
+Penjelasan:
+Jangan tertukar dengan 'ましょう' (mari/ayo bersama-sama). Bentuk tanya '〜ましょうか' (Mashou ka) adalah tawaran proaktif murni DARI si pembicara UNTUK MENGERJAKAN SESUATU DEMI lawan bicara (menawarkan jasa/bantuan).
+
+Contoh Kalimat (Reibun):
+  1. JP: 傘を 貸しましょうか。
+     ID: BAGAIMANA KALAU SAYA PINJAMKAN payung?
+  2. JP: ……すみません。お願い します。
+     ID: ……Terima kasih. Tolong pinjamkan (Ya).
+  3. JP: 荷物を 持ちましょうか。
+     ID: BAGAIMANA KALAU SAYA BAWAKAN barang (Anda)?
+  4. JP: ……いいえ、けっこうです。
+     ID: ……Tidak usah, terima kasih (Tidak).
+
+--------------------------------------------------------------------
+POLA 5: Benda が
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 14
+Level        : N5
+Rumus        : [Fenomena / Realita] が [Kata Kerja]
+Ringkasan    : Melaporkan Fenomena Alam/Objektif
+Tag Topik    : N5, Partikel, Objektif Spontan
+
+Penjelasan:
+Saat Anda melaporkan secara spontan suatu fenomena alam (hujan turun, angin bertiup) atau peristiwa konkrit yang BUKAN merupakan topik panjang, melainkan sekadar realita panca indera yang baru Anda sadari, subjeknya HARUS ditandai dengan partikel 'が'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 雨が 降って います。
+     ID: Hujan (sedang) turun.
+  2. JP: ミラーさんが いませんね。
+     ID: Eh, Sdr. Miller tidak ada ya (baru menyadari realita tersebut).
+
+--------------------------------------------------------------------
+POLA 6: 〜が
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 14
+Level        : N5
+Rumus        : すみませんが / 失礼ですが、[Pertanyaan / Permintaan]
+Ringkasan    : Partikel Pelembut Pendahuluan
+Tag Topik    : N5, Partikel, Salam Pembuka
+
+Penjelasan:
+Partikel 'が' (ga) yang sering diselipkan pada akhir sapaan 'すみません' (Sumimasen) atau '失礼です' (Shitsurei desu) SAMA SEKALI TIDAK berarti 'Tetapi'. Di sini ia berfungsi hanya sebagai bantalan (buffer) pelemas intonasi sebelum Anda menyodorkan pertanyaan.
+
+Contoh Kalimat (Reibun):
+  1. JP: すみませんが、塩を 取って ください。
+     ID: Maaf, (bisa) tolong ambilkan garam?
+  2. JP: 失礼ですが、お名前は？
+     ID: Maaf/Permisi, (boleh tahu) siapa namanya?

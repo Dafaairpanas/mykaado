@@ -1,0 +1,125 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 05: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 05) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: A へ 行きます / 来ます / 帰ります
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 05
+Level        : N5
+Rumus        : [Tempat] へ [行きます/来ます/帰ります]
+Ringkasan    : Partikel 'へ' diletakkan tepat setelah nama tempat
+Tag Topik    : N5, Partikel, Perpindahan
+
+Penjelasan:
+Partikel 'へ' diletakkan tepat setelah nama tempat. Digunakan secara berpasangan dengan kata kerja perpindahan seperti '行きます' (pergi), '来ます' (datang), atau '帰ります' (pulang) untuk menunjukkan arah atau tujuan dari perpindahan tersebut.
+
+Contoh Kalimat (Reibun):
+  1. JP: 京都へ 行きます。
+     ID: Pergi ke Kyoto.
+  2. JP: 日本へ 来ました。
+     ID: Datang ke Jepang.
+  3. JP: うちへ 帰ります。
+     ID: Pulang ke rumah.
+
+--------------------------------------------------------------------
+POLA 2: どこ[へ]も 行きません
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 05
+Level        : N5
+Rumus        : [Kata Tanya] + も + [Kata Kerja Negatif]
+Ringkasan    : Digunakan untuk menyangkal keberadaan suatu tujuan s...
+Tag Topik    : N5, Negatif, Penyangkalan
+
+Penjelasan:
+Digunakan untuk menyangkal keberadaan suatu tujuan secara total. Artinya adalah 'Tidak pergi ke mana-mana'. Pola ini dibentuk dari Kata Tanya + partikel も + Kata Kerja bentuk negatif.
+
+Contoh Kalimat (Reibun):
+  1. JP: どこ[へ]も 行きません。
+     ID: Tidak pergi ke mana-mana.
+  2. JP: 何も 食べません。
+     ID: Tidak makan apa-apa. (Sebagai referensi)
+  3. JP: だれも 来ませんでした。
+     ID: Tidak datang siapa-siapa. (Sebagai referensi)
+
+--------------------------------------------------------------------
+POLA 3: Kendaraan で 行きます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 05
+Level        : N5
+Rumus        : [Kendaraan] で [Pergi/Datang/Pulang]
+Ringkasan    : Partikel 'で' berfungsi untuk menunjukkan sarana, car...
+Tag Topik    : N5, Partikel, Kendaraan
+
+Penjelasan:
+Partikel 'で' berfungsi untuk menunjukkan sarana, cara, atau alat bantu. Jika yang diikutinya adalah Kata Benda berupa kendaraan, maka 'で' menunjukkan sarana transportasi (pergi dengan / naik...).
+
+Contoh Kalimat (Reibun):
+  1. JP: 電車で 行きます。
+     ID: Pergi dengan/naik kereta rel listrik.
+  2. JP: タクシーで 来ました。
+     ID: Datang dengan/naik taksi.
+  3. JP: 駅から 歩いて 帰りました。
+     ID: Pulang dengan jalan kaki dari stasiun.
+
+--------------------------------------------------------------------
+POLA 4: Orang/Hewan と
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 05
+Level        : N5
+Rumus        : [Orang/Hewan] と [Kata Kerja]
+Ringkasan    : Bersama dengan
+Tag Topik    : N5, Partikel, Kebersamaan
+
+Penjelasan:
+Partikel 'と' (dengan) digunakan untuk menunjukkan dengan siapa (orang atau hewan) suatu aktivitas (seperti pergi/datang) dilakukan bersama-sama.
+
+Contoh Kalimat (Reibun):
+  1. JP: 家族と 日本へ 来ました。
+     ID: Datang ke Jepang bersama dengan keluarga.
+  2. JP: 一人で 東京へ 行きます。
+     ID: Pergi ke Tokyo sendirian.
+
+--------------------------------------------------------------------
+POLA 5: いつ
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 05
+Level        : N5
+Rumus        : いつ [Kata Kerja] か
+Ringkasan    : Kapan
+Tag Topik    : N5, Kata Tanya, Waktu
+
+Penjelasan:
+Kata tanya 'いつ' (itsu) digunakan untuk menanyakan waktu ('Kapan?'). Berbeda dengan '何時' (jam berapa) atau '何日' (tanggal berapa) yang meminta jawaban angka spesifik, 'いつ' menanyakan waktu secara umum dan terbuka.
+
+Contoh Kalimat (Reibun):
+  1. JP: いつ 日本へ 来ましたか。
+     ID: Kapan datang ke Jepang?
+  2. JP: ……3月25日に 来ました。
+     ID: ……Datang pada tanggal 25 Maret.
+  3. JP: いつ 広島へ 行きますか。
+     ID: Kapan pergi ke Hiroshima?
+  4. JP: ……来週 行きます。
+     ID: ……Pergi minggu depan.
+
+--------------------------------------------------------------------
+POLA 6: 〜Akhir よ
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 05
+Level        : N5
+Rumus        : [Kalimat] + よ
+Ringkasan    : Penegasan
+Tag Topik    : N5, Partikel, Penekanan
+
+Penjelasan:
+Partikel 'よ' (yo) dibubuhkan pada paling akhir kalimat. Fungsinya untuk memberitahukan suatu informasi baru atau fakta yang (menurut si pembicara) belum diketahui oleh lawan bicara.
+
+Contoh Kalimat (Reibun):
+  1. JP: いいえ、行きません。次の「普通」ですよ。
+     ID: Tidak, tidak pergi. [Kereta] yang 'Biasa' berikutnya lho.
+  2. JP: 北海道に 馬が たくさん いますよ。
+     ID: Di Hokkaido ada banyak kuda lho.
+  3. JP: この アイスクリーム、おいしいですよ。
+     ID: Es krim ini enak lho.

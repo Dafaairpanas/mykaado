@@ -144,6 +144,39 @@ export function playAutoToggle(enabled: boolean): void {
   }
 }
 
+/** Soft tactile bloom when the hold-to-review radial menu opens. */
+export function playRadialOpen(): void {
+  const ctx = getCtx();
+  if (!ctx) return;
+  try {
+    playTone(ctx, 280, 480, 0.06, 0.038, 'sine', 0);
+  } catch {
+    // Ignore
+  }
+}
+
+/** Micro detent tick when sliding across radial review directions. */
+export function playRadialTick(): void {
+  const ctx = getCtx();
+  if (!ctx) return;
+  try {
+    playTone(ctx, 560, 720, 0.028, 0.028, 'triangle', 0);
+  } catch {
+    // Ignore
+  }
+}
+
+/** Gentle muted thud when trying to scroll past an unreviewed card. */
+export function playLockedBump(): void {
+  const ctx = getCtx();
+  if (!ctx) return;
+  try {
+    playTone(ctx, 145, 95, 0.075, 0.045, 'triangle', 0);
+  } catch {
+    // Ignore
+  }
+}
+
 /** Gentle mobile haptic feedback (no-op on desktop/unsupported browsers). */
 export function triggerHaptic(pattern: number | number[] = 8): void {
   if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {

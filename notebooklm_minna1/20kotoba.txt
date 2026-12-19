@@ -1,0 +1,37 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 20: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 20) | Level: JLPT N5
+Total Kosakata: 22 kata
+- Tier 1 (Wajib): 22 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 0 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (22 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～けど | Kana: ～けど | Romaji: ~kedo | Arti: ～, tetapi ... | Catatan: Kata sambung ragam lisan akrab informal dari が (cth: 美味しいけど、高い)
+2. [Tier 1 - Wajib] ～君 | Kana: ～くん | Romaji: ~kun | Arti: Dek ... / Saudara ... | Catatan: Panggilan akrab untuk teman sebaya, bawahan, atau anak laki-laki
+3. [Tier 1 - Wajib] あっち | Kana: あっち | Romaji: atchi | Arti: sebelah sana (jauh) | Catatan: Bentuk percakapan kasual santai dari あちら atau あそこ
+4. [Tier 1 - Wajib] いろいろ［な］ | Kana: いろいろ［な］ | Romaji: iroiro | Arti: bermacam-macam / aneka ragam | Catatan: Bervariasi jenis dan rupa dalam ragam santai
+5. [Tier 1 - Wajib] ううん | Kana: ううん | Romaji: uun | Arti: enggak / bukan | Catatan: Jawaban negasi santai akrab (bentuk kasual dari いいえ)
+6. [Tier 1 - Wajib] うん | Kana: うん | Romaji: un | Arti: iya / ya | Catatan: Jawaban persetujuan santai akrab (bentuk kasual dari はい)
+7. [Tier 1 - Wajib] お腹がいっぱいです | Kana: おなかがいっぱいです | Romaji: onakaga ippaidesu | Arti: perut sudah kenyang | Catatan: Kondisi lambung sudah penuh terisi makanan (lawan dari お腹が空いた)
+8. [Tier 1 - Wajib] こっち | Kana: こっち | Romaji: kotchi | Arti: sebelah sini | Catatan: Bentuk percakapan kasual santai dari こちら atau ここ
+9. [Tier 1 - Wajib] 言葉 | Kana: ことば | Romaji: kotoba | Arti: kata / bahasa / ucapan | Catatan: Kosakata kalimat atau tuturan bahasa (kanji: 言葉)
+10. [Tier 1 - Wajib] そっち | Kana: そっち | Romaji: sotchi | Arti: sebelah situ | Catatan: Bentuk percakapan kasual santai dari そちら atau そこ
+11. [Tier 1 - Wajib] どっち | Kana: どっち | Romaji: dotchi | Arti: yang mana? | Catatan: Bentuk percakapan kasual santai dari どちら atau どこ
+12. [Tier 1 - Wajib] ビザ | Kana: ビザ | Romaji: biza | Arti: visa perjalanan | Catatan: Izin tinggal atau masuk negara dari kedutaan (visa)
+13. [Tier 1 - Wajib] みんなで | Kana: みんなで | Romaji: minnade | Arti: bersama-sama semuanya | Catatan: Melakukan aktivitas secara beramai-ramai seluruh anggota
+14. [Tier 1 - Wajib] よかったら | Kana: よかったら | Romaji: yokattara | Arti: kalau kamu berkenan / kalau mau | Catatan: Menawarkan bantuan atau mengajak secara santai tanpa memaksa
+15. [Tier 1 - Wajib] 君 | Kana: きみ | Romaji: kimi | Arti: kamu | Catatan: Kata ganti orang kedua akrab santai untuk teman sebaya atau yang lebih muda
+16. [Tier 1 - Wajib] 修理します | Kana: しゅうりします | Romaji: shuurishimasu | Arti: memperbaiki / mereparasi | Catatan: Memperbaiki mesin, mobil, atau barang elektronik yang rusak
+17. [Tier 1 - Wajib] 終わり | Kana: おわり | Romaji: owari | Arti: akhir / selesai | Catatan: Bagian penutup akhir suatu acara, film, atau buku,  lawan dari 始め
+18. [Tier 1 - Wajib] 初め | Kana: はじめ | Romaji: hajime | Arti: awal / permulaan | Catatan: Bagian awal dimulainya suatu kegiatan,  lawan dari 終わり
+19. [Tier 1 - Wajib] 着物 | Kana: きもの | Romaji: kimono | Arti: kimono | Catatan: Pakaian tradisional jubah sutra khas Jepang yang diikat dengan sabuk obi
+20. [Tier 1 - Wajib] 調べます | Kana: しらべます | Romaji: shirabemasu | Arti: memeriksa / mencari tahu / mengecek | Catatan: Mencari arti kata di kamus, mengecek jadwal, atau menginvestigasi
+21. [Tier 1 - Wajib] 僕 | Kana: ぼく | Romaji: boku | Arti: aku (pria) | Catatan: Kata ganti orang pertama informal ramah untuk laki-laki (di bawah わたし, di atas おれ)
+22. [Tier 1 - Wajib] 要ります | Kana: いります | Romaji: irimasu [bizaga~] | Arti: membutuhkan / memerlukan | Catatan: Menyatakan perlunya suatu hal (benda yang dibutuhkan ditandai が: ビザが要る)

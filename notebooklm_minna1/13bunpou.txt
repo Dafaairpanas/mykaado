@@ -1,0 +1,105 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 13: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 13) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: Benda が ほしいです
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 13
+Level        : N5
+Rumus        : [Saya] は [Benda] が ほしいです
+Ringkasan    : Menginginkan Benda
+Tag Topik    : N5, Keinginan, Kepemilikan
+
+Penjelasan:
+Kata 'ほしい' (hoshii) digunakan khusus untuk mengekspresikan hasrat atau keinginan terdalam si pembicara untuk memiliki suatu BENDA. Secara gramatikal, 'ほしい' diklasifikasikan dan berkonjugasi sebagai Kata Sifat-i.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 友達が ほしいです。
+     ID: Saya ingin/mendambakan punya teman.
+  2. JP: 今 何が いちばん ほしいですか。
+     ID: Sekarang (benda) apa yang paling Anda inginkan?
+  3. JP: ……車が ほしいです。
+     ID: ……Ingin punya mobil.
+  4. JP: 子どもが ほしいですか。
+     ID: Apakah Anda ingin punya anak?
+  5. JP: ……いいえ、ほしくないです。
+     ID: ……Tidak, saya tidak menginginkannya.
+
+--------------------------------------------------------------------
+POLA 2: Kata Kerja
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 13
+Level        : N5
+Rumus        : [Objek] を/が [Kata Kerja (Bentuk ます tanpa ます)] たいです
+Ringkasan    : ます) たいです (Ingin Melakukan Sesuatu
+Tag Topik    : N5, Keinginan, Tindakan/Aksi
+
+Penjelasan:
+Untuk menyatakan keinginan berbuat atau mengeksekusi suatu AKSI/TINDAKAN, Anda harus mengubah kata kerja utama tersebut menjadi bentuk '~たい' (tai). Layaknya 'ほしい', akhiran '~たい' beroperasi dan berubah bentuk persis seperti Kata Sifat-i.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 沖縄へ 行きたいです。
+     ID: Saya INGIN PERGI ke Okinawa.
+  2. JP: わたしは てんぷらを 食べたいです。
+     ID: Saya INGIN MAKAN tenpura.
+  3. JP: おなかが 痛いですから、何も 食べたくないです。
+     ID: Karena perut sakit, (saya) TIDAK MAU/INGIN MAKAN apa-apa.
+
+--------------------------------------------------------------------
+POLA 3: Tempat へ [Tujuan] に 行きます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 13
+Level        : N5
+Rumus        : [Tempat] へ [Tujuan Aksi] に [行きます / 来ます / 帰ります]
+Ringkasan    : Pergi UNTUK...
+Tag Topik    : N5, Tujuan, Perpindahan
+
+Penjelasan:
+Pola kalimat ini berfungsi strategis untuk menjelaskan "TUJUAN, NIAT, atau MISI" spesifik di balik tindakan perpindahan fisik seseorang ke suatu tempat (Pergi/Datang/Pulang UNTUK...).
+
+Contoh Kalimat (Reibun):
+  1. JP: 神戸へ インド料理を 食べに 行きます。
+     ID: Pergi ke Kobe UNTUK MAKAN masakan India.
+  2. JP: 神戸へ 買い物に 行きます。
+     ID: Pergi ke Kobe UNTUK BELANJA.
+  3. JP: 日本へ 美術の 勉強に 来ました。
+     ID: Datang ke Jepang UNTUK (KEPERLUAN) BELAJAR seni.
+  4. JP: 明日 京都の お祭りに 行きます。
+     ID: Besok pergi ke (untuk menonton/merayakan) FESTIVAL di Kyoto.
+
+--------------------------------------------------------------------
+POLA 4: どこか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 13
+Level        : N5
+Rumus        : どこか [へ] / なにか [を]
+Ringkasan    : Suatu Tempat) / なにか (Sesuatu
+Tag Topik    : N5, Indefinit, Kata Ganti Samar
+
+Penjelasan:
+Dengan membubuhkan partikel 'か' (ka) pada akhir kata tanya どこ (di mana) atau なに (apa), makna katanya akan berubah drastis menjadi kata penunjuk indefinit/samar yang luas: どこか (suatu tempat entah di mana) dan なにか (sesuatu barang).
+
+Contoh Kalimat (Reibun):
+  1. JP: 冬休みは どこか[へ] 行きましたか。
+     ID: Pada liburan musim dingin, apakah (Anda) pergi ke SUATU TEMPAT?
+  2. JP: のどが かわきましたから、何か[を] 飲みたいです。
+     ID: Karena tenggorokan haus, (saya) ingin minum SESUATU.
+
+--------------------------------------------------------------------
+POLA 5: Awalan ご
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 13
+Level        : N5
+Rumus        : ご + [Kata Benda (Kango/Serapan)]
+Ringkasan    : Politeness Marker
+Tag Topik    : N5, Kesopanan, Honorifik
+
+Penjelasan:
+Fungsinya persis sama dengan awalan 'お', yaitu sebuah imbuhan honorifik (penghormatan) yang dibubuhkan di depan sebuah kosakata benda untuk memuliakan orang lain.
+
+Contoh Kalimat (Reibun):
+  1. JP: ご注文は？
+     ID: (Mohon maaf,) PESANAN (Anda) apa? (Memperhalus sapaan tamu)

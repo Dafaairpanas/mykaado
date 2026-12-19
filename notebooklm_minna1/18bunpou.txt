@@ -1,0 +1,119 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 18: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 18) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: Kamus
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 18
+Level        : N5
+Rumus        : [Konjugasi Kata Kerja ke Akhiran Vokal U]
+Ringkasan    : Jisho-Kei
+Tag Topik    : N5, Konjugasi, Bentuk Dasar (Kamus)
+
+Penjelasan:
+Bentuk Kamus (Dictionary Form) adalah ujud asli dan murni dari suatu kata kerja bahasa Jepang, persis seperti yang tertulis jika Anda mencarinya dalam halaman kamus cetak, sebelum ia diperhalus menjadi '-masu'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 急ぎます -> 急ぐ (isogu)
+     ID: Buru-buru (Gol 1: gi -> gu)
+  2. JP: 食べます -> 食べる (taberu)
+     ID: Makan (Gol 2: masu -> ru)
+  3. JP: 来ます -> くる (kuru)
+     ID: Datang (Gol 3 Spesial)
+
+--------------------------------------------------------------------
+POLA 2: 〜が できます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 18
+Level        : N5
+Rumus        : [Keterampilan/Aksi] が できます
+Ringkasan    : Mampu / Bisa / Memungkinkan
+Tag Topik    : N5, Potensi, Kemampuan Mutlak
+
+Penjelasan:
+Tata bahasa wajib untuk membicarakan POTENSI: menyatakan kapabilitas ('Saya mampu/bisa melakukan X') atau mendeklarasikan kemungkinan situasi eksternal ('Di sini memungkinkan untuk melakukan X').
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんは 日本語が できます。
+     ID: Sdr. Miller BISA (mampu) [berbahasa] Jepang.
+  2. JP: 雪が たくさん 降りましたから、今年は スキーが できます。
+     ID: Karena salju turun banyak, tahun ini BISA (memungkinkan bermain) ski.
+  3. JP: ミラーさんは 漢字を 読む ことが できます。
+     ID: Sdr. Miller BISA membaca kanji (Aksi baca dinominalisasi).
+  4. JP: カードで 払う ことが できます。
+     ID: BISA / DIMUNGKINKAN membayar dengan kartu.
+
+--------------------------------------------------------------------
+POLA 3: 趣味は 〜こと です
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 18
+Level        : N5
+Rumus        : わたしの 趣味は [Kata Kerja Bentuk Kamus] こと です
+Ringkasan    : Hobi saya adalah...
+Tag Topik    : N5, Hobi, Nominalisasi (Koto)
+
+Penjelasan:
+Pola kalimat ini merangkai konsep Nominalisasi (poin ke-2) ke dalam ruang lingkup penceritaan profil pribadi. Tujuannya untuk menjabarkan aktivitas hobi kesukaan Anda dengan detail (lebih konkret/spesifik).
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしの 趣味は 音楽を 聴く ことです。
+     ID: Hobi saya ADALAH MENDENGARKAN musik.
+
+--------------------------------------------------------------------
+POLA 4: 〜まえに
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 18
+Level        : N5
+Rumus        : [Acuan X] まえに、[Aksi Y]
+Ringkasan    : Sebelum ...
+Tag Topik    : N5, Waktu, Urutan Kejadian
+
+Penjelasan:
+Pola penentu urutan lintasan waktu ke belakang, yang menetapkan prasyarat awal: 'Sebelum (terjadinya peristiwa raksasa X), terjadilah Aksi Y' atau sekadar '(Durasi X) Sebelum waktu saat ini'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 日本へ 来る まえに、日本語を 勉強しました。
+     ID: SEBELUM DATANG ke Jepang, (saya sudah merampungkan) belajar bahasa Jepang.
+  2. JP: 寝る まえに、本を 読みます。
+     ID: SEBELUM TIDUR, saya (biasa rutin) membaca buku.
+  3. JP: 食事の まえに、手を 洗います。
+     ID: SEBELUM MAKAN (Acara makan), mencuci tangan.
+  4. JP: 田中さんは 1時間 まえに、出かけました。
+     ID: Sdr. Tanaka telah keluar 1 JAM YANG LALU (Sejam sebelum detik ini).
+
+--------------------------------------------------------------------
+POLA 5: なかなか + Negatif
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 18
+Level        : N5
+Rumus        : なかなか + [Kata Kerja/Potensi Negatif]
+Ringkasan    : Tak kunjung... / Sulit
+Tag Topik    : N5, Keterangan, Kesulitan/Kelangkaan
+
+Penjelasan:
+Kata keterangan 'なかなか' (Nakanaka) apabila secara khusus diikatkan dengan akhir ekspresi NEGATIF (〜ません / 〜できない), maknanya memantulkan aura keputusasaan: bahwa hal yang diharapkan itu 'Sangat sulit dikabulkan', 'Butuh proses berdarah-darah', atau 'Tak kunjung terjadi/Sangat langka'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 日本では なかなか 馬を 見る ことが できません。
+     ID: Di Jepang, TIDAK MUDAH / JARANG BISA (berkesempatan) melihat kuda.
+
+--------------------------------------------------------------------
+POLA 6: ぜひ
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 18
+Level        : N5
+Rumus        : ぜひ + [Harapan (たい) / Ajakan (てください)]
+Ringkasan    : Sangat / Sugesti Terkuat
+Tag Topik    : N5, Penekanan, Sugesti Emosional
+
+Penjelasan:
+Keterangan penekanan 'ぜひ' (Zehi) ditaruh di awal pijakan kalimat untuk menyuntikkan dorongan emosional pada sebuah hasrat terpendam (Saya SUNGGUH SANGAT ingin...), ATAU menekan sugesti pada tamu (TOLONG SEKALI sudi kiranya Anda...).
+
+Contoh Kalimat (Reibun):
+  1. JP: ぜひ 北海道へ 行きたいです。
+     ID: SUNGGUH ingin sekali (pasti akan/harga mati) pergi ke Hokkaido.
+  2. JP: ぜひ 遊びに 来て ください。
+     ID: TOLONG SEKALI (saya memohon dengan sungguh-sungguh) untuk datang bermain.

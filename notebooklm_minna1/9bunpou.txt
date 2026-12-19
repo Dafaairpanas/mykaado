@@ -1,0 +1,111 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 09: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 09) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: Benda が [Suka / Benci / Mahir]
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 09
+Level        : N5
+Rumus        : [Topik] は [Benda/Sasaran] が [好きです/嫌いです/上手です/下手です]
+Ringkasan    : Pada beberapa kosakata khusus (terutama yang menggam...
+Tag Topik    : N5, Partikel, Preferensi
+
+Penjelasan:
+Pada beberapa kosakata khusus (terutama yang menggambarkan preferensi, kebisaan, atau kepemilikan), objek sasarannya TIDAK DITANDAI dengan partikel 'を', melainkan menggunakan partikel 'が'.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは イタリア料理が 好きです。
+     ID: Saya suka masakan Italia. (Bukan イタリア料理を)
+  2. JP: わたしは 日本語が わかります。
+     ID: Saya mengerti bahasa Jepang.
+  3. JP: わたしは 車が あります。
+     ID: Saya memiliki (ada) mobil.
+
+--------------------------------------------------------------------
+POLA 2: どんな Benda
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 09
+Level        : N5
+Rumus        : どんな [Kategori] が 好きですか
+Ringkasan    : Tanya Kategori Spesifik
+Tag Topik    : N5, Kata Tanya, Kategori
+
+Penjelasan:
+Melanjutkan fungsi bab sebelumnya, pertanyaan 'どんな' (Yang bagaimana/apa?) yang ditanyakan dalam konteks selera/hobi dapat dijawab tidak hanya dengan kata sifat, melainkan dengan menyebutkan entitas konkrit di bawah kategori tersebut.
+
+Contoh Kalimat (Reibun):
+  1. JP: どんな スポーツが 好きですか。
+     ID: Suka olahraga (yang/jenis) apa?
+  2. JP: ……サッカーが 好きです。
+     ID: ……Suka sepak bola.
+
+--------------------------------------------------------------------
+POLA 3: Kata Keterangan Kuantitas & Tingkat
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 09
+Level        : N5
+Rumus        : [Keterangan] [Kata Kerja/Kata Sifat]
+Ringkasan    : Kelompok kata keterangan yang diletakkan di depan Ka...
+Tag Topik    : N5, Keterangan, Kuantitas
+
+Penjelasan:
+Kelompok kata keterangan yang diletakkan di depan Kata Kerja (seperti わかります atau あります) atau Kata Sifat untuk menjelaskan tingkatan seberapa banyak/paham.
+
+Contoh Kalimat (Reibun):
+  1. JP: 英語が よく わかります。
+     ID: Mengerti bahasa Inggris dengan baik (sangat paham).
+  2. JP: 英語が 少し わかります。
+     ID: Mengerti bahasa Inggris sedikit.
+  3. JP: 英語が あまり わかりません。
+     ID: Tidak begitu mengerti bahasa Inggris.
+  4. JP: お金が 全然 ありません。
+     ID: Sama sekali tidak ada uang.
+  5. JP: あの 映画は 全然 おもしろくないです。
+     ID: Film itu sama sekali tidak menarik. (ぜんぜん menerangkan kata sifat)
+
+--------------------------------------------------------------------
+POLA 4: 〜から
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 09
+Level        : N5
+Rumus        : [Kalimat Alasan] から、[Kalimat Akibat]
+Ringkasan    : Karena / Sebab
+Tag Topik    : N5, Alasan, Sebab Akibat
+
+Penjelasan:
+Partikel 'から' (kara) yang diletakkan di akhir sebuah klausa atau kalimat utuh berfungsi sebagai penanda alasan (Karena / Sebab).
+
+Contoh Kalimat (Reibun):
+  1. JP: 時間が ありませんから、新聞を 読みません。
+     ID: KARENA tidak ada waktu, (maka akibatnya) tidak membaca surat kabar.
+  2. JP: 毎朝 新聞を 読みますか。
+     ID: Apakah membaca surat kabar setiap pagi?
+  3. JP: ……いいえ、読みません。時間が ありませんから。
+     ID: ……Tidak, tidak membaca. KARENA tidak ada waktu.
+
+--------------------------------------------------------------------
+POLA 5: どうして
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 09
+Level        : N5
+Rumus        : どうして [Kejadian] か
+Ringkasan    : Kenapa / Mengapa
+Tag Topik    : N5, Kata Tanya, Alasan
+
+Penjelasan:
+'どうして' (Doushite) adalah kata tanya standar untuk menanyakan alasan terjadinya sesuatu (Mengapa / Kenapa). Jika ditanya dengan 'どうして', Anda wajib menjawab dengan diakhiri 'から'.
+
+Contoh Kalimat (Reibun):
+  1. JP: どうして 朝 新聞を 読みませんか。
+     ID: MENGAPA pada pagi hari tidak membaca surat kabar?
+  2. JP: ……時間が ありませんから。
+     ID: ……KARENA tidak ada waktu.
+  3. JP: きょうは 早く 帰ります。
+     ID: Hari ini cepat pulang.
+  4. JP: ……どうしてですか。
+     ID: ……MENGAPA (begitu)?
+  5. JP: ……子どもの 誕生日ですから。
+     ID: ……KARENA hari ulang tahun anak.

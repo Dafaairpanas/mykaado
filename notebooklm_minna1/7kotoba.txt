@@ -1,0 +1,94 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 07: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 07) | Level: JLPT N5
+Total Kosakata: 75 kata
+- Tier 1 (Wajib): 47 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 28 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (47 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～いかがですか | Kana: ～いかがですか | Romaji: ~ikagadesuka | Arti: bagaimana kalau ～? | Catatan: Menawarkan makanan/minuman kepada orang lain secara sopan (cth: コーヒーはいかがですか)
+2. [Tier 1 - Wajib] あげます | Kana: あげます | Romaji: agemasu | Arti: memberi / memberikan | Catatan: Memberi barang kepada orang lain (dari sudut pandang pemberi)
+3. [Tier 1 - Wajib] いただきます | Kana: いただきます | Romaji: itadakimasu | Arti: selamat makan / saya terima | Catatan: Diucapkan sebelum mulai makan atau saat menerima pemberian secara hormat
+4. [Tier 1 - Wajib] いらっしゃい | Kana: いらっしゃい | Romaji: irasshai | Arti: selamat datang | Catatan: Salam akrab menyambut tamu yang datang ke rumah
+5. [Tier 1 - Wajib] お金 | Kana: おかね | Romaji: okane | Arti: uang | Catatan: Alat pembayaran resmi (koin dan uang kertas)
+6. [Tier 1 - Wajib] お父さん | Kana: おとうさん | Romaji: otousan | Arti: ayah (orang lain) / papa | Catatan: Panggilan untuk ayah orang lain, atau sapaan anak ke ayahnya sendiri
+7. [Tier 1 - Wajib] お母さん | Kana: おかあさん | Romaji: okaasan | Arti: ibu (orang lain) / mama | Catatan: Panggilan untuk ibu orang lain, atau sapaan anak ke ibunya sendiri
+8. [Tier 1 - Wajib] ［電話を］かけます | Kana: ［でんわを］かけます | Romaji: kakemasu (wo) | Arti: menelepon / membuat panggilan | Catatan: Melakukan sambungan panggilan telepon (電話をかける)
+9. [Tier 1 - Wajib] クリスマス | Kana: クリスマス | Romaji: kurisumasu | Arti: Hari Natal | Catatan: Perayaan hari Natal 25 Desember
+10. [Tier 1 - Wajib] ケータイ | Kana: ケータイ | Romaji: keetai | Arti: ponsel / HP | Catatan: Telepon seluler genggam (kependekan 携帯電話 / けいたいでんわ)
+11. [Tier 1 - Wajib] ごちそうさまでした | Kana: ごちそうさまでした | Romaji: gochisousamadeshita | Arti: terima kasih atas hidangannya | Catatan: Diucapkan setelah selesai makan untuk menghargai makanan dan tuan rumah
+12. [Tier 1 - Wajib] これから | Kana: これから | Romaji: korekara | Arti: mulai sekarang / sebentar lagi | Catatan: Menyatakan waktu yang akan segera dimulai setelah ini
+13. [Tier 1 - Wajib] シャツ | Kana: シャツ | Romaji: shatsu | Arti: kemeja / baju kaos | Catatan: Pakaian baju berkancing atau kaos (shirt)
+14. [Tier 1 - Wajib] すてきですね | Kana: すてきですね | Romaji: sutekidesune | Arti: bagus sekali ya / indah ya | Catatan: Memuji keindahan atau penampilan barang/orang lain
+15. [Tier 1 - Wajib] スプーン | Kana: スプーン | Romaji: supuun | Arti: sendok | Catatan: Alat makan untuk menyendok makanan berkuah/nasi
+16. [Tier 1 - Wajib] スペイン | Kana: スペイン | Romaji: supein | Arti: Spanyol | Catatan: Negara di kawasan Eropa Barat Daya
+17. [Tier 1 - Wajib] セロテープ | Kana: セロテープ | Romaji: seroteepu | Arti: selotip / selofan | Catatan: Pita perekat bening (merek dagang Sellotape)
+18. [Tier 1 - Wajib] どうぞおあがりください | Kana: どうぞおあがりください | Romaji: douzooagarikudasai | Arti: silakan masuk | Catatan: Mempersilakan tamu melangkah naik ke lantai rumah Jepang
+19. [Tier 1 - Wajib] ナイフ | Kana: ナイフ | Romaji: naifu | Arti: pisau | Catatan: Alat pemotong tajam untuk makanan atau keperluan dapur
+20. [Tier 1 - Wajib] はさみ | Kana: はさみ | Romaji: hasami | Arti: gunting | Catatan: Alat pemotong kertas atau kain bergagang ganda (kanji: 鋏)
+21. [Tier 1 - Wajib] はし | Kana: はし | Romaji: hashi | Arti: sumpit | Catatan: Sepasang stik alat makan khas Asia Timur (sopan: お箸)
+22. [Tier 1 - Wajib] パソコン | Kana: パソコン | Romaji: pasokon | Arti: laptop / PC | Catatan: Komputer pribadi (personal computer), baik laptop maupun desktop
+23. [Tier 1 - Wajib] パンチ | Kana: パンチ | Romaji: panchi | Arti: pelubang kertas | Catatan: Alat pembolong kertas untuk arsip binder (hole puncher)
+24. [Tier 1 - Wajib] フォーク | Kana: フォーク | Romaji: fooku | Arti: garpu | Catatan: Alat makan bercabang untuk menusuk makanan
+25. [Tier 1 - Wajib] プレゼント | Kana: プレゼント | Romaji: purezento | Arti: hadiah / kado | Catatan: Pemberian hadiah ulang tahun atau perayaan
+26. [Tier 1 - Wajib] ホッチキス | Kana: ホッチキス | Romaji: hotchikisu | Arti: stapler | Catatan: Alat penstaples kertas (diambil dari nama penemu EH Hotchkiss)
+27. [Tier 1 - Wajib] まだ | Kana: まだ | Romaji: mada | Arti: belum / masih | Catatan: Menyatakan suatu hal belum terlaksana (cth: まだです)
+28. [Tier 1 - Wajib] メール | Kana: メール | Romaji: meeru | Arti: email / surel | Catatan: Surat elektronik (e-mail), bisa juga pesan teks di HP
+29. [Tier 1 - Wajib] もう | Kana: もう | Romaji: mou | Arti: sudah | Catatan: Menyatakan hal yang telah selesai dilakukan (cth: もう食べました)
+30. [Tier 1 - Wajib] もらいます | Kana: もらいます | Romaji: moraimasu | Arti: menerima / mendapat | Catatan: Menerima barang atau kebaikan dari orang lain
+31. [Tier 1 - Wajib] 家族 | Kana: かぞく | Romaji: kazoku | Arti: keluarga | Catatan: Anggota keluarga sendiri
+32. [Tier 1 - Wajib] 花 | Kana: はな | Romaji: hana | Arti: bunga | Catatan: Bunga tanaman mekar yang indah (sopan: お花)
+33. [Tier 1 - Wajib] 荷物 | Kana: にもつ | Romaji: nimotsu | Arti: barang bawaan / bagasi / paket | Catatan: Barang yang dibawa atau paket kiriman barang
+34. [Tier 1 - Wajib] 教えます | Kana: おしえます | Romaji: oshiemasu | Arti: mengajar / memberitahu | Catatan: Mengajarkan pelajaran, atau memberi info alamat/nomor telepon
+35. [Tier 1 - Wajib] 紙 | Kana: かみ | Romaji: kami | Arti: kertas | Catatan: Lembaran kertas tulis atau bungkus
+36. [Tier 1 - Wajib] 失礼します | Kana: しつれいします | Romaji: shitsureishimasu | Arti: permisi | Catatan: Diucapkan saat masuk/keluar ruangan atau menyela orang lain
+37. [Tier 1 - Wajib] 借ります | Kana: かります | Romaji: karimasu | Arti: meminjam | Catatan: Meminjam barang atau uang dari orang lain (pemberi pinjaman ditandai に)
+38. [Tier 1 - Wajib] 手 | Kana: て | Romaji: te | Arti: tangan | Catatan: Bagian tubuh tangan manusia
+39. [Tier 1 - Wajib] 習います | Kana: ならいます | Romaji: naraimasu | Arti: belajar (dari seseorang) | Catatan: Mempelajari keahlian dari seorang guru (guru ditandai に)
+40. [Tier 1 - Wajib] 消しゴム | Kana: けしゴム | Romaji: keshigomu | Arti: penghapus karet | Catatan: Alat untuk menghapus goresan pensil di kertas
+41. [Tier 1 - Wajib] 切ります | Kana: きります | Romaji: kirimasu | Arti: memotong / menggunting | Catatan: Membagi benda menjadi bagian-bagian dengan alat tajam
+42. [Tier 1 - Wajib] 切符 | Kana: きっぷ | Romaji: kippu | Arti: tiket / karcis | Catatan: Tiket perjalanan kereta api, bus, atau wahana
+43. [Tier 1 - Wajib] 送ります | Kana: おくります | Romaji: okurimasu | Arti: mengirim / mengantar | Catatan: Mengirim barang/paket lewat pos, atau mengantar orang
+44. [Tier 1 - Wajib] 貸します | Kana: かします | Romaji: kashimasu | Arti: meminjamkan | Catatan: Memberikan hak pakai barang kepada orang lain untuk sementara
+45. [Tier 1 - Wajib] 年賀状 | Kana: ねんがじょう | Romaji: nengajou | Arti: kartu pos Tahun Baru | Catatan: Kartu pos ucapan selamat tahun baru yang dikirim di Jepang
+46. [Tier 1 - Wajib] 父 | Kana: ちち | Romaji: chichi | Arti: ayah | Catatan: Menyebut ayah kandung sendiri saat berbicara kepada orang lain
+47. [Tier 1 - Wajib] 母 | Kana: はは | Romaji: haha | Arti: ibu | Catatan: Menyebut ibu kandung sendiri saat berbicara kepada orang lain
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (28 Kata)
+--------------------------------------------------------------------
+48. [Tier 2 - Opsional/Referensi] 妹さん | Kana: いもうとさん | Romaji: imoutosan | Arti: adik perempuan (orang lain) | Catatan: Sebutan sopan untuk adik perempuan milik orang lain
+49. [Tier 2 - Opsional/Referensi] 奥さん | Kana: おくさん | Romaji: okusan | Arti: istri (orang lain) | Catatan: Panggilan sopan untuk istri milik orang lain
+50. [Tier 2 - Opsional/Referensi] お子さん | Kana: おこさん | Romaji: okosan | Arti: anak (orang lain) | Catatan: Sebutan sopan untuk anak milik orang lain
+51. [Tier 2 - Opsional/Referensi] お爺さん | Kana: おじいさん | Romaji: ojiisan | Arti: kakek (orang lain) / pria lansia | Catatan: Sebutan sopan kakek orang lain, atau sapaan ramah pria tua
+52. [Tier 2 - Opsional/Referensi] 弟さん | Kana: おとうとさん | Romaji: otoutosan | Arti: adik laki-laki (orang lain) | Catatan: Sebutan sopan untuk adik laki-laki milik orang lain
+53. [Tier 2 - Opsional/Referensi] お兄さん | Kana: おにいさん | Romaji: oniisan | Arti: kakak laki-laki (orang lain) | Catatan: Sebutan sopan kakak laki-laki orang lain, atau sapaan pria muda
+54. [Tier 2 - Opsional/Referensi] お姉さん | Kana: おねえさん | Romaji: oneesan | Arti: kakak perempuan (orang lain) | Catatan: Sebutan sopan kakak perempuan orang lain, atau sapaan wanita muda
+55. [Tier 2 - Opsional/Referensi] お婆さん | Kana: おばあさん | Romaji: obaasan | Arti: nenek (orang lain) / wanita lansia | Catatan: Sebutan sopan nenek orang lain, atau sapaan ramah wanita tua
+56. [Tier 2 - Opsional/Referensi] ご兄弟 | Kana: ごきょうだい | Romaji: gokyoudai | Arti: saudara kandung (orang lain) | Catatan: Bentuk sopan menanyakan saudara kandung lawan bicara
+57. [Tier 2 - Opsional/Referensi] ご夫婦 | Kana: ごふうふ | Romaji: gofuufu | Arti: pasangan suami istri (orang lain) | Catatan: Bentuk sopan merujuk pasutri orang lain
+58. [Tier 2 - Opsional/Referensi] ご両親 | Kana: ごりょうしん | Romaji: goryoushin | Arti: orang tua (orang lain) | Catatan: Bentuk sopan untuk ayah-ibu milik orang lain
+59. [Tier 2 - Opsional/Referensi] 息子さん | Kana: むすこさん | Romaji: musukosan | Arti: anak laki-laki (orang lain) | Catatan: Sebutan sopan untuk putra milik orang lain
+60. [Tier 2 - Opsional/Referensi] 娘さん | Kana: むすめさん | Romaji: musumesan | Arti: anak perempuan (orang lain) | Catatan: Sebutan sopan untuk putri milik orang lain
+61. [Tier 2 - Opsional/Referensi] 兄 | Kana: あに | Romaji: ani | Arti: kakak laki-laki | Catatan: Menyebut kakak laki-laki sendiri kepada orang lain
+62. [Tier 2 - Opsional/Referensi] 兄弟 | Kana: きょうだい | Romaji: kyoudai | Arti: saudara kandung | Catatan: Menyebut saudara kandung sendiri
+63. [Tier 2 - Opsional/Referensi] 妻 | Kana: つま | Romaji: tsuma | Arti: istri | Catatan: Menyebut istri sendiri kepada orang lain (ragam akrab: 家内 / かない)
+64. [Tier 2 - Opsional/Referensi] 姉 | Kana: あね | Romaji: ane | Arti: kakak perempuan | Catatan: Menyebut kakak perempuan sendiri kepada orang lain
+65. [Tier 2 - Opsional/Referensi] 子供 | Kana: こども | Romaji: kodomo | Arti: anak / anak-anak | Catatan: Anak keturunan sendiri atau anak kecil secara umum
+66. [Tier 2 - Opsional/Referensi] 祖父 | Kana: そふ | Romaji: sofu | Arti: kakek | Catatan: Menyebut kakek kandung sendiri kepada orang lain
+67. [Tier 2 - Opsional/Referensi] 祖父母 | Kana: そふぼ | Romaji: sofubo | Arti: kakek-nenek | Catatan: Menyebut kakek dan nenek sendiri secara kolektif
+68. [Tier 2 - Opsional/Referensi] 祖母 | Kana: そぼ | Romaji: sobo | Arti: nenek | Catatan: Menyebut nenek kandung sendiri kepada orang lain
+69. [Tier 2 - Opsional/Referensi] 息子 | Kana: むすこ | Romaji: musuko | Arti: anak laki-laki | Catatan: Menyebut putra kandung sendiri kepada orang lain
+70. [Tier 2 - Opsional/Referensi] 弟 | Kana: おとうと | Romaji: otouto | Arti: adik laki-laki | Catatan: Menyebut adik laki-laki sendiri kepada orang lain
+71. [Tier 2 - Opsional/Referensi] 夫 | Kana: おっと | Romaji: otto | Arti: suami | Catatan: Menyebut suami sendiri kepada orang lain (ragam akrab: 主人 / しゅじん)
+72. [Tier 2 - Opsional/Referensi] 夫婦 | Kana: ふうふ | Romaji: fuufu | Arti: pasangan suami istri | Catatan: Menyebut pasangan pasutri diri sendiri
+73. [Tier 2 - Opsional/Referensi] 妹 | Kana: いもうと | Romaji: imouto | Arti: adik perempuan | Catatan: Menyebut adik perempuan sendiri kepada orang lain
+74. [Tier 2 - Opsional/Referensi] 娘 | Kana: むすめ | Romaji: musume | Arti: anak perempuan | Catatan: Menyebut putri kandung sendiri kepada orang lain
+75. [Tier 2 - Opsional/Referensi] 両親 | Kana: りょうしん | Romaji: ryoushin | Arti: orang tua | Catatan: Menyebut ayah dan ibu kandung sendiri kepada orang lain

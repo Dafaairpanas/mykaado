@@ -1,0 +1,87 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 20: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 20) | Level: JLPT N5
+Total Pola Tata Bahasa: 4 pola
+
+--------------------------------------------------------------------
+POLA 1: Sopan
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 20
+Level        : N5
+Rumus        : [ です / ます ] --> [ だ / Bentuk Kamus / Bentuk ナイ / Bentuk タ ]
+Ringkasan    : Teineikei) vs Bentuk Biasa (Futsuukei
+Tag Topik    : N5, Ragam Bahasa, Tingkat Kesopanan
+
+Penjelasan:
+Dalam sosiolinguistik Jepang, kalimat terbelah menjadi dua kasta: 'Bentuk Sopan' (diakhiri です/ます) dan 'Bentuk Kasual / Biasa' (diakhiri だ / Bentuk Kamus). Pemilihan bentuk ini didikte sepenuhnya oleh strata sosial lawan bicara Anda.
+
+Contoh Kalimat (Reibun):
+  1. JP: あした 東京へ 行きます。 -> あした 東京へ 行く。
+     ID: Besok pergi ke Tokyo. (Sopan -> Kasual)
+  2. JP: 毎日 忙しいです。 -> 毎日 忙しい。
+     ID: Tiap hari sibuk. (Sopan -> Kasual)
+  3. JP: 相撲が 好きです。 -> 相撲が 好きだ。
+     ID: Suka olahraga sumo. (Sopan -> Kasual)
+  4. JP: 行った ことが ありません。 -> 行った ことが ない。
+     ID: Belum pernah pergi. (Sopan -> Kasual)
+
+--------------------------------------------------------------------
+POLA 2: Pertanyaan dalam Bentuk Biasa
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 20
+Level        : N5
+Rumus        : [Kalimat Biasa tanpa か] (Tone Suara Naik / ?)
+Ringkasan    : Tanpa か
+Tag Topik    : N5, Pertanyaan Kasual, Intonasi Suara
+
+Penjelasan:
+Dalam percakapan kasual bersama teman sejawat, partikel tanya 'か' pada akhir kalimat wajib DIBUANG sepenuhnya. Pertanyaan disampaikan murni lewat nada intonasi suara yang dinaikkan di ujung kalimat.
+
+Contoh Kalimat (Reibun):
+  1. JP: コーヒーを 飲む？ (Tone naik)
+     ID: Mau minum kopi?
+  2. JP: ……うん、飲む。 (Tone datar)
+     ID: ……Iya, (mau) minum.
+
+--------------------------------------------------------------------
+POLA 3: Sifat-na & Benda Kasual
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 20
+Level        : N5
+Rumus        : [Kata Benda / Sifat-na tanpa だ]？ (Tone Naik)
+Ringkasan    : Penghilangan だ
+Tag Topik    : N5, Kasual Gender, Penghilangan Da
+
+Penjelasan:
+Khusus untuk kalimat tanya (dan sebagian kalimat jawab) yang berpredikat Kata Benda atau Sifat-na, keberadaan akhiran 'だ' (sebagai pengganti です) HARUS DIHILANGKAN agar tidak terdengar kasar, arogan, atau membentak.
+
+Contoh Kalimat (Reibun):
+  1. JP: 今晩 暇？ (BUKAN 暇だ？)
+     ID: Nanti malam (kamu) luang?
+  2. JP: ……うん、暇だ / 暇だよ。
+     ID: ……Iya, luang. (Gaya bahasa Pria)
+  3. JP: ……うん、暇 / 暇よ。
+     ID: ……Iya, luang. (Gaya bahasa Wanita)
+  4. JP: ……ううん、暇じゃ ない。
+     ID: ……Tidak, tidak luang (Netral gender).
+
+--------------------------------------------------------------------
+POLA 4: 〜けど
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 20
+Level        : N5
+Rumus        : [Kalimat Biasa] けど、[Kalimat Lanjutan]
+Ringkasan    : Tetapi / Penghalus Intonasi
+Tag Topik    : N5, Konjungsi Kasual, Pelemas Kalimat
+
+Penjelasan:
+Kata sambung 'けど' (Kedo) adalah versi kasual murni dari partikel 'が' (Ga). Sama seperti saudaranya, 'けど' bisa bermakna 'Tetapi / Namun', atau bisa juga difungsikan sebagai jembatan pelemas (penghalus intonasi) sebelum menyodorkan pertanyaan.
+
+Contoh Kalimat (Reibun):
+  1. JP: その カレー おいしい？
+     ID: Kare itu enak?
+  2. JP: ……うん、辛いけど、おいしい。
+     ID: ……Iya, pedas TETAPI enak.
+  3. JP: 相撲の チケット あるけど、いっしょに 行かない？
+     ID: Saya punya tiket sumo [Ini bantalan kalimat saja], (bagaimana kalau) kita pergi bareng?

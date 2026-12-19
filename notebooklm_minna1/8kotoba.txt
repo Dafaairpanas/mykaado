@@ -1,0 +1,87 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 08: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 08) | Level: JLPT N5
+Total Kosakata: 68 kata
+- Tier 1 (Wajib): 56 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 12 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (56 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ［いいえ、］けっこうです | Kana: ［いいえ、］けっこうです | Romaji: (iie)kekkoudesu | Arti: tidak usah, sudah cukup | Catatan: Menolak tawaran makanan/minuman secara sopan dan halus
+2. [Tier 1 - Wajib] ～が、～ | Kana: ～が、～ | Romaji: ~ga~ | Arti: ～, tetapi ～ | Catatan: Kata sambung pertentangan dalam satu kalimat (cth: 日本の食べ物は美味しいですが、高いです)
+3. [Tier 1 - Wajib] ～もう一杯いかがですか | Kana: ～もういっぱいいかがですか | Romaji: ~mouippaiikagadesuka | Arti: bagaimana kalau tambah secangkir lagi? | Catatan: Menawarkan cangkir/gelas tambahan minuman (teh/kopi)
+4. [Tier 1 - Wajib] あまり | Kana: あまり | Romaji: amari | Arti: tidak begitu ... | Catatan: Diikuti bentuk negatif (cth: あまり美味しくない = tidak begitu enak)
+5. [Tier 1 - Wajib] いい（よい） | Kana: いい（よい） | Romaji: ii(yoi) | Arti: bagus / baik | Catatan: Bentuk konjugasi lampau/negatif menggunakan よい (よくない, よかった)
+6. [Tier 1 - Wajib] いいえ | Kana: いいえ | Romaji: iie | Arti: tidak / bukan / sama-sama | Catatan: Jawaban sanggahan, atau jawaban santun membalas pujian/terima kasih
+7. [Tier 1 - Wajib] 美味しい | Kana: おいしい | Romaji: oishii | Arti: enak / lezat | Catatan: Rasa makanan atau minuman yang sedap
+8. [Tier 1 - Wajib] 面白い | Kana: おもしろい | Romaji: omoshiroi | Arti: menarik / lucu | Catatan: Bisa bermakna menarik (buku/film) atau lucu menghibur
+9. [Tier 1 - Wajib] お元気ですか | Kana: おげんきですか | Romaji: ogenkidesuka | Arti: apa kabar? | Catatan: Menanyakan kondisi kesehatan atau kabar lawan bicara
+10. [Tier 1 - Wajib] きれい［な］ | Kana: きれい［な］ | Romaji: kirei(na) | Arti: cantik / bersih / indah | Catatan: Bisa merujuk kecantikan wanita, keindahan pemandangan, atau kebersihan kamar
+11. [Tier 1 - Wajib] シャンハイ | Kana: シャンハイ | Romaji: shanhai | Arti: Shanghai | Catatan: Kota metropolitan terbesar di Tiongkok
+12. [Tier 1 - Wajib] すてき［な］ | Kana: すてき［な］ | Romaji: suteki(na) | Arti: bagus sekali / keren / menawan | Catatan: Pujian atas penampilan busana, desain, atau sikap seseorang
+13. [Tier 1 - Wajib] そうですね | Kana: そうですね | Romaji: soudesune | Arti: bagaimana ya... | Catatan: Ungkapan jeda sambil memikirkan jawaban pertanyaan lawan bicara
+14. [Tier 1 - Wajib] そして | Kana: そして | Romaji: soshite | Arti: dan / kemudian | Catatan: Kata sambung menambah sifat positif atau urutan peristiwa
+15. [Tier 1 - Wajib] そろそろ失礼します | Kana: そろそろしつれいします | Romaji: sorosoroshitsureishimasu | Arti: sudah saatnya saya pamit | Catatan: Ungkapan sopan sebelum beranjak pulang dari bertamu
+16. [Tier 1 - Wajib] どう | Kana: どう | Romaji: dou | Arti: bagaimana? | Catatan: Menanyakan kesan atau pendapat lawan bicara (sopan: いかが)
+17. [Tier 1 - Wajib] とても | Kana: とても | Romaji: totemo | Arti: sangat / sekali | Catatan: Penegas tingkat tinggi untuk kata sifat (cth: とても暑い)
+18. [Tier 1 - Wajib] どんな～ | Kana: どんな～ | Romaji: donna~ | Arti: ... yang seperti apa? | Catatan: Menanyakan ciri atau jenis kata benda (cth: どんな町ですか)
+19. [Tier 1 - Wajib] 賑やか［な］ | Kana: にぎやか［な］ | Romaji: nigiyaka(na) | Arti: ramai / meriah | Catatan: Suasana kota atau tempat yang hidup dan penuh orang
+20. [Tier 1 - Wajib] ハンサム［な］ | Kana: ハンサム［な］ | Romaji: hansamu(na) | Arti: tampan / ganteng | Catatan: Paras tampan pria (handsome)
+21. [Tier 1 - Wajib] またいらっしゃってください | Kana: またいらっしゃってください | Romaji: matairasshattekudasai | Arti: silakan datang lagi berkunjung | Catatan: Ajakan ramah tuan rumah kepada tamu saat berpamitan
+22. [Tier 1 - Wajib] レストラン | Kana: レストラン | Romaji: resutoran | Arti: restoran | Catatan: Rumah makan bergaya barat atau modern
+23. [Tier 1 - Wajib] 悪い | Kana: わるい | Romaji: warui | Arti: buruk / jelek | Catatan: Kondisi atau kualitas tidak baik,  lawan dari いい
+24. [Tier 1 - Wajib] 安い | Kana: やすい | Romaji: yasui | Arti: murah | Catatan: Harga barang yang terjangkau,  lawan kata dari 高い
+25. [Tier 1 - Wajib] 易しい | Kana: やさしい | Romaji: yasashii | Arti: mudah / gampang | Catatan: Soal ujian atau tugas yang tidak sulit (lawan kata dari 難しい,  beda kanji dgn 優しい = ramah)
+26. [Tier 1 - Wajib] 暇［な］ | Kana: ひま［な］ | Romaji: hima(na) | Arti: senggang / luang | Catatan: Kondisi waktu luang tanpa kesibukan,  lawan dari 忙しい
+27. [Tier 1 - Wajib] 楽しい | Kana: たのしい | Romaji: tanoshii | Arti: menyenangkan | Catatan: Perasaan gembira menikmati acara, perjalanan, atau hobi
+28. [Tier 1 - Wajib] 寒い | Kana: さむい | Romaji: samui | Arti: dingin (suhu udara) | Catatan: Suhu cuaca/iklim yang dingin (lawan dari 暑い,  benda dingin = 冷たい)
+29. [Tier 1 - Wajib] 元気［な］ | Kana: げんき［な］ | Romaji: genki(na) | Arti: sehat / bersemangat | Catatan: Kondisi fisik bugar dan ceria berenergi
+30. [Tier 1 - Wajib] 古い | Kana: ふるい | Romaji: furui | Arti: lama / tua (benda) | Catatan: Barang, gedung, atau cerita kuno,  lawan kata dari 新しい (usia orang tua = 年寄り)
+31. [Tier 1 - Wajib] 高い | Kana: たかい | Romaji: takai | Arti: mahal / tinggi | Catatan: Bisa harga barang mahal (lawan 安い) atau posisi fisik tinggi (lawan 低い)
+32. [Tier 1 - Wajib] 黒い | Kana: くろい | Romaji: kuroi | Arti: hitam | Catatan: Warna gelap malam atau arang
+33. [Tier 1 - Wajib] 桜 | Kana: さくら | Romaji: sakura | Arti: bunga sakura | Catatan: Bunga sakura khas Jepang lambang musim semi
+34. [Tier 1 - Wajib] 山 | Kana: やま | Romaji: yama | Arti: gunung | Catatan: Daratan tinggi pegunungan
+35. [Tier 1 - Wajib] 仕事 | Kana: しごと | Romaji: shigoto | Arti: pekerjaan / tugas | Catatan: Aktivitas profesi pekerjaan atau dinas
+36. [Tier 1 - Wajib] 所 | Kana: ところ | Romaji: tokoro | Arti: tempat | Catatan: Lokasi geografis atau spot area tertentu
+37. [Tier 1 - Wajib] 暑い | Kana: あつい | Romaji: atsui | Arti: panas (cuaca/hawa) | Catatan: Suhu hawa udara yang menyengat (musim panas,  benda panas = 熱い)
+38. [Tier 1 - Wajib] 小さい | Kana: ちいさい | Romaji: chiisai | Arti: kecil | Catatan: Ukuran fisik benda atau volume suara kecil,  lawan kata dari 大きい
+39. [Tier 1 - Wajib] 食べ物 | Kana: たべもの | Romaji: tabemono | Arti: makanan | Catatan: Segala santapan hidangan yang dapat dimakan
+40. [Tier 1 - Wajib] 新しい | Kana: あたらしい | Romaji: atarashii | Arti: baru | Catatan: Benda, barang, atau informasi yang belum lama tercipta
+41. [Tier 1 - Wajib] 親切［な］ | Kana: しんせつ［な］ | Romaji: shinsetsu(na) | Arti: ramah / baik hati | Catatan: Kebaikan hati kepada orang lain (perbaikan kanji: bukan 新設)
+42. [Tier 1 - Wajib] 生活 | Kana: せいかつ | Romaji: seikatsu | Arti: kehidupan sehari-hari | Catatan: Pola hidup rutinitas keseharian
+43. [Tier 1 - Wajib] 青い | Kana: あおい | Romaji: aoi | Arti: biru | Catatan: Warna langit atau lautan biru
+44. [Tier 1 - Wajib] 静か［な］ | Kana: しずか［な］ | Romaji: shizuka(na) | Arti: tenang / sunyi | Catatan: Suasana yang hening tanpa kebisingan,  lawan dari 賑やか
+45. [Tier 1 - Wajib] 赤い | Kana: あかい | Romaji: akai | Arti: merah | Catatan: Warna merah darah atau mawar
+46. [Tier 1 - Wajib] 大きい | Kana: おおきい | Romaji: ookii | Arti: besar | Catatan: Ukuran dimensi benda yang luas atau volume besar
+47. [Tier 1 - Wajib] 町 | Kana: まち | Romaji: machi | Arti: kota / pemukiman | Catatan: Wilayah kota pemukiman penduduk
+48. [Tier 1 - Wajib] 低い | Kana: ひくい | Romaji: hikui | Arti: rendah | Catatan: Posisi ketinggian yang rendah,  lawan kata dari 高い
+49. [Tier 1 - Wajib] 難しい | Kana: むずかしい | Romaji: muzukashii | Arti: sulit / sukar | Catatan: Pelajaran atau persoalan yang rumit,  lawan kata dari 易しい
+50. [Tier 1 - Wajib] 熱い | Kana: あつい | Romaji: atsui | Arti: panas (benda cair/makanan) | Catatan: Suhu panas makanan, minuman kuah, atau benda sentuhan
+51. [Tier 1 - Wajib] 白い | Kana: しろい | Romaji: shiroi | Arti: putih | Catatan: Warna putih terang atau salju
+52. [Tier 1 - Wajib] 便利［な］ | Kana: べんり［な］ | Romaji: benri(na) | Arti: praktis / nyaman | Catatan: Memudahkan aktivitas dan hemat waktu,  lawan dari 不便
+53. [Tier 1 - Wajib] 忙しい | Kana: いそがしい | Romaji: isogashii | Arti: sibuk | Catatan: Banyak pekerjaan dan tidak ada waktu luang,  lawan dari 暇
+54. [Tier 1 - Wajib] 有名［な］ | Kana: ゆうめい［な］ | Romaji: yuumei(na) | Arti: terkenal / populer | Catatan: Dikenal oleh banyak orang luas
+55. [Tier 1 - Wajib] 寮 | Kana: りょう | Romaji: ryou | Arti: asrama | Catatan: Tempat tinggal bersama pelajar atau staf perusahaan
+56. [Tier 1 - Wajib] 冷たい | Kana: つめたい | Romaji: tsumetai | Arti: dingin (benda/minuman) | Catatan: Suhu sentuhan minuman es atau benda,  bisa juga sikap dingin
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (12 Kata)
+--------------------------------------------------------------------
+57. [Tier 2 - Opsional/Referensi] オレンジ | Kana: オレンジ | Romaji: orenji | Arti: warna oranye / jeruk | Catatan: Warna jingga oranye, atau buah jeruk manis
+58. [Tier 2 - Opsional/Referensi] 黄色い | Kana: きいろい | Romaji: kiiroi | Arti: kuning | Catatan: Warna kuning cerah seperti buah pisang
+59. [Tier 2 - Opsional/Referensi] グレー | Kana: グレー | Romaji: guree | Arti: abu-abu | Catatan: Warna abu-abu netral (sinonim: 灰色 / はいいろ)
+60. [Tier 2 - Opsional/Referensi] 茶色い | Kana: ちゃいろい | Romaji: chairoi | Arti: cokelat | Catatan: Warna cokelat seperti warna air teh
+61. [Tier 2 - Opsional/Referensi] ピンク | Kana: ピンク | Romaji: pinku | Arti: merah muda / merah jambu | Catatan: Warna merah muda feminin cerah
+62. [Tier 2 - Opsional/Referensi] ベージュ | Kana: ベージュ | Romaji: beeju | Arti: warna krem / krem beige | Catatan: Warna pasir muda lembut kecokelatan
+63. [Tier 2 - Opsional/Referensi] 緑 | Kana: みどり | Romaji: midori | Arti: hijau | Catatan: Warna hijau daun tanaman alami
+64. [Tier 2 - Opsional/Referensi] 紫 | Kana: むらさき | Romaji: murasaki | Arti: ungu | Catatan: Warna ungu mewah kebangsawanan
+65. [Tier 2 - Opsional/Referensi] 夏 | Kana: なつ | Romaji: natsu | Arti: musim panas | Catatan: Musim bersuhu terik di Jepang (Juni - Agustus)
+66. [Tier 2 - Opsional/Referensi] 秋 | Kana: あき | Romaji: aki | Arti: musim gugur | Catatan: Musim berdaun merah momiji dan panen (September - November)
+67. [Tier 2 - Opsional/Referensi] 春 | Kana: はる | Romaji: haru | Arti: musim semi | Catatan: Musim bunga sakura mekar (Maret - Mei)
+68. [Tier 2 - Opsional/Referensi] 冬 | Kana: ふゆ | Romaji: fuyu | Arti: musim dingin | Catatan: Musim salju bersuhu beku (Desember - Februari)

@@ -1,0 +1,102 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 02: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 02) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: これ / それ / あれ
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 02
+Level        : N5
+Rumus        : これ / それ / あれ は [Benda] です
+Ringkasan    : Kata Tunjuk
+Tag Topik    : N5, Kata Tunjuk, Benda
+
+Penjelasan:
+Ini adalah kata ganti tunjuk untuk benda yang berfungsi penuh sebagai Kata Benda dalam kalimat. 
+'これ' (Kore / Ini) menunjuk benda yang posisinya berada di dekat si pembicara.
+'それ' (Sore / Itu) menunjuk benda yang posisinya berada di dekat lawan bicara.
+'あれ' (Are / Itu jauh) menunjuk benda yang posisinya jauh dari pembicara maupun lawan bicara.
+
+Contoh Kalimat (Reibun):
+  1. JP: それは 辞書ですか。
+     ID: Apakah itu kamus?
+  2. JP: これは だれの 傘ですか。
+     ID: Ini payung siapa?
+
+--------------------------------------------------------------------
+POLA 2: この / その / あの
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 02
+Level        : N5
+Rumus        : この / その / あの [Kata Benda]
+Ringkasan    : Kata Tunjuk
+Tag Topik    : N5, Kata Tunjuk, Penerang
+
+Penjelasan:
+Ini adalah kelompok kata tunjuk yang berfungsi sebagai kata sifat penerang. Berbeda dengan 'これ/それ/あれ', kata ini tidak bisa berdiri sendiri melainkan HARUS langsung diikuti oleh Kata Benda yang diterangkannya. Arti kedekatannya sama: 'この' (Ini - dekat pembicara), 'その' (Itu - dekat pendengar), 'あの' (Itu jauh - jauh dari keduanya).
+
+Contoh Kalimat (Reibun):
+  1. JP: この 本は わたしの です。
+     ID: Buku ini (adalah) kepunyaan saya.
+  2. JP: あの方は どなたですか。
+     ID: Siapakah orang itu (beliau)?
+
+--------------------------------------------------------------------
+POLA 3: 〜か、〜か
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 02
+Level        : N5
+Rumus        : [A] ですか、[B] ですか
+Ringkasan    : Pilihan A atau B
+Tag Topik    : N5, Tanya, Pilihan
+
+Penjelasan:
+Digunakan untuk memberikan dua atau lebih pilihan dalam bentuk kalimat tanya kepada lawan bicara, dengan meminta mereka memilih mana yang benar.
+
+Contoh Kalimat (Reibun):
+  1. JP: これは 「9」ですか、「7」ですか。
+     ID: Apakah ini '9' atau '7'?
+  2. JP: ……「9」です。
+     ID: ……'9'.
+
+--------------------------------------------------------------------
+POLA 4: Penggunaan Lanjutan Partikel の
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 02
+Level        : N5
+Rumus        : [Detail/Pemilik] の [Benda]
+Ringkasan    : Melanjutkan Bab 1, partikel 'の' berfungsi ganda: (1)...
+Tag Topik    : N5, Partikel, Kepemilikan
+
+Penjelasan:
+Melanjutkan Bab 1, partikel 'の' berfungsi ganda: (1) Menjelaskan lebih detail isi, ragam, atau kategori dari benda, dan (2) Menunjukkan kepemilikan mutlak suatu benda.
+
+Contoh Kalimat (Reibun):
+  1. JP: これは コンピューターの 本です。
+     ID: Ini (adalah) buku komputer. (Penjelasan Isi/Ragam)
+  2. JP: これは わたしの 本です。
+     ID: Ini (adalah) buku saya. (Kepemilikan)
+
+--------------------------------------------------------------------
+POLA 5: 〜の Sebagai Pengganti Kata Benda
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 02
+Level        : N5
+Rumus        : [Pemilik] の です
+Ringkasan    : Partikel の Sebagai Pengganti Kata Benda
+Tag Topik    : N5, Partikel, Kata Ganti
+
+Penjelasan:
+Partikel 'の' dapat digunakan sendirian untuk menunjuk/menggantikan benda yang sudah disebut di awal kalimat agar tidak perlu diulang-ulang pengucapannya (seperti kata 'punya' dalam bahasa Indonesia).
+
+Contoh Kalimat (Reibun):
+  1. JP: あれは だれの かばんですか。
+     ID: Itu tas siapa?
+  2. JP: ……佐藤さんの です。
+     ID: ……Kepunyaan (punya) Sdr. Sato.
+  3. JP: この かばんは あなたの ですか。
+     ID: Apakah tas ini punya Anda?
+  4. JP: ……いいえ、わたしの じゃ ありません。
+     ID: ……Bukan, (itu) bukan punya saya.

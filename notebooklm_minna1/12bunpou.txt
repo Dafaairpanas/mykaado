@@ -1,0 +1,121 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 12: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 12) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: Lampau Kata Benda & Kata Sifat-na
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 12
+Level        : N5
+Rumus        : [Positif] でした / [Negatif] じゃありませんでした
+Ringkasan    : Aturan konjugasi untuk mengubah kalimat yang berpred...
+Tag Topik    : N5, Tenses, Lampau Nominal
+
+Penjelasan:
+Aturan konjugasi untuk mengubah kalimat yang berpredikat Kata Benda atau Kata Sifat-na ke dalam bentuk waktu masa lalu (past tense).
+
+Contoh Kalimat (Reibun):
+  1. JP: きのうは 雨でした。
+     ID: Kemarin hujan. (Lampau Positif)
+  2. JP: きのうの 試験は 簡単じゃありませんでした。
+     ID: Ujian kemarin tidak mudah. (Lampau Negatif)
+
+--------------------------------------------------------------------
+POLA 2: Lampau Kata Sifat-i
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 12
+Level        : N5
+Rumus        : [Sifat-i (buang い)] かったです / くなかったです
+Ringkasan    : Aturan khusus konjugasi untuk mengubah kalimat yang ...
+Tag Topik    : N5, Kata Sifat, Tenses
+
+Penjelasan:
+Aturan khusus konjugasi untuk mengubah kalimat yang berpredikat kelompok Kata Sifat-i ke dalam bentuk masa lalu.
+
+Contoh Kalimat (Reibun):
+  1. JP: きのうは 暑かったです。
+     ID: Kemarin panas.
+  2. JP: きのうの パーティーは あまり 楽しくなかったです。
+     ID: Pesta kemarin tidak begitu menyenangkan.
+
+--------------------------------------------------------------------
+POLA 3: A は Bより 〜です
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 12
+Level        : N5
+Rumus        : [Subjek A] は [Patokan B] より [Kata Sifat] です
+Ringkasan    : Perbandingan Sifat
+Tag Topik    : N5, Perbandingan, Komparasi
+
+Penjelasan:
+Pola kalimat fundamental untuk komparasi/perbandingan antara dua objek. Menyatakan bahwa subjek A memiliki sifat yang LEBIH menonjol DARIPADA benda patokan B.
+
+Contoh Kalimat (Reibun):
+  1. JP: この 車は あの 車より 大きいです。
+     ID: Mobil ini LEBIH besar DARIPADA mobil itu.
+
+--------------------------------------------------------------------
+POLA 4: A と B と どちらが 〜ですか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 12
+Level        : N5
+Rumus        : [A] と [B] と どちらが [Kata Sifat] ですか
+Ringkasan    : Memilih Antara Dua Objek
+Tag Topik    : N5, Perbandingan, Pemilihan
+
+Penjelasan:
+Pola kalimat tanya ini digunakan untuk menyodorkan DUA pilihan, lalu meminta lawan bicara membandingkan dan memilih MANA YANG LEBIH memiliki sifat tersebut.
+
+Contoh Kalimat (Reibun):
+  1. JP: サッカーと 野球と どちらが おもしろいですか。
+     ID: YANG MANA (lebih) menarik, sepak bola ATAU bisbol?
+  2. JP: ……サッカーの ほうが おもしろいです。
+     ID: ……Sepak bola YANG (lebih) menarik.
+  3. JP: 春と 秋と どちらが 好きですか。
+     ID: Musim semi dan musim gugur, YANG MANA yang Anda suka?
+
+--------------------------------------------------------------------
+POLA 5: 〜[の中で] いちばん 〜ですか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 12
+Level        : N5
+Rumus        : [Ruang Lingkup] [の中で] [Kata Tanya] が いちばん [Sifat] ですか
+Ringkasan    : Paling / Superlatif
+Tag Topik    : N5, Perbandingan, Superlatif
+
+Penjelasan:
+Pola kalimat superlatif (paling/ter-) untuk menanyakan objek mana yang menempati urutan posisi puncak/juara pertama dalam suatu rentang ruang lingkup atau kategori yang sangat luas (lebih dari 2 opsi).
+
+Contoh Kalimat (Reibun):
+  1. JP: 日本料理[の中]で 何が いちばん おいしいですか。
+     ID: Di antara masakan Jepang, APA YANG PALING enak?
+  2. JP: ……てんぷらが いちばん おいしいです。
+     ID: ……Tenpura YANG PALING enak.
+  3. JP: ヨーロッパで どこが いちばん よかったですか。
+     ID: Di Eropa (lingkup tempat), DAERAH MANA YANG PALING bagus?
+  4. JP: ……スイスが いちばん よかったです。
+     ID: ……Swiss YANG PALING bagus.
+  5. JP: 1年で いつが いちばん 寒いですか。
+     ID: Dalam setahun (lingkup waktu), KAPAN YANG PALING dingin?
+  6. JP: ……2月が いちばん 寒いです。
+     ID: ……Bulan Februari YANG PALING dingin.
+
+--------------------------------------------------------------------
+POLA 6: Kata Sifat の
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 12
+Level        : N5
+Rumus        : [Kata Sifat い / な] の
+Ringkasan    : Kata Ganti Tunjuk Benda
+Tag Topik    : N5, Partikel, Pengganti Benda
+
+Penjelasan:
+Partikel 'の' (no) di sini disematkan di belakang Kata Sifat untuk mengubahnya menjadi seolah-olah Kata Ganti Benda mandiri. Tujuannya untuk menyederhanakan kalimat dan menghindari penyebutan ulang nama benda jika konteks bendanya sudah disepakati bersama.
+
+Contoh Kalimat (Reibun):
+  1. JP: カリナさんの かばんは どれですか。
+     ID: Tas Sdr. Karina yang mana?
+  2. JP: ……あの 赤くて、大きいの です。
+     ID: ……[Tas] YANG merah dan YANG besar itu.

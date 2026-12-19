@@ -1,0 +1,106 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 11: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 11) | Level: JLPT N5
+Total Kosakata: 83 kata
+- Tier 1 (Wajib): 49 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 25 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 9 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (49 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～か月 | Kana: ～かげつ | Romaji: ~kagetsu | Arti: ... bulan (durasi) | Catatan: Satuan hitung lamanya bulan (cth: 1か月 = 1 bulan)
+2. [Tier 1 - Wajib] ～ぐらい | Kana: ～ぐらい | Romaji: ~gurai | Arti: kira-kira ... / sekitar ... | Catatan: Menyatakan perkiraan jumlah atau waktu (cth: 1時間ぐらい)
+3. [Tier 1 - Wajib] ～だけ | Kana: ～だけ | Romaji: ~dake | Arti: hanya ... / cuma ... | Catatan: Menyatakan pembatasan kuantitas tunggal (cth: 1人だけ)
+4. [Tier 1 - Wajib] ～回 | Kana: ～かい | Romaji: ~kai | Arti: ... kali (frekuensi) | Catatan: Satuan hitung frekuensi pengulangan (cth: 1週間に2回)
+5. [Tier 1 - Wajib] ～時間 | Kana: ～じかん | Romaji: ~jikan | Arti: ... jam (durasi) | Catatan: Satuan hitung durasi jam lamanya waktu (cth: 3時間)
+6. [Tier 1 - Wajib] ～週間 | Kana: ～しゅうかん | Romaji: ~shuukan | Arti: ... minggu (durasi) | Catatan: Satuan hitung lamanya pekan (cth: 2週間)
+7. [Tier 1 - Wajib] ～人 | Kana: ～にん | Romaji: ~nin | Arti: ... orang | Catatan: Satuan hitung jumlah manusia (1人=ひとり, 2人=ふたり, 4人=よにん)
+8. [Tier 1 - Wajib] ～台 | Kana: ～だい | Romaji: ~dai | Arti: ... unit / buah (mesin/kendaraan) | Catatan: Satuan hitung kendaraan, mesin, dan alat elektronik
+9. [Tier 1 - Wajib] ～年 | Kana: ～ねん | Romaji: ~nen | Arti: ... tahun (durasi) | Catatan: Satuan hitung lamanya tahun (cth: 3年)
+10. [Tier 1 - Wajib] ～枚 | Kana: ～まい | Romaji: ~mai | Arti: ... lembar / helai | Catatan: Satuan hitung benda tipis datar (kertas, baju, tiket, perangko, piring)
+11. [Tier 1 - Wajib] アイスクリーム | Kana: アイスクリーム | Romaji: aisukuriimu | Arti: es krim | Catatan: Kudapan beku manis olahan susu (ice cream)
+12. [Tier 1 - Wajib] いい天気ですね | Kana: いいてんきですね | Romaji: iitenkidesune | Arti: cuacanya cerah dan bagus ya | Catatan: Sapaan basa-basi ramah saat berpapasan di hari cerah
+13. [Tier 1 - Wajib] いくつ | Kana: いくつ | Romaji: ikutsu | Arti: berapa buah / berapa usia? | Catatan: Menanyakan jumlah barang hitungan umum, atau usia anak kecil
+14. [Tier 1 - Wajib] 五つ | Kana: いつつ | Romaji: itsutsu | Arti: 5 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 5 (kanji: 五つ)
+15. [Tier 1 - Wajib] います | Kana: います | Romaji: imasu | Arti: ada / memiliki (anak/keluarga) | Catatan: Menyatakan punya tanggungan keluarga/anak (cth: 子供がいます)
+16. [Tier 1 - Wajib] エアメール | Kana: エアメール | Romaji: eameeru | Arti: pos udara | Catatan: Pengiriman surat lewat pesawat terbang (airmail, sinonim: 航空便)
+17. [Tier 1 - Wajib] オーストラリア | Kana: オーストラリア | Romaji: oosutoraria | Arti: Australia | Catatan: Negara dan benua Australia
+18. [Tier 1 - Wajib] お出かけですか | Kana: おでかけですか | Romaji: odekakedesuka | Arti: mau keluar / bepergian ya? | Catatan: Sapaan ramah tetangga ketika melihat seseorang hendak bepergian
+19. [Tier 1 - Wajib] かかります | Kana: かかります | Romaji: kakarimasu | Arti: memerlukan / menghabiskan (biaya/waktu) | Catatan: Membutuhkan ongkos biaya uang atau waktu tempuh
+20. [Tier 1 - Wajib] かしこまりました | Kana: かしこまりました | Romaji: kashikomarimashita | Arti: baik, saya laksanakan / dimengerti | Catatan: Jawaban sangat hormat (kenjougo) staf toko/pelayan kepada pelanggan
+21. [Tier 1 - Wajib] カレー［ライス］ | Kana: カレー［ライス］ | Romaji: karee[raisu] | Arti: nasi kari jepang | Catatan: Hidangan nasi bersiram kuah kari kental rempah gurih khas Jepang
+22. [Tier 1 - Wajib] クラス | Kana: クラス | Romaji: kurasu | Arti: kelas | Catatan: Rombongan belajar siswa satu angkatan/ruang kelas
+23. [Tier 1 - Wajib] 九つ | Kana: ここのつ | Romaji: kokonotsu | Arti: 9 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 9 (kanji: 九つ)
+24. [Tier 1 - Wajib] サンドイッチ | Kana: サンドイッチ | Romaji: sandoitchi | Arti: roti lapis / sandwich | Catatan: Roti tawar berisi irisan daging, telur, dan selada
+25. [Tier 1 - Wajib] 十 | Kana: とお | Romaji: too | Arti: 10 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 10 (kanji: 十,  tidak berakhiran つ)
+26. [Tier 1 - Wajib] どのくらい | Kana: どのくらい | Romaji: donokurai | Arti: berapa lama / berapa banyak? | Catatan: Menanyakan estimasi waktu tempuh durasi atau biaya
+27. [Tier 1 - Wajib] 七つ | Kana: ななつ | Romaji: nanatsu | Arti: 7 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 7 (kanji: 七つ)
+28. [Tier 1 - Wajib] はがき | Kana: はがき | Romaji: hagaki | Arti: kartu pos | Catatan: Kartu tebal untuk korespondensi pos tanpa amplop (kanji: 葉書)
+29. [Tier 1 - Wajib] 一つ | Kana: ひとつ | Romaji: hitotsu | Arti: 1 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 1 (kanji: 一つ)
+30. [Tier 1 - Wajib] 一人 | Kana: ひとり | Romaji: hitori | Arti: 1 orang / sendirian | Catatan: Hitungan khusus satu orang manusia (kanji: 一人)
+31. [Tier 1 - Wajib] 二つ | Kana: ふたつ | Romaji: futatsu | Arti: 2 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 2 (kanji: 二つ)
+32. [Tier 1 - Wajib] 二人 | Kana: ふたり | Romaji: futari | Arti: 2 orang / berdua | Catatan: Hitungan khusus dua orang manusia (kanji: 二人)
+33. [Tier 1 - Wajib] みかん | Kana: みかん | Romaji: mikan | Arti: jeruk keprok / jeruk mikan | Catatan: Jeruk manis mudah dikupas khas Jepang (kanji: 蜜柑)
+34. [Tier 1 - Wajib] 三つ | Kana: みっつ | Romaji: mittsu | Arti: 3 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 3 (kanji: 三つ)
+35. [Tier 1 - Wajib] みんな | Kana: みんな | Romaji: minna | Arti: semua orang / semuanya | Catatan: Merujuk ke segenap khalayak atau seluruh benda secara keseluruhan
+36. [Tier 1 - Wajib] 六つ | Kana: むっつ | Romaji: muttsu | Arti: 6 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 6 (kanji: 六つ)
+37. [Tier 1 - Wajib] 八つ | Kana: やっつ | Romaji: yattsu | Arti: 8 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 8 (kanji: 八つ)
+38. [Tier 1 - Wajib] 四つ | Kana: よっつ | Romaji: yottsu | Arti: 4 buah | Catatan: Hitungan benda asli Jepang untuk jumlah 4 (kanji: 四つ)
+39. [Tier 1 - Wajib] りんご | Kana: りんご | Romaji: ringo | Arti: buah apel | Catatan: Buah apel renyah merah manis (kanji: 林檎)
+40. [Tier 1 - Wajib] 外国 | Kana: がいこく | Romaji: gaikoku | Arti: luar negeri | Catatan: Negara lain di luar negeri asal
+41. [Tier 1 - Wajib] 休みます | Kana: やすみます | Romaji: yasumimasu (wo) | Arti: libur / tidak masuk kerja/sekolah | Catatan: Mengambil cuti atau absen izin (cth: 会社を休む = libur kerja)
+42. [Tier 1 - Wajib] 航空便 | Kana: こうくうびん | Romaji: koukuubin | Arti: pos udara | Catatan: Layanan kirim surat/paket ekspres via pesawat terbang
+43. [Tier 1 - Wajib] 行ってきます | Kana: いってきます | Romaji: ittekimasu | Arti: saya berangkat dulu | Catatan: Ucapan pamit beranjak dari rumah (harfiah: pergi dan akan kembali)
+44. [Tier 1 - Wajib] 行ってらっしゃい | Kana: いってらっしゃい | Romaji: itterasshai | Arti: hati-hati di jalan / selamat jalan | Catatan: Balasan keluarga kepada orang yang berpamitan 行ってきます
+45. [Tier 1 - Wajib] 切手 | Kana: きって | Romaji: kitte | Arti: perangko | Catatan: Kertas tempel tanda bea pengiriman pos
+46. [Tier 1 - Wajib] 船便 | Kana: ふなびん | Romaji: funabin | Arti: pos laut | Catatan: Pengiriman surat/paket via kapal laut (lebih murah namun lebih lama)
+47. [Tier 1 - Wajib] 全部で | Kana: ぜんぶで | Romaji: zenbude | Arti: semuanya total | Catatan: Menyatakan jumlah total biaya saat di kasir pembayaran
+48. [Tier 1 - Wajib] 封筒 | Kana: ふうとう | Romaji: fuutou | Arti: amplop surat | Catatan: Sampul kertas pembungkus naskah surat pos
+49. [Tier 1 - Wajib] 留学生 | Kana: りゅうがくせい | Romaji: ryuugakusei | Arti: pelajar asing / mahasiswa luar negeri | Catatan: Mahasiswa internasional yang menempuh studi di negeri orang
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (25 Kata)
+--------------------------------------------------------------------
+50. [Tier 2 - Opsional/Referensi] えびフライ | Kana: えびフライ | Romaji: ebifurai | Arti: udang goreng tepung | Catatan: Olahan udang berbalut tepung roti krispi goreng khas Jepang (ebi fry)
+51. [Tier 2 - Opsional/Referensi] おにぎり | Kana: おにぎり | Romaji: onigiri | Arti: nasi kepal Jepang | Catatan: Nasi kepal segitiga berbalut rumput laut nori berisi isian lauk
+52. [Tier 2 - Opsional/Referensi] カレーライス | Kana: カレーライス | Romaji: kareeraisu | Arti: nasi kari jepang | Catatan: Sajian nasi putih dengan siraman kari kental daging dan sayuran
+53. [Tier 2 - Opsional/Referensi] コーヒー | Kana: コーヒー | Romaji: koohii | Arti: kopi | Catatan: Minuman seduh bubuk biji kopi
+54. [Tier 2 - Opsional/Referensi] コーラ | Kana: コーラ | Romaji: koora | Arti: minuman kola | Catatan: Minuman soda berkarbonasi manis rasa kola
+55. [Tier 2 - Opsional/Referensi] ココア | Kana: ココア | Romaji: kokoa | Arti: minuman cokelat hangat | Catatan: Minuman serbuk kakao manis seduh hangat/dingin
+56. [Tier 2 - Opsional/Referensi] コロッケ | Kana: コロッケ | Romaji: korokke | Arti: kroket jepang | Catatan: Kroket kentang tumbuk berbalut tepung panir renyah goreng
+57. [Tier 2 - Opsional/Referensi] サラダ | Kana: サラダ | Romaji: sarada | Arti: salad sayuran | Catatan: Campuran sayuran hijau segar dengan saus dressing
+58. [Tier 2 - Opsional/Referensi] サンドイッチ | Kana: サンドイッチ | Romaji: sandoitchi | Arti: roti lapis / sandwich | Catatan: Roti isi daging, keju, atau telur iris
+59. [Tier 2 - Opsional/Referensi] ジュース | Kana: ジュース | Romaji: juusu | Arti: jus buah | Catatan: Minuman sari buah segar
+60. [Tier 2 - Opsional/Referensi] スープ | Kana: スープ | Romaji: suupu | Arti: sup kaldu | Catatan: Hidangan kuah sup kaldu daging atau sayur hangat
+61. [Tier 2 - Opsional/Referensi] スパゲッティ | Kana: スパゲッティ | Romaji: supagettei | Arti: spageti | Catatan: Pasta gandum panjang khas Italia bersaus tomat/krim
+62. [Tier 2 - Opsional/Referensi] 天ぷら | Kana: てんぷら | Romaji: tenpura | Arti: tempura | Catatan: Gorengan udang atau sayur berbalut adonan tepung renyah khas Jepang
+63. [Tier 2 - Opsional/Referensi] トースト | Kana: トースト | Romaji: toosuto | Arti: roti panggang | Catatan: Roti tawar yang dipanggang renyah (toast)
+64. [Tier 2 - Opsional/Referensi] ハンバーガー | Kana: ハンバーガー | Romaji: hanbaagaa | Arti: burger | Catatan: Roti bun bulat bertumpuk daging patty, selada, dan saus
+65. [Tier 2 - Opsional/Referensi] ハンバーグ | Kana: ハンバーグ | Romaji: hanbaagu | Arti: hamburg steak | Catatan: Steak daging sapi cincang bulat panggang bersaus demiglace khas restoran Jepang
+66. [Tier 2 - Opsional/Referensi] ピザ | Kana: ピザ | Romaji: piza | Arti: pizza | Catatan: Roti pipih bundar panggang bertabur keju mozarella dan aneka topping
+67. [Tier 2 - Opsional/Referensi] フライドチキン | Kana: フライドチキン | Romaji: furaidochikin | Arti: ayam goreng tepung | Catatan: Ayam goreng tepung renyah bumbu khas barat (fried chicken)
+68. [Tier 2 - Opsional/Referensi] みそ汁 | Kana: みそしる | Romaji: misoshiru | Arti: sup miso | Catatan: Sup kuah pasta kedelai fermentasi miso khas sarapan tradisional Jepang
+69. [Tier 2 - Opsional/Referensi] ランチ | Kana: ランチ | Romaji: ranchi | Arti: makan siang / paket makan siang | Catatan: Set menu santap makan siang di restoran (lunch)
+70. [Tier 2 - Opsional/Referensi] 紅茶 | Kana: こうちゃ | Romaji: koucha | Arti: teh hitam / black tea | Catatan: Minuman seduh teh berdaun hitam pekat kemerahan
+71. [Tier 2 - Opsional/Referensi] 焼肉 | Kana: やきにく | Romaji: yakiniku | Arti: daging panggang / yakiniku | Catatan: Sajian daging sapi iris panggang celup saus khas restoran Jepang
+72. [Tier 2 - Opsional/Referensi] 漬物 | Kana: つけもの | Romaji: tsukemono | Arti: asinan / acar jepang | Catatan: Sayuran acar fermentasi pelengkap santap nasi tradisional Jepang
+73. [Tier 2 - Opsional/Referensi] 定食 | Kana: ていしょく | Romaji: teishoku | Arti: set menu lengkap | Catatan: Paket hidangan makan lengkap (nasi, sup miso, lauk utama, dan acar)
+74. [Tier 2 - Opsional/Referensi] 野菜炒め | Kana: やさいため | Romaji: yasaitame | Arti: tumis sayuran | Catatan: Masakan tumis aneka sayuran segar berbumbu gurih (perbaikan kanji: bukan 野菜ため)
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (9 Kata)
+--------------------------------------------------------------------
+75. [Tier 3 - Opsional/Ekstra] うどん | Kana: うどん | Romaji: udon | Arti: mi udon | Catatan: Mi tebal kenyal dari tepung terigu berkuah dashi hangat khas Jepang
+76. [Tier 3 - Opsional/Ekstra] 親子丼 | Kana: おやこどん | Romaji: oyakodon | Arti: oyakodon | Catatan: Semangkuk nasi bertabur tumisan daging ayam dan telur kocok gurih (harfiah: mangkuk orang tua & anak)
+77. [Tier 3 - Opsional/Ekstra] お好み焼き | Kana: おこのみやき | Romaji: okonomiyaki | Arti: okonomiyaki | Catatan: Panekuk gurih tebal khas Kansai/Hiroshima berisi kubis, daging, dan saus mayones
+78. [Tier 3 - Opsional/Ekstra] 寿司 | Kana: すし | Romaji: sushi | Arti: sushi | Catatan: Nasi cuka berpuncak irisan ikan laut mentah segar (sashimi)
+79. [Tier 3 - Opsional/Ekstra] 蕎麦 | Kana: そば | Romaji: soba | Arti: mi soba | Catatan: Mi kecokelatan berbahan tepung gandum hitam soba khas Jepang (disajikan dingin/panas)
+80. [Tier 3 - Opsional/Ekstra] ラーメン | Kana: ラーメン | Romaji: raamen | Arti: mi ramen | Catatan: Mi kuah kaldu kaya rasa (shoyu, miso, tonkotsu) berpuncak irisan chashu dan telur
+81. [Tier 3 - Opsional/Ekstra] 牛丼 | Kana: ぎゅうどん | Romaji: gyuudon | Arti: gyudon | Catatan: Semangkuk nasi bertabur irisan tipis daging sapi dan bawang bombay manis gurih
+82. [Tier 3 - Opsional/Ekstra] 焼きそば | Kana: やきそば | Romaji: yakisoba | Arti: yakisoba | Catatan: Mi goreng saus manis-gurih khas festival matsuri Jepang bertabur aonori
+83. [Tier 3 - Opsional/Ekstra] 天丼 | Kana: てんどん | Romaji: tendon | Arti: tendon | Catatan: Semangkuk nasi bertabur aneka tempura renyah disiram saus manis gurih

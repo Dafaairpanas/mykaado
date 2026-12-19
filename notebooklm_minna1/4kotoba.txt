@@ -1,0 +1,80 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 04: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 04) | Level: JLPT N5
+Total Kosakata: 61 kata
+- Tier 1 (Wajib): 56 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 5 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (56 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～から | Kana: ～から | Romaji: ~kara | Arti: dari ～ | Catatan: Menyatakan titik awal waktu atau tempat (cth: 9時から)
+2. [Tier 1 - Wajib] ～と～ | Kana: ～と～ | Romaji: ~to~ | Arti: ～ dan ～ | Catatan: Menghubungkan kata benda secara berurutan
+3. [Tier 1 - Wajib] ～まで | Kana: ～まで | Romaji: ~made | Arti: sampai / hingga ～ | Catatan: Menyatakan batas akhir waktu atau tempat (cth: 5時まで)
+4. [Tier 1 - Wajib] ～時 | Kana: ～じ | Romaji: ~ji | Arti: pukul ... / jam ... | Catatan: Satuan penunjuk waktu jam (4時 = よじ, 9時 = くじ)
+5. [Tier 1 - Wajib] ～分 | Kana: ～ふん / ～ぷん | Romaji: ~fun/bun | Arti: ... menit | Catatan: Satuan hitung menit waktu (1分 = いっぷん, 5分 = ごふん)
+6. [Tier 1 - Wajib] デパート | Kana: デパート | Romaji: depaato | Arti: department store / toserba | Catatan: Pusat perbelanjaan bertingkat (toserba)
+7. [Tier 1 - Wajib] ニューヨーク | Kana: ニューヨーク | Romaji: nyuuyooku | Arti: New York | Catatan: Kota metropolitan di Amerika Serikat
+8. [Tier 1 - Wajib] ペキン | Kana: ペキン | Romaji: pekin | Arti: Beijing | Catatan: Ibu kota negara Tiongkok / China
+9. [Tier 1 - Wajib] ロサンゼルス | Kana: ロサンゼルス | Romaji: rosanzerusu | Arti: Los Angeles | Catatan: Kota besar di California, Amerika Serikat
+10. [Tier 1 - Wajib] ロンドン | Kana: ロンドン | Romaji: rondon | Arti: London | Catatan: Ibu kota negara Inggris
+11. [Tier 1 - Wajib] 一昨日 | Kana: おととい | Romaji: ototoi | Arti: kemarin lusa / 2 hari lalu | Catatan: Dua hari sebelum hari ini (ragam formal: いっさくじつ)
+12. [Tier 1 - Wajib] 映画 | Kana: えいが | Romaji: eiga | Arti: film / bioskop | Catatan: Karya seni sinema gambar bergerak
+13. [Tier 1 - Wajib] 何時 | Kana: なんじ | Romaji: nannji | Arti: pukul berapa? | Catatan: Menanyakan waktu jam saat ini (perbaikan typo: なんじ)
+14. [Tier 1 - Wajib] 何番 | Kana: なんばん | Romaji: nanban | Arti: nomor berapa? | Catatan: Menanyakan angka urutan atau nomor telepon
+15. [Tier 1 - Wajib] 何分 | Kana: なんぷん | Romaji: nanpun | Arti: berapa menit / menit ke berapa? | Catatan: Menanyakan durasi atau posisi menit waktu
+16. [Tier 1 - Wajib] 何曜日 | Kana: なんようび | Romaji: nanyoubi | Arti: hari apa? | Catatan: Menanyakan nama hari dalam sepekan
+17. [Tier 1 - Wajib] 火曜日 | Kana: かようび | Romaji: kayoubi | Arti: hari Selasa | Catatan: Hari kedua dalam kalender sepekan
+18. [Tier 1 - Wajib] 会議 | Kana: かいぎ | Romaji: kaigi | Arti: rapat / pertemuan | Catatan: Musyawarah kerja atau rapat dinas
+19. [Tier 1 - Wajib] 起きます | Kana: おきます | Romaji: okimasu | Arti: bangun tidur | Catatan: Membuka mata dan bangkit dari tidur
+20. [Tier 1 - Wajib] 休み | Kana: やすみ | Romaji: yasumi | Arti: libur / istirahat | Catatan: Hari libur, waktu rehat kerja, atau jeda
+21. [Tier 1 - Wajib] 休みます | Kana: やすみます | Romaji: yasumimasu | Arti: beristirahat / libur / tidak masuk | Catatan: Berhenti sejenak dari aktivitas, atau izin absen
+22. [Tier 1 - Wajib] 金曜日 | Kana: きんようび | Romaji: kinyoubi | Arti: hari Jumat | Catatan: Hari kelima dalam kalender sepekan
+23. [Tier 1 - Wajib] 銀行 | Kana: ぎんこう | Romaji: ginkou | Arti: bank | Catatan: Lembaga keuangan perbankan tempat simpan-pinjam uang
+24. [Tier 1 - Wajib] 月曜日 | Kana: げつようび | Romaji: getsuyoubi | Arti: hari Senin | Catatan: Hari pertama dalam kalender sepekan
+25. [Tier 1 - Wajib] 午後 | Kana: ごご | Romaji: gogo | Arti: siang/sore/malam (p.m.) | Catatan: Rentang waktu dari jam 12:00 siang hingga 23:59 malam
+26. [Tier 1 - Wajib] 午前 | Kana: ごぜん | Romaji: gozen | Arti: pagi (a.m.) | Catatan: Rentang waktu dari jam 00:00 tengah malam hingga 11:59 siang
+27. [Tier 1 - Wajib] 今 | Kana: いま | Romaji: ima | Arti: sekarang / saat ini | Catatan: Waktu pada saat momen pembicaraan berlangsung
+28. [Tier 1 - Wajib] 今朝 | Kana: けさ | Romaji: kesa | Arti: tadi pagi / pagi ini | Catatan: Waktu pagi pada hari ini
+29. [Tier 1 - Wajib] 今日 | Kana: きょう | Romaji: kyou | Arti: hari ini | Catatan: Hari yang sedang berlangsung saat ini
+30. [Tier 1 - Wajib] 今晩 | Kana: こんばん | Romaji: konban | Arti: malam ini / nanti malam | Catatan: Waktu malam pada hari ini (sinonim: 今夜 / こんや)
+31. [Tier 1 - Wajib] 昨日 | Kana: きのう | Romaji: kinou | Arti: kemarin | Catatan: Satu hari sebelum hari ini (ragam formal: さくじつ)
+32. [Tier 1 - Wajib] 試験 | Kana: しけん | Romaji: shiken | Arti: ujian / tes | Catatan: Tes evaluasi kemampuan belajar atau keterampilan
+33. [Tier 1 - Wajib] 終わります | Kana: おわります | Romaji: owarimasu | Arti: selesai / berakhir | Catatan: Kegiatan atau waktu telah tuntas (intransitif)
+34. [Tier 1 - Wajib] 寝ます | Kana: ねます | Romaji: nemasu | Arti: tidur / berbaring | Catatan: Merebahkan tubuh untuk beristirahat tidur
+35. [Tier 1 - Wajib] 図書館 | Kana: としょかん | Romaji: toshokan | Arti: perpustakaan | Catatan: Gedung tempat koleksi dan peminjaman buku bacaan
+36. [Tier 1 - Wajib] 水曜日 | Kana: すいようび | Romaji: suiyoubi | Arti: hari Rabu | Catatan: Hari ketiga dalam kalender sepekan
+37. [Tier 1 - Wajib] 大変ですね | Kana: たいへんですね | Romaji: taihendesune | Arti: berat ya / repot sekali ya | Catatan: Ungkapan simpati atas kerja keras atau kesulitan lawan bicara
+38. [Tier 1 - Wajib] 昼 | Kana: ひる | Romaji: hiru | Arti: siang hari | Catatan: Waktu tengah hari sekitar pukul 11:00 - 14:00
+39. [Tier 1 - Wajib] 昼休み | Kana: ひるやすみ | Romaji: hiruyasumi | Arti: istirahat siang | Catatan: Jeda waktu makan siang dan istirahat kerja/sekolah
+40. [Tier 1 - Wajib] 朝 | Kana: あさ | Romaji: asa | Arti: pagi hari | Catatan: Waktu awal hari sebelum siang
+41. [Tier 1 - Wajib] 土曜日 | Kana: どようび | Romaji: doyoubi | Arti: hari Sabtu | Catatan: Hari keenam dalam kalender sepekan (awal akhir pekan)
+42. [Tier 1 - Wajib] 働きます | Kana: はたらきます | Romaji: hatarakimasu | Arti: bekerja | Catatan: Melakukan pekerjaan mata pencaharian
+43. [Tier 1 - Wajib] 日曜日 | Kana: にちようび | Romaji: nichiyoubi | Arti: hari Minggu | Catatan: Hari ketujuh dalam kalender sepekan (hari libur)
+44. [Tier 1 - Wajib] 半 | Kana: はん | Romaji: han | Arti: setengah / lewat 30 menit | Catatan: Dilekatkan setelah penunjuk jam (cth: 2時半 = pukul 2.30)
+45. [Tier 1 - Wajib] 晩 | Kana: ばん | Romaji: ban | Arti: malam hari | Catatan: Waktu petang hingga malam (sinonim: よる)
+46. [Tier 1 - Wajib] 番号 | Kana: ばんごう | Romaji: bangou | Arti: nomor / angka identitas | Catatan: Nomor urut, nomor telepon, atau identitas
+47. [Tier 1 - Wajib] 美術館 | Kana: びじゅつかん | Romaji: bijutsukan | Arti: museum seni | Catatan: Gedung pameran karya seni rupa, lukisan, dan patung
+48. [Tier 1 - Wajib] 勉強します | Kana: べんきょうします | Romaji: benkyoushimasu | Arti: belajar | Catatan: Mempelajari ilmu pengetahuan atau keterampilan
+49. [Tier 1 - Wajib] 毎朝 | Kana: まいあさ | Romaji: maiasa | Arti: setiap pagi | Catatan: Rutin setiap waktu pagi tiba
+50. [Tier 1 - Wajib] 毎日 | Kana: まいにち | Romaji: mainichi | Arti: setiap hari | Catatan: Rutin sepanjang hari tanpa terkecuali
+51. [Tier 1 - Wajib] 毎晩 | Kana: まいばん | Romaji: maiban | Arti: setiap malam | Catatan: Rutin setiap waktu malam tiba
+52. [Tier 1 - Wajib] 明後日 | Kana: あさって | Romaji: asatte | Arti: besok lusa | Catatan: Dua hari setelah hari ini (ragam formal: みょうごにち)
+53. [Tier 1 - Wajib] 明日 | Kana: あした | Romaji: ashita | Arti: besok | Catatan: Satu hari setelah hari ini (ragam formal: みょうにち / あす)
+54. [Tier 1 - Wajib] 木曜日 | Kana: もくようび | Romaji: mokuyoubi | Arti: hari Kamis | Catatan: Hari keempat dalam kalender sepekan
+55. [Tier 1 - Wajib] 夜 | Kana: よる | Romaji: yoru | Arti: malam hari | Catatan: Waktu saat hari sudah gelap gulita hingga fajar
+56. [Tier 1 - Wajib] 郵便局 | Kana: ゆうびんきょく | Romaji: yuubinkyoku | Arti: kantor pos | Catatan: Lembaga pelayanan surat-menyurat dan pengiriman paket
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (5 Kata)
+--------------------------------------------------------------------
+57. [Tier 2 - Opsional/Referensi] 警察署 | Kana: けいさつしょ | Romaji: keisatsusho | Arti: kantor polisi | Catatan: Gedung pusat dinas kepolisian daerah
+58. [Tier 2 - Opsional/Referensi] 時報 | Kana: じほう | Romaji: jihou | Arti: layanan penunjuk waktu | Catatan: Layanan suara otomatis penunjuk waktu jam lewat telepon (nomor 117 di Jepang)
+59. [Tier 2 - Opsional/Referensi] 消防署 | Kana: しょうぼうしょ | Romaji: shoubousho | Arti: kantor pemadam kebakaran | Catatan: Pos dinas pemadam kebakaran dan penyelamatan (nomor 119 di Jepang)
+60. [Tier 2 - Opsional/Referensi] 天気予報 | Kana: てんきよほう | Romaji: tenkiyohou | Arti: prakiraan cuaca | Catatan: Laporan informasi prediksi cuaca dari badan meteorologi
+61. [Tier 2 - Opsional/Referensi] 電話番号案内 | Kana: でんわばんごうあんない | Romaji: denwabangouannai | Arti: layanan informasi nomor telepon | Catatan: Layanan bantuan pencarian nomor kontak telepon (direktori penerangan)

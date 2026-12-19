@@ -1,0 +1,77 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 24: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 24) | Level: JLPT N5
+Total Pola Tata Bahasa: 4 pola
+
+--------------------------------------------------------------------
+POLA 1: 〜くれます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 24
+Level        : N5
+Rumus        : [Pihak Luar] は [わたし/Keluarga saya] に [Benda] を くれます
+Ringkasan    : Memberikan kepadaku / Arah Masuk
+Tag Topik    : N5, Transfer Benda, Penerimaan Masuk
+
+Penjelasan:
+Dalam budaya hierarki Jepang, arah transfer barang sangat sensitif. Jika orang lain/kolega MENGIRIMKAN ATAU MEMBERIKAN benda masuk ke lingkaran 'Saya' (atau keluarga saya), Anda HARAM menggunakan 'あげます'. Anda diwajibkan memakai 'くれます' (Kuremasu).
+
+Contoh Kalimat (Reibun):
+  1. JP: 佐藤さんは わたしに クリスマスカードを くれました。
+     ID: Sdr. Sato MEMBERIKAN (mengirim masuk) KEPADAKU kartu Natal.
+  2. JP: 佐藤さんは 妹に お菓子を くれました。
+     ID: Sdr. Sato MEMBERIKAN KEPADA ADIKKU kue.
+  3. JP: [この ワインは] 佐藤さんが くれました。
+     ID: [Anggur ini] Sdr. Sato YANG MEMBERIKAN (kepadaku).
+
+--------------------------------------------------------------------
+POLA 2: 〜て あげます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 24
+Level        : N5
+Rumus        : わたし は [Orang Luar] に [Kata Kerja Bentuk て] あげます
+Ringkasan    : Mengerjakan jasa/kebaikan untuknya
+Tag Topik    : N5, Transfer Jasa, Memberi Bantuan
+
+Penjelasan:
+Beranjak dari benda fisik, kita beralih ke 'Mentransfer Jasa'. Pola '[Bentuk て] あげます' menunjukkan bahwa Pelaku (Saya) mengorbankan waktu/tenaga (melakukan sesuatu) DEMI MEMBERI KEUNTUNGAN KEPADA ORANG LAIN.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 木村さんに 本を 貸して あげました。
+     ID: Saya (berkebaikan hati) MEMINJAMKAN Sdr. Kimura buku.
+
+--------------------------------------------------------------------
+POLA 3: 〜て もらいます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 24
+Level        : N5
+Rumus        : わたし は [Sosok Penolong] に [Kata Kerja Bentuk て] もらいます
+Ringkasan    : Menerima jasa dari orang lain
+Tag Topik    : N5, Transfer Jasa, Menerima Bantuan (Pasif)
+
+Penjelasan:
+Pola kerendahan hati mutlak. Menunjukkan rasa syukur bahwa si Penerima ('Saya') MENDAPATKAN BERKAH BANTUAN dari orang lain. Perspektif ini menempatkan 'Saya' sebagai subjek penderita yang ditolong.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 山田さんに 図書館の 電話番号を 教えて もらいました。
+     ID: Saya DIBERITAHU/DIAJARKAN nomor telepon perpustakaan OLEH Sdr. Yamada.
+
+--------------------------------------------------------------------
+POLA 4: 〜て くれます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 24
+Level        : N5
+Rumus        : [Sosok Penolong] は わたし に [Kata Kerja Bentuk て] くれます
+Ringkasan    : Orang itu berbaik hati padaku
+Tag Topik    : N5, Transfer Jasa, Kebaikan Proaktif Orang
+
+Penjelasan:
+Memiliki ikatan batin yang sama dengan '〜て もらいます' (keduanya bermakna 'Saya ditolong'), HANYA SAJA sudut pandang panggungnya diputar 180 derajat. Di sini, yang dijadikan Subjek Utama adalah SI PENOLONG yang secara proaktif dan rela MENGUCURKAN JASA kepada 'Saya'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 母は [わたしに] セーターを 送って くれました。
+     ID: Ibu (berbaik hati) MENGIRIMKAN [kepadaku] sweter.
+  2. JP: [誰かが わたしを] 大阪城へ 連れて 行って くれます。
+     ID: (Orang itu berbaik hati) MENGANTARKAN (saya) ke Benteng Osaka. (Pengecualian pakai を)
+  3. JP: [誰かが] わたしの 引っ越しを 手伝って くれます。
+     ID: (Orang itu rela) MEMBANTU proses pindahan rumahku.

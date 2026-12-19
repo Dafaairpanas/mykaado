@@ -1,0 +1,69 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 12: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 12) | Level: JLPT N5
+Total Kosakata: 54 kata
+- Tier 1 (Wajib): 54 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 0 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (54 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ［お］寿司 | Kana: ［お］すし | Romaji: [o]sushi | Arti: sushi | Catatan: Nasi bercuka berpuncak irisan ikan laut mentah segar (sashimi)
+2. [Tier 1 - Wajib] ［お］祭り | Kana: ［お］まつり | Romaji: [o]matsuri | Arti: festival tradisional / perayaan matsuri | Catatan: Perayaan budaya tradisional kuil di Jepang dengan arak-arakan kuil mikoshi
+3. [Tier 1 - Wajib] いい | Kana: いい | Romaji: ii [koohiiga~] | Arti: lebih baik / lebih suka | Catatan: Memilih opsi yang disukai saat ditawari (cth: コーヒーがいいです)
+4. [Tier 1 - Wajib] いちばん | Kana: いちばん | Romaji: ichiban | Arti: paling / nomor satu | Catatan: Tingkat superlatif dalam perbandingan (cth: 日本で一番高い山)
+5. [Tier 1 - Wajib] お帰りなさい | Kana: おかえりなさい | Romaji: okaerinasai. | Arti: selamat datang kembali / sudah pulang ya | Catatan: Sambutan ramah orang di rumah menyambut orang yang baru pulang (ただいま)
+6. [Tier 1 - Wajib] シンガポール | Kana: シンガポール | Romaji: shingapooru | Arti: Singapura | Catatan: Negara pulau modern di Asia Tenggara
+7. [Tier 1 - Wajib] すき焼き | Kana: すきやき | Romaji: sukiyaki | Arti: sukiyaki | Catatan: Masakan daging sapi iris tipis rebusan kecap manis dan sayur dalam panci panas (hotpot)
+8. [Tier 1 - Wajib] すごい人ですね | Kana: すごいひとですね | Romaji: waa,sugoi hitodesune. | Arti: ramai sekali orangnya ya! | Catatan: Seruan takjub melihat lautan kerumunan banyak orang
+9. [Tier 1 - Wajib] ずっと | Kana: ずっと | Romaji: zutto | Arti: jauh lebih ... / terus menerus | Catatan: Menyatakan perbandingan yang jauh lebih unggul (cth: ずっと美味しい)
+10. [Tier 1 - Wajib] ただいま | Kana: ただいま | Romaji: tadaima. | Arti: saya pulang / saya kembali | Catatan: Ucapan salam saat baru tiba kembali di rumah atau kantor
+11. [Tier 1 - Wajib] 天ぷら | Kana: てんぷら | Romaji: tenpura | Arti: tempura | Catatan: Gorengan udang atau sayuran berbalut adonan tepung krispi khas Jepang
+12. [Tier 1 - Wajib] どちら | Kana: どちら | Romaji: dochira | Arti: yang mana (antara dua)? | Catatan: Kata tanya untuk memilih 1 di antara 2 pilihan (cth: どちらが好きですか)
+13. [Tier 1 - Wajib] どちらも | Kana: どちらも | Romaji: dochiramo | Arti: dua-duanya / yang mana pun | Catatan: Menyatakan kedua pilihan sama-sama terpilih (cth: どちらも好きです)
+14. [Tier 1 - Wajib] 鶏肉 | Kana: とりにく | Romaji: toriniku | Arti: daging ayam | Catatan: Daging unggas ayam konsumsi (sering juga ditulis 鳥肉)
+15. [Tier 1 - Wajib] パーティー | Kana: パーティー | Romaji: paateii | Arti: pesta | Catatan: Acara perayaan berkumpul makan-minum (パーティーをする = berpesta)
+16. [Tier 1 - Wajib] ホテル | Kana: ホテル | Romaji: hoteru | Arti: hotel | Catatan: Penginapan modern bertaraf komersial
+17. [Tier 1 - Wajib] ホンコン | Kana: ホンコン | Romaji: honkon | Arti: Hong Kong | Catatan: Wilayah administratif khusus di pesisir selatan Tiongkok (香港)
+18. [Tier 1 - Wajib] レモン | Kana: レモン | Romaji: remon | Arti: lemon | Catatan: Buah jeruk sitrun kuning berasa asam segar
+19. [Tier 1 - Wajib] わあ | Kana: わあ | Romaji: waa,sugoi hitodesune. | Arti: wah! | Catatan: Seruan spontan rasa takjub, kagum, atau terkejut
+20. [Tier 1 - Wajib] 雨 | Kana: あめ | Romaji: ame | Arti: hujan | Catatan: Tetesan air curahan presipitasi dari langit (雨が降る = turun hujan)
+21. [Tier 1 - Wajib] 遠い | Kana: とおい | Romaji: tooi | Arti: jauh | Catatan: Jarak tempuh fisik yang membentang jauh,  lawan kata dari 近い
+22. [Tier 1 - Wajib] 温かい | Kana: あたたかい | Romaji: atatakai | Arti: hangat (benda/makanan/perasaan) | Catatan: Suhu sentuhan minuman sup atau kehangatan hati (lawan kata dari 冷たい)
+23. [Tier 1 - Wajib] 夏 | Kana: なつ | Romaji: natsu | Arti: musim panas | Catatan: Musim bersuhu terik di Jepang (Juni - Agustus)
+24. [Tier 1 - Wajib] 海 | Kana: うみ | Romaji: umi | Arti: laut / pantai | Catatan: Perairan lautan asin luas atau pantai pesisir
+25. [Tier 1 - Wajib] 甘い | Kana: あまい | Romaji: amai | Arti: manis | Catatan: Rasa gula, madu, atau permen,  lawan kata dari 辛い (pedas/asin)
+26. [Tier 1 - Wajib] 簡単［な］ | Kana: かんたん［な］ | Romaji: kantan[na] | Arti: mudah / sederhana | Catatan: Tidak rumit dan mudah dikerjakan,  lawan kata dari 難しい atau 複雑
+27. [Tier 1 - Wajib] 季節 | Kana: きせつ | Romaji: kisetsu | Arti: musim | Catatan: Empat pembagian iklim cuaca alami tahunan (春, 夏, 秋, 冬)
+28. [Tier 1 - Wajib] 祇園祭 | Kana: ぎおんまつり | Romaji: gionmatsuri | Arti: Festival Gion | Catatan: Festival musim panas paling megah dan bersejarah di Kyoto setiap bulan Juli
+29. [Tier 1 - Wajib] 牛肉 | Kana: ぎゅうにく | Romaji: gyuuniku | Arti: daging sapi | Catatan: Daging hewan ternak sapi konsumsi
+30. [Tier 1 - Wajib] 近い | Kana: ちかい | Romaji: chikai | Arti: dekat | Catatan: Jarak tempuh fisik yang tidak jauh,  lawan kata dari 遠い
+31. [Tier 1 - Wajib] 空港 | Kana: くうこう | Romaji: kuukou | Arti: bandara / bandar udara | Catatan: Pelabuhan udara tempat lepas landas dan mendaratnya pesawat terbang
+32. [Tier 1 - Wajib] 軽い | Kana: かるい | Romaji: karui | Arti: ringan | Catatan: Bobot massa benda yang enteng,  lawan kata dari 重い
+33. [Tier 1 - Wajib] 紅葉 | Kana: もみじ | Romaji: momiji | Arti: daun momiji / pohon maple | Catatan: Daun pohon mapel yang berubah merah jingga memukau di musim gugur Jepang (perbaikan baris kosong)
+34. [Tier 1 - Wajib] 刺身 | Kana: さしみ | Romaji: sashimi | Arti: sashimi | Catatan: Irisan daging ikan laut mentah segar siap santap dengan celupan kecap shoyu dan wasabi
+35. [Tier 1 - Wajib] 秋 | Kana: あき | Romaji: aki | Arti: musim gugur | Catatan: Musim panen dan daun menguning merah di Jepang (September - November)
+36. [Tier 1 - Wajib] 重い | Kana: おもい | Romaji: omoi | Arti: berat | Catatan: Bobot timbangan benda yang berat,  lawan kata dari 軽い
+37. [Tier 1 - Wajib] 春 | Kana: はる | Romaji: haru | Arti: musim semi | Catatan: Musim mekarnya kuncup bunga sakura di Jepang (Maret - Mei)
+38. [Tier 1 - Wajib] 初めて | Kana: はじめて | Romaji: hajimete | Arti: untuk pertama kalinya | Catatan: Pengalaman baru yang belum pernah dilakukan sebelumnya
+39. [Tier 1 - Wajib] 少ない | Kana: すくない | Romaji: sukunai [hitoga~] | Arti: sedikit (jumlah) | Catatan: Kuantitas orang atau barang yang minim (cth: 人が少ない,  lawan dari 多い)
+40. [Tier 1 - Wajib] 辛い | Kana: からい | Romaji: karai | Arti: pedas / asin pekat | Catatan: Rasa cabai membakar lidah (lawan kata dari 甘い)
+41. [Tier 1 - Wajib] 世界 | Kana: せかい | Romaji: sekai | Arti: dunia / jagat raya | Catatan: Seluruh penjuru bumi dan peradaban manusia
+42. [Tier 1 - Wajib] 生け花 | Kana: いけばな | Romaji: ikebana | Arti: seni merangkai bunga | Catatan: Seni tradisional Jepang merangkai bunga berestetika tinggi (生け花をする)
+43. [Tier 1 - Wajib] 雪 | Kana: ゆき | Romaji: yuki | Arti: salju | Catatan: Gumpalan butiran kristal es putih dingin yang turun dari langit (雪が降る)
+44. [Tier 1 - Wajib] 早い | Kana: はやい | Romaji: hayai | Arti: cepat / pagi-pagi (waktu) | Catatan: Waktu kedatangan yang lebih awal atau jam bangun pagi,  lawan dari 遅い
+45. [Tier 1 - Wajib] 速い | Kana: はやい | Romaji: hayai | Arti: cepat (laju kecepatan) | Catatan: Pergerakan laju kencang kereta Shinkansen atau mobil balap,  lawan dari 遅い
+46. [Tier 1 - Wajib] 多い | Kana: おおい | Romaji: ooi [hitoga~] | Arti: banyak (jumlah) | Catatan: Kuantitas orang atau barang yang melimpah (cth: 人が多い,  lawan dari 少ない)
+47. [Tier 1 - Wajib] 暖かい | Kana: あたたかい | Romaji: atatakai | Arti: hangat (cuaca/hawa) | Catatan: Suhu hawa udara nyaman musim semi,  lawan kata dari 寒い
+48. [Tier 1 - Wajib] 遅い | Kana: おそい | Romaji: osoi | Arti: lambat / larut malam | Catatan: Laju pergerakan pelan, atau waktu malam yang sudah larut,  lawan dari 早い/速い
+49. [Tier 1 - Wajib] 天気 | Kana: てんき | Romaji: tenki | Arti: cuaca | Catatan: Kondisi atmosfer harian udara (cerah, hujan, mendung,  sopan: お天気)
+50. [Tier 1 - Wajib] 冬 | Kana: ふゆ | Romaji: fuyu | Arti: musim dingin | Catatan: Musim bersuhu beku bersalju di Jepang (Desember - Februari)
+51. [Tier 1 - Wajib] 豚肉 | Kana: ぶたにく | Romaji: butaniku | Arti: daging babi | Catatan: Daging hewan babi konsumsi
+52. [Tier 1 - Wajib] 曇り | Kana: くもり | Romaji: kumori | Arti: mendung / berawan | Catatan: Kondisi langit tertutup gumpalan awan kelabu
+53. [Tier 1 - Wajib] 疲れました | Kana: つかれました | Romaji: tsukaremashita. | Arti: saya lelah / letih | Catatan: Kondisi tubuh kehilangan energi setelah bekerja keras
+54. [Tier 1 - Wajib] 涼しい | Kana: すずしい | Romaji: suzushii | Arti: sejuk / semilir | Catatan: Suhu hawa udara sejuk menyegarkan khas musim gugur (lawan kata dari 蒸し暑い)

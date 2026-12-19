@@ -1,0 +1,117 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 06: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 06) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: A を Kata Kerja
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 06
+Level        : N5
+Rumus        : [Objek] を [Kata Kerja]
+Ringkasan    : Objek Penderita
+Tag Topik    : N5, Partikel, Objek
+
+Penjelasan:
+Partikel 'を' (wo) digunakan secara khusus untuk menandai objek langsung dari sebuah Kata Kerja Transitif (kata kerja aksi yang memerlukan objek penderita untuk dikenai pekerjaan).
+
+Contoh Kalimat (Reibun):
+  1. JP: ジュースを 飲みます。
+     ID: Minum jus. ('Jus' adalah objek penderita yang diminum)
+
+--------------------------------------------------------------------
+POLA 2: Benda を します
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 06
+Level        : N5
+Rumus        : [Aktivitas/Objek] を します
+Ringkasan    : Melakukan...
+Tag Topik    : N5, Kata Kerja, Aktivitas
+
+Penjelasan:
+Kata kerja 'します' (melakukan/berbuat) adalah kata kerja yang paling fleksibel. Jika dipasangkan dengan kata benda tertentu, artinya secara otomatis menjadi "melakukan aktivitas yang berkaitan dengan benda tersebut".
+
+Contoh Kalimat (Reibun):
+  1. JP: サッカーを します。
+     ID: Bermain sepak bola.
+  2. JP: パーティーを します。
+     ID: Berpesta / mengadakan pesta.
+  3. JP: 仕事を します。
+     ID: Bekerja.
+
+--------------------------------------------------------------------
+POLA 3: 何を しますか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 06
+Level        : N5
+Rumus        : 何を しますか / しましたか
+Ringkasan    : Melakukan apa?
+Tag Topik    : N5, Kata Tanya, Aktivitas
+
+Penjelasan:
+Ini adalah pola kalimat tanya standar yang digunakan untuk menanyakan perbuatan, agenda, atau aktivitas apa yang (akan/telah) dilakukan oleh seseorang.
+
+Contoh Kalimat (Reibun):
+  1. JP: 月曜日、何を しますか。
+     ID: Hari Senin melakukan apa?
+  2. JP: ……京都へ 行きます。
+     ID: ……Pergi ke Kyoto.
+  3. JP: きのう 何を しましたか。
+     ID: Kemarin melakukan apa?
+  4. JP: ……サッカーを しました。
+     ID: ……Bermain sepak bola.
+
+--------------------------------------------------------------------
+POLA 4: Tempat で
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 06
+Level        : N5
+Rumus        : [Tempat] で [Aktivitas] を します
+Ringkasan    : Tempat Terjadinya Aksi
+Tag Topik    : N5, Partikel, Tempat
+
+Penjelasan:
+Partikel 'で' (de) di sini diletakkan di belakang nama tempat untuk menyatakan "di mana" (lokasi spesifik) sebuah aktivitas panca-indera atau aksi dinamis itu dilakukan.
+
+Contoh Kalimat (Reibun):
+  1. JP: 駅で 新聞を 買います。
+     ID: Membeli surat kabar DI stasiun.
+
+--------------------------------------------------------------------
+POLA 5: 〜ませんか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 06
+Level        : N5
+Rumus        : [Kata Kerja] ませんか
+Ringkasan    : Tawaran / Ajakan Halus
+Tag Topik    : N5, Tawaran, Ajakan
+
+Penjelasan:
+Pola kalimat yang digunakan untuk mengundang atau mengajak lawan bicara melakukan sesuatu bersama-sama dengan nada yang sangat ramah.
+
+Contoh Kalimat (Reibun):
+  1. JP: いっしょに 京都へ 行きませんか。
+     ID: Bagaimana (kalau) kita pergi ke Kyoto bersama-sama?
+  2. JP: ……ええ、いいですね。
+     ID: ……Ya, bagus ya.
+
+--------------------------------------------------------------------
+POLA 6: 〜ましょう
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 06
+Level        : N5
+Rumus        : [Kata Kerja] ましょう
+Ringkasan    : Mari / Ayo
+Tag Topik    : N5, Seruan, Ajakan
+
+Penjelasan:
+Ekspresi seruan yang digunakan untuk mengusulkan atau mengajak lawan bicara secara proaktif (Ayo kita... / Mari kita...). Juga sering dipakai untuk menyetujui ajakan lawan bicara secara antusias.
+
+Contoh Kalimat (Reibun):
+  1. JP: ちょっと 休みましょう。
+     ID: Mari (ayo) istirahat sebentar.
+  2. JP: いっしょに 昼ごはんを 食べませんか。
+     ID: Bagaimana kita makan siang bersama-sama?
+  3. JP: ……ええ、食べましょう。
+     ID: ……Ya, ayo kita makan.

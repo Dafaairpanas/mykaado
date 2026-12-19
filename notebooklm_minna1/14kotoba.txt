@@ -1,0 +1,100 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 14: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 14) | Level: JLPT N5
+Total Kosakata: 77 kata
+- Tier 1 (Wajib): 45 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 15 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 17 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (45 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～方 | Kana: ～かた | Romaji: ~kata | Arti: cara ... | Catatan: Dilekatkan pada akar kata kerja masu (cth: 読み方 = cara membaca, 使い方 = cara memakai)
+2. [Tier 1 - Wajib] あとで | Kana: あとで | Romaji: atode | Arti: nanti / setelah ini | Catatan: Melakukan aktivitas setelah selesainya suatu urutan waktu
+3. [Tier 1 - Wajib] あれ？ | Kana: あれ？ | Romaji: are？ | Arti: lho? / kok? | Catatan: Seruan heran spontan saat melihat kejanggalan atau hal aneh
+4. [Tier 1 - Wajib] エアコン | Kana: エアコン | Romaji: eakon | Arti: AC / pendingin ruangan | Catatan: Perangkat pendingin udara ruangan (air conditioner)
+5. [Tier 1 - Wajib] お釣り | Kana: おつり | Romaji: otsuri | Arti: uang kembalian | Catatan: Kelebihan uang pembayaran belanjaan yang dikembalikan kasir
+6. [Tier 1 - Wajib] コピーします | Kana: コピーします | Romaji: kopiishimasu | Arti: memfotokopi | Catatan: Menggandakan dokumen dengan mesin fotokopi
+7. [Tier 1 - Wajib] これでお願いします | Kana: これでおねがいします | Romaji: korede onegaishimasu. | Arti: tolong bayar dengan ini | Catatan: Diucapkan saat menyerahkan uang atau kartu pembayaran di kasir
+8. [Tier 1 - Wajib] さあ | Kana: さあ | Romaji: saa | Arti: mari / ayo | Catatan: Kata seru untuk mengajak lawan bicara bergegas
+9. [Tier 1 - Wajib] すぐ | Kana: すぐ | Romaji: sugu | Arti: segera / langsung | Catatan: Melakukan tindakan seketika tanpa menunda waktu
+10. [Tier 1 - Wajib] つけます | Kana: つけます | Romaji: tsukemasu | Arti: menyalakan / menghidupkan | Catatan: Menyalakan daya listrik lampu atau perangkat elektronik (cth: 電気を~)
+11. [Tier 1 - Wajib] パスポート | Kana: パスポート | Romaji: pasupooto | Arti: paspor | Catatan: Buku identitas paspor perjalanan antarnegara
+12. [Tier 1 - Wajib] また | Kana: また | Romaji: mata | Arti: lagi / kembali | Catatan: Melakukan kegiatan sekali lagi, atau bertemu lagi nanti
+13. [Tier 1 - Wajib] まっすぐ | Kana: まっすぐ | Romaji: massugu | Arti: lurus | Catatan: Melangkah atau melaju lurus tanpa berbelok
+14. [Tier 1 - Wajib] もう～ | Kana: もう～ | Romaji: mou ~ | Arti: ... lagi (tambah) | Catatan: Menambah kuantitas frekuensi (cth: もう一度 = sekali lagi)
+15. [Tier 1 - Wajib] もう少し | Kana: もうすこし | Romaji: mou sukoshi | Arti: sedikit lagi | Catatan: Menambah porsi atau durasi sedikit lagi
+16. [Tier 1 - Wajib] ゆっくり | Kana: ゆっくり | Romaji: yukkuri | Arti: perlahan-lahan / santai | Catatan: Melakukan sesuatu dengan tenang tanpa terburu-buru
+17. [Tier 1 - Wajib] 塩 | Kana: しお | Romaji: shio | Arti: garam | Catatan: Bumbu dapur pemberi rasa asin (kanji: 塩)
+18. [Tier 1 - Wajib] 開けます | Kana: あけます | Romaji: akemasu | Arti: membuka | Catatan: Membuka pintu, jendela, atau tutup botol (transitif: ドアを開ける)
+19. [Tier 1 - Wajib] 急ぎます | Kana: いそぎます | Romaji: isogimasu | Arti: bergegas / terburu-buru | Catatan: Mempercepat langkah atau gerak karena waktu mepet
+20. [Tier 1 - Wajib] 教えます | Kana: おしえます | Romaji: oshiemasu [juushowo~] | Arti: memberitahu / mengajar | Catatan: Memberitahu alamat, nama, atau nomor telepon (住所を教える)
+21. [Tier 1 - Wajib] 見せます | Kana: みせます | Romaji: misemasu | Arti: memperlihatkan / menunjukkan | Catatan: Menunjukkan barang atau dokumen kepada orang lain
+22. [Tier 1 - Wajib] 呼びます | Kana: よびます | Romaji: yobimasu | Arti: memanggil | Catatan: Memanggil nama seseorang, atau memanggil armada taksi (タクシーを呼ぶ)
+23. [Tier 1 - Wajib] 降ります | Kana: ふります | Romaji: furimasu [amega~] | Arti: turun (hujan/salju) | Catatan: Jatuhnya curahan presipitasi cuaca (cth: 雨が降る = hujan turun)
+24. [Tier 1 - Wajib] 砂糖 | Kana: さとう | Romaji: satou | Arti: gula | Catatan: Bumbu dapur pemanis makanan/minuman
+25. [Tier 1 - Wajib] 座ります | Kana: すわります | Romaji: suwarimasu | Arti: duduk | Catatan: Merebahkan pantat di atas kursi atau lantai (kursi ditandai に: 椅子に座る)
+26. [Tier 1 - Wajib] 使います | Kana: つかいます | Romaji: tsukaimasu | Arti: memakai / menggunakan | Catatan: Mengoperasikan alat, fasilitas, atau membelanjakan uang
+27. [Tier 1 - Wajib] 止めます | Kana: とめます | Romaji: tomemasu | Arti: menghentikan / memarkir | Catatan: Menghentikan laju kendaraan, atau memarkir mobil (車を止める)
+28. [Tier 1 - Wajib] 持ちます | Kana: もちます | Romaji: mochimasu | Arti: membawa / memegang | Catatan: Memegang atau membawa barang di tangan (荷物を持つ)
+29. [Tier 1 - Wajib] 取ります | Kana: とります | Romaji: torimasu | Arti: mengambilkan | Catatan: Mengambil benda untuk diberikan kepada orang lain (cth: 塩を取る)
+30. [Tier 1 - Wajib] 手伝います | Kana: てつだいます | Romaji: tetsudaimasu | Arti: membantu / menolong pekerjaan | Catatan: Membantu pekerjaan fisik atau tugas orang lain
+31. [Tier 1 - Wajib] 住所 | Kana: じゅうしょ | Romaji: juusho | Arti: alamat tempat tinggal | Catatan: Keterangan lokasi domisili rumah tinggal
+32. [Tier 1 - Wajib] 出ます | Kana: でます | Romaji: demasu [kissatenwo~] | Arti: keluar | Catatan: Meninggalkan suatu ruangan atau tempat (tempat keluar ditandai を: 部屋を出る)
+33. [Tier 1 - Wajib] 消します | Kana: けします | Romaji: keshimasu | Arti: mematikan / memadamkan | Catatan: Mematikan lampu, daya listrik, atau memadamkan api (cth: 電気を消す)
+34. [Tier 1 - Wajib] 信号を右へ曲がってください | Kana: しんごうをみぎへまがってください | Romaji: shingouwo migihe magatte kudasai. | Arti: tolong belok kanan di lampu merah | Catatan: Instruksi petunjuk jalan saat naik taksi atau memandu orang
+35. [Tier 1 - Wajib] 待ちます | Kana: まちます | Romaji: machimasu | Arti: menunggu | Catatan: Menantikan kehadiran seseorang atau kedatangan bus
+36. [Tier 1 - Wajib] 地図 | Kana: ちず | Romaji: chizu | Arti: peta | Catatan: Gambaran denah geografis wilayah daratan
+37. [Tier 1 - Wajib] 電気 | Kana: でんき | Romaji: denki | Arti: listrik / lampu penerangan | Catatan: Daya aliran listrik atau bola lampu penerangan ruangan
+38. [Tier 1 - Wajib] 答え | Kana: こたえ | Romaji: kotae | Arti: jawaban / solusi | Catatan: Jawaban dari suatu soal pertanyaan ujian
+39. [Tier 1 - Wajib] 読み方 | Kana: よみかた | Romaji: yomikata | Arti: cara membaca | Catatan: Pelafalan cara mengeja huruf kanji atau naskah
+40. [Tier 1 - Wajib] 入ります | Kana: はいります | Romaji: hairimasu [kissatenni~] | Arti: masuk | Catatan: Melangkah ke dalam suatu ruangan (ruangan ditandai に: 喫茶店に入る)
+41. [Tier 1 - Wajib] 閉めます | Kana: しめます | Romaji: shimemasu | Arti: menutup | Catatan: Menutup daun pintu atau jendela (transitif: ドアを閉める)
+42. [Tier 1 - Wajib] 名前 | Kana: なまえ | Romaji: namae | Arti: nama | Catatan: Identitas nama diri seseorang
+43. [Tier 1 - Wajib] 問題 | Kana: もんだい | Romaji: mondai | Arti: masalah / soal latihan | Catatan: Pertanyaan soal ujian tugas, atau persoalan pelik masalah
+44. [Tier 1 - Wajib] 立ちます | Kana: たちます | Romaji: tachimasu | Arti: berdiri | Catatan: Menegakkan badan bertumpu pada kedua kaki
+45. [Tier 1 - Wajib] 話します | Kana: はなします | Romaji: hanashimasu | Arti: berbicara / bercerita | Catatan: Bertutur kata mengobrol dengan orang lain
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (15 Kata)
+--------------------------------------------------------------------
+46. [Tier 2 - Opsional/Referensi] ［プラット］ホーム | Kana: ［プラット］ホーム | Romaji: [puratto]hoomu | Arti: peron stasiun | Catatan: Lantai tunggu penumpang di samping rel kereta api (platform)
+47. [Tier 2 - Opsional/Referensi] コインロッカー | Kana: コインロッカー | Romaji: koinrokkaa | Arti: loker koin | Catatan: Lemari loker penitipan barang berbayar koin di stasiun
+48. [Tier 2 - Opsional/Referensi] タクシー乗り場 | Kana: タクシーのりば | Romaji: takushiinoriba | Arti: pangkalan taksi | Catatan: Area khusus antrean armada taksi menjemput penumpang
+49. [Tier 2 - Opsional/Referensi] バスターミナル | Kana: バスターミナル | Romaji: basutaaminaru | Arti: terminal bus | Catatan: Pusat pangkalan transit dan keberangkatan armada bus kota/antarkota
+50. [Tier 2 - Opsional/Referensi] バス停 | Kana: バスてい | Romaji: basutei | Arti: halte bus | Catatan: Tempat perhentian bus di pinggir jalan untuk naik-turun penumpang
+51. [Tier 2 - Opsional/Referensi] 駅 | Kana: えき | Romaji: eki | Arti: stasiun kereta api | Catatan: Gedung tempat perhentian dan stasiun kereta
+52. [Tier 2 - Opsional/Referensi] 出口 | Kana: でぐち | Romaji: deguchi | Arti: pintu keluar | Catatan: Pintu untuk keluar dari stasiun atau gedung,  lawan dari 入口
+53. [Tier 2 - Opsional/Referensi] 西口 | Kana: にしぐち | Romaji: nishiguchi | Arti: pintu barat | Catatan: Gerbang pintu keluar sisi arah barat stasiun
+54. [Tier 2 - Opsional/Referensi] 中央口 | Kana: ちゅうおうぐち | Romaji: chuuouguchi | Arti: pintu tengah / pintu utama | Catatan: Gerbang pintu sentral utama di stasiun kereta
+55. [Tier 2 - Opsional/Referensi] 東口 | Kana: ひがしぐち | Romaji: higashiguchi | Arti: pintu timur | Catatan: Gerbang pintu keluar sisi arah timur stasiun
+56. [Tier 2 - Opsional/Referensi] 南口 | Kana: みなみぐち | Romaji: minamiguchi | Arti: pintu selatan | Catatan: Gerbang pintu keluar sisi arah selatan stasiun
+57. [Tier 2 - Opsional/Referensi] 入口 | Kana: いりぐち | Romaji: iriguchi | Arti: pintu masuk | Catatan: Pintu akses untuk masuk ke dalam stasiun atau gedung,  lawan dari 出口
+58. [Tier 2 - Opsional/Referensi] 売店 | Kana: ばいてん | Romaji: baiten | Arti: kios stasiun / kedai kecil | Catatan: Warung kios kecil penjual koran, minuman, dan snack di stasiun
+59. [Tier 2 - Opsional/Referensi] 非常口 | Kana: ひじょうぐち | Romaji: hijouguchi | Arti: pintu darurat | Catatan: Pintu jalur evakuasi keselamatan saat terjadi bahaya kebakaran/gempa
+60. [Tier 2 - Opsional/Referensi] 北口 | Kana: きたぐち | Romaji: kitaguchi | Arti: pintu utara | Catatan: Gerbang pintu keluar sisi arah utara stasiun
+
+--------------------------------------------------------------------
+BAGIAN C: KOTOBA OPSIONAL — TIER 3 / EKSTRA (17 Kata)
+--------------------------------------------------------------------
+61. [Tier 3 - Opsional/Ekstra] ～着 | Kana: ～ちゃく | Romaji: ~chaku | Arti: tiba di ... / tiba pukul ... | Catatan: Menyatakan waktu kedatangan atau kota tujuan tiba (cth: 東京着 = tiba di Tokyo)
+62. [Tier 3 - Opsional/Ekstra] ～発 | Kana: ～はつ | Romaji: ~hatsu | Arti: berangkat dari ... / berangkat pukul ... | Catatan: Menyatakan waktu keberangkatan atau stasiun awal (cth: 9時発 = berangkat jam 9)
+63. [Tier 3 - Opsional/Ekstra] ～行き | Kana: ～ゆき / ～いき | Romaji: toukyouiki | Arti: tujuan ke ... | Catatan: Jurusan arah tujuan kereta atau bus (cth: 東京行き = tujuan Tokyo)
+64. [Tier 3 - Opsional/Ekstra] 往復 | Kana: おうふく | Romaji: oufuku | Arti: tiket pulang-pergi (PP) | Catatan: Perjalanan pergi dan pulang kembali,  lawan dari 片道
+65. [Tier 3 - Opsional/Ekstra] 回数券 | Kana: かいすうけん | Romaji: kaisuuken | Arti: tiket kupon bukuan | Catatan: Buku kupon tiket perjalanan berdiskon untuk beberapa kali jalan
+66. [Tier 3 - Opsional/Ekstra] 快速 | Kana: かいそく | Romaji: kaisoku | Arti: kereta api cepat (rapid) | Catatan: Kereta cepat lokal yang melewati beberapa stasiun kecil
+67. [Tier 3 - Opsional/Ekstra] 改札口 | Kana: かいさつぐち | Romaji: kaisatsuguchi | Arti: gerbang pemeriksaan karcis | Catatan: Gerbang tap tiket otomatis tempat masuk-keluar peron stasiun
+68. [Tier 3 - Opsional/Ekstra] 急行 | Kana: きゅうこう | Romaji: kyuukou | Arti: kereta api ekspres | Catatan: Kereta cepat antar-stasiun besar kota
+69. [Tier 3 - Opsional/Ekstra] 時刻表 | Kana: じこくひょう | Romaji: jikokuhyou | Arti: jadwal keberangkatan | Catatan: Tabel waktu jadwal jadwal tiba dan berangkatnya kereta/bus
+70. [Tier 3 - Opsional/Ekstra] 自動券売機 | Kana: じどうけんばいき | Romaji: jidoukenbaiki | Arti: mesin tiket otomatis | Catatan: Mesin mandiri untuk membeli karcis kereta atau mengisi saldo kartu
+71. [Tier 3 - Opsional/Ekstra] 準急 | Kana: じゅんきゅう | Romaji: junkyuu | Arti: kereta semi-ekspres | Catatan: Kereta semi-cepat yang berhenti di lebih banyak stasiun dari ekspres
+72. [Tier 3 - Opsional/Ekstra] 精算機 | Kana: せいさんき | Romaji: seisanki | Arti: mesin penyesuaian tarif | Catatan: Mesin penyesuaian kekurangan saldo tiket sebelum tap keluar gerbang peron
+73. [Tier 3 - Opsional/Ekstra] 切符売り場 | Kana: きっぷうりば | Romaji: kippuuriba | Arti: loket penjualan tiket | Catatan: Area loket dan mesin pembelian karcis di stasiun
+74. [Tier 3 - Opsional/Ekstra] 定期券 | Kana: ていきけん | Romaji: teikiken | Arti: kartu langganan komuter | Catatan: Tiket abonemen bulanan untuk rute harian kerja/sekolah (disingkat 定期)
+75. [Tier 3 - Opsional/Ekstra] 特急 | Kana: とっきゅう | Romaji: tokkyuu | Arti: kereta limited express | Catatan: Kereta ekspres khusus berkecepatan tinggi dengan biaya tiket tambahan
+76. [Tier 3 - Opsional/Ekstra] 普通 | Kana: ふつう | Romaji: futsuu | Arti: kereta lokal / biasa | Catatan: Kereta api penumpang yang berhenti di setiap stasiun sepanjang rute
+77. [Tier 3 - Opsional/Ekstra] 片道 | Kana: かたみち | Romaji: katamichi | Arti: sekali jalan / satu arah | Catatan: Tiket perjalanan pergi saja tanpa tiket pulang,  lawan dari 往復

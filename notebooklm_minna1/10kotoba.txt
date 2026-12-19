@@ -1,0 +1,75 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 10: KOTOBA (KOSAKATA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 10) | Level: JLPT N5
+Total Kosakata: 56 kata
+- Tier 1 (Wajib): 47 kata — Kosakata inti yang wajib dikuasai.
+- Tier 2 (Opsional/Referensi): 9 kata — Kosakata tambahan/referensi (opsional).
+- Tier 3 (Opsional/Ekstra): 0 kata — Kosakata ekstra/pelengkap (opsional).
+
+Keterangan Format Baris:
+No. [Label Tier] Penulisan | Kana | Romaji | Arti | Catatan
+
+--------------------------------------------------------------------
+BAGIAN A: KOTOBA WAJIB — TIER 1 (47 Kata)
+--------------------------------------------------------------------
+1. [Tier 1 - Wajib] ～屋 | Kana: ～や | Romaji: ~ya | Arti: toko ～ / penjual ～ | Catatan: Dilekatkan di belakang jenis barang dagangan (cth: 本屋 = toko buku, 花屋 = toko bunga)
+2. [Tier 1 - Wajib] ＡＴＭ | Kana: エーティーエム | Romaji: ATM | Arti: mesin ATM | Catatan: Mesin anjungan tunai mandiri bank (Automated Teller Machine)
+3. [Tier 1 - Wajib] あります | Kana: あります | Romaji: arimasu | Arti: ada / berada | Catatan: Menyatakan keberadaan benda mati atau tumbuhan (cth: 机の上に本があります)
+4. [Tier 1 - Wajib] います | Kana: います | Romaji: imasu | Arti: ada / berada | Catatan: Menyatakan keberadaan makhluk hidup bergerak (manusia atau hewan)
+5. [Tier 1 - Wajib] いろいろ［な］ | Kana: いろいろ［な］ | Romaji: iroiro(na) | Arti: bermacam-macam / aneka ragam | Catatan: Bervariasi jenis dan rupa (bisa berfungsi sbg kata sifat-na atau kata keterangan)
+6. [Tier 1 - Wajib] コーナー | Kana: コーナー | Romaji: koonaa | Arti: sudut / bagian konter toko | Catatan: Area pojok stan penjualan produk tertentu di toko
+7. [Tier 1 - Wajib] コンビニ | Kana: コンビニ | Romaji: konbini | Arti: minimarket (toko kelontong 24 jam) | Catatan: Toko kelontong modern cepat saji buka 24 jam (kependekan コンビニエンスストア)
+8. [Tier 1 - Wajib] スイッチ | Kana: スイッチ | Romaji: suitchi | Arti: saklar lampu / tombol listrik | Catatan: Alat pemutus/penghubung arus daya listrik (cth: スイッチを入れる/消す)
+9. [Tier 1 - Wajib] テーブル | Kana: テーブル | Romaji: teeburu | Arti: meja makan / meja berkaki | Catatan: Meja santap makan atau meja tamu gaya barat
+10. [Tier 1 - Wajib] ドア | Kana: ドア | Romaji: doa | Arti: pintu | Catatan: Pintu daun gaya barat (kalau pintu geser tradisional Jepang = 障子 / ふすま)
+11. [Tier 1 - Wajib] どうもすみません | Kana: どうもすみません | Romaji: doumosumimasen | Arti: terima kasih banyak / mohon maaf sekali | Catatan: Ungkapan sopan fleksibel untuk terima kasih atas bantuan atau permohonan maaf
+12. [Tier 1 - Wajib] ナンプラー | Kana: ナンプラー | Romaji: nanpuraa | Arti: kecap ikan (nam pla) | Catatan: Saus bumbu kecap ikan fermentasi khas masakan Thailand
+13. [Tier 1 - Wajib] パンダ | Kana: パンダ | Romaji: panda | Arti: hewan panda | Catatan: Mamalia berbulu corak hitam-putih pemakan bambu khas Tiongkok
+14. [Tier 1 - Wajib] ビル | Kana: ビル | Romaji: biru | Arti: gedung / bangunan bertingkat | Catatan: Gedung perkantoran atau bangunan tinggi modern (kependekan building)
+15. [Tier 1 - Wajib] ベッド | Kana: ベッド | Romaji: beddo | Arti: tempat tidur / ranjang kasur | Catatan: Ranjang tidur gaya barat berkaki (bukan kasur lantai futon)
+16. [Tier 1 - Wajib] ポスト | Kana: ポスト | Romaji: posuto | Arti: kotak pos | Catatan: Kotak surat umum warna merah di pinggir jalan untuk kirim pos
+17. [Tier 1 - Wajib] 一番下 | Kana: いちばんした | Romaji: ichibanshita | Arti: paling bawah / bagian terbawah | Catatan: Tingkat posisi rak atau tumpukan paling dasar
+18. [Tier 1 - Wajib] 右 | Kana: みぎ | Romaji: migi | Arti: kanan | Catatan: Arah sisi sebelah kanan,  lawan kata dari 左 (kiri)
+19. [Tier 1 - Wajib] 下 | Kana: した | Romaji: shita | Arti: bawah | Catatan: Posisi di bagian bawah objek,  lawan kata dari 上 (atas)
+20. [Tier 1 - Wajib] 外 | Kana: そと | Romaji: soto | Arti: luar | Catatan: Area bagian luar gedung, ruangan, atau wadah,  lawan kata dari 中 (dalam)
+21. [Tier 1 - Wajib] 間 | Kana: あいだ | Romaji: aida | Arti: antara / di tengah-tengah | Catatan: Posisi letak di antara dua objek (cth: AとBの間)
+22. [Tier 1 - Wajib] 喫茶店 | Kana: きっさてん | Romaji: kissaten | Arti: kedai kopi / kafe | Catatan: Tempat minum kopi santai dan makanan ringan gaya klasik Jepang
+23. [Tier 1 - Wajib] 近く | Kana: ちかく | Romaji: chikaku | Arti: dekat / sekitar | Catatan: Area sekitar yang tidak jauh jaraknya (cth: 駅の近く)
+24. [Tier 1 - Wajib] 犬 | Kana: いぬ | Romaji: inu | Arti: anjing | Catatan: Hewan peliharaan anjing setia
+25. [Tier 1 - Wajib] 県 | Kana: けん | Romaji: ken | Arti: prefektur | Catatan: Pembagian wilayah administratif setingkat provinsi di Jepang
+26. [Tier 1 - Wajib] 後ろ | Kana: うしろ | Romaji: ushiro | Arti: belakang | Catatan: Posisi letak di belakang objek,  lawan kata dari 前 (depan)
+27. [Tier 1 - Wajib] 公園 | Kana: こうえん | Romaji: kouen | Arti: taman umum | Catatan: Area terbuka hijau untuk rekreasi publik masyarakat
+28. [Tier 1 - Wajib] 左 | Kana: ひだり | Romaji: hidari | Arti: kiri | Catatan: Arah sisi sebelah kiri,  lawan kata dari 右 (kanan)
+29. [Tier 1 - Wajib] 女の子 | Kana: おんなのこ | Romaji: onnanoko | Arti: anak perempuan | Catatan: Anak kecil berjenis kelamin perempuan
+30. [Tier 1 - Wajib] 女の人 | Kana: おんなのひと | Romaji: onnanohito | Arti: wanita / wanita dewasa | Catatan: Perempuan dewasa
+31. [Tier 1 - Wajib] 上 | Kana: うえ | Romaji: ue | Arti: atas | Catatan: Posisi di bagian atas permukaan objek,  lawan kata dari 下 (bawah)
+32. [Tier 1 - Wajib] 乗り場 | Kana: のりば | Romaji: noriba | Arti: tempat naik kendaraan / peron halte | Catatan: Lokasi antrean naik taksi, bus, atau kereta api
+33. [Tier 1 - Wajib] 前 | Kana: まえ | Romaji: mae | Arti: depan | Catatan: Posisi letak di depan objek,  lawan kata dari 後ろ (belakang)
+34. [Tier 1 - Wajib] 窓 | Kana: まど | Romaji: mado | Arti: jendela | Catatan: Bukaan ventilasi udara dan pencahayaan kaca dinding
+35. [Tier 1 - Wajib] 象 | Kana: ぞう | Romaji: zou | Arti: hewan gajah | Catatan: Mamalia darat berbelalai panjang (perbaikan kanji: 象, bukan 像)
+36. [Tier 1 - Wajib] 棚 | Kana: たな | Romaji: tana | Arti: rak / lemari rak | Catatan: Papan rak susun buku, piring, atau pajangan barang
+37. [Tier 1 - Wajib] 男の子 | Kana: おとこのこ | Romaji: otokonoko | Arti: anak laki-laki | Catatan: Anak kecil berjenis kelamin laki-laki
+38. [Tier 1 - Wajib] 男の人 | Kana: おとこのひと | Romaji: otokonohito | Arti: pria / pria dewasa | Catatan: Laki-laki dewasa
+39. [Tier 1 - Wajib] 中 | Kana: なか | Romaji: naka | Arti: dalam | Catatan: Posisi di dalam ruangan, kotak, atau wadah,  lawan kata dari 外 (luar)
+40. [Tier 1 - Wajib] 電池 | Kana: でんち | Romaji: denchi | Arti: baterai | Catatan: Penyimpan daya listrik portabel untuk perangkat elektronik
+41. [Tier 1 - Wajib] 東京ディズニーランド | Kana: とうきょうディズニーランド | Romaji: toukyoudizuniirando | Arti: Tokyo Disneyland | Catatan: Taman hiburan rekreasi Disney terkenal di Chiba/Tokyo Jepang
+42. [Tier 1 - Wajib] 猫 | Kana: ねこ | Romaji: neko | Arti: kucing | Catatan: Hewan peliharaan kucing berkumis
+43. [Tier 1 - Wajib] 箱 | Kana: はこ | Romaji: hako | Arti: kotak / kardus | Catatan: Wadah kotak penyimpan barang dari kardus atau kayu
+44. [Tier 1 - Wajib] 物 | Kana: もの | Romaji: mono | Arti: barang / benda | Catatan: Benda mati fisik berwujud
+45. [Tier 1 - Wajib] 木 | Kana: き | Romaji: ki | Arti: pohon / kayu | Catatan: Tanaman berbatang keras,  atau bahan baku kayu
+46. [Tier 1 - Wajib] 隣 | Kana: となり | Romaji: tonari | Arti: sebelah / tetangga | Catatan: Posisi tepat bersebelahan dengan objek sejenis (orang, toko, atau rumah)
+47. [Tier 1 - Wajib] 冷蔵庫 | Kana: れいぞうこ | Romaji: reizouko | Arti: kulkas / lemari es | Catatan: Alat elektronik pendingin penyimpan makanan dan minuman
+
+--------------------------------------------------------------------
+BAGIAN B: KOTOBA OPSIONAL — TIER 2 / REFERENSI (9 Kata)
+--------------------------------------------------------------------
+48. [Tier 2 - Opsional/Referensi] ベランダ | Kana: ベランダ | Romaji: beranda | Arti: balkon / beranda | Catatan: Area lantai terbuka menjorok keluar di lantai atas apartemen (veranda)
+49. [Tier 2 - Opsional/Referensi] 居間 | Kana: いま | Romaji: ima | Arti: ruang keluarga | Catatan: Ruang santai keluarga berkumpul di rumah (living room)
+50. [Tier 2 - Opsional/Referensi] 玄関 | Kana: げんかん | Romaji: genkan | Arti: pintu masuk / area lepas alas kaki | Catatan: Area teras dalam depan pintu rumah Jepang untuk melepas sepatu
+51. [Tier 2 - Opsional/Referensi] 食堂 | Kana: しょくどう | Romaji: shokudou | Arti: ruang makan / kantin | Catatan: Tempat bersantap hidangan makan bersama keluarga di rumah
+52. [Tier 2 - Opsional/Referensi] 寝室 | Kana: しんしつ | Romaji: shinshitsu | Arti: kamar tidur | Catatan: Ruangan tertutup khusus untuk istirahat tidur malam
+53. [Tier 2 - Opsional/Referensi] 洗面所 | Kana: せんめんじょ | Romaji: senmenjo | Arti: tempat wastafel cuci muka | Catatan: Ruang wastafel untuk cuci muka, gosok gigi, dan bercermin
+54. [Tier 2 - Opsional/Referensi] 台所 | Kana: だいどころ | Romaji: daidokoro | Arti: dapur | Catatan: Ruangan tempat memasak dan menyiapkan makanan di rumah
+55. [Tier 2 - Opsional/Referensi] 風呂場 | Kana: ふろば | Romaji: furoba | Arti: kamar mandi | Catatan: Ruangan berendam air hangat (ofuro) dan membersihkan tubuh
+56. [Tier 2 - Opsional/Referensi] 廊下 | Kana: ろうか | Romaji: rouka | Arti: lorong / koridor | Catatan: Jalan sempit penghubung antar-ruangan di dalam rumah atau gedung

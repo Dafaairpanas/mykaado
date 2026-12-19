@@ -1,13 +1,31 @@
-import { Suspense, useEffect, useState } from 'react';
-import { Outlet, useLocation } from 'react-router-dom';
+import { Suspense, useEffect, useRef, useState } from 'react';
+import { Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { Header } from '@/components/layout/header';
 import { syncManager, type SyncEngineStatus } from '@/lib/sync';
+import { hasActiveFlashcardSession } from '@/lib/requeue-cache';
 import { Analytics } from '@vercel/analytics/react';
 
 export function App() {
   const { pathname } = useLocation();
+  const navigate = useNavigate();
+  const checkedResumeRef = useRef(false);
   const isFullScreenFyp = pathname === '/fyp';
   const [syncNotice, setSyncNotice] = useState<string | null>(null);
+
+  // Auto-resume sesi flashcard sebelumnya saat cold launch dari icon PWA
+  useEffect(() => {
+    if (checkedResumeRef.current) return;
+    checkedResumeRef.current = true;
+
+    const isStandalone =
+      (typeof window !== 'undefined' &&
+        window.matchMedia?.('(display-mode: standalone)').matches) ||
+      Boolean((navigator as unknown as { standalone?: boolean }).standalone);
+
+    if (isStandalone && pathname === '/' && hasActiveFlashcardSession()) {
+      navigate('/flashcard', { replace: true });
+    }
+  }, [navigate, pathname]);
 
   useEffect(() => {
     syncManager.init().catch(console.error);

@@ -1,0 +1,107 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 10: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 10) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: があります / がいます
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 10
+Level        : N5
+Rumus        : [Benda/Orang] が あります / います
+Ringkasan    : Ada / Keberadaan
+Tag Topik    : N5, Keberadaan, Kata Kerja
+
+Penjelasan:
+'あります' (arimasu) dan 'います' (imasu) adalah sepasang kata kerja khusus yang digunakan secara spesifik untuk menyatakan "keberadaan" (ada) atau eksistensi suatu hal secara harfiah.
+
+Contoh Kalimat (Reibun):
+  1. JP: コンピューターが あります。
+     ID: Ada komputer.
+  2. JP: 桜が あります。
+     ID: Ada (pohon) sakura.
+  3. JP: 男の 人が います。
+     ID: Ada orang laki-laki.
+  4. JP: 犬が います。
+     ID: Ada anjing.
+
+--------------------------------------------------------------------
+POLA 2: Tempat に Benda が あります / います
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 10
+Level        : N5
+Rumus        : [Tempat] に [Benda/Orang] が あります / います
+Ringkasan    : Pola kalimat ini difokuskan pada "TITIK LOKASI"
+Tag Topik    : N5, Partikel, Titik Lokasi
+
+Penjelasan:
+Pola kalimat ini difokuskan pada "TITIK LOKASI". Tujuannya adalah untuk mendeskripsikan secara objektif bahwa "di suatu tempat tertentu, terdapat benda atau orang". Partikel 'に' menunjuk titik koordinat lokasi tersebut.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしの 部屋に 机が あります。
+     ID: Di kamar saya ada meja.
+  2. JP: 事務所に ミラーさんが います。
+     ID: Di kantor ada Sdr. Miller.
+  3. JP: 地下に 何が ありますか。
+     ID: Di lantai basemen ada apa?
+  4. JP: 受付に だれが いますか。
+     ID: Di resepsionis ada siapa?
+
+--------------------------------------------------------------------
+POLA 3: Benda は Tempat に あります / います
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 10
+Level        : N5
+Rumus        : [Benda/Orang] は [Tempat] に あります / います
+Ringkasan    : Pola ini difokuskan pada "BENDA/ORANG"-nya
+Tag Topik    : N5, Topik, Keberadaan
+
+Penjelasan:
+Pola ini difokuskan pada "BENDA/ORANG"-nya. Tujuannya adalah ketika seseorang sedang menanyakan keberadaan subjek tertentu yang sudah saling diketahui, dan Anda ingin menjawab "Benda/orang tersebut berada DI MANA".
+
+Contoh Kalimat (Reibun):
+  1. JP: 東京ディズニーランドは 千葉県に あります。
+     ID: Tokyo Disneyland terletak/ada di prefektur Chiba.
+  2. JP: ミラーさんは 事務所に います。
+     ID: Sdr. Miller (saat ini) ada di kantor.
+  3. JP: ミラーさんは どこに いますか。
+     ID: Sdr. Miller ada di mana?
+
+--------------------------------------------------------------------
+POLA 4: Posisi Relatif
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 10
+Level        : N5
+Rumus        : [Benda Patokan] の [Posisi Spesifik]
+Ringkasan    : 上, 下, 前, 後ろ, dll
+Tag Topik    : N5, Kata Benda, Posisi
+
+Penjelasan:
+Bahasa Jepang memiliki set kosakata posisi spasial seperti: 上 (atas), 下 (bawah), 前 (depan), 後ろ (belakang), 右 (kanan), 左 (kiri), 中 (dalam), 外 (luar), 隣 (sebelah/samping), 近く (dekat), 間 (antara).
+
+Contoh Kalimat (Reibun):
+  1. JP: 机の 上に 写真が あります。
+     ID: Di atas(nya) meja ada foto.
+  2. JP: 郵便局は 銀行の 隣に あります。
+     ID: Kantor pos ada di sebelah(nya) bank.
+  3. JP: 本屋は 花屋と スーパーの 間に あります。
+     ID: Toko buku ada di antara(nya) toko bunga dan pasar swalayan.
+
+--------------------------------------------------------------------
+POLA 5: Benda や Benda
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 10
+Level        : N5
+Rumus        : [Benda 1] や [Benda 2] [など]
+Ringkasan    : Sebagian / Dan lain-lain
+Tag Topik    : N5, Partikel, Enumerasi
+
+Penjelasan:
+Partikel 'や' (ya) berfungsi mirip dengan partikel 'と' (dan), yaitu merangkai kata benda. Bedanya, 'や' HANYA digunakan ketika Anda mencomot/menyebutkan SATU-DUA perwakilan saja dari keseluruhan himpunan benda.
+
+Contoh Kalimat (Reibun):
+  1. JP: 箱の 中に 手紙や 写真が あります。
+     ID: Di dalam kotak ada surat dan foto (dan lainnya yang tidak disebut).
+  2. JP: 箱の 中に 手紙や 写真などが あります。
+     ID: Di dalam kotak ada surat, foto, dan lain-lainnya.

@@ -1,0 +1,123 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 04: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 04) | Level: JLPT N5
+Total Pola Tata Bahasa: 6 pola
+
+--------------------------------------------------------------------
+POLA 1: 〜時 〜分
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 04
+Level        : N5
+Rumus        : [Angka] 時 [Angka] 分 です
+Ringkasan    : Menyatakan Jam
+Tag Topik    : N5, Waktu, Jam
+
+Penjelasan:
+Untuk menyatakan waktu (jam dan menit) dalam bahasa Jepang, gunakan kata bantu bilangan '時' (ji = jam) dan '分' (fun/pun = menit) di belakang angka.
+
+Contoh Kalimat (Reibun):
+  1. JP: 今 何時ですか。
+     ID: Sekarang pukul berapa?
+  2. JP: ……7時 10分です。
+     ID: ……Pukul 7 lewat 10 menit (Ju-ppun).
+
+--------------------------------------------------------------------
+POLA 2: Perubahan Waktu Kata Kerja
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 04
+Level        : N5
+Rumus        : [Kata Kerja] ます / ません / ました / ませんでした
+Ringkasan    : 〜ます / ました
+Tag Topik    : N5, Kata Kerja, Tenses
+
+Penjelasan:
+Kata Kerja berakhiran '〜ます' berfungsi sebagai predikat tindakan yang halus dan sopan. Bentuk ini dapat dimodifikasi (dikonjugasi) tergantung pada waktu terjadinya (lampau / masa depan) dan sifat afirmatifnya (positif / negatif).
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは 毎日 勉強します。
+     ID: Saya belajar (rutinitas) setiap hari.
+  2. JP: あした 6時に 起きます。
+     ID: Besok saya (akan) bangun pukul enam.
+  3. JP: けさ 6時に 起きました。
+     ID: Tadi pagi saya (sudah) bangun pukul enam.
+  4. JP: きのう 勉強しましたか。
+     ID: Kemarin (apakah Anda) belajar?
+  5. JP: ……いいえ、勉強しませんでした。
+     ID: ……Tidak, (saya) tidak belajar.
+
+--------------------------------------------------------------------
+POLA 3: 〜に
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 04
+Level        : N5
+Rumus        : [Waktu Spesifik] に [Kata Kerja]
+Ringkasan    : Waktu Aksi
+Tag Topik    : N5, Partikel, Waktu
+
+Penjelasan:
+Partikel 'に' ditempatkan tepat setelah Kata Benda yang menunjukkan waktu. Berfungsi untuk menandai secara persis 'pada jam/tanggal berapa' suatu aksi atau kejadian dilakukan.
+
+Contoh Kalimat (Reibun):
+  1. JP: 6時半に 起きます。
+     ID: Bangun PADA pukul setengah tujuh.
+  2. JP: 7月2日に 日本へ 来ました。
+     ID: Datang ke Jepang PADA tanggal 2 Juli yang lalu.
+  3. JP: 日曜日[に] 奈良へ 行きます。
+     ID: PADA hari Minggu pergi ke Nara.
+
+--------------------------------------------------------------------
+POLA 4: 〜から 〜まで
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 04
+Level        : N5
+Rumus        : [Awal] から [Akhir] まで
+Ringkasan    : Dari 〜 Sampai 〜
+Tag Topik    : N5, Partikel, Rentang
+
+Penjelasan:
+Partikel 'から' (kara) menunjukkan titik awal (dari), sedangkan 'まで' (made) menunjukkan batas akhir/tenggat (sampai). Keduanya sangat serbaguna dan dapat digunakan untuk batas waktu maupun batas tempat/jarak.
+
+Contoh Kalimat (Reibun):
+  1. JP: 9時から 5時まで 勉強します。
+     ID: Belajar DARI pukul 9 SAMPAI DENGAN pukul 5.
+  2. JP: 9時から 働きます。
+     ID: Bekerja DARI pukul 9.
+  3. JP: 銀行は 9時から 3時までです。
+     ID: Bank (buka) DARI pukul 9 SAMPAI pukul 3.
+
+--------------------------------------------------------------------
+POLA 5: 〜と
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 04
+Level        : N5
+Rumus        : [Benda 1] と [Benda 2]
+Ringkasan    : Dan
+Tag Topik    : N5, Partikel, Kata Hubung
+
+Penjelasan:
+Partikel 'と' (to) digunakan untuk menyambungkan atau menderetkan dua atau lebih Kata Benda yang statusnya setara (paralel). Artinya sama dengan 'dan'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 銀行の 休みは 土曜日と 日曜日です。
+     ID: Hari libur bank adalah hari Sabtu DAN hari Minggu.
+
+--------------------------------------------------------------------
+POLA 6: 〜Akhir ね
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 04
+Level        : N5
+Rumus        : [Kalimat] + ね
+Ringkasan    : Partikel Akhir ね
+Tag Topik    : N5, Partikel, Ekspresi
+
+Penjelasan:
+Partikel 'ね' (ne) dibubuhkan di paling akhir kalimat. Digunakan ketika pembicara ingin mengharapkan persetujuan, menunjukkan simpati, atau sekadar menegaskan/mencocokkan informasi dengan pendengar.
+
+Contoh Kalimat (Reibun):
+  1. JP: 毎日 10時まで 勉強します。
+     ID: Setiap hari belajar sampai pukul 10.
+  2. JP: ……大変ですね。
+     ID: ……Berat/susah YA.
+  3. JP: 電話番号は 871の 6813ですね。
+     ID: Nomor teleponnya 871-6813 KAN.

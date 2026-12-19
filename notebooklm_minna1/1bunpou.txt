@@ -1,0 +1,97 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 01: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 01) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: A は B です
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 01
+Level        : N5
+Rumus        : [A] は [B] です
+Ringkasan    : Partikel 'は' (wa) menunjukkan bahwa kata sebelumnya ...
+Tag Topik    : N5, Perkenalan, Subjek
+
+Penjelasan:
+Partikel 'は' (wa) menunjukkan bahwa kata sebelumnya adalah topik utama kalimat (subjek). Si pembicara memakai 'は' untuk mengangkat sebuah topik yang ingin dibicarakannya, kemudian melanjutkannya dengan penjelasan (predikat). Akhiran 'です' (desu) pada Kata Benda berfungsi menegaskan kalimat dengan nada sopan dan pasti.
+
+Contoh Kalimat (Reibun):
+  1. JP: わたしは マイク・ミラーです。
+     ID: Saya (adalah) Mike Miller.
+  2. JP: わたしは 会社員です。
+     ID: Saya (adalah) pegawai perusahaan.
+
+--------------------------------------------------------------------
+POLA 2: A は B じゃ (では) ありません
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 01
+Level        : N5
+Rumus        : [A] は [B] じゃ (では) ありません
+Ringkasan    : Bentuk negatif dari 'です'
+Tag Topik    : N5, Negatif, Penyangkalan
+
+Penjelasan:
+Bentuk negatif dari 'です'. Digunakan untuk menyangkal predikat kalimat nominal (Kata Benda). Secara harfiah berarti '[A] bukanlah [B]'.
+
+Contoh Kalimat (Reibun):
+  1. JP: サントスさんは 学生じゃ ありません。
+     ID: Sdr. Santos bukan(lah) mahasiswa.
+
+--------------------------------------------------------------------
+POLA 3: A は B ですか
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 01
+Level        : N5
+Rumus        : [A] は [B] ですか
+Ringkasan    : Kalimat Tanya
+Tag Topik    : N5, Tanya, Konfirmasi
+
+Penjelasan:
+Partikel 'か' (ka) yang diletakkan pada akhir kalimat berfungsi sebagai tanda tanya. Hal ini menyatakan perasaan ketidakpastian atau keinginan untuk mengetahui sesuatu dari si pembicara. Susunan kata di dalam kalimat tidak perlu diubah, cukup menambahkan 'か' di belakang.
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんは アメリカ人ですか。
+     ID: Apakah Sdr. Miller orang Amerika?
+  2. JP: はい、アメリカ人です。
+     ID: Ya, (beliau) orang Amerika.
+  3. JP: ミラーさんは 先生ですか。
+     ID: Apakah Sdr. Miller guru?
+  4. JP: いいえ、先生じゃ ありません。
+     ID: Bukan, (dia) bukan guru.
+  5. JP: あの方は どなたですか。
+     ID: Siapakah orang itu (beliau)?
+  6. JP: [あの方は] ミラーさんです。
+     ID: [Beliau] (adalah) Sdr. Miller.
+
+--------------------------------------------------------------------
+POLA 4: 〜も
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 01
+Level        : N5
+Rumus        : [A] も [B] です
+Ringkasan    : Juga
+Tag Topik    : N5, Partikel, Kesamaan
+
+Penjelasan:
+Partikel 'も' (mo) memiliki arti 'juga' atau 'pun'. Digunakan sebagai pengganti partikel 'は' apabila subjek yang sedang dibicarakan memiliki properti, status, atau predikat yang persis sama dengan subjek di kalimat sebelumnya.
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんは 会社員です。グプタさんも 会社員です。
+     ID: Sdr. Miller pegawai perusahaan. Sdr. Gupta juga pegawai perusahaan.
+
+--------------------------------------------------------------------
+POLA 5: A の B
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 01
+Level        : N5
+Rumus        : [A] の [B]
+Ringkasan    : Kepemilikan / Afiliasi
+Tag Topik    : N5, Partikel, Kepemilikan
+
+Penjelasan:
+Partikel 'の' (no) berfungsi menyambungkan dua Kata Benda menjadi satu kesatuan frasa. 'の' menunjukkan bahwa Kata Benda yang berada di depan (A) menerangkan, memiliki, atau merupakan asal afiliasi dari Kata Benda yang ada di belakangnya (B).
+
+Contoh Kalimat (Reibun):
+  1. JP: ミラーさんは IMCの 社員です。
+     ID: Sdr. Miller (adalah) pegawai perusahaan IMC.

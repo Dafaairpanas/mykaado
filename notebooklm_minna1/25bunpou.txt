@@ -1,0 +1,105 @@
+====================================================================
+MINNA NO NIHONGO 1 — BAB 25: BUNPOU (TATA BAHASA)
+====================================================================
+Buku: Minna no Nihongo I (Bab 25) | Level: JLPT N5
+Total Pola Tata Bahasa: 5 pola
+
+--------------------------------------------------------------------
+POLA 1: Biasa Lampau ら、…
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 25
+Level        : N5
+Rumus        : [Bentuk Biasa Lampau] ら、〜
+Ringkasan    : Kalau...
+Tag Topik    : N5, Pengandaian, Asumsi
+
+Penjelasan:
+Menyatakan persyaratan asumsi. Digunakan dengan membubuhkan 'ら' pada Bentuk Biasa Lampau (Kata Kerja, Kata Sifat, atau Kata Benda). Hal ini menunjukkan suatu kondisi atau asumsi di awal kalimat (anak kalimat), yang apabila terpenuhi, maka tindakan atau kejadian pada kalimat pokok di belakangnya akan terjadi atau dilakukan.
+
+Contoh Kalimat (Reibun):
+  1. JP: お金が あったら、旅行します。
+     ID: Kalau punya uang, berwisata.
+  2. JP: 時間が なかったら、テレビを見ません。
+     ID: Kalau tidak ada waktu, tidak menonton TV.
+  3. JP: 安かったら、パソコンを買いたいです。
+     ID: Kalau murah, ingin membeli komputer.
+  4. JP: 暇だったら、手伝ってください。
+     ID: Kalau sedang luang, tolong bantu saya.
+  5. JP: いい天気だったら、散歩しませんか。
+     ID: Kalau cuaca baik, bagaimana kita jalan-jalan?
+
+--------------------------------------------------------------------
+POLA 2: Kata Kerja Bentuk たら、…
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 25
+Level        : N5
+Rumus        : [Kata Kerja Bentuk た] ら、〜
+Ringkasan    : Kalau sudah...
+Tag Topik    : N5, Waktu, Urutan
+
+Penjelasan:
+Menyatakan suatu kejadian yang pasti akan terjadi di masa depan. Jika pembicara yakin bahwa hal pada kalimat pertama (Bentuk たら) pasti terjadi, maka pola ini digunakan untuk menyatakan aksi, kejadian, atau hal yang akan langsung dilakukan setelah kejadian pertama tersebut selesai.
+
+Contoh Kalimat (Reibun):
+  1. JP: 10時に なったら、出かけましょう。
+     ID: Kalau sudah sampai pukul sepuluh, kita berangkat.
+  2. JP: うちへ 帰ったら、すぐシャワーを 浴びます。
+     ID: Kalau pulang ke rumah, saya langung mandi.
+
+--------------------------------------------------------------------
+POLA 3: ても
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 25
+Level        : N5
+Rumus        : [Bentuk て/なくて/くて/で] も、〜
+Ringkasan    : Walaupun...
+Tag Topik    : N5, Paradoks, Walaupun
+
+Penjelasan:
+Menyatakan persyaratan asumsi paradoks (kebalikan). Pola ini menunjukkan bahwa suatu tindakan atau kejadian akan tetap terjadi, terlepas dari kondisi pada awal kalimat. Dengan kata lain, hasil yang diharapkan dari suatu kondisi tidak terjadi, atau justru sebaliknya.
+
+Contoh Kalimat (Reibun):
+  1. JP: 雨が 降っても、洗濯します。
+     ID: Walaupun hujan, mencuci pakaian.
+  2. JP: 安くても、わたしは グループ旅行が 嫌いです。
+     ID: Walaupun murah, saya tidak suka tur rombongan.
+  3. JP: 便利でも、パソコンを 使いません。
+     ID: Walaupun praktis, tidak memakai komputer.
+  4. JP: 日曜日でも、働きます。
+     ID: Walaupun hari Minggu, bekerja.
+
+--------------------------------------------------------------------
+POLA 4: もし
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 25
+Level        : N5
+Rumus        : もし 〜たら
+Ringkasan    : Seandainya / Jika
+Tag Topik    : N5, Pengandaian, Penekanan
+
+Penjelasan:
+Kata pembuka 'もし' (seandainya/jika) digunakan di awal kalimat yang dipasangkan dengan pola '〜たら'. Fungsinya untuk memberitahukan lawan bicara sejak awal bahwa kalimat tersebut adalah sebuah kalimat persyaratan atau pengandaian.
+
+Contoh Kalimat (Reibun):
+  1. JP: もし 1億円 あったら、いろいろな 国を 旅行したいです。
+     ID: Kalau (seandainya) punya seratus juta yen, ingin berwisata di berbagai negara.
+
+--------------------------------------------------------------------
+POLA 5: Subjek dalam Anak Kalimat
+--------------------------------------------------------------------
+Bab          : Minna no Nihongo 1 — Bab 25
+Level        : N5
+Rumus        : [Subjek] が 〜たら / ても
+Ringkasan    : が
+Tag Topik    : N5, Partikel, Subjek
+
+Penjelasan:
+Sama halnya dengan pola '〜てから', '〜とき', atau '〜まえに', subjek pelaku yang berada di dalam anak kalimat (bagian kalimat yang menggunakan 'たら' atau 'ても') selalu ditandai dengan partikel 'が', bukan 'は'.
+
+Contoh Kalimat (Reibun):
+  1. JP: 友達が 約束の 時間に 来なかったら、どうしますか。
+     ID: Kalau teman tidak datang pada waktu janji, bagaimana?
+  2. JP: 友達が 来る まえに、部屋を 掃除します。
+     ID: Sebelum teman datang, membersihkan kamar. (Sebagai referensi)
+  3. JP: 妻が 病気の とき、会社を 休みます。
+     ID: Waktu istri sakit, saya tidak masuk kerja. (Sebagai referensi)
